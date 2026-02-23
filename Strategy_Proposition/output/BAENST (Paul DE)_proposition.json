@@ -1,0 +1,201 @@
+{
+  "source_file": "BAENST (Paul DE).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:58:21.104950",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "BAENST naquit à Bruges vers 1442. BAENST mourut à Gand en 1497. La famille de BAENST, originaire du pays de Cadsand, était de la plus haute noblesse. Plusieurs membres de la famille de BAENST ont figuré dans les conseils de nos souverains. Plusieurs membres de la famille de BAENST ont figuré dans le magistrat de Bruges. Louis de BAENST, chevalier et seigneur de Saint-Georges, fut vint trésorier de la ville de Bruges en 1443. Louis de BAENST, chevalier et seigneur de Saint-Georges, fut bourgmestre de la commune en 1447. BAENST entra au grand conseil de Marie de Bourgogne et continua à y siéger sous Maximilien. BAENST siégea au grand conseil de Marie de Bourgogne et continua à y siéger sous Maximilien. BAENST fut du nombre des ambassadeurs nommé par la duchesse et qui, de concert avec les députés des états de Flandre, reçurent pour mission de négocier avec Louis XI la restitution d'une partie des villes appartenant à la maison de Bourgogne, que le monarque français venait de conquérir.",
+      "start_char": 0,
+      "end_char": 955,
+      "sentences": [
+        "BAENST (Paul DE), négociateur, pré sident du conseil de Flandre, commis saire ordinaire au renouvellement du ma gistrat de la ville et du Franc-de-Bruges, naquit à Bruges vers 1442, et mourut à Gand en 1497.",
+        "La famille de De Baenst, originaire du pays de Cadsand, était de la plus haute noblesse ;",
+        "plusieurs de ses membres ont figuré dans les conseils de nos souverains et dans le magistrat de Bruges.",
+        "Son père, Louis de Baenst, che valier et seigneur de Saint-Georges, de vint trésorier de la ville de Bruges en 1443, et bourgmestre de la commune, en 1447.",
+        "En 1477, Paul de Baenst] entra au grand conseil de Marie de Bourgogne et continua à y siéger sous Maximilien.",
+        "11 fut du nombre des ambassadeurs nom més par la duchesse et qui, de concert avec les députés des états de Flandre, reçurent pour mission de négocier avec Louis XI la restitution d'une partie des villes appartenant à la maison de Bour gogne, que le monarque français venait de conquérir."
+      ],
+      "coherence_score": 0.6832996010780334,
+      "atomic_facts": [
+        "BAENST naquit à Bruges vers 1442.",
+        "BAENST mourut à Gand en 1497.",
+        "La famille de BAENST, originaire du pays de Cadsand, était de la plus haute noblesse.",
+        "Plusieurs membres de la famille de BAENST ont figuré dans les conseils de nos souverains.",
+        "Plusieurs membres de la famille de BAENST ont figuré dans le magistrat de Bruges.",
+        "Louis de BAENST, chevalier et seigneur de Saint-Georges, fut vint trésorier de la ville de Bruges en 1443.",
+        "Louis de BAENST, chevalier et seigneur de Saint-Georges, fut bourgmestre de la commune en 1447.",
+        "BAENST entra au grand conseil de Marie de Bourgogne et continua à y siéger sous Maximilien.",
+        "BAENST siégea au grand conseil de Marie de Bourgogne et continua à y siéger sous Maximilien.",
+        "BAENST fut du nombre des ambassadeurs nommé par la duchesse et qui, de concert avec les députés des états de Flandre, reçurent pour mission de négocier avec Louis XI la restitution d'une partie des villes appartenant à la maison de Bourgogne, que le monarque français venait de conquérir."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAENST fut nommé par la duchesse et participa aux négociations avec les députés des états de Flandre pour restituer une partie des villes appartenant à la maison de Bourgogne, que le monarque français venait de conquérir. Les négociations aboutirent au traité d'Arras du 23 décembre 1482. Le traité d'Arras du 23 décembre 1482 résulta des négociations. Dans cette même année, De Baenst fut appelé aux fonctions de président du conseil de Flandre, en remplacement de Thomas de Plaines. En cette même année, BAENST fut appelé aux fonctions de président du conseil de Flandre, en remplacement de Thomas de Plaines. BAENST est chargé, avec les députés des trois membres de Flandre, de rédiger les instructions des ambassadeurs à envoyer en France le 12 décembre 1483. Maximilien a BAENST comme conseiller. Les Brugeois se furent entendus avec Maximi lien au sujet de la mainbournie de son fils et du comté de Flandre au mois de juin 1485. Les états, alors réunis à Gand, confèrent à De Baenst 621. BAERLE est présent.",
+      "start_char": 668,
+      "end_char": 1561,
+      "sentences": [
+        "11 fut du nombre des ambassadeurs nom més par la duchesse et qui, de concert avec les députés des états de Flandre, reçurent pour mission de négocier avec Louis XI la restitution d'une partie des villes appartenant à la maison de Bour gogne, que le monarque français venait de conquérir.",
+        "Les négociations aboutirent au traité d'Arras du 23 décembre 1482.",
+        "Dans cette même année, De Baenst fut appelé aux fonctions de président du conseil de Flandre, en remplacement de Thomas de Plaines.",
+        "Le 12 décembre 1483, il se trouva, comme conseiller de Maximilien, chargé, avec les députés des trois membres de Flandre, de rédiger les instructions des ambassadeurs à envoyer en France.",
+        "Au mois de juin 1485, après que les Brugeois se furent entendus avec Maximi lien au sujet de la mainbournie de son fils etdu comté de Flandre, les états, alors réunis à Gand, conférèrent à De Baenst 621 BAENST",
+        "BAERLE"
+      ],
+      "coherence_score": 0.6670649647712708,
+      "atomic_facts": [
+        "BAENST fut nommé par la duchesse et participa aux négociations avec les députés des états de Flandre pour restituer une partie des villes appartenant à la maison de Bourgogne, que le monarque français venait de conquérir.",
+        "Les négociations aboutirent au traité d'Arras du 23 décembre 1482.",
+        "Le traité d'Arras du 23 décembre 1482 résulta des négociations.",
+        "Dans cette même année, De Baenst fut appelé aux fonctions de président du conseil de Flandre, en remplacement de Thomas de Plaines.",
+        "En cette même année, BAENST fut appelé aux fonctions de président du conseil de Flandre, en remplacement de Thomas de Plaines.",
+        "BAENST est chargé, avec les députés des trois membres de Flandre, de rédiger les instructions des ambassadeurs à envoyer en France le 12 décembre 1483.",
+        "Maximilien a BAENST comme conseiller.",
+        "Les Brugeois se furent entendus avec Maximi lien au sujet de la mainbournie de son fils et du comté de Flandre au mois de juin 1485.",
+        "Les états, alors réunis à Gand, confèrent à De Baenst 621.",
+        "BAERLE est présent."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "De Baenst reçoit 622.",
+      "start_char": 1562,
+      "end_char": 1565,
+      "sentences": [
+        "622"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "De Baenst reçoit 622."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BAENST se rendit à Bruges avec quatre autres grands personnages. BAENST alla à Bruges pour rester avec le prince. Les conditions de la paix furent celles où BAENST resta avec le prince. La mission de BAENST était de rester avec le prince. BAENST fut conclue au Princenltof, le 28 (23) du même mois. Le magistrat de Ganci députa BAENST vers Maximilien pour justifier leur ma nière d'agir à l'égard de Jean van Coppenolle et d'Adrien Vilain. En septembre 1487, BAENST fut député vers Maximilien pour justifier leur ma nière d'agir à l'égard de Jean van Coppenolle et d'Adrien Vilain. Pendant l'emprisonnement du roi des Eomains à Bruges, au mois de décembre 1487, BAENST était son principal con seiller. En décembre 1487, pendant l'emprisonnement du roi des Eomains à Bruges, BAENST était son principal con seiller. BAENST négociait avec le magistrat de cette ville.",
+      "start_char": 1566,
+      "end_char": 2101,
+      "sentences": [
+        "et à quatre autres grands personnages",
+        "la mission de se rendre à Bruges,",
+        "pour ar rêter avec le prince",
+        "les conditions de la paix",
+        "elle fut conclue au Princenltof, le 28 (23) du même mois.",
+        "En septembre 1487, le magistrat de Ganci le députa vers Maximilien pour justifier leur ma nière d'agir à l'égard de Jean van Coppenolle et d'Adrien Vilain.",
+        "Pendant l'emprisonnement du roi des Eomains à Bruges, au mois de décembre 1487, De Baenst était son principal con seiller;",
+        "il négociait avec le magistrat de cette ville et haranguait le peuple."
+      ],
+      "coherence_score": 0.6577163338661194,
+      "atomic_facts": [
+        "BAENST se rendit à Bruges avec quatre autres grands personnages.",
+        "BAENST alla à Bruges pour rester avec le prince.",
+        "Les conditions de la paix furent celles où BAENST resta avec le prince.",
+        "La mission de BAENST était de rester avec le prince.",
+        "BAENST fut conclue au Princenltof, le 28 (23) du même mois.",
+        "Le magistrat de Ganci députa BAENST vers Maximilien pour justifier leur ma nière d'agir à l'égard de Jean van Coppenolle et d'Adrien Vilain.",
+        "En septembre 1487, BAENST fut député vers Maximilien pour justifier leur ma nière d'agir à l'égard de Jean van Coppenolle et d'Adrien Vilain.",
+        "Pendant l'emprisonnement du roi des Eomains à Bruges, au mois de décembre 1487, BAENST était son principal con seiller.",
+        "En décembre 1487, pendant l'emprisonnement du roi des Eomains à Bruges, BAENST était son principal con seiller.",
+        "BAENST négociait avec le magistrat de cette ville."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAENST haranguait le peuple. BAENST fut arrêté le 9 février 1488 et mené sous bonne garde aux Halles. BAENST fut plus heureux que d'autres partisans de ce prince et fut bientôt relâché et reconduit à Gand. Cette même année 1488, BAENST se démit de ses fonctions judiciaires en res tant attaché au conseil du prince. Maxi milien le comprit encore dans le nombre des négociateurs du traité de paix défini tif, conclu entre la Flandre et le roi des Eomains, à Montils-lez-Tours, le 1er oc BAENST mourut le tobre 1489. Le 4 dé cembre de l'année suivante, BAENST eut la mission de donner la lecture du traité désastreux aux Brugeois. Ce traité fut signé à Damme le 29 novembre précédent entre le comte de Nassau et ceux de Bruges. BAENST fit également partie d'une ambassade qui se rendit à Londres. Le 24 février 1495, ce traité d'alliance commerciale fut conclu entre la Flandre et le roi d'Angleterre.",
+      "start_char": 2031,
+      "end_char": 3027,
+      "sentences": [
+        "il négociait avec le magistrat de cette ville et haranguait le peuple.",
+        "Il fut même arrêté, le 9 février 1488, et mené sous bonne garde aux Halles;",
+        "mais, plus heureux que d'autres partisans de ce prince, il fut bientôt relâché et reconduit à Gand.",
+        "Cette même année 1488, il se démit de ses fonctions judiciaires en res tant attaché au conseil du prince.",
+        "Maxi milien le comprit encore dans le nombre des négociateurs du traité de paix défini tif, conclu entre la Flandre et le roi des Eomains, à Montils-lez-Tours, le 1er oc",
+        "tobre 1489.",
+        "L'année suivante, le 4 dé cembre, il eut la mission de donner lec ture aux Brugeois du traité désastreux, signé à Damme le 29 novembre précé dent, entre le comte de Nassau et ceux de Bruges.",
+        "Il fit également partie de l'am bassade qui se rendit à Londres, et y conclut, le 24 février 1495, uu traité d'alliance commerciale dont Grotius re lève les bienfaits et par lequel la Flandre s'engageait à ne pas recevoir dans ses villes les ennemis du roi d'Angleterre."
+      ],
+      "coherence_score": 0.6369768977165222,
+      "atomic_facts": [
+        "BAENST haranguait le peuple.",
+        "BAENST fut arrêté le 9 février 1488 et mené sous bonne garde aux Halles.",
+        "BAENST fut plus heureux que d'autres partisans de ce prince et fut bientôt relâché et reconduit à Gand.",
+        "Cette même année 1488, BAENST se démit de ses fonctions judiciaires en res tant attaché au conseil du prince.",
+        "Maxi milien le comprit encore dans le nombre des négociateurs du traité de paix défini tif, conclu entre la Flandre et le roi des Eomains, à Montils-lez-Tours, le 1er oc",
+        "BAENST mourut le tobre 1489.",
+        "Le 4 dé cembre de l'année suivante, BAENST eut la mission de donner la lecture du traité désastreux aux Brugeois.",
+        "Ce traité fut signé à Damme le 29 novembre précédent entre le comte de Nassau et ceux de Bruges.",
+        "BAENST fit également partie d'une ambassade qui se rendit à Londres.",
+        "Le 24 février 1495, ce traité d'alliance commerciale fut conclu entre la Flandre et le roi d'Angleterre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Selon le témoignage de Vander Vynckt, les bienfaits de ce traité furent relevés par Grotius. Son fils, Gui de Baenst, devint membre du conseil de Flandre. Gui de Baenst décéda à Gand en 1523. BAENST est Britz. BAENST est dans les Manuscrits 6936 (Foppens) et 19122 (Vander Vynckt) de la Bibliothèque royale de Bruxelles. BAENST est dans les Mémoires de Philippe de Comines, l. IV, p. 589. BAENST est dans L'Espinoy, Noblesse de Flandre, p. 152. BAENST Teneramnunda, liv. BAENST I.eb. BAENST est mentionné dans IX, n° 55.",
+      "start_char": 2757,
+      "end_char": 3398,
+      "sentences": [
+        "Il fit également partie de l'am bassade qui se rendit à Londres, et y conclut, le 24 février 1495, uu traité d'alliance commerciale dont Grotius re lève les bienfaits et par lequel la Flandre s'engageait à ne pas recevoir dans ses villes les ennemis du roi d'Angleterre.",
+        "Son fils, Gui de Baenst, devint, d'après le témoignagne de Vander Vynckt, membre du conseil de Flandre et décéda à Gand en 1523.",
+        "Britz.",
+        "Manuscrits 6936 (Foppens) et 19122 (Vander Vynckt) de la Bibliothèque royale de Bruxelles.",
+        "Mémoires de Philippe de Comines,l. IV, p. 589.",
+        "L'Espinoy, Noblesse de Flandre, p. 152.",
+        "Teneramnunda, liv.",
+        "I.eb.",
+        "IX, n° 55."
+      ],
+      "coherence_score": 0.5839351415634155,
+      "atomic_facts": [
+        "Selon le témoignage de Vander Vynckt, les bienfaits de ce traité furent relevés par Grotius.",
+        "Son fils, Gui de Baenst, devint membre du conseil de Flandre.",
+        "Gui de Baenst décéda à Gand en 1523.",
+        "BAENST est Britz.",
+        "BAENST est dans les Manuscrits 6936 (Foppens) et 19122 (Vander Vynckt) de la Bibliothèque royale de Bruxelles.",
+        "BAENST est dans les Mémoires de Philippe de Comines, l. IV, p. 589.",
+        "BAENST est dans L'Espinoy, Noblesse de Flandre, p. 152.",
+        "BAENST Teneramnunda, liv.",
+        "BAENST I.eb.",
+        "BAENST est mentionné dans IX, n° 55."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAENST ha vid",
+      "start_char": 3346,
+      "end_char": 3352,
+      "sentences": [
+        "Ha vid"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAENST ha vid"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BAENST est décrit dans Gaillard, Bruges et te Franc, p. 295. BAENST est discuté dans Wielant, Antiquités de Flandre, p. 585.",
+      "start_char": 3388,
+      "end_char": 3440,
+      "sentences": [
+        "IX, n° 55.",
+        "Gaillard, Bruges et te Franc, p. 295. —"
+      ],
+      "coherence_score": 0.6012110710144043,
+      "atomic_facts": [
+        "BAENST est décrit dans Gaillard, Bruges et te Franc, p. 295.",
+        "BAENST est discuté dans Wielant, Antiquités de Flandre, p. 585."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

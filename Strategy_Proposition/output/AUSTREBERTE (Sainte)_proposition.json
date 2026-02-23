@@ -1,0 +1,127 @@
+{
+  "source_file": "AUSTREBERTE (Sainte).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:11:55.235922",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "AUSTREBERTE (Sainte) est première abbesse de Pavilly. AUSTREBERTE (Sainte) meurt en 703 ou 704. AUSTREBERTE (Sainte) appartient encore aujourd'hui à la Belgique que par sa naissance et les premières années de sa vie. AUSTREBERTE (Sainte) porte encore le nom d'Austrodeberte, Austroverte, Eustreudeberte et Euslreberte. Père d'AUSTREBERTE (Sainte) habite l'ancien château de Macronne près de Térouanne. Père d'AUSTREBERTE (Sainte) est attaché, comme officier, à la cour du roi Dagobert. Mère d'AUSTREBERTE (Sainte) appartient à la famille princière allemande. AUSTREBERTE vécut assez longtemps en vierge chrétienne dans la maison de son père. AUSTREBERTE entra au monastère de Pont, sur la Somme, près d'Abbeville, et en devint prieure. Saint-Philibert, abbé de Jumiéges, l'appela Austreberte à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen.",
+      "start_char": 0,
+      "end_char": 885,
+      "sentences": [
+        "AUSTREBERTE (Sainte), première abbesse de Pavilly, née à Macronne près d'Hesdin, vers 630, morte en 703 ou 704.",
+        "Cette sainte, qui porte encore le nom d'Austrodeberte, Austroverte, Eustreudeberte et Euslreberte, n'appartient à la Belgique que par sa naissance et les premières années de sa vie.",
+        "Son père, Badefrai, habitait l'ancien château de Macronne, près deTérouanne;",
+        "il était attaché, commeofficier.à la cour duroiDagobertl, et sa mère, Frainechilde ou Frameuse, appartenait à la familleprincière allemande.",
+        "Après avoir vécu assez longtemps en vierge chrétienne dans la maison de son père, Austreberte entra au monastère de Pont, sur la Somme, près d'Abbeville, et en devint prieure.",
+        "Saint-Philibert, abbé de Jumiéges, l'appela ensuite à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen, et elle conserva cette charge jusqu'à sa mort, arrivée probablement en 704."
+      ],
+      "coherence_score": 0.7528092265129089,
+      "atomic_facts": [
+        "AUSTREBERTE (Sainte) est première abbesse de Pavilly.",
+        "AUSTREBERTE (Sainte) meurt en 703 ou 704.",
+        "AUSTREBERTE (Sainte) appartient encore aujourd'hui à la Belgique que par sa naissance et les premières années de sa vie.",
+        "AUSTREBERTE (Sainte) porte encore le nom d'Austrodeberte, Austroverte, Eustreudeberte et Euslreberte.",
+        "Père d'AUSTREBERTE (Sainte) habite l'ancien château de Macronne près de Térouanne.",
+        "Père d'AUSTREBERTE (Sainte) est attaché, comme officier, à la cour du roi Dagobert.",
+        "Mère d'AUSTREBERTE (Sainte) appartient à la famille princière allemande.",
+        "AUSTREBERTE vécut assez longtemps en vierge chrétienne dans la maison de son père.",
+        "AUSTREBERTE entra au monastère de Pont, sur la Somme, près d'Abbeville, et en devint prieure.",
+        "Saint-Philibert, abbé de Jumiéges, l'appela Austreberte à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUSTREBERTE (Sainte) naît à Macronne près d'Hesdin vers 630. AUSTREBERTE conserva cette charge jusqu'à sa mort, arrivée probablement en 704. AUSTREBERTE est dans le mois de Février. AUSTREBERTE est dans le mois de février. La page où l'on trouve AUSTREBERTE est la page 417. Le numéro de page où se trouve AUSTREBERTE est 417. Gliesquierius, Ada SS est concerné par AUSTREBERTE. AUSTREBERTE est concerné par Gliesquierius, Ada SS. AUSTREBERTE est en Belgique. AUSTREBERTE est mort à Paris.",
+      "start_char": 0,
+      "end_char": 984,
+      "sentences": [
+        "AUSTREBERTE (Sainte), première abbesse de Pavilly, née à Macronne près d'Hesdin, vers 630, morte en 703 ou 704.",
+        "Saint-Philibert, abbé de Jumiéges, l'appela ensuite à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen, et elle conserva cette charge jusqu'à sa mort, arrivée probablement en 704.",
+        "Februarii, t.",
+        "Il, p. 417.",
+        "Gliesquierius, Ada SS.",
+        "Belgii.",
+        ", t. V, p. 422."
+      ],
+      "coherence_score": 0.74306321144104,
+      "atomic_facts": [
+        "AUSTREBERTE (Sainte) naît à Macronne près d'Hesdin vers 630.",
+        "AUSTREBERTE conserva cette charge jusqu'à sa mort, arrivée probablement en 704.",
+        "AUSTREBERTE est dans le mois de Février.",
+        "AUSTREBERTE est dans le mois de février.",
+        "La page où l'on trouve AUSTREBERTE est la page 417.",
+        "Le numéro de page où se trouve AUSTREBERTE est 417.",
+        "Gliesquierius, Ada SS est concerné par AUSTREBERTE.",
+        "AUSTREBERTE est concerné par Gliesquierius, Ada SS.",
+        "AUSTREBERTE est en Belgique.",
+        "AUSTREBERTE est mort à Paris."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ceci est écrit sur la page 422. Mulbrancq, DeMorinis a écrit dans le tome I sur plusieurs pages à partir de la page 539. Ceci est écrit dans le tome I. AUSTREBERTE édicte. AUSTREBERTE est dans le tome III, page 25.— Mabil- IOD, Ann. AUSTREBERTE est à Paris, dans le tome III, page 25.— Mabil- IOD, Ann. AUSTREBERTE bénit. AUSTREBERTE est décédée à Paris. Il y a une référence à la mort d'Austreberte sur la page 469.",
+      "start_char": 969,
+      "end_char": 1123,
+      "sentences": [
+        ", t. V, p. 422.",
+        "— Mulbrancq, DeMorinis, t. I, pp. 539 et seq.",
+        "Èenedict.",
+        ", t. III, p. 25.— Mabil- IOD, Ann.",
+        "Bencdict.",
+        ",p.469."
+      ],
+      "coherence_score": 0.6656892895698547,
+      "atomic_facts": [
+        "Ceci est écrit sur la page 422.",
+        "Mulbrancq, DeMorinis a écrit dans le tome I sur plusieurs pages à partir de la page 539.",
+        "Ceci est écrit dans le tome I.",
+        "AUSTREBERTE édicte.",
+        "AUSTREBERTE est dans le tome III, page 25.— Mabil- IOD, Ann.",
+        "AUSTREBERTE est à Paris, dans le tome III, page 25.— Mabil- IOD, Ann.",
+        "AUSTREBERTE bénit.",
+        "AUSTREBERTE est décédée à Paris.",
+        "Il y a une référence à la mort d'Austreberte sur la page 469."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "AUSTREBERTE est mentionné partout. Ceci est écrit partout.",
+      "start_char": 1031,
+      "end_char": 1039,
+      "sentences": [
+        "passim.—"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUSTREBERTE est mentionné partout.",
+        "Ceci est écrit partout."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AUSTREBERTE ordonna. Aela ordin.",
+      "start_char": 1049,
+      "end_char": 1062,
+      "sentences": [
+        ", Aela ordin."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUSTREBERTE ordonna.",
+        "Aela ordin."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

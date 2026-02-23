@@ -1,0 +1,72 @@
+{
+  "source_file": "AERTSENS (Henri).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:01:40.091793",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AERTSENS (Henri) est un peintre, AERTSENS naît à Bruxelles au XVIIe siècle. AERTSENS (Henri) est inscrit dans la gilde de Saint-Luc d'Anvers. 125 AERTSENS fait partie de la gilde de Saint-Luc d'Anvers. AERTSENS (Henri) fait partie de la gilde de Saint-Luc d'Anvers en 1630. AERTSENS (Henri) peigne particulièrement des paysages et des cavalcades. AERTSENS oeuvres gravees par Londerzeel. Pas de ceuvre de AERTSENS possedee par les musees de Bruxelles et d'Anvers. AipU Warners. Kagler, Kunsller Lexicon, t. I, p. 24. AERTSENS vivait au XIIIe siècle.",
+      "start_char": 0,
+      "end_char": 536,
+      "sentences": [
+        "AERTSENS (Henri), peintre, né à Bruxelles au XVIIe siècle.",
+        "Il se fit inscrire dans la gilde de Saint-Luc d'Anvers, dont 125 AERTSENS",
+        "- AGRICOLA 126 il faisait partie en 1630.",
+        "Quelques-unes de ses oeuvres ont ete gravees par Londerzeel.",
+        "Toutefois, les musees de Bruxelles et d'Anvers ne possedent aucune ceuvre de ce maitre dont la vie est peu connue.",
+        "AipU. Warners.",
+        "Kagler, Kunsller Lexicon, t. I, p. 24.",
+        "AFFLIGHEM (Guilllaume D'), poëte, hagiographe, vivait au XIIIe siècle."
+      ],
+      "coherence_score": 0.6679909825325012,
+      "atomic_facts": [
+        "AERTSENS (Henri) est un peintre, AERTSENS naît à Bruxelles au XVIIe siècle.",
+        "AERTSENS (Henri) est inscrit dans la gilde de Saint-Luc d'Anvers.",
+        "125 AERTSENS fait partie de la gilde de Saint-Luc d'Anvers.",
+        "AERTSENS (Henri) fait partie de la gilde de Saint-Luc d'Anvers en 1630.",
+        "AERTSENS (Henri) peigne particulièrement des paysages et des cavalcades.",
+        "AERTSENS oeuvres gravees par Londerzeel.",
+        "Pas de ceuvre de AERTSENS possedee par les musees de Bruxelles et d'Anvers.",
+        "AipU Warners.",
+        "Kagler, Kunsller Lexicon, t. I, p. 24.",
+        "AERTSENS vivait au XIIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AERTSENS était poëte. AERTSENS était hagiographe. On peut voir GuiLLAUME D'AFFLIGHEM. GuiLLAUME D'AFFLIGHEM est visible. AGATHOCHRONUS (A.) était moine de Lobbes. AGATHOCHRONUS (A.) était poëte latin. AGATHOCHRONUS (A.) vivait en 1594. On peut voir BON- TEMPS. AERTSENS est l'épouse d'AGILFRIDE.",
+      "start_char": 466,
+      "end_char": 647,
+      "sentences": [
+        "AFFLIGHEM (Guilllaume D'), poëte, hagiographe, vivait au XIIIe siècle.",
+        "Voir GuiLLAUME D'AFFLIGHEM.",
+        "AGATHOCHRONUS (A.), moine de Lobbes, poëte latin, 1594.",
+        "Voir BON- TEMPS.",
+        "AGILFRIDE"
+      ],
+      "coherence_score": 0.6838453412055969,
+      "atomic_facts": [
+        "AERTSENS était poëte.",
+        "AERTSENS était hagiographe.",
+        "On peut voir GuiLLAUME D'AFFLIGHEM.",
+        "GuiLLAUME D'AFFLIGHEM est visible.",
+        "AGATHOCHRONUS (A.) était moine de Lobbes.",
+        "AGATHOCHRONUS (A.) était poëte latin.",
+        "AGATHOCHRONUS (A.) vivait en 1594.",
+        "On peut voir BON- TEMPS.",
+        "AERTSENS est l'épouse d'AGILFRIDE."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

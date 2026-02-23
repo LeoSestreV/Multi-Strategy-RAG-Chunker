@@ -1,0 +1,63 @@
+{
+  "source_file": "AXONIUS (Joachim).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:55:37.900361",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AXONIUS (Joachim), polygraphe, né à Grave (ancien Brabant), au XVIe siècle. Après avoir achevé ses études de droit à l'Université de Louvain, Axonius, qui était surtout versé dans la connaissance du grec et du latin, devint précepteur de Philippe, comte de Lalaing, et parcourut avec lui toute l'Europe. H résida assez longtemps en Grèce et partit de là pour visiter la terre-sainte. Ce dernier voyage lui inspira un écrit non dépourvu d'intérêt, intitulé : Oratio in sepulcrum Christi : c'est une traduction latine de569 AX0N1US - AXPOELE 570 Maximus Planudes ; elle parut à Dillingen, en 1559, in-4°. Il s'exerça aussi à la polémique religieuse et publia un ouvrage intitulé : Be lïbero arbitrio. D'autres écrits, dont le baron de Keiffenberg a donné l'énumération dans Michaud, Biographie universelle, t. LVI, prouvent l'universalité de ses connaissances, en même temps que l'abondance de sa verve poétique",
+      "start_char": 0,
+      "end_char": 909,
+      "sentences": [
+        "AXONIUS (Joachim), polygraphe, né à Grave (ancien Brabant), au XVIe siècle.",
+        "Après avoir achevé ses études de droit à l'Université de Louvain, Axonius, qui était surtout versé dans la connaissance du grec et du latin, devint précepteur de Philippe, comte de Lalaing, et parcourut avec lui toute l'Europe.",
+        "H résida assez longtemps en Grèce et partit de là pour visiter la terre-sainte.",
+        "Ce dernier voyage lui inspira un écrit non dépourvu d'intérêt, intitulé : Oratio in sepulcrum Christi : c'est une traduction latine de569 AX0N1US",
+        "- AXPOELE",
+        "570 Maximus Planudes ;",
+        "elle parut à Dillingen, en 1559, in-4°.",
+        "Il s'exerça aussi à la polémique religieuse et publia un ouvrage intitulé :",
+        "Be lïbero arbitrio.",
+        "AXPOELE",
+        "ou"
+      ],
+      "coherence_score": 0.6159287691116333,
+      "split_depth": 2
+    },
+    {
+      "text": "Il devint membre du conseil provincial de Frise, mais sa qualité de catholique, très-attaché à la domination espagnole, lui fit bientôt abandonner ces fonctions. Il passa ensuite au service des archiducs et entra dans le conseil de l'amirauté des Pays-Bas. Il finit sa vie à Anvers en 1605. Sa principale œuvre, comme poëte, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, décédé en 1578. La prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de sa versification. BoMeSnim -Genois. Iloffman -Pcerlkainp, p. 207. — Kobus el Rivecourl, biographisch llandwoordenboek, p. 69. AXPOELE ou",
+      "start_char": 910,
+      "end_char": 1576,
+      "sentences": [
+        "Il devint membre du conseil provincial de Frise, mais sa qualité de catholique, très-attaché à la domination espagnole, lui fit bientôt abandonner ces fonctions.",
+        "Il passa ensuite au service des archiducs et entra dans le conseil de l'amirauté des Pays-Bas.",
+        "Il finit sa vie à Anvers en 1605.",
+        "Sa principale œuvre, comme poëte, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, décédé en 1578.",
+        "La prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de sa versification.",
+        "BoMeSnim",
+        "-Genois.",
+        "Iloffman",
+        "-Pcerlkainp, p. 207.",
+        "— Kobus el Rivecourl, biographisch llandwoordenboek, p. 69.",
+        "AXPOELE",
+        "ou"
+      ],
+      "coherence_score": 0.6888057589530945,
+      "split_depth": 2
+    }
+  ]
+}

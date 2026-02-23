@@ -1,0 +1,141 @@
+{
+  "source_file": "ANESEUS (Jean).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:35:23.693489",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "ANESEUS (Jean)ou ANSUS, auteur de diverses prophéties, né à Huysse au XIVe siècle. Aneseus , dit le serrurier deSuysse, apparemment un pseudonyme, publia trois prophéties, dont la plus ancienne édition serait de 1553. M. Ferdinand Vander Haeghen à Gand possède un exemplaire de 1582, intitulé : De Notabel ende waerachlige prophétie van den smet vanHuysse,gheheetenJanAnsus. Ghedruckl in'tjaer ons Heeren MBLXXXII; in-8°, pp. 16.",
+      "start_char": 0,
+      "end_char": 429,
+      "sentences": [
+        "ANESEUS (Jean)ou ANSUS, auteur de diverses prophéties, né à Huysse au XIVe siècle.",
+        "Aneseus",
+        ", dit le serrurier deSuysse, apparemment un pseudonyme, publia trois prophéties, dont la plus ancienne édition serait de 1553.",
+        "M. Ferdinand Vander Haeghen à Gand possède un exemplaire de 1582, intitulé : De Notabel ende waerachlige prophétie van den smet vanHuysse,gheheetenJanAnsus.",
+        "Ghedruckl in'tjaer ons Heeren MBLXXXII;",
+        "in-8°, pp. 16.",
+        "ANESEUS"
+      ],
+      "coherence_score": 0.5481396317481995,
+      "char_count": 429
+    },
+    {
+      "text": "vanHuysse,gheheetenJanAnsus. Ghedruckl in'tjaer ons Heeren MBLXXXII; in-8°, pp. 16. Une autre édition parut à Rotterdam en 1609, et, lors de la guerre de succession de l'Espagne, on en détacha la prophétie d'Habacuc,qui parut séparément à la Haye en 1701 (1) ; on y dit que le Fils de l'homme qu'ony désigne, est Guillaume (I) Aenmerkelycke en wonderlyke prophétie van D' Abacuch, pepropheleerl binnen de stad van Gent, in het jacr ons Heeren 1591 : zynde hel zelve gelrorken binnen 's Gravenhage ni/( het Prophétie Boeck van den voornoemden Dr Abacuch, gedruckt toi Gent in 'tjaer i'j'iô.",
+      "start_char": 346,
+      "end_char": 935,
+      "sentences": [
+        "Ghedruckl in'tjaer ons Heeren MBLXXXII;",
+        "in-8°, pp. 16.",
+        "Une autre édition parut à Rotterdam en 1609, et, lors de la guerre de succession de l'Espagne, on en détacha la prophétie d'Habacuc,qui parut séparément à la Haye en 1701 (1) ;",
+        "on y dit que le Fils de l'homme qu'ony désigne, est Guillaume (I) Aenmerkelycke en wonderlyke prophétie van D' Abacuch, pepropheleerl binnen de stad van Gent, in het jacr ons Heeren 1591 :",
+        "zynde hel",
+        "zelve",
+        "gelrorken",
+        "binnen",
+        "'s Gravenhage ni/( het",
+        "Prophétie",
+        "Boeck van den",
+        "voornoemden",
+        "Dr Abacuch, gedruckt toi Gent in 'tjaer i'j'iô."
+      ],
+      "coherence_score": 0.5513415336608887,
+      "char_count": 589
+    },
+    {
+      "text": "Prophétie Boeck van den voornoemden Dr Abacuch, gedruckt toi Gent in 'tjaer i'j'iô. 's Gravca III , qui vaincra l'Antéchrist et établira un vaste empire sur des bases solides et invincibles Mais l'édition la plus répandue est celle imprimée à Gand (2) vers la fin du siècle dernier ; elle contient, comme les anciennes éditions, trois prophéties. La première porte la date de 1391; elle a surtout rapport à la Flandre et aux luttes intestines des villes et des feudataires de Gand et de Bruges; la seconde, datée du 12 mai 1376, est en termes plus vagues et plus généraux, et ressemble beaucoup à la troisième : la prophétie d'Habacuc.",
+      "start_char": 852,
+      "end_char": 1487,
+      "sentences": [
+        "Prophétie",
+        "Boeck van den",
+        "voornoemden",
+        "Dr Abacuch, gedruckt toi Gent in 'tjaer i'j'iô.",
+        "'s Gravca",
+        "III",
+        ", qui vaincra l'Antéchrist et établira un vaste empire sur des bases solides et invincibles",
+        "Mais l'édition la plus répandue est celle imprimée à Gand (2) vers la fin du siècle dernier ;",
+        "elle contient, comme les anciennes éditions, trois prophéties.",
+        "La première porte la date de 1391;",
+        "elle a surtout rapport à la Flandre et aux luttes intestines des villes et des feudataires de Gand et de Bruges;",
+        "la seconde, datée du 12 mai 1376, est en termes plus vagues et plus généraux, et ressemble beaucoup à la troisième : la prophétie d'Habacuc."
+      ],
+      "coherence_score": 0.6486583948135376,
+      "char_count": 635
+    },
+    {
+      "text": "et plus généraux, et ressemble beaucoup à la troisième : la prophétie d'Habacuc. La première prédit le triomphe du roi d'Angleterre sur la France et finit par la description d'une grande bataille livrée au nord-ouest de la Flandre, entre le roi des oiseaux, le roi des fleurs et le Fils de l'homme. Le comte de Flandre, suivi de ses feudataires, commence le combat et attaque les métiers de Gand, mais le Fils de Vhomme intervient et soutient les gens des communes, qui parviennent à vaincre le comte et les soldats du roi des fleurs. Alors le Fils de l'homme est reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front.",
+      "start_char": 1407,
+      "end_char": 2056,
+      "sentences": [
+        "La première prédit le triomphe du roi d'Angleterre sur la France et finit par la description d'une grande bataille livrée au nord-ouest de la Flandre, entre le roi des oiseaux, le roi des fleurs et le Fils de l'homme.",
+        "Le comte de Flandre, suivi de ses feudataires, commence le combat et attaque les métiers de Gand, mais le Fils de Vhomme intervient et soutient les gens des communes, qui parviennent à vaincre le comte et les soldats du roi des fleurs.",
+        "Alors le Fils de l'homme est reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front."
+      ],
+      "coherence_score": 0.7337826490402222,
+      "char_count": 649
+    },
+    {
+      "text": "reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front. Cette prophétie est tout à fait dans le sens des partisans du Lion, ou des Klauwaerts, opposés au parti des feudataires, qui relevaient directement du comte de Flandre , homme lige du roi de France, et nommés pour cette cause les gens du Lis, Leliaerts. Le parti du Lion était sans contredit le parti national et s'appuyait sur l'Angleterre pour sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France.",
+      "start_char": 1971,
+      "end_char": 2488,
+      "sentences": [
+        "Cette prophétie est tout à fait dans le sens des partisans du Lion, ou des Klauwaerts, opposés au parti des feudataires, qui relevaient directement du comte de Flandre , homme lige du roi de France, et nommés pour cette cause les gens du Lis, Leliaerts.",
+        "Le parti du Lion était sans contredit le parti national et s'appuyait sur l'Angleterre pour sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France."
+      ],
+      "coherence_score": 0.7799378633499146,
+      "char_count": 517
+    },
+    {
+      "text": "sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France. La seconde prophétie est datée du 22 mai 1376 ; le même esprit y règne : relever la Flandre du lien féodal, qui la tenait asservie à la France, par le secours du roi d'Angleterre, qu'on nommait toujours le Fils de Vhomme, terme pris dans les prophéties de Daniel, où il désigne le Sauveur de la Chaldée. Cette prophétie est à peu près la même que liage,by de wciluwcvnn 11. Gacl, 170l,in-4°,pp.i. De notabel prophétie van den smet van Huysse, mitsgadcrs die van Abacuch, gepropheleerl binnen Ghendt in dejarcn 1576 en 1591. i\\'aer eene copie gedruckt m'tjaer ons Heeren 1882. Tot Gentby K.-J. Tservrancx, in-8\", pp. 20.",
+      "start_char": 2403,
+      "end_char": 3108,
+      "sentences": [
+        "binnen",
+        "La seconde prophétie est datée du 22 mai 1376 ;",
+        "le même esprit y règne : relever la Flandre du lien féodal, qui la tenait asservie à la France, par le secours du roi d'Angleterre, qu'on nommait toujours le Fils de Vhomme, terme pris dans les prophéties de Daniel, où il désigne le Sauveur de la Chaldée.",
+        "Cette prophétie est à peu près la même que liage,by de wciluwcvnn 11.",
+        "Gacl, 170l,in-4°,pp.i.",
+        "De notabel prophétie van den smet van Huysse, mitsgadcrs die van Abacuch, gepropheleerl binnen Ghendt in dejarcn 1576 en 1591.",
+        "i\\'aer eene",
+        "copie gedruckt m'tjaer ons Heeren 1882.",
+        "Tot Gentby",
+        "K.-J. Tservrancx,",
+        "in-8\","
+      ],
+      "coherence_score": 0.5607026815414429,
+      "char_count": 705
+    },
+    {
+      "text": "copie gedruckt m'tjaer ons Heeren 1882. Tot Gentby K.-J. Tservrancx, in-8\", pp. 20.395 ANESEUS ANGENOT 290 celle d Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp, dont M. Serrure vient de publier le texte original du xive siècle, dans le VaderlandschMuseum(i. III, p. 427) mais la conclusion est à l'honneur du roi des oiseaux, de l'empereur d'Allemagne, dont le Fils de l'homme même reconnaît la suprématie. Cette dernière prédiction est dans le genre des prophéties gibelines, qui annonçaient l'extension de l'empire germanique sur toute l'Europe , la conversion et la soumission des Turcs et l'établissement d'un empire universel. Ph. Blommaert.",
+      "start_char": 3025,
+      "end_char": 3708,
+      "sentences": [
+        "Prophétie",
+        "III",
+        "copie gedruckt m'tjaer ons Heeren 1882.",
+        "Tot Gentby",
+        "K.-J. Tservrancx,",
+        "in-8\",",
+        "pp. 20.395",
+        "ANESEUS",
+        "ANGENOT",
+        "290 celle d Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp, dont M. Serrure vient de publier le texte original du xive siècle, dans le VaderlandschMuseum(i.",
+        "III, p. 427)",
+        "mais la conclusion est à l'honneur du roi des oiseaux, de l'empereur d'Allemagne, dont le Fils de l'homme même reconnaît la suprématie.",
+        "Cette dernière prédiction est dans le genre des prophéties gibelines, qui annonçaient l'extension de l'empire germanique sur toute l'Europe , la conversion et la soumission des Turcs et l'établissement d'un empire universel.",
+        "Ph.",
+        "Blommaert."
+      ],
+      "coherence_score": 0.6411734819412231,
+      "char_count": 683
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "source_file": "AYALA (Balthazar).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:20:54.172778",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "AYALA (Balthazar) naquit à Anvers en 1548. AYALA (Balthazar) mourut à Alost le 1er septembre 1584. La famille d'AYALA était d'origine. AYALA utilise des indices primordiaux de l'emploi de la peinture. AYALA est à Vhitile. AYALA Gand, ! 8J1J. — AYALA fait une déclaration. AYALA est messagerrigine espagnole. Grégoire Ayala, père d'AYALA, est venu fonder, dans les Pays- Bas, une fabrique de draps qui ne prospéra guère. Agnès Hainalmia, mère d'AYALA, était de Cambrai.",
+      "start_char": 0,
+      "end_char": 431,
+      "sentences": [
+        "AYALA (Balthazar), jurisconsulte, né à Anvers en 1548, mort à Alost, le 1er septembre 1584.",
+        "Sa famille était d'o- (1)",
+        "indices primordiaux de l'emploi de la peinture",
+        "à Vhitile",
+        "Gand, !",
+        "8J1J. —",
+        "Messagerrigine espagnole;",
+        "son père, Grégoire Ayala, était venu fonder, dans les Pays- Bas, une fabrique de draps qui ne prospéra guère.",
+        "Sa mère, Agnès Hainalmia, était de Cambrai."
+      ],
+      "coherence_score": 0.6526171565055847,
+      "atomic_facts": [
+        "AYALA (Balthazar) naquit à Anvers en 1548.",
+        "AYALA (Balthazar) mourut à Alost le 1er septembre 1584.",
+        "La famille d'AYALA était d'origine.",
+        "AYALA utilise des indices primordiaux de l'emploi de la peinture.",
+        "AYALA est à Vhitile.",
+        "AYALA Gand, !",
+        "8J1J. — AYALA fait une déclaration.",
+        "AYALA est messagerrigine espagnole.",
+        "Grégoire Ayala, père d'AYALA, est venu fonder, dans les Pays- Bas, une fabrique de draps qui ne prospéra guère.",
+        "Agnès Hainalmia, mère d'AYALA, était de Cambrai."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Balthazar, envoyé très-jeune à l'Université de Louvain, s'y livra à l'étude de l'histoire, des antiquités, du droit, et y obtint le grade de licencié. AYALA fut appelé aux fonctions importantes d'auditeur général du camp par le prince de Parme, le 27 mai 1580. AYALA se fit remarquer dans ce poste élevé par une grande prudence et une grande équité. En récompense de ses services, AYALA fut appelé à occuper un siège de conseiller et à remplir le poste de maître aux requêtes au grand conseil de Malines, à la mort de Jean Aux Truyes, par lettres patentes du 20 janvier 1583. Ce conseil, malgré le nom sous lequel on le désignait, était retiré à Namur depuis 1580. La ville de Malines étant, depuis cette époque, au pouvoir du prince d'Orange. AYALA fut envoyé comme commissaire à Breda, à Herenthals et à Lierre, en 1584. AYALA renouvela le magistrat et informa sur les troubles survenus dans ces villes, qui venaient de faire leur soumission au duc de Parme. AYALA se trouvait à Alost, dans la même qualité, lorsqu'AYALA mourut à peine âgé de trente-six ans. AYALA est auteur d'un ouvrage dédié au duc de Parme, intitulé:",
+      "start_char": 432,
+      "end_char": 1606,
+      "sentences": [
+        "Balthazar, envoyé très-jeune à l'Université de Louvain, s'y livra à l'étude de l'histoire, des antiquités, du droit, et y obtint le grade de licencié.",
+        "Le prince de Parme, par lettres patentes données à Mons, le 27 mai 1580, l'appela aux fonctions importantes d'auditeur général du camp, et Ayala sut se faire remarquer dans ce poste élevé par une grande prudence et une grande équité.",
+        "En récompense de ses services, il fut appelé, à la mort de Jean Aux Truyes, par lettres patentes du 20 janvier 1583, à occuper un siège de conseiller et à remplir le poste de maître aux requêtes au grand conseil de Malines.",
+        "Ce conseil, malgré le nom sous lequel on le désignait, était retiré à Namur depuis 1580, la ville de Malines étant, depuis cette époque, au pouvoir du prince d'Orange.",
+        "En 1584, Ayala fut envoyé comme commissaire à Breda, à Herenthals et à Lierre, afin de renouveler le magistrat et d'informer sur les troubles survenus dans ces villes, qui venaient de faire leur soumission au duc de Parme.",
+        "Il est probable qu'il se trouvait à Alost, en la même qualité, lorsqu'il y mourut à peine âgé de trente-six ans.",
+        "Ayala est auteur d'un ouvrage dédié au duc deParme, intitulé:"
+      ],
+      "coherence_score": 0.7337105870246887,
+      "atomic_facts": [
+        "Balthazar, envoyé très-jeune à l'Université de Louvain, s'y livra à l'étude de l'histoire, des antiquités, du droit, et y obtint le grade de licencié.",
+        "AYALA fut appelé aux fonctions importantes d'auditeur général du camp par le prince de Parme, le 27 mai 1580.",
+        "AYALA se fit remarquer dans ce poste élevé par une grande prudence et une grande équité.",
+        "En récompense de ses services, AYALA fut appelé à occuper un siège de conseiller et à remplir le poste de maître aux requêtes au grand conseil de Malines, à la mort de Jean Aux Truyes, par lettres patentes du 20 janvier 1583.",
+        "Ce conseil, malgré le nom sous lequel on le désignait, était retiré à Namur depuis 1580.",
+        "La ville de Malines étant, depuis cette époque, au pouvoir du prince d'Orange.",
+        "AYALA fut envoyé comme commissaire à Breda, à Herenthals et à Lierre, en 1584.",
+        "AYALA renouvela le magistrat et informa sur les troubles survenus dans ces villes, qui venaient de faire leur soumission au duc de Parme.",
+        "AYALA se trouvait à Alost, dans la même qualité, lorsqu'AYALA mourut à peine âgé de trente-six ans.",
+        "AYALA est auteur d'un ouvrage dédié au duc de Parme, intitulé:"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA a écrit: De jure, o]jicüs bellicis et disciplina militari, libri III. Ce livre, contrairement aux promesses du titre, ne donne aucun détail sur la justice militaire de cette époque Ce livre est un recueil indigeste de lieux communs sur la guerre et la paix dans l'antiquité AYALA a deux portraits, l'un par Judocus de Weert (d'Anvers), l'autre par G. van Veen. Deux des cinq frères de AYALA sont dans les Sciences historiques et des Arts de Belgique. Grégoire fut aussi auditeur militaire, puis conseiller au conseil de Brabant. Grégoire méritent une mention. Philippe devint ambassadeur près de Henri IV. Philippe méritent une mention. J. Dclecourt méritent une mention.",
+      "start_char": 1606,
+      "end_char": 2409,
+      "sentences": [
+        "De jure,o]jicüs bellicis et disciplina militari, libri III.",
+        "Ce livre, contrairement aux promesses du titre, ne donne aucun détail sur la justice militaire de cette époque;",
+        "c'est un recueil indigeste de lieux communs sur la guerre et la paix dans l'antiquité.",
+        "11 existe de Balthazar Ayala deux portraits, l'un giwésur cuivre, par Judocus de Weert (d'Anvers), l'autre, par G. van Veen.",
+        "Parmi les cinq frères de Balthazar, deux des Sciences historiques et des Arts de Belgique.",
+        "une mention : Grégoire, qui fut aussi auditeur militaire, puis conseiller au conseil de Brabant, et Philippe, qui devint ambassadeur près de Henri IV.",
+        "J. Dclecourt"
+      ],
+      "coherence_score": 0.6757816672325134,
+      "atomic_facts": [
+        "AYALA a écrit: De jure, o]jicüs bellicis et disciplina militari, libri III.",
+        "Ce livre, contrairement aux promesses du titre, ne donne aucun détail sur la justice militaire de cette époque",
+        "Ce livre est un recueil indigeste de lieux communs sur la guerre et la paix dans l'antiquité",
+        "AYALA a deux portraits, l'un par Judocus de Weert (d'Anvers), l'autre par G. van Veen.",
+        "Deux des cinq frères de AYALA sont dans les Sciences historiques et des Arts de Belgique.",
+        "Grégoire fut aussi auditeur militaire, puis conseiller au conseil de Brabant. Grégoire méritent une mention. Philippe devint ambassadeur près de Henri IV. Philippe méritent une mention.",
+        "J. Dclecourt méritent une mention."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "Cet ouvrage est imprimé à Duaci par Johannis Bogardi en 1582 ; in-8o. AYALA seconde édition parut à Anvers, chez Martinus Nutius, en 1597 Ce livre est de taille in-8",
+      "start_char": 1666,
+      "end_char": 1785,
+      "sentences": [
+        "Duaci.extypis JohannisBogardi, 1582 ; in-8o.",
+        "\"Une seconde édition parut ù Anvers, chez Martinus Nutius, en 1597;",
+        "in-8»."
+      ],
+      "coherence_score": 0.4955807030200958,
+      "atomic_facts": [
+        "Cet ouvrage est imprimé à Duaci par Johannis Bogardi en 1582 ; in-8o.",
+        "AYALA seconde édition parut à Anvers, chez Martinus Nutius, en 1597",
+        "Ce livre est de taille in-8"
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "Même année, 573 AYALA AYASASA est 57",
+      "start_char": 2201,
+      "end_char": 2234,
+      "sentences": [
+        "Même année.573 AYALA",
+        "- AYASASA 57"
+      ],
+      "coherence_score": 0.8040457367897034,
+      "atomic_facts": [
+        "Même année, 573 AYALA",
+        "AYASASA est 57"
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AYALA méritent -4",
+      "start_char": 2234,
+      "end_char": 2245,
+      "sentences": [
+        "-4 méritent"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYALA méritent -4"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

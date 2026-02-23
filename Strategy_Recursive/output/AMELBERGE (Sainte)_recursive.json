@@ -1,0 +1,51 @@
+{
+  "source_file": "AMELBERGE (Sainte).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:30:48.317514",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AMELBERGE (Sainte), patronne de Tamise, était, comme son homonyme, de haute naissance et destinée à posséder des biens considérables, non-seulement dans les Ardennes,où elle était née, mais encore dans les cantons les plus éloignés du pays. Une éducation toute chrétienne lui fit estimer ces avantages à leur juste valeur, et, bien jeune encore, elle était déjà détachée du monde, quand saint \"Willibrord lui conseilla de se mettre sous la direction de sainte Landrade, au couvent de Belysia, plus tard Munster-Bilsen. Elle s'y affermit dans sa résolution. Toutefois un grand seigneur,qu'on croitavoir été Charles Martel, demanda sa main, mais il essuya un refus. De là une persécution qui obligea la pieuse vierge à se retirerdans ses domaines lointains, d'abord à Materen, près d'Audenarde et ensuite à Tamise. Elle mourut riche de vertus dans ce dernier endroit, qui l'honore comme sa patronne",
+      "start_char": 0,
+      "end_char": 896,
+      "sentences": [
+        "AMELBERGE (Sainte), patronne de Tamise, était, comme son homonyme, de haute naissance et destinée à posséder des biens considérables, non-seulement dans les Ardennes,où elle était née, mais encore dans les cantons les plus éloignés du pays.",
+        "Une éducation toute chrétienne lui fit estimer ces avantages à leur juste valeur, et, bien jeune encore, elle était déjà détachée du monde, quand saint \"Willibrord lui conseilla de se mettre sous la direction de sainte Landrade, au couvent de Belysia, plus tard Munster-Bilsen.",
+        "Elle s'y affermit dans sa résolution.",
+        "Toutefois un grand seigneur,qu'on croitavoir été Charles Martel, demanda sa main, mais il essuya un refus.",
+        "De là une persécution qui obligea la pieuse vierge à se retirerdans ses domaines lointains, d'abord à Materen, près d'Audenarde et ensuite à Tamise."
+      ],
+      "coherence_score": 0.702707827091217,
+      "split_depth": 2
+    },
+    {
+      "text": "Si l'on en croit la légende, le vaisseau qui porta les reliques de la sainte à l'abbaye du mont Blandin, sous Baudouin Bras de Fer, fut escorté par une multitude d'esturgeons. De là vient que ce poisson figure toujours dans la représentation de la patronne de Tamise. J.-J- De smet. Ada SS.,Jul. die 10.",
+      "start_char": 897,
+      "end_char": 1200,
+      "sentences": [
+        "Si l'on en croit la légende, le vaisseau qui porta les reliques de la sainte à l'abbaye du mont Blandin, sous Baudouin Bras de Fer, fut escorté par une multitude d'esturgeons.",
+        "De là vient que ce poisson figure toujours dans la représentation de la patronne de Tamise.",
+        "J.-J-",
+        "De smet.",
+        "Ada SS.,Jul.",
+        "die 10."
+      ],
+      "coherence_score": 0.5730039477348328,
+      "split_depth": 2
+    }
+  ]
+}

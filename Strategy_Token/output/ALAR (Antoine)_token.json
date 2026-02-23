@@ -1,0 +1,49 @@
+{
+  "source_file": "ALAR (Antoine).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:24:01.699511",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ALAR (Antoine), ALLART, ALLARD ou ALLARDI, écrivain ecclésiastique, né à Valenciennes (ancien Hainaut), vers 1575, mort en 1628. Après avoir pris l'habit de dominicain dans sa ville natale, vers 1600, il s'acquit, en prêchant en Belgique, une telle réputation d'éloquence et de zèle, qu'il reçut, en 1615, de ses supérieurs le titre de Prédicateur général. Il remplit deux fois les fonctions de prieur au couvent de Valenciennes. Mais re qui a surtout préserve son nom de l'oubli, ce sont ses ouvrages mystiques, dont l'un, par l'étrangeté du style et la bizarrerie du titre, se recommande parti-culièrement à la curiosité des bibliophiles. 1°",
+      "start_char": 0,
+      "end_char": 643,
+      "sentences": [
+        "ALAR (Antoine), ALLART, ALLARD ou ALLARDI, écrivain ecclésiastique, né à Valenciennes (ancien Hainaut), vers 1575, mort en 1628.",
+        "Après avoir pris l'habit de dominicain dans sa ville natale, vers 1600, il s'acquit, en prêchant en Belgique, une telle réputation d'éloquence et de zèle, qu'il reçut, en 1615, de ses supérieurs le titre de Prédicateur général.",
+        "Il remplit deux fois les fonctions de prieur au couvent de Valenciennes.",
+        "Mais re qui a surtout préserve son nom de l'oubli, ce sont ses ouvrages mystiques, dont l'un, par l'étrangeté du style et la bizarrerie du titre, se recommande parti-culièrement à la curiosité des bibliophiles.",
+        "1°"
+      ],
+      "coherence_score": 0.6205688118934631,
+      "token_count": 209
+    },
+    {
+      "text": "1° Les Allumettes d'aviour du jardin délicieux de la confrairie du saint Rosaire de la Vierge Marie , avec plusieurs beaux miracles, etc. Valenciennes, Jean Vervliet, 1617 ; in-12 ; 2° La Vie et les Miracles du B. Louys Bertrand, de Vordre des Frères prescheurs, et sa béatification par Paul V. Traduit en français de l'espagnol du P. Balthasar Juan Eocca. Tournay, Adr. Quinqué ; in-12. F. Henneberl.",
+      "start_char": 641,
+      "end_char": 1042,
+      "sentences": [
+        "1°",
+        "Les Allumettes d'aviour du jardin délicieux de la confrairie du saint Rosaire de la Vierge Marie , avec plusieurs beaux miracles, etc. Valenciennes, Jean Vervliet, 1617 ;",
+        "in-12 ;",
+        "2° La Vie et les Miracles du B. Louys Bertrand, de Vordre des Frères prescheurs, et sa béatification par Paul V. Traduit en français de l'espagnol du P. Balthasar Juan Eocca.",
+        "Tournay, Adr.",
+        "Quinqué ;",
+        "in-12.",
+        "F. Henneberl."
+      ],
+      "coherence_score": 0.49645131826400757,
+      "token_count": 135
+    }
+  ]
+}

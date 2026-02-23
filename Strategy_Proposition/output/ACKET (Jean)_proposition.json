@@ -1,0 +1,74 @@
+{
+  "source_file": "ACKET (Jean).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:16:37.530274",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "ACKET (Jean) est poëte flamand. ACKET (Jean) vivait du XVIIe au XVIIIe siècle. Le lieu de naissance d'ACKET est inconnu. Il est probable que ACKET naquit à Bruges. ACKET exerçait sa muse au profit du théâtre national. ACKET est un des poëtes flamands du XVIIe siècle qui exerçaient leur muse au profit du théâtre national. ACKET faisait partie de la chambre de rhétorique de Bruges. La chambre de rhétorique de Bruges où ACKET faisait partie est connue sous le nom de Brie Sanctinnen. ACKET fit représenter ter sur le théâtre de cette ville, le 15 fé vrier 1700, une tragédie flamande intitu lée : Clarinde, princesse van Mantua of de ramspoedighe liefde, imprimée la même année à Bruges, chez Ignace van Pee, in-3°, pp. 49. Cette pièce fut suivie d'un opéra",
+      "start_char": 0,
+      "end_char": 640,
+      "sentences": [
+        "ACKET (Jean), poëte flamand, vivait du XVIIe au XVIIIe siècle.",
+        "Le lieu de sa naissance est inconnu, mais il est probable qu'il naquit à Bruges.",
+        "Acket est un de ces poëtes flamands du XVIIe siècle qui exerçaient leur muse au profit du théâtre national.",
+        "Il faisait partie de la chambre de rhétorique de Bruges, connue sous le nom de Brie Sanctinnen.",
+        "Il fit représen ter sur le théâtre de cette ville, le 15 fé vrier 1700, une tragédie flamande intitu lée : Clarinde, princesse van Mantua of de ramspoedighe liefde, imprimée la même année à Bruges, chez Ignace van Pee, in-3°, pp. 49.",
+        "Cette pièce fut suivie d'un opéra, avec ballet, intitulé :"
+      ],
+      "coherence_score": 0.6797025799751282,
+      "atomic_facts": [
+        "ACKET (Jean) est poëte flamand.",
+        "ACKET (Jean) vivait du XVIIe au XVIIIe siècle.",
+        "Le lieu de naissance d'ACKET est inconnu.",
+        "Il est probable que ACKET naquit à Bruges.",
+        "ACKET exerçait sa muse au profit du théâtre national.",
+        "ACKET est un des poëtes flamands du XVIIe siècle qui exerçaient leur muse au profit du théâtre national.",
+        "ACKET faisait partie de la chambre de rhétorique de Bruges.",
+        "La chambre de rhétorique de Bruges où ACKET faisait partie est connue sous le nom de Brie Sanctinnen.",
+        "ACKET fit représenter ter sur le théâtre de cette ville, le 15 fé vrier 1700, une tragédie flamande intitu lée : Clarinde, princesse van Mantua of de ramspoedighe liefde, imprimée la même année à Bruges, chez Ignace van Pee, in-3°, pp. 49.",
+        "Cette pièce fut suivie d'un opéra"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ACKET fit publier à Bru ges, cet opéra, avec ballet, intitulé : Gelukkige en ongelukkige minnestryd ACKET est l'évêque d'Eichstätt. ACKET a été nommé par le pape Adalbaud.",
+      "start_char": 63,
+      "end_char": 721,
+      "sentences": [
+        "Le lieu de sa naissance est inconnu, mais il est probable qu'il naquit à Bruges.",
+        "Gelukkige en ongelukkige minnestryd, publié à Bru ges, chez Paul Eoose, en 1706."
+      ],
+      "coherence_score": 0.5198836326599121,
+      "atomic_facts": [
+        "ACKET fit publier à Bru ges, cet opéra, avec ballet, intitulé : Gelukkige en ongelukkige minnestryd",
+        "ACKET est l'évêque d'Eichstätt.",
+        "ACKET a été nommé par le pape Adalbaud."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "F. Vende Putte.",
+      "start_char": 722,
+      "end_char": 737,
+      "sentences": [
+        "F. Vende Putte."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "F. Vende Putte."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

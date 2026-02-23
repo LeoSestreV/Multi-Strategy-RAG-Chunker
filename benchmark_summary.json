@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-02-23T14:11:12.077618",
+  "input_dir": "C:\\StageCENTAL\\Prog\\Multi-Strategy-RAG-Chunker\\BioTxt",
+  "strategies": [
+    {
+      "strategy": "Strategy_FixedSize",
+      "strategy_label": "fixed_size_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "chunk_size": 800,
+        "min_chunk_size": 100,
+        "default_coherence_score": 1.0,
+        "max_workers": 4
+      },
+      "statistics": {
+        "total_chunks": 1064,
+        "max_chunk_chars": 800,
+        "min_chunk_chars": 2,
+        "avg_chunk_chars": 587.8,
+        "avg_sentences_per_chunk": 6.91,
+        "avg_words_per_chunk": 97.78,
+        "avg_tokens_per_chunk": 184.71,
+        "avg_coherence_score": 0.5651,
+        "pronoun_start_ratio": 0.055,
+        "avg_entity_density": 13.96,
+        "avg_proposition_count": null,
+        "execution_time_s": 3241.78
+      }
+    },
+    {
+      "strategy": "Strategy_Proposition",
+      "strategy_label": "proposition_based_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "llm_model": "mistral",
+        "max_propositions_per_chunk": 10,
+        "similarity_threshold": 0.6,
+        "max_chunk_size": 1500,
+        "min_chunk_size": 100,
+        "default_coherence_score": 1.0,
+        "max_workers": 8
+      },
+      "statistics": {
+        "total_chunks": 925,
+        "max_chunk_chars": 1930,
+        "min_chunk_chars": 10,
+        "avg_chunk_chars": 668.3,
+        "avg_sentences_per_chunk": 6.08,
+        "avg_words_per_chunk": 108.27,
+        "avg_tokens_per_chunk": 207.84,
+        "avg_coherence_score": 0.6992,
+        "pronoun_start_ratio": 0.142,
+        "avg_entity_density": 15.31,
+        "avg_proposition_count": 8.17,
+        "execution_time_s": 14306.34
+      }
+    },
+    {
+      "strategy": "Strategy_Recursive",
+      "strategy_label": "recursive_character_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "target_chunk_size": 1000,
+        "max_chunk_size": 1500,
+        "min_chunk_size": 100,
+        "separators": [
+          "\n\n",
+          "\n",
+          ". ",
+          " "
+        ],
+        "default_coherence_score": 1.0,
+        "max_workers": 4
+      },
+      "statistics": {
+        "total_chunks": 656,
+        "max_chunk_chars": 1068,
+        "min_chunk_chars": 51,
+        "avg_chunk_chars": 839.9,
+        "avg_sentences_per_chunk": 9.25,
+        "avg_words_per_chunk": 139.91,
+        "avg_tokens_per_chunk": 262.4,
+        "avg_coherence_score": 0.6437,
+        "pronoun_start_ratio": 0.27,
+        "avg_entity_density": 15.79,
+        "avg_proposition_count": null,
+        "execution_time_s": 3241.66
+      }
+    },
+    {
+      "strategy": "Strategy_Semantic",
+      "strategy_label": "semantic_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "similarity_threshold": 0.5,
+        "max_chunk_size": 1500,
+        "min_chunk_size": 100,
+        "split_ratio": 0.5,
+        "default_coherence_score": 1.0,
+        "max_workers": 4
+      },
+      "statistics": {
+        "total_chunks": 561,
+        "max_chunk_chars": 10673,
+        "min_chunk_chars": 51,
+        "avg_chunk_chars": 983.4,
+        "avg_sentences_per_chunk": 10.33,
+        "avg_words_per_chunk": 163.6,
+        "avg_tokens_per_chunk": 307.69,
+        "avg_coherence_score": 0.6235,
+        "pronoun_start_ratio": 0.103,
+        "avg_entity_density": 19.95,
+        "avg_proposition_count": null,
+        "execution_time_s": 3241.83
+      }
+    },
+    {
+      "strategy": "Strategy_Sentence",
+      "strategy_label": "sentence_based_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "max_sentences_per_chunk": 8,
+        "max_chunk_size": 1500,
+        "min_chunk_size": 100,
+        "default_coherence_score": 1.0,
+        "max_workers": 4
+      },
+      "statistics": {
+        "total_chunks": 773,
+        "max_chunk_chars": 1497,
+        "min_chunk_chars": 51,
+        "avg_chunk_chars": 729.7,
+        "avg_sentences_per_chunk": 7.76,
+        "avg_words_per_chunk": 121.47,
+        "avg_tokens_per_chunk": 228.54,
+        "avg_coherence_score": 0.6387,
+        "pronoun_start_ratio": 0.223,
+        "avg_entity_density": 18.35,
+        "avg_proposition_count": null,
+        "execution_time_s": 3241.45
+      }
+    },
+    {
+      "strategy": "Strategy_Token",
+      "strategy_label": "token_based_chunking",
+      "config": {
+        "embedding_model": "nomic-embed-text",
+        "max_tokens_per_chunk": 256,
+        "overlap_tokens": 50,
+        "encoding_name": "cl100k_base",
+        "max_chunk_size": 1500,
+        "min_chunk_size": 100,
+        "default_coherence_score": 1.0,
+        "max_workers": 4
+      },
+      "statistics": {
+        "total_chunks": 895,
+        "max_chunk_chars": 1025,
+        "min_chunk_chars": 51,
+        "avg_chunk_chars": 700.6,
+        "avg_sentences_per_chunk": 7.97,
+        "avg_words_per_chunk": 116.61,
+        "avg_tokens_per_chunk": 219.86,
+        "avg_coherence_score": 0.6558,
+        "pronoun_start_ratio": 0.293,
+        "avg_entity_density": 16.17,
+        "avg_proposition_count": null,
+        "execution_time_s": 3241.52
+      }
+    }
+  ]
+}

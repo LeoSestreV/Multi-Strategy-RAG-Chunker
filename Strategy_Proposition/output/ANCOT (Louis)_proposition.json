@@ -1,0 +1,189 @@
+{
+  "source_file": "ANCOT (Louis).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:41:25.815421",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "ANCOT (Louis) est pianiste. ANCOT (Louis) est compositeur de musique. ANCOT (Louis) naquit à Bruges le 3 juin. ANCOT (Louis) fut l'élève de son père. SON père enseigna à ANCOT (Louis) les principes de la musique, le violon et le piano. SON frère ANCOT (Louis) fut également l'élève de son père. ANCOT (Louis) avait humeur voyageuse. ANCOT (Louis) ne put résister au désir de faire apprécier son talent de pianiste. ANCOT (Louis) voulait faire apprécier son talent de pianiste hors de son pays. ANCOT (Louis) visita en virtuose les principales capitales de l'Europe.",
+      "start_char": 0,
+      "end_char": 538,
+      "sentences": [
+        "ANCOT (Louis),pianiste et compositeur de musique.",
+        "Frère du précédent, Louis Ancot naquit à Bruges le 3 juin 1803 et fut l'élève de son père, qui lui enseigna, comme à son frère, les principes de la musique, le violon et le piano.",
+        "D'humeur voyageuse, le jeune artiste ne put résister au désir de faire apprécier son talent de pianiste hors de son pays.",
+        "Après avoir visité en virtuose les principales capitales de l'Europe, Louis Ancot accepta, à Londres, la place de pianiste du duc de Sussex, position qu'il ne conserva que quelque temps."
+      ],
+      "coherence_score": 0.7496361136436462,
+      "atomic_facts": [
+        "ANCOT (Louis) est pianiste.",
+        "ANCOT (Louis) est compositeur de musique.",
+        "ANCOT (Louis) naquit à Bruges le 3 juin.",
+        "ANCOT (Louis) fut l'élève de son père.",
+        "SON père enseigna à ANCOT (Louis) les principes de la musique, le violon et le piano.",
+        "SON frère ANCOT (Louis) fut également l'élève de son père.",
+        "ANCOT (Louis) avait humeur voyageuse.",
+        "ANCOT (Louis) ne put résister au désir de faire apprécier son talent de pianiste.",
+        "ANCOT (Louis) voulait faire apprécier son talent de pianiste hors de son pays.",
+        "ANCOT (Louis) visita en virtuose les principales capitales de l'Europe."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANCOT (Louis) accepta à Londres la place de pianiste du duc de Sussex. ANCOT (Louis) conserva cette position quelque temps. ANCOT donne des leçons de piano à Bologne aux membres de l'aristocratie anglaise qui y résidaient. ANCOT se fixe à Tours. ANCOT santé devient chancelante et le désir de revoir son père le ramène à Bruges, où il meurt au mois de septembre 1836, âgé seulement de trente-trois ans. ANCOT atteint comme exécutant un grand degré de perfection. ANCOT a produit quelques ouvrages qui sont estimés des pianistes. Les quarante-sept morceaux ANCOT a publiés ont paru à Edimbourg, Londres et Paris. La plus grande partie des morceaux sont des compositions pour piano; les autres sont des ouvertures à grand orchestre et quelques morceaux de chant aune et deux voix.",
+      "start_char": 352,
+      "end_char": 1307,
+      "sentences": [
+        "Après avoir visité en virtuose les principales capitales de l'Europe, Louis Ancot accepta, à Londres, la place de pianiste du duc de Sussex, position qu'il ne conserva que quelque temps.",
+        "Établi ensuite à Bologne, il y donne des leçons de piano aux membres de l'aristocratie anglaise qui y résidaient.",
+        "Son goût de voyager le pousse de nouveau et il va se fixer à Tours.",
+        "Cependant sa santé devient chancelante et le désir de revoir son père le ramène à Bruges, où il meurt au mois de septembre 1836, âgé seulement de trente-trois ans.",
+        "Doué de moins de facultés créatrices que son frère, Louis Ancot avait atteint comme exécutant un grand degré de perfection.",
+        "Il a produit quelques ouvrages qui sont estimés des pianistes.",
+        "Les quarante-sept morceaux qu'il a publiés ont paru à Edimbourg, Londres et Paris.",
+        "La plus grande partie sont des compositions pour piano;",
+        "les autres sont des ouvertures à grand orchestre et quelques morceaux de chant aune et deux voix."
+      ],
+      "coherence_score": 0.7064394950866699,
+      "atomic_facts": [
+        "ANCOT (Louis) accepta à Londres la place de pianiste du duc de Sussex.",
+        "ANCOT (Louis) conserva cette position quelque temps.",
+        "ANCOT donne des leçons de piano à Bologne aux membres de l'aristocratie anglaise qui y résidaient.",
+        "ANCOT se fixe à Tours.",
+        "ANCOT santé devient chancelante et le désir de revoir son père le ramène à Bruges, où il meurt au mois de septembre 1836, âgé seulement de trente-trois ans.",
+        "ANCOT atteint comme exécutant un grand degré de perfection.",
+        "ANCOT a produit quelques ouvrages qui sont estimés des pianistes.",
+        "Les quarante-sept morceaux ANCOT a publiés ont paru à Edimbourg, Londres et Paris.",
+        "La plus grande partie des morceaux sont des compositions pour piano;",
+        "les autres sont des ouvertures à grand orchestre et quelques morceaux de chant aune et deux voix."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANCOT est Chev. Chev. est ANCOT. L. de Burburc. est ANCOT. ANCOT est L. de Burburc. ANDON est dix-septième abbé de Stavelot. Stavelot a pour dix-septième abbé ANDON. dix-septième abbé de Stavelot est ANDON. Son nom s'écrit aussi Handon. Handon est son nom. son nom est Handon.",
+      "start_char": 1308,
+      "end_char": 1412,
+      "sentences": [
+        "Chev.",
+        "L. de Burburc.",
+        "ANDON, dix-septième abbé de Stavelot.",
+        "Son nom s'écrit aussi Handon, Hanton et Odon."
+      ],
+      "coherence_score": 0.7360820174217224,
+      "atomic_facts": [
+        "ANCOT est Chev.",
+        "Chev. est ANCOT.",
+        "L. de Burburc. est ANCOT.",
+        "ANCOT est L. de Burburc.",
+        "ANDON est dix-septième abbé de Stavelot.",
+        "Stavelot a pour dix-septième abbé ANDON.",
+        "dix-septième abbé de Stavelot est ANDON.",
+        "Son nom s'écrit aussi Handon.",
+        "Handon est son nom.",
+        "son nom est Handon."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "son nom s'écrit aussi Hanton. Hanton est son nom. son nom est Hanton. son nom s'écrit aussi Odon. Odon est son nom. son nom est Odon. ANCOT acheva la construction de l'église abbatiale de Malmédy, commencée par son prédécesseur. ANCOT assista aux conciles d'Aix-la-Chapelle en 836. Dans le premier de ces conciles, Louis le Débonnaire vint prendre conseil des membres du clergé. ANCOT est signalé dans les écrits du temps comme un savant et un bon administrateur.",
+      "start_char": 1367,
+      "end_char": 1910,
+      "sentences": [
+        "Son nom s'écrit aussi Handon, Hanton et Odon.",
+        "C'est à ce prélat, mort en 836, après un règne de dix-neuf ans,273 ANDON — ANDRÉ D'AUTRICHE 274 qu'on doit l'achèvement de la construc tion de l'église abbatiale de Malmédy, commencée par son prédécesseur.",
+        "Il as sista aux conciles d'Aix-la-Chapelle en 817 et en 836.",
+        "C'est dans le premier de ces conciles que Louis le Débonnaire, avant d'associer Lothaire à l'Empire, vint prendre conseil des membres du clergé.",
+        "Andon est signalé dans les écrits du temps comme un savant et un bon administra teur."
+      ],
+      "coherence_score": 0.7240167856216431,
+      "atomic_facts": [
+        "son nom s'écrit aussi Hanton.",
+        "Hanton est son nom.",
+        "son nom est Hanton.",
+        "son nom s'écrit aussi Odon.",
+        "Odon est son nom.",
+        "son nom est Odon.",
+        "ANCOT acheva la construction de l'église abbatiale de Malmédy, commencée par son prédécesseur.",
+        "ANCOT assista aux conciles d'Aix-la-Chapelle en 836.",
+        "Dans le premier de ces conciles, Louis le Débonnaire vint prendre conseil des membres du clergé.",
+        "ANCOT est signalé dans les écrits du temps comme un savant et un bon administrateur."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANCOT fut aussi appelé à diriger le mo nastère de Moutier-en-Der qu'il rétablit dans son ancienne splendeur. A. de Noue. ANCOT naquit à Prague le 14 mai 1558. ANCOT était fils de Ferdinand, archiduc d'Autriche, et de la belle Philippine Velser, d'Augsbourg, que ce prince avait épousée en 1550. union ANCOT saint état ecclésiastique. ANCOT étudia sérieux état ecclésiastique. jeunes princes temps exercices corps. ANCOT parlait français espagnol italien. dix-huit ans partit Rome. Grégoire XIII chapeau cardinal Santa Maria Nova (13 septembre 1576) ANCOT reçut.",
+      "start_char": 1911,
+      "end_char": 2904,
+      "sentences": [
+        "Il fut aussi appelé à diriger le mo nastère de Moutier-en-Der qu'il rétablit dans son ancienne splendeur.",
+        "A. de Noue.",
+        "* ANDRÉ D'AUTRICHE, gouverneur général des Pays-Bas, naquit à Prague, non le 12 décembre, comme le dit Moréri, ni le 15 juin, selon Ciacconius, mais, d'après son épitaphe, le 14 mai 1558.",
+        "Il était fils de Ferdinand, archiduc d'Autriche, et de la belle Philippine Velser, d'Augsbourg, que ce prince avait épousée en 1550.",
+        "C'était le premier fruit de leur union.",
+        "Destiné de bonne heure à l'état ecclésiastique, — car le mariage que son père avait contracté lui interdi sait d'aspirer au titre et aux prérogatives d'archiduc — il fit les études sérieuses qu'exigeait cet état, sans négliger les exercices du corps auxquels se livraient les jeunes princes de son temps : il parlait le français, l'espagnol et l'italien.",
+        "A l'âge de dix-huit ans, il partit pour Rome, où il reçut, des mains de Grégoire XIII, le chapeau de cardinal du titre de Santa Maria Nova (13 septembre 1576)."
+      ],
+      "coherence_score": 0.6847724914550781,
+      "atomic_facts": [
+        "ANCOT fut aussi appelé à diriger le mo nastère de Moutier-en-Der qu'il rétablit dans son ancienne splendeur.",
+        "A. de Noue.",
+        "ANCOT naquit à Prague le 14 mai 1558.",
+        "ANCOT était fils de Ferdinand, archiduc d'Autriche, et de la belle Philippine Velser, d'Augsbourg, que ce prince avait épousée en 1550.",
+        "union ANCOT saint état ecclésiastique.",
+        "ANCOT étudia sérieux état ecclésiastique.",
+        "jeunes princes temps exercices corps.",
+        "ANCOT parlait français espagnol italien.",
+        "dix-huit ans partit Rome.",
+        "Grégoire XIII chapeau cardinal Santa Maria Nova (13 septembre 1576) ANCOT reçut."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANCOT premier fruit union.",
+      "start_char": 2350,
+      "end_char": 2389,
+      "sentences": [
+        "C'était le premier fruit de leur union."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ANCOT premier fruit union."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Rome séjour deux années. après séjour deux années Rome revint Tyrol. mort empereur Ferdinand Ier père avait Tyrol. ANCOT fut chargé du gouvernement de cette province. ANCOT se fit aimer par sa prudence et sa justice. Jean-Thomas, baron de Spaur, évêque de Brixen le choisit pour son coadjuteur. A la mort de Grégoire XIII, en 1585, ANCOT retourna à Eome. ANCOT prit part à l'élection.",
+      "start_char": 2745,
+      "end_char": 3384,
+      "sentences": [
+        "A l'âge de dix-huit ans, il partit pour Rome, où il reçut, des mains de Grégoire XIII, le chapeau de cardinal du titre de Santa Maria Nova (13 septembre 1576).",
+        "Après y avoir fait un séjour de deux années, pendant lequel il s'acquit l'estime des membres du sacré collége, il revint dans le Tyrol, que, à la mort de l'empereur Ferdinand Ier , son père avait eu en partage.",
+        "Il fut chargé du gouvernement de cette province, où il se fit aimer par sa prudence et sa justice.",
+        "En 1580, Jean-Thomas, baron de Spaur, évêque de Brixen, le choisit pour son coadjuteur.",
+        "A la mort de Grégoire XIII, en 1585, il retourna à Eome, où il prit part à l'élec"
+      ],
+      "coherence_score": 0.6655159592628479,
+      "atomic_facts": [
+        "Rome séjour deux années.",
+        "après séjour deux années Rome revint Tyrol.",
+        "mort empereur Ferdinand Ier père avait Tyrol.",
+        "ANCOT fut chargé du gouvernement de cette province.",
+        "ANCOT se fit aimer par sa prudence et sa justice.",
+        "Jean-Thomas, baron de Spaur, évêque de Brixen le choisit pour son coadjuteur.",
+        "A la mort de Grégoire XIII, en 1585, ANCOT retourna à Eome.",
+        "ANCOT prit part à l'élection."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "source_file": "BADENS (Jean).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:46:36.458601",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "BADENS (Jean) est frère du précédent. BADENS (Jean) est peintre de portrait. BADENS père émigra en Hollande peu de jours après la Furie espagnole qui fit émigrer BADENS (Jean). BADENS (Jean) se rendit en Italie. BADENS (Jean) fit des progrès rapides en Italie. BADENS (Jean) parvint bientôt à un haut degré de talent en Italie. Le succès ne se fit pas attendre pour BADENS (Jean). BADENS (Jean) reçut des commandes importantes. BADENS (Jean) reçut des commandes importantes en Italie. BADENS (Jean) reçut des commandes importantes en Allemagne.",
+      "start_char": 0,
+      "end_char": 462,
+      "sentences": [
+        "BADENS (Jean), frère du précédent, peintre de portrait",
+        ", naquit à Anvers en 1576, peu de jours après la Furie espagnole, qui fit émigrer son père en Hollande.",
+        "Il se rendit en Italie, où il fit de rapides progrès et parvint bientôt à un haut degré de talent.",
+        "Le succès ne se fit pas attendre : le jeune artiste reçut des commandes importantes, tant en Italie qu'en Allemagne, oùilfut accueilli par les grands seigneurs et d'où il rapportade fortes sommes d'argent."
+      ],
+      "coherence_score": 0.6970474720001221,
+      "atomic_facts": [
+        "BADENS (Jean) est frère du précédent.",
+        "BADENS (Jean) est peintre de portrait.",
+        "BADENS père émigra en Hollande peu de jours après la Furie espagnole qui fit émigrer BADENS (Jean).",
+        "BADENS (Jean) se rendit en Italie.",
+        "BADENS (Jean) fit des progrès rapides en Italie.",
+        "BADENS (Jean) parvint bientôt à un haut degré de talent en Italie.",
+        "Le succès ne se fit pas attendre pour BADENS (Jean).",
+        "BADENS (Jean) reçut des commandes importantes.",
+        "BADENS (Jean) reçut des commandes importantes en Italie.",
+        "BADENS (Jean) reçut des commandes importantes en Allemagne."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BADENS (Jean) naquit à Anvers en 1576. Cette catastrophe ébranla sa santé et lui fit contracter une phthisie dont BADENS mourut en 1603 à vingt-sept ans. BADENS contracta une phthisie à cause de cette catastrophe qui ébranla sa santé, et il mourut en 1603 à vingt-sept ans.",
+      "start_char": 54,
+      "end_char": 683,
+      "sentences": [
+        ", naquit à Anvers en 1576, peu de jours après la Furie espagnole, qui fit émigrer son père en Hollande.",
+        "Cette catastrophe ébranla sa santé et lui fit contracter une phthisie dont il mourut en 1603, à vingt-sept ans."
+      ],
+      "coherence_score": 0.7284039855003357,
+      "atomic_facts": [
+        "BADENS (Jean) naquit à Anvers en 1576.",
+        "Cette catastrophe ébranla sa santé et lui fit contracter une phthisie dont BADENS mourut en 1603 à vingt-sept ans.",
+        "BADENS contracta une phthisie à cause de cette catastrophe qui ébranla sa santé, et il mourut en 1603 à vingt-sept ans."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "BADENS (Jean) fut accueilli par les grands seigneurs. BADENS (Jean) rapporta de fortes sommes d'argent d'Allemagne. BADENS fut attaqué par des soldats dans les Pays-Bas et dépouillé complètement. BADENS y fut attaqué par des soldats et dépouillé complètement dans les Pays-Bas.",
+      "start_char": 257,
+      "end_char": 571,
+      "sentences": [
+        "Le succès ne se fit pas attendre : le jeune artiste reçut des commandes importantes, tant en Italie qu'en Allemagne, oùilfut accueilli par les grands seigneurs et d'où il rapportade fortes sommes d'argent.",
+        "Malheureusement, parvenu déjà dans les Pays-Bas, il y fut attaqué par des soldats et dépouillé complètement."
+      ],
+      "coherence_score": 0.7344338893890381,
+      "atomic_facts": [
+        "BADENS (Jean) fut accueilli par les grands seigneurs.",
+        "BADENS (Jean) rapporta de fortes sommes d'argent d'Allemagne.",
+        "BADENS fut attaqué par des soldats dans les Pays-Bas et dépouillé complètement.",
+        "BADENS y fut attaqué par des soldats et dépouillé complètement dans les Pays-Bas."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "A<I. sirct.",
+      "start_char": 684,
+      "end_char": 695,
+      "sentences": [
+        "A<I. sirct."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "A<I. sirct."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

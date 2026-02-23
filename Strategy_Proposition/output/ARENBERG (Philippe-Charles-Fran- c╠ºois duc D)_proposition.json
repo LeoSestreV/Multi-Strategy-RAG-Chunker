@@ -1,0 +1,1521 @@
+{
+  "source_file": "ARENBERG (Philippe-Charles-Fran- c╠ºois duc D).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:30:47.854339",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 55,
+  "chunks": [
+    {
+      "text": "ARENBERG naquit le 10 mai 1663. ARENBERG était fils de Charles-Eugène. ARENBERG avait guère que quinze ans. Le duc de Villa-Hermosa lui confia le commandement d'un régiment d'infanterie allemande (20 octobre 1678). ARENBERG échangea ce commandement contre celui d'un régiment de cavalerie bourguignonne en 1683. En 1683, Charles II le nomma capitaine de sa garde des archers. Décoré de la Toison d'or le 4 juillet 1685, ARENBERG en reçut les insignes à Bruxelles, le 23 août suivant, des mains du prince de Nassau, gouverneur et capitaine général de Gueldre. En 1691, ARENBERG alla servir l'Empereur, qui le fit sergent général de bataille (pberist veldwachtvieester). ARENBERG commandait une brigade à la mémorable bataille de Salankemen le 19 août 1691, où l'armée impériale remporta une victoire complète sur les Ottomans, victoire achetée d'ailleurs par de grands sacrifices. ARENBERG était blessé d'une balle à la poitrine dès le commencement de l'action, il venait de quitter le champ de bataille, lorsqu'on lui rapporta que les ennemis faisaient une sortie de leur camp;",
+      "start_char": 0,
+      "end_char": 1125,
+      "sentences": [
+        "ARENBERG (Philippe-Charles",
+        "François duc D)",
+        "En 1683, il échangea ce commandement contre celui d'un régiment de cavalerie bourguignonne;",
+        "la même année, Charles II le nomma capitaine de sa garde des archers.",
+        "Décoré de la Toison d'or le 4 juillet 1685, il en reçut les insignes à Bruxelles, le 23 août suivant, des mains du prince de Nassau, gouverneur et capitaine général de Gueldre.",
+        "En 1691, il alla servir l'Empereur, qui le fit sergent général de bataille (pberist veldwachtvieester).",
+        "Il commandait une brigade à la mémorable bataille de Salankemen (19 août 1691), où l'armée impériale remporta une victoire complète sur les Ottomans, victoire achetée d'ailleurs par de grands sacrifices.",
+        "Blessé d'une balle à la poitrine dès le commencement de l'action, il venait de quitter le champ de bataille, lorsqu'on lui rapporta que les ennemis faisaient une sortie de leur camp;"
+      ],
+      "coherence_score": 0.6797304749488831,
+      "atomic_facts": [
+        "ARENBERG naquit le 10 mai 1663.",
+        "ARENBERG était fils de Charles-Eugène.",
+        "ARENBERG avait guère que quinze ans.",
+        "Le duc de Villa-Hermosa lui confia le commandement d'un régiment d'infanterie allemande (20 octobre 1678).",
+        "ARENBERG échangea ce commandement contre celui d'un régiment de cavalerie bourguignonne en 1683.",
+        "En 1683, Charles II le nomma capitaine de sa garde des archers.",
+        "Décoré de la Toison d'or le 4 juillet 1685, ARENBERG en reçut les insignes à Bruxelles, le 23 août suivant, des mains du prince de Nassau, gouverneur et capitaine général de Gueldre.",
+        "En 1691, ARENBERG alla servir l'Empereur, qui le fit sergent général de bataille (pberist veldwachtvieester).",
+        "ARENBERG commandait une brigade à la mémorable bataille de Salankemen le 19 août 1691, où l'armée impériale remporta une victoire complète sur les Ottomans, victoire achetée d'ailleurs par de grands sacrifices.",
+        "ARENBERG était blessé d'une balle à la poitrine dès le commencement de l'action, il venait de quitter le champ de bataille, lorsqu'on lui rapporta que les ennemis faisaient une sortie de leur camp;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG remonta à cheval, disant qu'il ne voulait mourir que les armes à la main, et ce fut seulement après que les Turcs eurent été repousses de toute part, qu'il consen-tit à faire panser sa blessure. Le coup qui l'avait frappé était mortel; ARENBERG vécut encore six jours. ARENBERG supporta des souffrances cruelles avec une patience exemplaire. ARENBERG supporta un courage exemplaire. ARENBERG fut transporté à Peterwaradin. ARENBERG expira le 25 août. ARENBERG mourut comme un soldat. ARENBERG mourut comme un chrétien. ARENBERG fit son testament militaire avant la bataille de Salankemen.",
+      "start_char": 1126,
+      "end_char": 1675,
+      "sentences": [
+        "il remonta à cheval, disant qu'il ne voulait mourir que les armes à la main, et ce fut seulement après que les Turcs eurent été repousses de toute part, qu'il consen-tit à faire panser sa blessure.",
+        "Le coup qui l'avait frappé était mortel;",
+        "il vécut pourtant encore six jours, en proie à de cruelles souffrances qu'il supporta avec une patience et un courage exemplaires.",
+        "Transporté à Peterwaradin, il y expira le 25 août.",
+        "Sa fin fut celle d'un soldat et d'un chrétien.",
+        "Un peu avant la bataille de Salankemen, il avait fait son testament militaire : »"
+      ],
+      "coherence_score": 0.6869463920593262,
+      "atomic_facts": [
+        "ARENBERG remonta à cheval, disant qu'il ne voulait mourir que les armes à la main, et ce fut seulement après que les Turcs eurent été repousses de toute part, qu'il consen-tit à faire panser sa blessure.",
+        "Le coup qui l'avait frappé était mortel;",
+        "ARENBERG vécut encore six jours.",
+        "ARENBERG supporta des souffrances cruelles avec une patience exemplaire.",
+        "ARENBERG supporta un courage exemplaire.",
+        "ARENBERG fut transporté à Peterwaradin.",
+        "ARENBERG expira le 25 août.",
+        "ARENBERG mourut comme un soldat.",
+        "ARENBERG mourut comme un chrétien.",
+        "ARENBERG fit son testament militaire avant la bataille de Salankemen."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG prie DIEU, écrit- 'il au bas de cette pièce', de sauver mon 'âme, puisque je n'ai pas dessein d'épar- 'ger mon corps. ARENBERG épousa, le 2 février 1684, Marie-Henriette del Caretto Alexandre-Joseph, frère puîné d'ARENBERG, fut tué, le 7 juillet 1683 ARENBERG était né en 1664 ARENBERG est regardé, à juste litre, comme l'un des princes qui ont répandu le plus d'éclat sur la maison d'Arenberg. ARENBERG (Léopold-Philippe-Charles-Joseph, duc D'), d'Arschot et de Croy, fils de Philippe-Charles-François, est né à Bruxelles le 14 octobre 1690. ARENBERG avait pas encore dix mois lorsqu'il perdit son père. À l'âge de neuf ans, ARENBERG se vit décorer par Charles II de l'ordre de la Toison d'or (13 janvier 1700) ARENBERG fut remis le collier par l'électeur Maximilien-Emmanuel de Bavière, gouverneur général des Pays-Bas le 3 avril 1700. LEOPOLD d'ARENBERG embrassa le parti de Charles III dans la guerre que fit naître la succession d'Espagne et fut fidèle aux traditions de ses ancêtres.",
+      "start_char": 1676,
+      "end_char": 3018,
+      "sentences": [
+        "Je prie Dieu, écrivit- « il au bas de cette pièce, de sauver mon » âme, puisque je n'ai pas dessein d'épar- « gner mon corps.",
+        "Pkilippe-Charles-François d'Arenberg avait épousé, Iel2 février 1684, Marie- Henriette del Caretto, fille d'Othon-Heuri, marquis del Caretto, de Savona et de Grana, et de Marie-Thérèse, comtesse d'Eberstein, dont il eut un fils et une fille.",
+        "Son frère puîné, Alexandre-Joseph, prince d'Arenberg, qui était allé, en volontaire, à la guerre de Hongrie et commandait une compagnie dans le régiment du comte de Taff, fut tué, le 7 juillet 1683, dans une rencontre avec une avantgarde de l'armée ottomane.",
+        "Il était né en 1664.",
+        "Gachard.",
+        "ARENBERG (Léopold-Philippe-Charles-Joseph, duc D'), d'Arschot et de Croy, fils de Philippe-Charles-François, est regardé, à juste litre, comme l'un des princes qui ont répandu le plus d'éclat sur la maison d'Arenberg.",
+        "Né à Bruxelles, le 14 octobre 1690, il n'avait pas encore dix mois lorsqu'il perdit son père.",
+        "A l'âge de neuf ans, il se vit décoré par Charles II de l'ordre de la Toison d'or (13 janvier 1700);",
+        "le collier lui en fut remis par l'électeur Maximilien-Emmanuel de Bavière, gouverneur général des Pays-Bas (3 avril 1700).",
+        "Dans la guerre que fit naître la succession d'Espagne, Leopold d'Arenberg, fidèle aux traditions de se9 ancêtres, embrassa le parti de Charles III."
+      ],
+      "coherence_score": 0.7206400632858276,
+      "atomic_facts": [
+        "ARENBERG prie DIEU, écrit- 'il au bas de cette pièce', de sauver mon 'âme, puisque je n'ai pas dessein d'épar- 'ger mon corps.",
+        "ARENBERG épousa, le 2 février 1684, Marie-Henriette del Caretto",
+        "Alexandre-Joseph, frère puîné d'ARENBERG, fut tué, le 7 juillet 1683",
+        "ARENBERG était né en 1664",
+        "ARENBERG est regardé, à juste litre, comme l'un des princes qui ont répandu le plus d'éclat sur la maison d'Arenberg.",
+        "ARENBERG (Léopold-Philippe-Charles-Joseph, duc D'), d'Arschot et de Croy, fils de Philippe-Charles-François, est né à Bruxelles le 14 octobre 1690.",
+        "ARENBERG avait pas encore dix mois lorsqu'il perdit son père.",
+        "À l'âge de neuf ans, ARENBERG se vit décorer par Charles II de l'ordre de la Toison d'or (13 janvier 1700)",
+        "ARENBERG fut remis le collier par l'électeur Maximilien-Emmanuel de Bavière, gouverneur général des Pays-Bas le 3 avril 1700.",
+        "LEOPOLD d'ARENBERG embrassa le parti de Charles III dans la guerre que fit naître la succession d'Espagne et fut fidèle aux traditions de ses ancêtres."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "APRES LA BATAILLE DE RAMILLIES, la conférence qui représentait les deux puissances maritimes le nomma colonel d'un régiment de gens de pied wallons le 4 juin 1706 et membre du conseil d'État. AUCELLES PAYS-BAS FUT CONFIÉ, sous l'autorité de ces puissances, le gouvernement des Pays-Bas le 21 juillet. CHARLES III, DANS LE SAMES TEMPS, le fit gentilhomme de sa chambre et capitaine de la garde du corps de Bourgogne à Bruxelles le 23 septembre 1706. ARENBERG fut tombé au pouvoir des alliés le 20 octobre 1709, et le conseil d'Etat lui conféra, par provision, le grand bailliage de Hainaut le 3 novembre. ARENBERG prit part à la campagne qui venait de se terminer d'une manière si glorieuse, et fut blessé à la bataille de Malplaquet. EN 1713, ARENBERG alla servir dans l'armée impériale du Rhin en qualité de général de bataille ou de maréchal de camp ARENBERG fut élevé à ce grade, deux années auparavant, par Charles III, devenu de puis empereur sous le nom de Charles VI. ARENBERG fit un voyage à Paris après que la paix ait été signée en 1714 entre l'Empire et la France. Le voyage de ARENBERG à Paris lui valut des succès dans le monde littéraire ainsi qu'à la cour. ARENBERG fut nommé, en 1716, par Charles VI, lieutenant général de ses armées le 17 mai. ARENBERG fut également colonel propriétaire d'un régiment d'infanterie le 22 août.",
+      "start_char": 3019,
+      "end_char": 4370,
+      "sentences": [
+        "Après la bataille de Ramillies, la conférence qui représentait les deux puissances maritimes le nomma colonel d'un régiment de gens de pied wallons (4 juin 1706) et membre du conseil d'État auquel fut confié, sous l'autorité de ces puissances, le gouvernement des Pays-Bas (21 juillet413 ARENBERG AU 1706).",
+        "Charles III, dans le même temps, le fit gentilhomme de sa chambre et ca pitaine de la garde du corps de Bourgo gne à Bruxelles (23 septembre 1706).",
+        "Après que Mons fut tombé au pouvoir des alliés (20 octobre 1709), le conseil d'Etat lui conféra, par provision, le grand bailliage de Hainaut (3 novembre).",
+        "Il avait, avec son régiment, pris part à la campagne qui venait de se terminer d'une manière si glorieuse, et avait été blessé à la bataille de Malplaquet.",
+        "En 1713, il alla servir dans l'armée impériale du Rhin en qualité de général de bataille ou de maréchal de camp ;",
+        "il avait été élevé à ce grade, deux années auparavant, par Charles III, devenu de puis empereur sous le nom de Charles VI.",
+        "La paix ayant été signée en 1714 entre l'Empire et la France, il fit un voyage à Paris, où son esprit, ses manières, sa courtoisie lui valurent de grands succès dans le monde littéraire aussi bien qu'à la cour.",
+        "Nommé, en 1716, par Charles VI, lieu tenant général de ses armées (17 mai) et colonel propriétaire d'un régiment d'in fanterie (22 août)"
+      ],
+      "coherence_score": 0.745223879814148,
+      "atomic_facts": [
+        "APRES LA BATAILLE DE RAMILLIES, la conférence qui représentait les deux puissances maritimes le nomma colonel d'un régiment de gens de pied wallons le 4 juin 1706 et membre du conseil d'État. AUCELLES PAYS-BAS FUT CONFIÉ, sous l'autorité de ces puissances, le gouvernement des Pays-Bas le 21 juillet.",
+        "CHARLES III, DANS LE SAMES TEMPS, le fit gentilhomme de sa chambre et capitaine de la garde du corps de Bourgogne à Bruxelles le 23 septembre 1706.",
+        "ARENBERG fut tombé au pouvoir des alliés le 20 octobre 1709, et le conseil d'Etat lui conféra, par provision, le grand bailliage de Hainaut le 3 novembre.",
+        "ARENBERG prit part à la campagne qui venait de se terminer d'une manière si glorieuse, et fut blessé à la bataille de Malplaquet.",
+        "EN 1713, ARENBERG alla servir dans l'armée impériale du Rhin en qualité de général de bataille ou de maréchal de camp",
+        "ARENBERG fut élevé à ce grade, deux années auparavant, par Charles III, devenu de puis empereur sous le nom de Charles VI.",
+        "ARENBERG fit un voyage à Paris après que la paix ait été signée en 1714 entre l'Empire et la France.",
+        "Le voyage de ARENBERG à Paris lui valut des succès dans le monde littéraire ainsi qu'à la cour.",
+        "ARENBERG fut nommé, en 1716, par Charles VI, lieutenant général de ses armées le 17 mai.",
+        "ARENBERG fut également colonel propriétaire d'un régiment d'infanterie le 22 août."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG fit la campagne de Hongrie dans cette année-là sous le prince Eugène. ARENBERG se distingua à la bataille de Peterwaradin le 5 août. ARENBERG commandait la gauche de la deuxième ligne de l'armée impériale lors de cette bataille. ARENBERG fut blessé au visage un jour où il était desservi dans la tranchée à Temeswar. ARENBERG se rendit à Vienne apres la campagne. ARENBERG reçut de Charles VI et de toute la cour l'accueil le plus flatteur à Vienne. IL retourna à l'armée de Hongrie avec le prince Eugène deux années suivantes. Le Empe ajouta, le 13 novembre suivant, aux charges qu'il occupait chez ARENBERG celle de gouverneur militaire du Hainaut et de la ville de Mons, l'Empe qui le 2 avril 1718 lui avait con féré le caractère de conseiller d'État d'é-pée aux Pays-Bas. ARENBERG prêta serment et partit pour les Pays- Bas entre les mains du prince Eugène. Les prérogatives des grands baillis de Hainaut étaient fort étendues à cette époque.",
+      "start_char": 4370,
+      "end_char": 5310,
+      "sentences": [
+        ", il fit, cette année-là, la campagne de Hongrie sous le prince Eugène;",
+        "il se distingua à la bataille de Peterwaradin (5 août), dans laquelle il commandait la gauche de la seconde li gne de l'armée impériale, et au siége de Temeswar, où il fut blessé au visage un jour qu'il était deservice dans la tranchée.",
+        "Après la campagne, il se rendit à Vienne;",
+        "il y reçut de Charles VI et de toute la cour l'accueil le plus flatteur.",
+        "Les deux années suivantes, il retourna à l'armée de Hongrie avec le prince Eugène.",
+        "L'Empe reur, qui, le 2 avril 1718, lui avait con féré le caractère de conseiller d'État d'é- pée aux Pays-Bas, ajouta, le 13 novembre suivant, aux charges qu'il occupait celle de gouverneur militaire du Hainaut et de la ville de Mons.",
+        "Ayant prêté serment, en cette dernière qualité, entre les mains du prince Eugène, il partit pour les Pays- Bas.",
+        "En ce temps-là, les prérogatives des grands baillis de Hainaut étaient fort étendues ;"
+      ],
+      "coherence_score": 0.692618727684021,
+      "atomic_facts": [
+        "ARENBERG fit la campagne de Hongrie dans cette année-là sous le prince Eugène.",
+        "ARENBERG se distingua à la bataille de Peterwaradin le 5 août.",
+        "ARENBERG commandait la gauche de la deuxième ligne de l'armée impériale lors de cette bataille.",
+        "ARENBERG fut blessé au visage un jour où il était desservi dans la tranchée à Temeswar.",
+        "ARENBERG se rendit à Vienne apres la campagne.",
+        "ARENBERG reçut de Charles VI et de toute la cour l'accueil le plus flatteur à Vienne.",
+        "IL retourna à l'armée de Hongrie avec le prince Eugène deux années suivantes.",
+        "Le Empe ajouta, le 13 novembre suivant, aux charges qu'il occupait chez ARENBERG celle de gouverneur militaire du Hainaut et de la ville de Mons, l'Empe qui le 2 avril 1718 lui avait con féré le caractère de conseiller d'État d'é-pée aux Pays-Bas.",
+        "ARENBERG prêta serment et partit pour les Pays- Bas entre les mains du prince Eugène.",
+        "Les prérogatives des grands baillis de Hainaut étaient fort étendues à cette époque."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'autorité des grands baillis de Hainaut surpassait, en quelque sorte, dans cette province, celle du gouverneur général des Pays-Bas. C'é tait aux grands baillis de Hainaut qui appartenait entre autres, la nomination du magistrat de Mons, qui avait, dans les délibérations du troisième ordre des états, une influence décisive. Il parut essentiel à la cour de Vienne ainsi qu'au ministère de Bruxelles de restreindre ces prérogatives. Par des instructions de 1723, l'Empereur les modifia en plusieurs points. ARENBERG s'employa avec chaleur à faire réussir une combinaison qui était conforme aux vœux et aux intérêts du pays. Le subside annuel qu'il s'agissait d'obtenir était assez considérable (cinq cent mille florins) : dans le Hainaut, il n'eut pas de peine à le faire voter par les états; mais en Elandre, où son intervention fut jugée nécessaire aux si, la chose souffrit plus de difficultés, à cause des charges qui pesaient sur cette province ; cependant plusieurs voyages qu'il fit à Gand et à Bruges eurent pour résultat d'aplanir tous les obstacles, et il put écrire au marquis de Rialp, secrétaire de la dépêche universelle, à Vienne : « JE » n'avois pas trouvé les esprits fort bien préparés, et sans le zèle des amis que J'ai employés et les précautions que J'ai prises, je n'aurois certainement jamais réussi ; ARENBERG peut regarder 'cette affaire comme entièrement ter-minée. Le subside fut voté par les états de Flandre et par ceux de toutes les autres provinces. Depuis 1723 (18 octobre), ARENBERG était général d'artillerie.",
+      "start_char": 5311,
+      "end_char": 7845,
+      "sentences": [
+        "leur autorité surpassait, en quelque sorte, dans cette province, celle du gouverneur général des Pays-Bas : c'é tait à eux qu'appartenait, entre autres, la nomination du magistrat de Mons, qui avait, dans les délibérations du troisième ordre des états, une influence décisive.",
+        "Il parut essentiel à la cour de Vienne, ainsi qu'au ministère de Bruxelles, de restrein dre ces prérogatives, et, par des instruc tions de 1723, l'Empereur les modifia en plusieurs points ;",
+        "Le duc d'Arenberg s'employa avec chaleur à faire réussir une combinai son qui était conforme aux vœux et aux intérêts du pays.",
+        "Le subside annuel qu'il s'agissait d'obtenir était assez considéra ble (cinq cent mille florins) : dans le Hainaut, il n'eut pas de peine à le faire voter par les états;",
+        "mais en Elandre, où son intervention fut jugée nécessaire aus si, la chose souffrit plus de difficultés, à cause des charges qui pesaient sur cette province ;",
+        "cependant plusieurs voyages qu'il fit à Gand et à Bruges eurent pour résultat d'aplanir tous les obstacles, et il put écrire au marquis de Rialp, secrétaire de la dépêche universelle, à Vienne : « Je » n'avois pas trouvé les esprits fort bien » préparés, et sans le zèle des amis que | « j'ai employés et les précautions que j'ai 415 ARENBERG 416 « prises, je n'aurois certainement jamais réussi ;",
+        "à présent on peut regarder « cette affaire comme entièrement ter- « minée (1) « Le subside fut en ef fet voté par les états de Flandre et par ceux de toutes les autres provinces.",
+        "Depuis 1723 (18 octobre), le duc d'A renberg était général d'artillerie."
+      ],
+      "coherence_score": 0.6894917488098145,
+      "atomic_facts": [
+        "L'autorité des grands baillis de Hainaut surpassait, en quelque sorte, dans cette province, celle du gouverneur général des Pays-Bas.",
+        "C'é tait aux grands baillis de Hainaut qui appartenait entre autres, la nomination du magistrat de Mons, qui avait, dans les délibérations du troisième ordre des états, une influence décisive.",
+        "Il parut essentiel à la cour de Vienne ainsi qu'au ministère de Bruxelles de restreindre ces prérogatives.",
+        "Par des instructions de 1723, l'Empereur les modifia en plusieurs points.",
+        "ARENBERG s'employa avec chaleur à faire réussir une combinaison qui était conforme aux vœux et aux intérêts du pays.",
+        "Le subside annuel qu'il s'agissait d'obtenir était assez considérable (cinq cent mille florins) : dans le Hainaut, il n'eut pas de peine à le faire voter par les états;",
+        "mais en Elandre, où son intervention fut jugée nécessaire aux si, la chose souffrit plus de difficultés, à cause des charges qui pesaient sur cette province ;",
+        "cependant plusieurs voyages qu'il fit à Gand et à Bruges eurent pour résultat d'aplanir tous les obstacles, et il put écrire au marquis de Rialp, secrétaire de la dépêche universelle, à Vienne : « JE » n'avois pas trouvé les esprits fort bien préparés, et sans le zèle des amis que J'ai employés et les précautions que J'ai prises, je n'aurois certainement jamais réussi ;",
+        "ARENBERG peut regarder 'cette affaire comme entièrement ter-minée. Le subside fut voté par les états de Flandre et par ceux de toutes les autres provinces.",
+        "Depuis 1723 (18 octobre), ARENBERG était général d'artillerie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La guerre s'est rallumée, à la fin de 1733, entre l'Empereur et Louis XV. ARENBERG fut désigné pour servir à l'armée du Bhin que le prince Eugène commandait en chef. La campagne ne fut pas brillante pour les troupes impériales, qui ne purent empêcher les Français de se rendre maîtres de Philipsbourg. ARENBERG vit l'année 1734 la paix rétablie entre les deux couronnes. Charles VI, qui, en 1732 (13 décem bre), avait fait ARENBERG duc capitaine de ses trabans, le fit, en 1736 (17 février), con seiller d'État intime actuel. En 1737 (23 février), il lui confia le poste impor tant de commandant en chef des troupes aux Pays-Bas. La même année (20 mai), il l'éleva à la plus haute dignité militaire de l'Empire, celle de feld-maréclial. ARENBERG mourut à Paris fournit des occasions de justifier les grâces qu'il en avait reçues. MARIE-THÉRÈSE l'envoya à la Haye et à Londres avec le titre d'ambassadeur extraordinaire et de ministre plénipotentiaire : il s'agissait de resserrer son alliance avec les Provinces-Unies et de convenir, avec le roi de la Grande-Bretagne, des secours qu'il lui ferait passer. DUC réussit dans cette double mission : le 14 mai, il conclut, à la Haye, avec lord Stair, ambassadeur de Geor ges II, une convention réglant tout ce qui concernait les quartiers, les logements et l'entretien des troupes anglaises durant le séjour qu'elles feraient aux Pays-Bas. DUC s'entendit plus tard avec le roi et ses ministres sur le chiffre de ces troupes.",
+      "start_char": 7846,
+      "end_char": 9382,
+      "sentences": [
+        "La guerre s'étant rallumée, à la fin de 1733, entre l'Empereur et Louis XV, il fut dé signé pour servir à l'armée du Bhin que le prince Eugène commandait en chef.",
+        "La campagne ne fut pas brillante pour les troupes impériales, qui ne purent empê cher les Français de se rendre maîtres de Philipsbourg.",
+        "L'année 1734 vit la paix rétablie entre les deux couronnes.",
+        "Charles VI, qui, en 1732 (13 décem bre), avait fait le duc capitaine de ses trabans, le fit, en 1736 (17 février), con seiller d'État intime actuel.",
+        "En 1737 (23 février), il lui confia le poste impor tant de commandant en chef des troupes aux Pays-Bas ;",
+        "la même année (20 mai), il l'éleva à la plus haute dignité militaire de l'Empire, celle de feld-maréclial.",
+        "Les événements qui suivirent la mort de ce monarque fournirent à Leopold d'Arenberg des occasions de justifier les grâces qu'il en avait reçues.",
+        "Au mois d'avril 1742, Marie-Thérèse l'envoya à la Haye et à Londres avec le titre d'ambas sadeur extraordinaire et de ministre plé nipotentiaire : il s'agissait de resserrer son alliance avec les Provinces-Unies et de convenir, avec le roi de la Grande- Bretagne, des secours qu'il lui ferait pas ser.",
+        "Le duc réussit dans cette double mission : le 14 mai, il conclut, à la Haye, avec lord Stair, ambassadeur de Geor ges II, une convention réglant tout ce qui concernait les quartiers, les logements et l'entretien des troupes anglaises durant le séjour qu'elles feraient aux Pays-Bas ;",
+        "il s'entendit plus tard avec le roi et ses mi nistres sur le chiffre de ces troupes."
+      ],
+      "coherence_score": 0.7074255347251892,
+      "atomic_facts": [
+        "La guerre s'est rallumée, à la fin de 1733, entre l'Empereur et Louis XV. ARENBERG fut désigné pour servir à l'armée du Bhin que le prince Eugène commandait en chef.",
+        "La campagne ne fut pas brillante pour les troupes impériales, qui ne purent empêcher les Français de se rendre maîtres de Philipsbourg.",
+        "ARENBERG vit l'année 1734 la paix rétablie entre les deux couronnes.",
+        "Charles VI, qui, en 1732 (13 décem bre), avait fait ARENBERG duc capitaine de ses trabans, le fit, en 1736 (17 février), con seiller d'État intime actuel.",
+        "En 1737 (23 février), il lui confia le poste impor tant de commandant en chef des troupes aux Pays-Bas.",
+        "La même année (20 mai), il l'éleva à la plus haute dignité militaire de l'Empire, celle de feld-maréclial.",
+        "ARENBERG mourut à Paris fournit des occasions de justifier les grâces qu'il en avait reçues.",
+        "MARIE-THÉRÈSE l'envoya à la Haye et à Londres avec le titre d'ambassadeur extraordinaire et de ministre plénipotentiaire : il s'agissait de resserrer son alliance avec les Provinces-Unies et de convenir, avec le roi de la Grande-Bretagne, des secours qu'il lui ferait passer.",
+        "DUC réussit dans cette double mission : le 14 mai, il conclut, à la Haye, avec lord Stair, ambassadeur de Geor ges II, une convention réglant tout ce qui concernait les quartiers, les logements et l'entretien des troupes anglaises durant le séjour qu'elles feraient aux Pays-Bas.",
+        "DUC s'entendit plus tard avec le roi et ses ministres sur le chiffre de ces troupes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG aurait voulu attaquer la France par sa frontière du nord, qui était en ce moment dégarnie ARENBERG espérait s'emparer de Dunkerque LA DUCE suivant les instructions de Marie-Thérèse, le persuada ARENBERG d'agir contre l'armée française qui était dans l'Empire Au commencement de 1743, les troupes anglaises qui venaient de debarquer à Ostende, et les troupes au trichiennes qu'il y avait aux Pays-Bas, prirent le chemin de l'Allemagne ARENBERG commandait les premières, le duc d'Arenberg les secondes. ARENBERG passa le Rhin, le 4 avril, à Neuwied À Zingering, ARENBERG reçut un renfort de quatre mille hommes que lui amena le général Palfy, ARENBERG se porta alors sur le Mein, où il fit sa jonction avec le corps de lord Stair. L'ar mée alliée étant réunie. ARENBERG mourut a Paris.",
+      "start_char": 9383,
+      "end_char": 10416,
+      "sentences": [
+        "Geor ges II aurait voulu attaquer la France par sa frontière du nord, qui était en ce moment dégarnie ;",
+        "il espérait s'emparer de Dunkerque : le duc, suivant les in structions de Marie-Thérèse, le persuada (1) Lettre du 23 septembre 1723. (Archives du royaume.",
+        ") d'agir contre l'armée française qui était dans l'Empire.",
+        "Au commencement de 1743, les troupes anglaises qui venaient de debarquer à Ostende, et les troupes au trichiennes qu'il y avait aux Pays-Bas, prirent le chemin de l'Allemagne ;",
+        "lord Stair commandait les premières, le duc d'Arenberg les secondes.",
+        "Celui-ci passa le Rhin, le 4 avril, à Neuwied ;",
+        "à Zingering, il reçut un renfort de quatre mille hommes que lui amena le général Palfy : il se porta alors sur le Mein, où il fit sa jonction avec le corps de lord Stair.",
+        "L'ar mée alliée étant réunie",
+        ", le roi Georges II vint se mettre à sa tête, et, le 27 juin, elle remporta une victoire complète sur les Français à Dettingen, victoire dont l'honneur revint principalement au duc d'Arenberg, qui fut blessé dans l'action."
+      ],
+      "coherence_score": 0.6630500555038452,
+      "atomic_facts": [
+        "ARENBERG aurait voulu attaquer la France par sa frontière du nord, qui était en ce moment dégarnie",
+        "ARENBERG espérait s'emparer de Dunkerque",
+        "LA DUCE suivant les instructions de Marie-Thérèse, le persuada",
+        "ARENBERG d'agir contre l'armée française qui était dans l'Empire",
+        "Au commencement de 1743, les troupes anglaises qui venaient de debarquer à Ostende, et les troupes au trichiennes qu'il y avait aux Pays-Bas, prirent le chemin de l'Allemagne",
+        "ARENBERG commandait les premières, le duc d'Arenberg les secondes.",
+        "ARENBERG passa le Rhin, le 4 avril, à Neuwied",
+        "À Zingering, ARENBERG reçut un renfort de quatre mille hommes que lui amena le général Palfy, ARENBERG se porta alors sur le Mein, où il fit sa jonction avec le corps de lord Stair.",
+        "L'ar mée alliée étant réunie.",
+        "ARENBERG mourut a Paris."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "le roi Georges II vint se mettre a sa tete, et, le 27 juin, elle remporta une victoire complète sur les Francais a Dettingen, victoire dont l'honneur revint principalement au duc d'Arenberg, qui fut blesse dans l'action. le roi Georges II témoin de sa bravoure, de l'habileté dont il avait fait preuve il voulut montrer combien il les appréciait : ayant quitté l'armée le 1er octobre, pour se rendre dans ses Etats de Hanovre, ce fut à lui qu'il en remit le commandement. La campagne se termina bientôt après, et le duc, ayant fait repasser le Rhin a ses troupes, leur assigna des quartiers d'hiver ARENBERG partit pour Vienne. En début de 1744, Marie-Thérèse donna une nouvelle mission à ARENBERG en Hollande et en Angleterre. Georges II lui-même avait mandé que la reine s'y fit représenter par le duc d'Arenberg, car il avait acquis une popularité dans l'armée et dans la nation à cause de sa conduite à la bataille de Dettingen, et les deux avaient confiance dans ses talents militaires. ARENBERG quitta Vienne le 12 février, en portant une précieuse marque de l'estime et de la bienveillance de sa souveraine. Dans son audience de congé, Marie-Thérèse lui avait fait présent d'une canne garnie de diamants d'une grande valeur. ARENBERG reçut un accueil à Londres et à la Haye dont il eut lieu d'être flatté Une partie des troupes anglaises qui étaient sur le continent ne put être empêchée de retourner dans leur pays",
+      "start_char": 10194,
+      "end_char": 11765,
+      "sentences": [
+        ", le roi Georges II vint se mettre à sa tête, et, le 27 juin, elle remporta une victoire complète sur les Français à Dettingen, victoire dont l'honneur revint principalement au duc d'Arenberg, qui fut blessé dans l'action.",
+        "Georges II avait été témoin de sa bravoure, de l'habileté dont il avait fait preuve ;",
+        "il voulut montrer combien il les appréciait : ayant quitté l'armée le 1er octobre, pour se rendre dans ses États de Hanovre, ce fut àlui qu'il en remit le commandement.",
+        "La campagne se termina bientôt après, et le duc, ayant fait repasser le Rhin à ses troupes, leur assigna des quartiers d'hi ver;",
+        "ensuite il partit pour Vienne.",
+        "Au commencement de 1744, Marie- Thérèse lui donna une nouvelle mission en Hollande et en Angleterre.",
+        "Des con férences devant être tenues à Londres pour arrêter le plan de la prochaine cam pagne, Georges II lui-même avait de mandé que la reine s'y fit représenter pal le duc d'Arenberg, à cause de la popula rité que lui avait acquise, dans l'armée et dans la nation, sa conduite à la bataille de Dettingen, et de la confiance que l'une et l'autre plaçaient dans ses talents mili taires.",
+        "Il quitta Vienne le 12 février, em portant une précieuse marque de l'estime et de la bienveillance de sa souveraine : dans son audience de congé, Marie-Thé rèse lui avait fait présent d'une canne garnie de diamants d'une grande valeur.",
+        "A Londres, ainsi qu'à la Haye , il reçut un accueil dont il eut lieu d'être flatté ;",
+        "mais il ne put empêcher qu'une partie des troupes anglaises qui étaient sur le continent ne fussent rappelées dans leur pays."
+      ],
+      "coherence_score": 0.7234967350959778,
+      "atomic_facts": [
+        "le roi Georges II vint se mettre a sa tete, et, le 27 juin, elle remporta une victoire complète sur les Francais a Dettingen, victoire dont l'honneur revint principalement au duc d'Arenberg, qui fut blesse dans l'action.",
+        "le roi Georges II témoin de sa bravoure, de l'habileté dont il avait fait preuve",
+        "il voulut montrer combien il les appréciait : ayant quitté l'armée le 1er octobre, pour se rendre dans ses Etats de Hanovre, ce fut à lui qu'il en remit le commandement.",
+        "La campagne se termina bientôt après, et le duc, ayant fait repasser le Rhin a ses troupes, leur assigna des quartiers d'hiver",
+        "ARENBERG partit pour Vienne.",
+        "En début de 1744, Marie-Thérèse donna une nouvelle mission à ARENBERG en Hollande et en Angleterre.",
+        "Georges II lui-même avait mandé que la reine s'y fit représenter par le duc d'Arenberg, car il avait acquis une popularité dans l'armée et dans la nation à cause de sa conduite à la bataille de Dettingen, et les deux avaient confiance dans ses talents militaires.",
+        "ARENBERG quitta Vienne le 12 février, en portant une précieuse marque de l'estime et de la bienveillance de sa souveraine. Dans son audience de congé, Marie-Thérèse lui avait fait présent d'une canne garnie de diamants d'une grande valeur.",
+        "ARENBERG reçut un accueil à Londres et à la Haye dont il eut lieu d'être flatté",
+        "Une partie des troupes anglaises qui étaient sur le continent ne put être empêchée de retourner dans leur pays"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette mesure eut pour ARENBERG des conséquences désastreuses Les Français résolurent d'attaquer les Pays-Bas et deux corps d'armée envahirent ces provinces. Le premier était commandé par Louis XV en personne et le second par le maréchal de Saxe ARENBERG ne pouvait opposer que des forces de beaucoup inférieures en nombre aux alliés, et les Hollandais défendirent mollement les places de la barrière où ils tenaient garnison ; aussi Courtrai, Menin, Ypres, Fumes tombèrent au pouvoir de l'ennemi. ARENBERG avait pris le commandement des troupes autrichiennes Les Anglais et les Hanovriens avaient à leur tète le feld-maréchal Wade les Hol landais le comte Maurice de Nassau. Malgré la supériorité de l'armée française, le duc, par un mouvement hardi et une marche forcée, pénétra, le 8 août, sur le territoire français, du côté de Cisoing il avait avec lui les divisions autrichienne et hollandaise . ARENBERG se joignit à Orchies par les troupes du maréchal Wade. Les troupes du maréchal Wade ne tardèrent pas à rejoindre ARENBERG à Orchies.",
+      "start_char": 11766,
+      "end_char": 12747,
+      "sentences": [
+        "Cette mesure eut des conséquences 417 ARENBERG 418 désastreuses.",
+        "Les Français avaient résolu d'attaquer les Pays-Bas : deux corps d'ar mée, dont l'un était commandé par Louis XV en personne et l'autre par le maré chal de Saxe , envahirent ces provinces.",
+        "Les alliés ne purent leur opposer que des forces de beaucoup inférieures en nombre, et les Hollandais défendirent mollement les places de la barrière où ils tenaient garnison : aussi Courtrai, Menin, Ypres, Fumes tombèrent au pouvoir de l'ennemi.",
+        "Le duc d'Arenberg avait pris le comman dement des troupes autrichiennes;",
+        "les Anglais et les Hanovriens avaient à leur tète le feld-maréchal Wade, et les Hol landais le comte Maurice de Nassau.",
+        "Malgré la supériorité de l'armée française, le duc, par un mouvement hardi et une marche forcée, pénétra, le 8 août, sur le territoire français, du côté de Cisoing; il avait avec lui les divisions autrichienne et hollandaise ;",
+        "les troupes du maréchal Wade ne tardèrent pas à l'y joindre."
+      ],
+      "coherence_score": 0.7387862205505371,
+      "atomic_facts": [
+        "Cette mesure eut pour ARENBERG des conséquences désastreuses",
+        "Les Français résolurent d'attaquer les Pays-Bas et deux corps d'armée envahirent ces provinces. Le premier était commandé par Louis XV en personne et le second par le maréchal de Saxe",
+        "ARENBERG ne pouvait opposer que des forces de beaucoup inférieures en nombre aux alliés, et les Hollandais défendirent mollement les places de la barrière où ils tenaient garnison ; aussi Courtrai, Menin, Ypres, Fumes tombèrent au pouvoir de l'ennemi.",
+        "ARENBERG avait pris le commandement des troupes autrichiennes",
+        "Les Anglais et les Hanovriens avaient à leur tète le feld-maréchal Wade",
+        "les Hol landais le comte Maurice de Nassau.",
+        "Malgré la supériorité de l'armée française, le duc, par un mouvement hardi et une marche forcée, pénétra, le 8 août, sur le territoire français, du côté de Cisoing",
+        "il avait avec lui les divisions autrichienne et hollandaise .",
+        "ARENBERG se joignit à Orchies par les troupes du maréchal Wade.",
+        "Les troupes du maréchal Wade ne tardèrent pas à rejoindre ARENBERG à Orchies."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'armée alliée occupa Orchies et établit son campement à une demi-lieue de Lille. ARENBERG occupa Orchies et établit son campement à une demi-lieue de Lille avec l'armée alliée. Elle se maintint dans la position d'Orchies pendant les mois d'août et de septembre. ARENBERG se maintint dans sa position d'Orchies pendant les mois d'août et de septembre. La campagne n'eut pas d'autres résultats pour ARENBERG. Pas de résultats supplémentaires pour la campagne. ARENBERG fut appelé au commandement de l'armée autrichienne chargée d'opérer sur le bas Rhin. ARENBERG quitta Bruxelles le 21 janvier. ARENBERG se mit à la tête de ses troupes, auxquelles il avait donné rendez-vous près de Cologne. ARENBERG passa le Khin le 19 février.",
+      "start_char": 12748,
+      "end_char": 13312,
+      "sentences": [
+        "L'armée alliée occupa Orchies et établit son campement jusqu'à une demi-lieue de Lille.",
+        "Elle se maintint dans cette position pendant les mois d'août et de septembre.",
+        "La campagne n'eut pas d'autres résultats.",
+        "Dans la campagne de 1745, d'Arenberg fut appelé au commandement de l'armée autrichienne chargée d'opérer sur le bas Rhin.",
+        "Il quitta Bruxelles le 21 janvier, pour aller se mettre à la tête de ses trou pes, auxquelles il avait donné rendez-vous près de Cologne.",
+        "Le 19 février, il passa le Khin, en intention de marcher en avant vers l'intérieur de l'Empire ;"
+      ],
+      "coherence_score": 0.7403607964515686,
+      "atomic_facts": [
+        "L'armée alliée occupa Orchies et établit son campement à une demi-lieue de Lille.",
+        "ARENBERG occupa Orchies et établit son campement à une demi-lieue de Lille avec l'armée alliée.",
+        "Elle se maintint dans la position d'Orchies pendant les mois d'août et de septembre.",
+        "ARENBERG se maintint dans sa position d'Orchies pendant les mois d'août et de septembre.",
+        "La campagne n'eut pas d'autres résultats pour ARENBERG.",
+        "Pas de résultats supplémentaires pour la campagne.",
+        "ARENBERG fut appelé au commandement de l'armée autrichienne chargée d'opérer sur le bas Rhin.",
+        "ARENBERG quitta Bruxelles le 21 janvier.",
+        "ARENBERG se mit à la tête de ses troupes, auxquelles il avait donné rendez-vous près de Cologne.",
+        "ARENBERG passa le Khin le 19 février."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG marcha en avant vers l'intérieur de l'Empire . ARENBERG campa successivement à Siegburg. ARENBERG campa à Limbourg. ARENBERG campa à Wiesbaden. ARENBERG campa à Hadamar. ARENBERG campa à Monta baur. ARENBERG campa à Minden. ARENBERG campa à Siegen. ARENBERG ne rencontra pas d'obstacles de la part des Français. ARENBERG partit pour Vienne le 14 juin, en conséquence d'une lettre qu'il avait reçue de Marie-Thérèse.",
+      "start_char": 13216,
+      "end_char": 13692,
+      "sentences": [
+        "Le 19 février, il passa le Khin, en intention de marcher en avant vers l'intérieur de l'Empire ;",
+        "il campa successivement à Siegburg, àLimbourg, à Wiesbaden, à Hadamar, à Monta baur, à Minden, à Siegen, sans rencon trer d'obstacles de la part des Français.",
+        "Le 14 juin, en conséquence d'une let tre qu'il avait reçue de Marie-Thérèse, il partit pour Vienne, après avoir remis le commandement de son armée au feldmaréchal comte de Batthiany : il arriva dans cette capitale le 25."
+      ],
+      "coherence_score": 0.7225075364112854,
+      "atomic_facts": [
+        "ARENBERG marcha en avant vers l'intérieur de l'Empire .",
+        "ARENBERG campa successivement à Siegburg.",
+        "ARENBERG campa à Limbourg.",
+        "ARENBERG campa à Wiesbaden.",
+        "ARENBERG campa à Hadamar.",
+        "ARENBERG campa à Monta baur.",
+        "ARENBERG campa à Minden.",
+        "ARENBERG campa à Siegen.",
+        "ARENBERG ne rencontra pas d'obstacles de la part des Français.",
+        "ARENBERG partit pour Vienne le 14 juin, en conséquence d'une lettre qu'il avait reçue de Marie-Thérèse."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG remit le commandement de son armée au feldmaréchal comte de Batthiany avant de partir. ARENBERG arriva dans cette capitale le 25. On disait qu'ARENBERG allait être pourvu du gouvernement du Milanais et de la Lombardie. On parlait aussi pour lui du commandement de l'armée d'Italie. Ce fut à celle de Silésie qu'il fut envoyé. ARENBERG commanda l'infanterie sous les ordres du duc Charles de BIOGR. ARENBERG est T. I. Lorraine. ARENBERG s'est emparé de presque tous les Pays-Bas pendant ce temps. Le duc, à l'issue de la campagne de Silésie, retourna à Vienne. ARENBERG reçut toute sorte de témoignages de la considération de l'Empereur et de l'Imperatrice pendant ce retour. ARENBERG se rendit ensuite dans son duché d'Arenberg. ARENBERG passa à la Haye l'hiver de 1747 à 1748.",
+      "start_char": 13472,
+      "end_char": 14311,
+      "sentences": [
+        "Le 14 juin, en conséquence d'une let tre qu'il avait reçue de Marie-Thérèse, il partit pour Vienne, après avoir remis le commandement de son armée au feldmaréchal comte de Batthiany : il arriva dans cette capitale le 25.",
+        "On disait qu'il allait être pourvu du gouvernement du Milanais et de la Lombardie;",
+        "on parlait aussi pour lui du commandement de l'ar mée d'Italie : ce fut à celle de Silésie qu'il fut envoyé, pour y commander l'in fanterie sous les ordres du duc Charles de BIOGR.",
+        "— T. I. Lorraine.",
+        "Pendant ce temps, les Français s'étaient emparés de presque tous les Pays-Bas.",
+        "Le duc, à l'issue de la campa gne de Silésie, retourna à Vienne, où il reçut toute sorte de témoignages de la considération de l'Empereur et de l'Im pératrice ;",
+        "il se rendit ensuite dans son duché d'Arenberg, et passa à la Haye l'hi ver de 1747 à 1748."
+      ],
+      "coherence_score": 0.694324254989624,
+      "atomic_facts": [
+        "ARENBERG remit le commandement de son armée au feldmaréchal comte de Batthiany avant de partir.",
+        "ARENBERG arriva dans cette capitale le 25.",
+        "On disait qu'ARENBERG allait être pourvu du gouvernement du Milanais et de la Lombardie.",
+        "On parlait aussi pour lui du commandement de l'armée d'Italie.",
+        "Ce fut à celle de Silésie qu'il fut envoyé.",
+        "ARENBERG commanda l'infanterie sous les ordres du duc Charles de BIOGR.",
+        "ARENBERG est T. I. Lorraine.",
+        "ARENBERG s'est emparé de presque tous les Pays-Bas pendant ce temps.",
+        "Le duc, à l'issue de la campagne de Silésie, retourna à Vienne. ARENBERG reçut toute sorte de témoignages de la considération de l'Empereur et de l'Imperatrice pendant ce retour.",
+        "ARENBERG se rendit ensuite dans son duché d'Arenberg. ARENBERG passa à la Haye l'hiver de 1747 à 1748."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG rentra en possession des Pays-Bas à la paix qui se négociait à Aix-la-Chapelle, car Marie- Thérèse établit une jointe ou commission dont le duc d'Arenberg eut la présidence le 8 octobre 1748. Le comte de Batthiany installa la jointe créée par Marie- Thérèse à Ruremonde au nom de l'Impératrice le 30 octobre. La jointe créée par Marie- Thérèse resta en activité jusqu'à l'arrivée du prince Charles de Lorraine à Bruxelles au mois d'avril 1749. Le duc d'Arenberg servait son pays et ses souverains depuis plus de quarante ans. ARENBERG était bien juste que son geât à prendre quelque repos. ARENBERG obtint de Marie-Thérèse, en 1740, que son fils aîné, le prince Charles-Marie- Raymond, lui fut adjoint dans la charge de grand bailli de Hainaut ; Dès lors ARENBERG cessa d'occuper des affaires de cette province : en 1749, il en résigna le gouvernement militaire avec celui de la ville de Mons, ne conservant que le com mandement en chef des troupes aux Pays- Bas, qu'il exerça jusqu'à la fin de ses jours. ARENBERG mourut, universellement regretté, au château d'Héverlé, près de Louvain, le 4 mars 1754. ARENBERG corps fut transporté à Enghien et inhumé dans l'église des Capucins. ARENBERG aimait les sciences et les lettres",
+      "start_char": 14312,
+      "end_char": 15588,
+      "sentences": [
+        "Cependant la paix qui se négociait à Aix-la-Chapelle devait faire rentrer l'Au triche en possession desPays-Bas : Marie- Thérèse établit, pour le gouvernement provisoire de ces provinces, une jointe ou commission dont le duc d'Arenberg eut la présidence (8 octobre 1748).",
+        "Cette jointe fut installée à Ruremonde, le 30 octobre, par le comte de Batthiany, au nom de l'Impératrice ;",
+        "elle demeura en activité jusqu'à l'arrivée du prince Char les de Lorraine à Bruxelles, au mois d'a vril 1749.",
+        "Il y avait plus de quarante ans que le duc d'Arenberg servait son pays et ses souverains;",
+        "il était bien juste qu'il son geât à prendre quelque repos.",
+        "Il avait obtenu de Marie-Thérèse, en 1740, que son fils aîné, le prince Charles-Marie- Raymond, lui fût adjoint dans la charge de grand bailli de Hainaut ;",
+        "dès lors il avait cessé de s'occuper des affaires de cette province : en 1749, il en résigna le gouvernement militaire avec celui de la ville de Mons, ne conservant que le com mandement en chef des troupes aux Pays- Bas, qu'il exerça jusqu'à la fin de ses jours.",
+        "Il mourut, universellement regret té, au château d'Héverlé, près de Lou vain, le 4 mars 1754.",
+        "Son corps fut transporté à Enghien et inhumé dans l'église des Capucins.",
+        "Le duc Léopold aimait les sciences et les lettres;"
+      ],
+      "coherence_score": 0.7020000219345093,
+      "atomic_facts": [
+        "ARENBERG rentra en possession des Pays-Bas à la paix qui se négociait à Aix-la-Chapelle, car Marie- Thérèse établit une jointe ou commission dont le duc d'Arenberg eut la présidence le 8 octobre 1748.",
+        "Le comte de Batthiany installa la jointe créée par Marie- Thérèse à Ruremonde au nom de l'Impératrice le 30 octobre.",
+        "La jointe créée par Marie- Thérèse resta en activité jusqu'à l'arrivée du prince Charles de Lorraine à Bruxelles au mois d'avril 1749.",
+        "Le duc d'Arenberg servait son pays et ses souverains depuis plus de quarante ans.",
+        "ARENBERG était bien juste que son geât à prendre quelque repos.",
+        "ARENBERG obtint de Marie-Thérèse, en 1740, que son fils aîné, le prince Charles-Marie- Raymond, lui fut adjoint dans la charge de grand bailli de Hainaut ;",
+        "Dès lors ARENBERG cessa d'occuper des affaires de cette province : en 1749, il en résigna le gouvernement militaire avec celui de la ville de Mons, ne conservant que le com mandement en chef des troupes aux Pays- Bas, qu'il exerça jusqu'à la fin de ses jours.",
+        "ARENBERG mourut, universellement regretté, au château d'Héverlé, près de Louvain, le 4 mars 1754.",
+        "ARENBERG corps fut transporté à Enghien et inhumé dans l'église des Capucins.",
+        "ARENBERG aimait les sciences et les lettres"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG se plaisait à étendre sur ceux qui le cultivaient sa bienveillance et sa protection. ARENBERG avait connu Jean-Bap tiste Rousseau à Vienne WHEN prince Eugène vint à Bruxelles, enl722, avec l'espoir, dont le prince Eugène l'a vait flatté, d'être nommé historiographe des Pays-Bas, il lui fit un accueil distin gué, l'admit à sa table et eut des atten tions infinies pour lui. ARENBERG s'intéressa vivement au succès de ses démarches quand, 419 ARENBERG 420 le prince Eugène lui ayant en effet donné les patentes d'historiographe, il demanda d'être mis en possession de cet emploi ; ARENBERG vota en sa faveur dans le sein du conseil d'État ARENBERG écrivit au marquis de Rialp : » La con-suite pour M. Eousseau doit être par li tie mardi passé; C'est à présent que » Votre Excellence est en état de lui « rendre service. Je crois que l'empressement que l'on doit avoir à attacher une » personne de son mérite au service de » notre auguste maître suffit pour engager Yotre Excellence à lui accorder « l'honneur de sa protection. ARENBERG fut réduit à rien suite à la chute de la compagnie d'Ostende, dans laquelle il avait placé toutes ses ressources. Le duc Léo pold le rendit une situation moins pénible grâce à ses bienfaits.",
+      "start_char": 15589,
+      "end_char": 17494,
+      "sentences": [
+        "il se plaisait à étendre sur ceux qui le cultivaient sa bienveillance et sa protection.",
+        "Il avait connu Jean-Bap tiste Rousseau à Vienne : lorsque le grand poëte lyrique vint à Bruxelles, enl722, avec l'espoir, dont le prince Eugène l'a vait flatté, d'être nommé historiographe des Pays-Bas, il lui fit un accueil distin gué, l'admit à sa table et eut des atten tions infinies pour lui.",
+        "Il s'intéressa vive ment au succès de ses démarches quand, 419 ARENBERG 420 le prince Eugène lui ayant en effet donné les patentes d'historiographe, il demanda d'être mis en possession de cet emploi ;",
+        "non-seulement il vota en sa faveur dans le sein du conseil d'État, mais encore il écrivit au marquis de Rialp : » La con- » suite pour M. Eousseau doit être par li tie mardi passé;",
+        "c'est à présent que » Votre Excellence est en état de lui « rendre service.",
+        "Je crois que l'empresse- » ment que l'on doit avoir à attacher une » personne de son mérite au service de » notre auguste maître suffit pour enga- « ger Yotre Excellence à lui accorder « l'honneur de sa protection.",
+        "enfin que la chute de la compagnie d'Ostende, dans laquelle il avait placé toutes ses ressour ces, le réduisit à rien (2).",
+        "Le duc Léo pold lui rendit, par ses bienfaits, cette situation moins pénible ;"
+      ],
+      "coherence_score": 0.7177212834358215,
+      "atomic_facts": [
+        "ARENBERG se plaisait à étendre sur ceux qui le cultivaient sa bienveillance et sa protection.",
+        "ARENBERG avait connu Jean-Bap tiste Rousseau à Vienne",
+        "WHEN prince Eugène vint à Bruxelles, enl722, avec l'espoir, dont le prince Eugène l'a vait flatté, d'être nommé historiographe des Pays-Bas, il lui fit un accueil distin gué, l'admit à sa table et eut des atten tions infinies pour lui.",
+        "ARENBERG s'intéressa vivement au succès de ses démarches quand, 419 ARENBERG 420 le prince Eugène lui ayant en effet donné les patentes d'historiographe, il demanda d'être mis en possession de cet emploi ;",
+        "ARENBERG vota en sa faveur dans le sein du conseil d'État",
+        "ARENBERG écrivit au marquis de Rialp : » La con-suite pour M. Eousseau doit être par li tie mardi passé;",
+        "C'est à présent que » Votre Excellence est en état de lui « rendre service.",
+        "Je crois que l'empressement que l'on doit avoir à attacher une » personne de son mérite au service de » notre auguste maître suffit pour engager Yotre Excellence à lui accorder « l'honneur de sa protection.",
+        "ARENBERG fut réduit à rien suite à la chute de la compagnie d'Ostende, dans laquelle il avait placé toutes ses ressources.",
+        "Le duc Léo pold le rendit une situation moins pénible grâce à ses bienfaits."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG fut recueilli à l'hôtel d'Arenberg et admis au nombre de ses pensionnaires. Cela est la tradition générale et l'opinion commune. Voltaire et madame du Châtelet rencontrèrent souvent le duc d'Arenberg lors de leurs voyages à Bruxelles. ARENBERG est d'Enghien, où ils recevaient de lui l'hospitalité (1) Lettre du 15 juin 1723 (Archives du roi me) (2) Voyez, dans les Bulletins de l'Académie royale de Belgique, 2e série, t. Il, p. 220, notre Notice sur Jean-Baptiste Rousseau, historiographe des Pays-Bas autrichiens (3) Lettre du 30 août 1736, OEuvres complètes, édit. ARENBERG mourut à Paris. Cette information est trouvée dans le tome CII, page 71. ARENBERG écrivit une lettre datée du 8 septembre 1757. Cette lettre se trouve dans la Bibliothèque française, tome XXIV, page 137. (3)",
+      "start_char": 17495,
+      "end_char": 18193,
+      "sentences": [
+        "il le recueillit à l'hôtel d'Arenberg, et l'admit au nombre de ses pensionnaires : c'est du moins la tradition générale et l'opinion commune.",
+        "Voltaire et madame du Châtelet, dans les voyages qu'ils firent à Bruxelles, vi rent souvent le duc d'Arenberg.",
+        "C'est d'Enghien, où ils recevaient de lui l'hos- (1)",
+        "Lettre du 15 juin 1723 (Archives du royau me.",
+        ") (2) Voyez,dans les Βulletins de l'Academieroyale de Belgique, 2e série, t. Il, p. 220, notre Notice sur Jean-Baptiste Rousseau, historiographe des Pays-Bas autrichiens. (3)",
+        "Lettre du 30 août 1736, OEuvres complètes, édit.",
+        "Wodon, t. CII, p. 71.",
+        "Lettre datée du 8 septembre I75G, à Enghien, dans la Bibliothèque française, t. XXIV, p. 137. (3)"
+      ],
+      "coherence_score": 0.6529125571250916,
+      "atomic_facts": [
+        "ARENBERG fut recueilli à l'hôtel d'Arenberg et admis au nombre de ses pensionnaires. Cela est la tradition générale et l'opinion commune.",
+        "Voltaire et madame du Châtelet rencontrèrent souvent le duc d'Arenberg lors de leurs voyages à Bruxelles.",
+        "ARENBERG est d'Enghien, où ils recevaient de lui l'hospitalité (1)",
+        "Lettre du 15 juin 1723 (Archives du roi me) (2)",
+        "Voyez, dans les Bulletins de l'Académie royale de Belgique, 2e série, t. Il, p. 220, notre Notice sur Jean-Baptiste Rousseau, historiographe des Pays-Bas autrichiens (3)",
+        "Lettre du 30 août 1736, OEuvres complètes, édit.",
+        "ARENBERG mourut à Paris.",
+        "Cette information est trouvée dans le tome CII, page 71.",
+        "ARENBERG écrivit une lettre datée du 8 septembre 1757.",
+        "Cette lettre se trouve dans la Bibliothèque française, tome XXIV, page 137. (3)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG écrivit une lettre le 18 novembre 1756. Cette information est donnée en note 6. Il semble que Voltaire écrivait, en 1739, à Helvétius : « Je suis actuellement dans un château où il n'y a jamais eu de livres que ceux que madame du Châte li let et ARENBERG nous avons apportés. » ARENBERG y mène cette vie douce et libre qui fait 'l'agrément de la campagne. Il y a des jardins plus beaux que ceux de Chantilly. Il y a des jardins plus beaux que ceux de Chantilly, ARENBERG y mène cette vie douce et libre qui fait 'l'agrément de la campagne. Le posses-seur de ce beau séjour vaut mieux que beaucoup de livres. Ce beau séjour est possédé par ARENBERG, et cela vaut mieux que beaucoup de livres. L'aunée suivante, il offrit lui-même au duc, à Bruxelles, une fête qui fit quelque bruit. ARENBERG offrit lui-même une fête qui fit quelque bruit à Bruxelles à un certain moment. Les que relles de Voltaire et de Jean-Baptiste Eousseau causèrent beaucoup d'ennui au duc Léopold.",
+      "start_char": 18194,
+      "end_char": 18927,
+      "sentences": [
+        "Du 18 novembre 1756. (6)",
+        "Il semble pourtant que Ie passage suivant d'une lettre de Racine le fils, du 4 janvier 1749, pitalité, que Voltaire écrivait, en 1739, à Helvétius : « Je suis actuellement dans « un château où il n'y a jamais eu de » livres que ceux que madame du Châte li let et moi nous avons apportés ;",
+        "mais, » en récompense, il y a des jardins plus » beaux que ceux de Chantilly, et on y » mène cette vie douce et libre qui fait « l'agrément de la campagne.",
+        "Le posses- » seur de ce beau séjour vaut mieux que « beaucoup de livres.",
+        "L'aunée suivante, il offrit lui-même au duc, à Bruxelles, une fête qui fit quelque bruit.",
+        "Les que relles de Voltaire et de Jean-Baptiste Eousseau causèrent beaucoup d'ennui au duc Léopold."
+      ],
+      "coherence_score": 0.725772500038147,
+      "atomic_facts": [
+        "ARENBERG écrivit une lettre le 18 novembre 1756.",
+        "Cette information est donnée en note 6.",
+        "Il semble que Voltaire écrivait, en 1739, à Helvétius : « Je suis actuellement dans un château où il n'y a jamais eu de livres que ceux que madame du Châte li let et ARENBERG nous avons apportés. »",
+        "ARENBERG y mène cette vie douce et libre qui fait 'l'agrément de la campagne. Il y a des jardins plus beaux que ceux de Chantilly.",
+        "Il y a des jardins plus beaux que ceux de Chantilly, ARENBERG y mène cette vie douce et libre qui fait 'l'agrément de la campagne.",
+        "Le posses-seur de ce beau séjour vaut mieux que beaucoup de livres.",
+        "Ce beau séjour est possédé par ARENBERG, et cela vaut mieux que beaucoup de livres.",
+        "L'aunée suivante, il offrit lui-même au duc, à Bruxelles, une fête qui fit quelque bruit.",
+        "ARENBERG offrit lui-même une fête qui fit quelque bruit à Bruxelles à un certain moment.",
+        "Les que relles de Voltaire et de Jean-Baptiste Eousseau causèrent beaucoup d'ennui au duc Léopold."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les écrits de Voltaire et de Jean-Baptiste Eousseau ont causé beaucoup de problèmes à duc Léopold. ARENBERG fit im primer dans la Bibliothèque française (t.XXIII, 1re partie,p.l33),une lettredes plus mordantes contre les ouvrages de Voltaire. ARENBERG reprochait d'avoir scandalisé tout le monde par sa tenue dans l'égliseduSablon à Bruxelles à Voltaire. ARENBERG composa des vers satiriques contre Voltaire. ARENBERG parlé de lui au duc d'Arenberg dans les termes les plus indignes. ARENBERG écrivit au duc pour se plaindre de ces calomnies. ARENBERG est persuadé que le duc châtierez l'insolence d'un do li mestique qui compromet son maître par un mensonge. ARENBERG peut si aisément le convaincre de son maître. Le duc lui répondit. ARENBERG est cité dans la Bibliothèque sur un article qui vous regarde.",
+      "start_char": 18829,
+      "end_char": 19751,
+      "sentences": [
+        "Les que relles de Voltaire et de Jean-Baptiste Eousseau causèrent beaucoup d'ennui au duc Léopold.",
+        "En 1736, Eousseau fit im primer , dans la Bibliothèque française (t.XXIII, 1re partie,p.l33),une lettredes plus mordantes, non-seulement contre les ouvrages, mais encore contre la personne de Voltaire, à qui il reprochait d'avoir scandalisé tout le monde par sa tenue dans l'égliseduSablon à Bruxelles,d'avoir composé des vers satiriques, mais surtout d'avoir parlé de lui au duc d'Arenberg dansles termes les plus indignes.",
+        "Voltaire écrivit au duc, pour se plaindre de ces calomnies : »",
+        "Je suis persuadé, lui dit-il, « que vous châtierez l'insolence d'un do li mestique qui compromet son maître « par un mensonge dont son maître peut » si aisément le convaincre (3).",
+        "Le duc lui répondit : »",
+        "Je suis très - indigné , » monsieur, d'apprendre que mon nom « est cité dans la Bibliothèque sur un ar- » ticle qui vous regarde."
+      ],
+      "coherence_score": 0.6803603172302246,
+      "atomic_facts": [
+        "Les écrits de Voltaire et de Jean-Baptiste Eousseau ont causé beaucoup de problèmes à duc Léopold.",
+        "ARENBERG fit im primer dans la Bibliothèque française (t.XXIII, 1re partie,p.l33),une lettredes plus mordantes contre les ouvrages de Voltaire.",
+        "ARENBERG reprochait d'avoir scandalisé tout le monde par sa tenue dans l'égliseduSablon à Bruxelles à Voltaire.",
+        "ARENBERG composa des vers satiriques contre Voltaire.",
+        "ARENBERG parlé de lui au duc d'Arenberg dans les termes les plus indignes.",
+        "ARENBERG écrivit au duc pour se plaindre de ces calomnies.",
+        "ARENBERG est persuadé que le duc châtierez l'insolence d'un do li mestique qui compromet son maître par un mensonge.",
+        "ARENBERG peut si aisément le convaincre de son maître.",
+        "Le duc lui répondit.",
+        "ARENBERG est cité dans la Bibliothèque sur un article qui vous regarde."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG est indigné de cette situation. On fait mal à propos et faussement de propos à Arenberg. Si nous en croyons une lettre de Voltaire à Thiriot, le duc aurait chassé Rousseau à la suite de cette affaire. ARENBERG n'est pas le sujet de l'action dans cette phrase. Nous ne sommes en mesure de confirmer cette assertion. Nous ne sommes en mesure de démentir cette assertion. ARENBERG eut une disgrace veritable, à laquelle il fut plus sensible qu'à la perle de ses actions sur la compagnie d'Oslende, et depuis cette disgrace, le séjour de Bruxelles lui devint insupportable. Le seignt'ur qui changea à son égard lui envoya, quelques mois après, le quartier d'une pension qu'il avoil coutume de lui payer. ARENBERG fusil cet argent ARENBERG dit à celui qui lui apporte : 'Je me flallois de le recevoir à titre d'ami'",
+      "start_char": 19622,
+      "end_char": 20499,
+      "sentences": [
+        "Je suis très - indigné , » monsieur, d'apprendre que mon nom « est cité dans la Bibliothèque sur un ar- » ticle qui vous regarde.",
+        "On me fait par li 1er très-mal à propos et très-faussement, » etc. (4).",
+        "» Si nous en croyons une lettre de Voltaire à Thiriot (5), le duc aurait « chassé » Rousseau à la suite de cette affaire ;",
+        "nous ne sommes en mesure de confirmer ni de démentir cette asser tion (6).",
+        "Avant la guerre pour la succession se rapporte à ce fait : « Rousseau eut une dis- « grace veritable, à laquelle il fut plus sensible qu'à la perle de ses actions sur la compagnie » d'Oslende, et depuis celte disgrâce, le séjour » de Bruxelles lui devint insupportable.",
+        "Le seignt'ur qui changea à son égard lui envoya, quelques mois après, le quartier d'une pension » qu'il avoil coutume de lui payer.",
+        "fusil cet argent",
+        ", eu disant a celui qui le lui apportoit : «"
+      ],
+      "coherence_score": 0.6796088218688965,
+      "atomic_facts": [
+        "ARENBERG est indigné de cette situation.",
+        "On fait mal à propos et faussement de propos à Arenberg.",
+        "Si nous en croyons une lettre de Voltaire à Thiriot, le duc aurait chassé Rousseau à la suite de cette affaire.",
+        "ARENBERG n'est pas le sujet de l'action dans cette phrase.",
+        "Nous ne sommes en mesure de confirmer cette assertion.",
+        "Nous ne sommes en mesure de démentir cette assertion.",
+        "ARENBERG eut une disgrace veritable, à laquelle il fut plus sensible qu'à la perle de ses actions sur la compagnie d'Oslende, et depuis cette disgrace, le séjour de Bruxelles lui devint insupportable.",
+        "Le seignt'ur qui changea à son égard lui envoya, quelques mois après, le quartier d'une pension qu'il avoil coutume de lui payer.",
+        "ARENBERG fusil cet argent",
+        "ARENBERG dit à celui qui lui apporte : 'Je me flallois de le recevoir à titre d'ami'"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG re- LA VICTOIRE ÉTAIT COMPLÈTE. Ceux-ci étaient les corps des généraux de Rebentisch et Wunsch, supérieurs en nombre à ARENBERG. Dans le même temps, le prince Henri de Prusse occupait Pretsch. ARENBERG se trouvait par là en tre deux feux et prit le parti de se reti rer vers Düben. Une de ses colonnes fut atteinte par les Prussiens et laissa douze cents prisonniers. Les rapports of-425 ARENBERG 426 ficiels constatèrent toutefois qu'il avait fait tout ce que la prudence pouvait sug gérer pour opérer sa retraite avec le moins de désavantage possible. ARENBERG déploya une bravoure héroïque et prit des disposi tions au-dessus de tout éloge dans la terrible bataille de Torgau (3 novembre 1760). Ce sont les propres termes de la relation qui fut publiée à Vienne. Dans cette sanglante affaire, ARENBERG dut la vie à sa toison d'or : une balle le frappa à la poitrine. ARENBERG aurait passé la lance au travers du corps, si sa toison d'or, qui pendait de ce côté, n'eût fait bouclier à la côte. SA TOISON D'OR a fait bouclier à la côte.",
+      "start_char": 20424,
+      "end_char": 29798,
+      "sentences": [
+        "Rousseau re- »",
+        "La ba taille, commencée à cinq heures, était terminée à neuf : la victoire était com plète.",
+        "il avait avec lui seize à dix-sept mille hom mes.",
+        "Arrivé sur les hauteurs de Schmölling, il trouva les ennemis rangés en ba taille dans la plaine : c'étaient les corps des généraux de Rebentisch et Wunsch, qui lui étaient supérieurs en nombre.",
+        "Se trouvant par là en tre deux feux, il prit le parti de se reti rer vers Düben, et, dans ce mouvement, une de ses colonnes fut atteinte par les Prussiens, aux mains desquels elle laissa douze cents prisonniers.",
+        "Les rapports of-425 ARENBERG 426 ficiels constatèrent toutefois qu'il avait fait tout ce que la prudence pouvait sug gérer pour opérer sa retraite avec le moins de désavantage possible.",
+        "A la terrible bataille de Torgau (3 novembre 1760), qui commença si bien et finit si mal pour l'armée autrichienne, il déploya une bravoure héroïque et prit des disposi tions au-dessus de tout éloge : ce sont les propres termes de la relation qui fut publiée à Vienne.",
+        "Dans cette sanglante affaire, il dut la vie à sa toison d'or : une balle le frappa à la poitrine ;",
+        "elle lui aurait passé au travers du corps, si sa toison d'or, qui pendait de ce côté, n'eût fait bouclier à la côte."
+      ],
+      "coherence_score": 0.6733235716819763,
+      "atomic_facts": [
+        "ARENBERG re-",
+        "LA VICTOIRE ÉTAIT COMPLÈTE.",
+        "Ceux-ci étaient les corps des généraux de Rebentisch et Wunsch, supérieurs en nombre à ARENBERG.",
+        "Dans le même temps, le prince Henri de Prusse occupait Pretsch.",
+        "ARENBERG se trouvait par là en tre deux feux et prit le parti de se reti rer vers Düben. Une de ses colonnes fut atteinte par les Prussiens et laissa douze cents prisonniers.",
+        "Les rapports of-425 ARENBERG 426 ficiels constatèrent toutefois qu'il avait fait tout ce que la prudence pouvait sug gérer pour opérer sa retraite avec le moins de désavantage possible.",
+        "ARENBERG déploya une bravoure héroïque et prit des disposi tions au-dessus de tout éloge dans la terrible bataille de Torgau (3 novembre 1760). Ce sont les propres termes de la relation qui fut publiée à Vienne.",
+        "Dans cette sanglante affaire, ARENBERG dut la vie à sa toison d'or : une balle le frappa à la poitrine.",
+        "ARENBERG aurait passé la lance au travers du corps, si sa toison d'or, qui pendait de ce côté, n'eût fait bouclier à la côte.",
+        "SA TOISON D'OR a fait bouclier à la côte."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG a eu le malheur de perdre son amitié, donc je ne dois plus avoir de part à ses bien-faits. ARENBERG se flallois de recevoir à titre d'ami ARENBERG doit recevoir à titre d'ami parce que j'ai eu le malheur de perdre son amitié, donc je ne dois plus avoir de part à ses bien-faits. Le duc d'Arenberg était en commerce de lettres avec le grand Frédéric ARENBERG gronde un peu, je vous prie. ARENBERG est lente à me répondre. ARENBERG et moi deux sommes le plus occupé, mais ARENBERG sait bien qui est le plus paresseux. MOI deux est le plus occupé, mais ARENBERG est le plus paresseux. LE DUC d'Arenberg épousa en 1711 Marie-Louise-Françoise Pignatelli. Marie-Louise-Françoise Pignatelli fut épouse de LE DUC d'Arenberg en 1711.",
+      "start_char": 20455,
+      "end_char": 21453,
+      "sentences": [
+        ", eu disant a celui qui le lui apportoit : «",
+        "Je me flallois de le recevoir α titre » d'ami :",
+        "puisque j'ai eu le malheur de perdre son » amitié, je ne dois plus avoir de part à ses bien- » faits.",
+        "» (Lettres de Rousseau sur différents su-421 ARENBERG 422 de Charles VI, le duc d'Arenberg était en commerce de lettres avec le grand Frédéric;",
+        "et une autre fois : » Grondez un peu, je vous prie, le duc « d'Arenberg, de sa lenteur à me répon- » dre.",
+        "Je ne sais qui de nous deux est le » plus occupé, mais je sais bien qui est « le plus paresseux.",
+        "Léopold-Philippe-Charles-Joseph d'A renberg avait épousé, en 1711, Marie- Louise-Françoise Pignatelli, fille de Ni colas Pignatelli, duc de Bisaccia, et de Marie-Angélique, comtesse d'Egmont."
+      ],
+      "coherence_score": 0.6822358965873718,
+      "atomic_facts": [
+        "ARENBERG a eu le malheur de perdre son amitié, donc je ne dois plus avoir de part à ses bien-faits.",
+        "ARENBERG se flallois de recevoir à titre d'ami",
+        "ARENBERG doit recevoir à titre d'ami parce que j'ai eu le malheur de perdre son amitié, donc je ne dois plus avoir de part à ses bien-faits.",
+        "Le duc d'Arenberg était en commerce de lettres avec le grand Frédéric",
+        "ARENBERG gronde un peu, je vous prie.",
+        "ARENBERG est lente à me répondre.",
+        "ARENBERG et moi deux sommes le plus occupé, mais ARENBERG sait bien qui est le plus paresseux.",
+        "MOI deux est le plus occupé, mais ARENBERG est le plus paresseux.",
+        "LE DUC d'Arenberg épousa en 1711 Marie-Louise-Françoise Pignatelli.",
+        "Marie-Louise-Françoise Pignatelli fut épouse de LE DUC d'Arenberg en 1711."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG wrote to Voltaire on August 2, 1739: ARENBERG (Charles-Marie-Raymond, duc D') d'Arschot et de Croy, né le 1er avril 1721, au château d'Enghien, fils aîné de Léopold - Philippe - Charles- Jo seph, se forma au métier des armes par les leçons et l'exemple de son père ARENBERG fit sous ses ordres la campagne de 1743 sur le Rhin comme lieutenant-colonel du régiment d'Arberg infanterie. Après la bataille de Dettingen, où ARENBERG se montra digne du nom qu'il portait, Marie-Thé rèse le nomma colonel du deuxième régiment wallon qui venait d'être créé et auquel il donna son nom. ARENBERG prit part, à la tète de ce corps, aux campagnes de 1744 dans les Pays-Bas et de 1745 en Allemagne. Le 2S septembre 1746 , l'Impératrice le promut au grade de gé néral-major de ses armées. Dans le mois d'oc tobre de l'année précédente, ARENBERG céda le commandement du 2e régiment wallon au prince de Stolberg, pour prendre celui du régiment de Baden-Baden. ARENBERG fut l'un des généraux qui, lors du siège de Maestricht par les Français, en 1748, reçurent l'ordre de s'enfermer dans cette place. ARENBERG fut désigné par l'Impératrice pour servir aux Pays-Bas après la paix d'Aix-la-Chapelle. ARENBERG jeta des livres.",
+      "start_char": 20794,
+      "end_char": 22625,
+      "sentences": [
+        "ce prince écrit à Voltaire, le 2 août 1739 : «",
+        "ARENBERG (Charles-Marie-Raymond, duc D'), d'Arschot et de Croy, né le 1er avril 1721, au château d'Enghien, fils aîné de Léopold - Philippe - Charles- Jo seph, se forma au métier des armes par les leçons et l'exemple de son père ;",
+        "il fit sous ses ordres la campagne de 1743 sur le Rhin comme lieutenant-colonel du régiment d'Arberg infanterie.",
+        "Après la bataille de Dettingen, où il se montra digne du nom qu'il portait, Marie-Thé rèse le nomma colonel du deuxième ré giment wallon qui venait d'être créé et auquel il donna son nom;",
+        "il prit part, à la tète de ce corps, aux campagnes de 1744 dans les Pays-Bas et de 1745 en Allemagne.",
+        "Le 2S septembre 1746 , l'Impératrice le promut au grade de gé néral-major de ses armées;",
+        "au mois d'oc tobre de l'année précédente, il avait cédé le commandemeut du 2e régiment wallon au prince de Stolberg, pour pren dre celui du régiment de Baden-Baden.",
+        "Il fut l'un des généraux qui, lors du siége de Maestricht par les Français, en 1748, reçurent l'ordre de s'enfermer dans cette place.",
+        "La paix ayant été conclue à Aix-la-Chapelle, l'Impératrice le désigna pour servir aux Pays-Bas.",
+        "jets de littérature."
+      ],
+      "coherence_score": 0.6950772404670715,
+      "atomic_facts": [
+        "ARENBERG wrote to Voltaire on August 2, 1739:",
+        "ARENBERG (Charles-Marie-Raymond, duc D') d'Arschot et de Croy, né le 1er avril 1721, au château d'Enghien, fils aîné de Léopold - Philippe - Charles- Jo seph, se forma au métier des armes par les leçons et l'exemple de son père",
+        "ARENBERG fit sous ses ordres la campagne de 1743 sur le Rhin comme lieutenant-colonel du régiment d'Arberg infanterie.",
+        "Après la bataille de Dettingen, où ARENBERG se montra digne du nom qu'il portait, Marie-Thé rèse le nomma colonel du deuxième régiment wallon qui venait d'être créé et auquel il donna son nom.",
+        "ARENBERG prit part, à la tète de ce corps, aux campagnes de 1744 dans les Pays-Bas et de 1745 en Allemagne.",
+        "Le 2S septembre 1746 , l'Impératrice le promut au grade de gé néral-major de ses armées.",
+        "Dans le mois d'oc tobre de l'année précédente, ARENBERG céda le commandement du 2e régiment wallon au prince de Stolberg, pour prendre celui du régiment de Baden-Baden.",
+        "ARENBERG fut l'un des généraux qui, lors du siège de Maestricht par les Français, en 1748, reçurent l'ordre de s'enfermer dans cette place.",
+        "ARENBERG fut désigné par l'Impératrice pour servir aux Pays-Bas après la paix d'Aix-la-Chapelle.",
+        "ARENBERG jeta des livres."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "If ARENBERG sees the duke of Arenberg, M. le duc d'Arenberg, M. de Lan-, M. le prince de la Tour et Taxis envoyerent leurs domestiques avec des flambeaux auprès du convoi d'ARENBERG. ARENBERG amenea au general Brown, a Tuschkau, une vingtaine de mille hommes le 28 avril, malgre les Prussiens qui essayerent de l'empêcher près de Schlan. ARENBERG rétabli les affaires de l'Au résolut attaquer le poste important de Gabel. Le feld-maréchal comte de Daun défendait le général Puttkammer. ARENBERG exécutèrent brillamment. La garnison se vit réduite à se rendre prisonnière de guerre en dépit d'une vigoureuse résistance. dans cette action, il était à la tête de toute l'infanterie. Le comte de Colloredo, qui la commandait, ayant fait une chute de cheval pendant qu'on marchait à l'ennemi. ARENBERG contribua, par sa bravoure, par sa décision, par l'ardeur qu'il inspirait à ses soldats, à la défaite du général prussien de Winterfeld près de Görlitz le 7 sep tembre. la réserve fut placée sous ses ordres. ARENBERG alla, avec le général Nadasti, faire le siège de Schweidnitz. Il donna des preuves d'intrépidité et de talents militaires qui ajoutèrent à l'estime dont il jouissait dans l'armée. ARENBERG et le prince Charles de Lorraine allèrent rejoindre Schweidnitz prise, ils commencèrent l'attaque à la bataille que ce prince livra, près de Breslau, au prince de Bevern, et dans laquelle les Prussiens furent mis en déroute (22 novembre). ARENBERG remporta en personne une victoire sur l'armée autrichienne à Leuthen (5 décembre) La cour impériale perdit le fruit de ces succès.",
+      "start_char": 20841,
+      "end_char": 26594,
+      "sentences": [
+        "Si vous voyez le duc d'Arenberg, »",
+        "» dation de M. le duc d'Arenberg, de M. de Lan- » noy et de M. le prince de la Tour et Taxis, qui envoyèrent leurs domestiques avec des flambeaux à son convoi.",
+        "il avait, le 28 avril, amené au général Brown, à Tuschkau, une vingtaine de mille hommes, malgré les Prussiens, qui avaient essayé de le cou per près de Schlan.",
+        "Lorsque la victoire de Kollin eut rétabli les affaires de l'Au triche, le feld-maréchal comte de Daun résolutdefaire attaquer le poste important de Gabel que défendait le général Puttkammer, et ce fut sur les généraux d'A- renberg et deMacquire qu'il jeta les yeux pour cette entreprise.",
+        "Ils l'exécutèrent brillamment : en dépit d'une vigoureuse résistance, la garnison se vit réduite à se rendre prisonnière de guerre.",
+        "D'Aren berg contribua, par sa bravoure, par sa décision, par l'ardeur qu'il inspirait à ses soldats, à la défaite du général prussien de Winterfeld près de Görlitz, le 7 sep tembre : dans cette action, il était à la tête de toute l'infanterie, le comte de Colloredo, qui la commandait, ayant fait une chute de cheval pendant qu'on marchait à l'ennemi.",
+        "A l'entrée de l'armée autrichienne en Silésie, la réserve fut placée sous ses ordres, et il alla, avec le général Nadasti, faire le siège de Schweidnitz : là encore il donna des preuves d'in trépidité et de talents militaires qui ajou tèrent à l'estime dont il jouissait dans l'armée.",
+        "Schweidnitz prise, les deux gé néraux allèrent rejoindre le prince Char les de Lorraine : ce furent eux qui com mencèrent l'attaque à la bataille que ce prince livra, près de Breslau, au prince de Bevern, et dans laquelle les Prussiens furent mis en déroute (22 novembre).",
+        "Mais la victoire que Frédéric II remporta en personne sur l'armée autrichienne, à Leuthen (5 décembre), fit perdre à la cour impériale le fruit de ces succès."
+      ],
+      "coherence_score": 0.7394599914550781,
+      "atomic_facts": [
+        "If ARENBERG sees the duke of Arenberg,",
+        "M. le duc d'Arenberg, M. de Lan-, M. le prince de la Tour et Taxis envoyerent leurs domestiques avec des flambeaux auprès du convoi d'ARENBERG.",
+        "ARENBERG amenea au general Brown, a Tuschkau, une vingtaine de mille hommes le 28 avril, malgre les Prussiens qui essayerent de l'empêcher près de Schlan.",
+        "ARENBERG rétabli les affaires de l'Au résolut attaquer le poste important de Gabel. Le feld-maréchal comte de Daun défendait le général Puttkammer.",
+        "ARENBERG exécutèrent brillamment. La garnison se vit réduite à se rendre prisonnière de guerre en dépit d'une vigoureuse résistance.",
+        "dans cette action, il était à la tête de toute l'infanterie. Le comte de Colloredo, qui la commandait, ayant fait une chute de cheval pendant qu'on marchait à l'ennemi. ARENBERG contribua, par sa bravoure, par sa décision, par l'ardeur qu'il inspirait à ses soldats, à la défaite du général prussien de Winterfeld près de Görlitz le 7 sep tembre.",
+        "la réserve fut placée sous ses ordres. ARENBERG alla, avec le général Nadasti, faire le siège de Schweidnitz. Il donna des preuves d'intrépidité et de talents militaires qui ajoutèrent à l'estime dont il jouissait dans l'armée.",
+        "ARENBERG et le prince Charles de Lorraine allèrent rejoindre Schweidnitz prise, ils commencèrent l'attaque à la bataille que ce prince livra, près de Breslau, au prince de Bevern, et dans laquelle les Prussiens furent mis en déroute (22 novembre).",
+        "ARENBERG remporta en personne une victoire sur l'armée autrichienne à Leuthen (5 décembre)",
+        "La cour impériale perdit le fruit de ces succès."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "tell him my compliments, and say",
+      "start_char": 20876,
+      "end_char": 20912,
+      "sentences": [
+        "faites-lui mes compliments, et dites"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "tell him my compliments, and say"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "-to him 'Two French lines from his hand'",
+      "start_char": 20876,
+      "end_char": 20912,
+      "sentences": [
+        "faites-lui mes compliments, et dites"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "-to him 'Two French lines from his hand'"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "will give me more pleasure than a thousand",
+      "start_char": 20876,
+      "end_char": 20912,
+      "sentences": [
+        "faites-lui mes compliments, et dites"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "will give me more pleasure than a thousand"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "German letters in the style of 'chancelleries' Le baron de Lederci*, référendaire pour les affaires des Pays-Bas u la chancellerie de cour cl d'Étal, à Vienne, écrivit, le '23 aoùl 1778, au secrétaire d'Élal et de puerre Crumpipen, à Bruxelles : « Sa Majesté, aux pieds de laquelle je me suis trouvé ce malin, a daigné me témoigner mourut en son château d'Enghien, le 17 août 1778, des suites de la petite vé role » Le baron de Lederci* écrivit que Sa Majesté mourut en son château d'Enghien le 17 août 1778 des suites de la petite vérole il mourut en son château d'Enghien, le 17 août 1778, il avait que cinquante-sept ans. ARENBERG regretta ex trêmement un serviteur dont le dévouement et le zèle étaient à toute épreuve. ARENBERG épousa, le 18 juin 1748, Louise-Marguerite de la Marck. ARENBERG eut six enfants avec Louise-Marguerite de la Marck. Gachard était un serviteur d'ARENBERG. ARENBERG naquit à Bruxelles le 3 août 1750. ARENBERG embrassa de bonne heure la carrière des armes",
+      "start_char": 20876,
+      "end_char": 31998,
+      "sentences": [
+        "faites-lui mes compliments, et dites",
+        "Le baron de Lederci*, référendaire pour les affaires des Pays-Bas u la chancellerie de cour cl d'Étal, à Vienne, écrivait, le '23 aoùl 1778, au secrétaire d'Élal et de puerre Crumpipen, à Bruxelles : « Sa Majesté, aux pied« do laquelle je »me suis trouvé ce malin, a daigné me témoigner mourut en son château d'Enghien, le 17 août 1778, des suites de la petite vé role ;",
+        "il n'avait que cinquante-sept ans.",
+        "Marie-Thérèse, qui perdait en lui un serviteur dont le dévouement et le zèle étaient à toute épreuve, le regretta ex trêmement (1).",
+        "Il avait épousé, le 18 juin 1748, Louise-Marguerite de la Marck, fille unique et seule héritière de Louis- Engelbert, dernier comte de la Marck, dont il eut six enfants.",
+        "Gachard.",
+        "ARENBERG (Louis-Engelbert, duc D'), d'Arschot et de Croy, fils de Charles- Marie-Raymond, naquit à Bruxelles le 3 août 1750.",
+        "A l'exemple de ses aïeux, il embrassa de bonne heure la carrière des armes ;"
+      ],
+      "coherence_score": 0.6190294623374939,
+      "atomic_facts": [
+        "German letters in the style of 'chancelleries'",
+        "Le baron de Lederci*, référendaire pour les affaires des Pays-Bas u la chancellerie de cour cl d'Étal, à Vienne, écrivit, le '23 aoùl 1778, au secrétaire d'Élal et de puerre Crumpipen, à Bruxelles : « Sa Majesté, aux pieds de laquelle je me suis trouvé ce malin, a daigné me témoigner mourut en son château d'Enghien, le 17 août 1778, des suites de la petite vé role »",
+        "Le baron de Lederci* écrivit que Sa Majesté mourut en son château d'Enghien le 17 août 1778 des suites de la petite vérole",
+        "il mourut en son château d'Enghien, le 17 août 1778, il avait que cinquante-sept ans.",
+        "ARENBERG regretta ex trêmement un serviteur dont le dévouement et le zèle étaient à toute épreuve.",
+        "ARENBERG épousa, le 18 juin 1748, Louise-Marguerite de la Marck.",
+        "ARENBERG eut six enfants avec Louise-Marguerite de la Marck.",
+        "Gachard était un serviteur d'ARENBERG.",
+        "ARENBERG naquit à Bruxelles le 3 août 1750.",
+        "ARENBERG embrassa de bonne heure la carrière des armes"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG eut huit enfants. On eut de grands soins pour ARENBERG lors de sa dernière maladie et il recommanda ARENBERG obtint la commission de grand bailli adjoint de Hainaut avec future succession dès l'année 1740 (15 décembre). ARENBERG représenta la reine de Hongrie et de Bo hême dans son inauguration à Mons le 4 mai 1744 en cette qualité. La charge de lieu tenant et capitaine général de Hainaut et gouverneur de Mons étant devenue vacante par la démission du duc son père, Marie-Thérèse la conféra à ARENBERG le 16 mai 1749. La guerre terminée par la paix d'Aix-la-Chapelle fit reconnaître à la cour de Vienne la nécessité de prendre de nouveaux arrangements avec les puissances maritimes pour la sûreté des Pays-Bas. ARENBERG crut devoir demander aux états de ces provinces un subside extraordinaire et annuel de quatorze cent mille florins. ARENBERG fut choisi pour faire cette demande, au nom de l'Impéra trice, aux états de Hainaut et de Luxem bourg Cela eut lieu en 1753. Le duc Charles de Lorraine le chargea de se rendre dans le Franc-de-Bruges",
+      "start_char": 21454,
+      "end_char": 24030,
+      "sentences": [
+        "Il en eut huit enfants.",
+        "Dans le même volume qui vient d'êlre cité (p. 505), ou lit que, lors de sa dernière maladie, « on eut de grands soins de lui, il lu recomman",
+        "-Dès l'année 1740 (15 décembre), il avait, ainsi qu'on l'a vu dans la notice précédente, obtenu la commission de grand bailli adjoint de Hainaut avec future succession ;",
+        "ce fut en cette qualité qu'il représenta la reine de Hongrie et de Bo hême dans son inauguration à Mons, le 4 mai 1744.",
+        "En 1749, la charge de lieu tenant et capitaine général de Hainaut et gouverneur de Mons étant devenue va cante par la démission du duc son père, Marie-Thérèse la lui conféra (16 mai).",
+        "La guerre terminée par la paix d'Aix-la- Chapelle avait fait reconnaître à la cour de Vienne la nécessité de prendre de nou veaux arrangements avec les puissances maritimes pour la sûreté des Pays-Bas;",
+        "dans cette vue, elle crut devoir demander aux états de ces provinces un subside extraordinaire et annuel de quatorze cent mille florins.",
+        "Le prince Charles-Ma rie-Raymond d'Arenberg fut choisi pour faire cette demande, au nom de l'Impéra trice, aux états de Hainaut et de Luxem bourg: c'était en 1753.",
+        "La même année, le duc Charles de Lorraine le chargea de se rendre dans le Franc-de-Bruges, pour visiter les environs de l'Ecluse et propo ser les moyens de faciliter l'écoulement des eaux qui inondaient souvent les terres des wateringues de ce quartier."
+      ],
+      "coherence_score": 0.6979044079780579,
+      "atomic_facts": [
+        "ARENBERG eut huit enfants.",
+        "On eut de grands soins pour ARENBERG lors de sa dernière maladie et il recommanda",
+        "ARENBERG obtint la commission de grand bailli adjoint de Hainaut avec future succession dès l'année 1740 (15 décembre).",
+        "ARENBERG représenta la reine de Hongrie et de Bo hême dans son inauguration à Mons le 4 mai 1744 en cette qualité.",
+        "La charge de lieu tenant et capitaine général de Hainaut et gouverneur de Mons étant devenue vacante par la démission du duc son père, Marie-Thérèse la conféra à ARENBERG le 16 mai 1749.",
+        "La guerre terminée par la paix d'Aix-la-Chapelle fit reconnaître à la cour de Vienne la nécessité de prendre de nouveaux arrangements avec les puissances maritimes pour la sûreté des Pays-Bas.",
+        "ARENBERG crut devoir demander aux états de ces provinces un subside extraordinaire et annuel de quatorze cent mille florins.",
+        "ARENBERG fut choisi pour faire cette demande, au nom de l'Impéra trice, aux états de Hainaut et de Luxem bourg",
+        "Cela eut lieu en 1753.",
+        "Le duc Charles de Lorraine le chargea de se rendre dans le Franc-de-Bruges"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le volume cité précédemment se trouve à Genève en 1730, in-18, t. I, p. x. ARENBERG fut nommé colonel propriétaire du régiment de Schulembourg infanterie le 17 mars 1754 à Bruxelles, et l'année suivante devint lieutenant feld-maréchal le 16 janvier. ARENBERG quitta Bruxelles au mois de septembre 1756 pour se rendre à l'armée impériale en Bohême. La guerre de sept ans commença. Le 27 février 1757, ARENBERG eut l'honneur d'être décoré de la Toi son d'or par l'empereur François 1er en même temps que le feld-maréchal Brown. Tous deux reçurent les insignes, à Vienne, le 6 mars, des mains de ce monarque. Quelques jours après, le maréchal ARENBERG fut reparti pour l'armee. ARENBERG assista à la sanglante bataille de Prague le 6 mai. 423 est la date, 424 D'Arenberg est le sujet de cette proposition",
+      "start_char": 22626,
+      "end_char": 24942,
+      "sentences": [
+        "Genève, I730, in-18, t. I, p. x.)",
+        "Nommé, en 1754 (17 mars), colonel propriétaire du régiment de Schulembourg infanterie, et, l'année suivante, lieutenant feld-maréchal (16 janvier), Charles - Marie - Raymond d'Arenberg quitta Bruxelles au mois de septembre 1756, pour se rendre à l'armée impériale en Bohême.",
+        "La guerre de sept ans venait de commencer.",
+        "Le 27 février 1757, il eut l'honneur d'être décoré de la Toi son d'or par l'empereur François 1er en même temps que le feld-maréchal Brown, et tous deux en reçurent les insi gnes, à Vienne, le 6 mars, des mains de ce monarque.",
+        "Quelques jours après, le maréchal",
+        "et lui repartirent pour l'armée.",
+        "» 423 ARENBERG 424 D'Arenberg assista à la sanglante bataille de Prague (6 mai)"
+      ],
+      "coherence_score": 0.6514000296592712,
+      "atomic_facts": [
+        "Le volume cité précédemment se trouve à Genève en 1730, in-18, t. I, p. x.",
+        "ARENBERG fut nommé colonel propriétaire du régiment de Schulembourg infanterie le 17 mars 1754 à Bruxelles, et l'année suivante devint lieutenant feld-maréchal le 16 janvier.",
+        "ARENBERG quitta Bruxelles au mois de septembre 1756 pour se rendre à l'armée impériale en Bohême.",
+        "La guerre de sept ans commença.",
+        "Le 27 février 1757, ARENBERG eut l'honneur d'être décoré de la Toi son d'or par l'empereur François 1er en même temps que le feld-maréchal Brown.",
+        "Tous deux reçurent les insignes, à Vienne, le 6 mars, des mains de ce monarque.",
+        "Quelques jours après, le maréchal",
+        "ARENBERG fut reparti pour l'armee.",
+        "ARENBERG assista à la sanglante bataille de Prague le 6 mai.",
+        "423 est la date, 424 D'Arenberg est le sujet de cette proposition"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG fut chargé de visiter les environs de l'Ecluse et proposer les moyens de faciliter l'écoulement des eaux qui inondaient souvent les terres des wateringues de ce quartier. ARENBERG s'acquitta avec succès de ces différentes commissions. Dans la campagne de 1758, le duc d'ARENBERG commanda tantôt l'avant-garde et tantôt la réserve Le duc d'Arenberg se signala en plusieurs occasions, nommément le 6 octobre, lorsque, ayant opéré sa jonction avec le général Laudon en Lusace, ils défirent un corps prussien assez considérable. Le duc d'ARENBERG se fit surtout honneur à la bataille de Hochkirch (14 octobre) Cette bataille est une des plus glorieuses pour les armes autrichiennes de toutes celles qui furent livrées pendant la guerre de sept ans. ARENBERG avait le commandement de l'aile droite de l'armée impériale. Le comte de Daun lui donna l'ordre d'attaquer l'aile gauche des ennemis et de se rendre maître des redoutes qui la couvraient. ARENBERG aborda les Prussiens avec une telle résolution que, malgré une défense opiniâtre, il obligea les Prussiens de reculer. SA infanterie enfonçait leurs rangs le sabre à la main ou la baïonnette au bout du fusil.",
+      "start_char": 23777,
+      "end_char": 27556,
+      "sentences": [
+        "La même année, le duc Charles de Lorraine le chargea de se rendre dans le Franc-de-Bruges, pour visiter les environs de l'Ecluse et propo ser les moyens de faciliter l'écoulement des eaux qui inondaient souvent les terres des wateringues de ce quartier.",
+        "Il s'ac quitta avec succès de ces différentes com missions.",
+        "Dans la campagne de 1758, où il commanda tantôt l'avant-garde et tantôt la réserve, le duc d'Arenberg, que Marie- Thérèse venait d'élever au grade de feldzeugmeister (général d'artillerie), se si gnala en plusieurs occasions, nommément le 6 octobre, lorsque, ayant opéré sa jonction avec le général Laudon en Lusace, ils défirent un corps prussien assez considérable.",
+        "Mais il se fit surtout hon neur à la bataille de Hochkirch (14 octobre), l'une des plus glorieuses pour les armes autrichiennes de toutes celles qui furent livrées pendant la guerre de sept ans.",
+        "Il avait le commandement de l'aile droite de l'armée impériale : le comte de Daun lui donna l'ordre d'atta quer l'aile gauche des ennemis et de se rendre maître des redoutes qui la cou vraient ;",
+        "il l'aborda avec une telle réso lution que, malgré une défense opiniâtre, il obligea les Prussiens de reculer : son infanterie enfonçait leurs rangs le sabre à la main ou la baïonnette au bout du fu sil."
+      ],
+      "coherence_score": 0.7027601003646851,
+      "atomic_facts": [
+        "ARENBERG fut chargé de visiter les environs de l'Ecluse et proposer les moyens de faciliter l'écoulement des eaux qui inondaient souvent les terres des wateringues de ce quartier.",
+        "ARENBERG s'acquitta avec succès de ces différentes commissions.",
+        "Dans la campagne de 1758, le duc d'ARENBERG commanda tantôt l'avant-garde et tantôt la réserve",
+        "Le duc d'Arenberg se signala en plusieurs occasions, nommément le 6 octobre, lorsque, ayant opéré sa jonction avec le général Laudon en Lusace, ils défirent un corps prussien assez considérable.",
+        "Le duc d'ARENBERG se fit surtout honneur à la bataille de Hochkirch (14 octobre)",
+        "Cette bataille est une des plus glorieuses pour les armes autrichiennes de toutes celles qui furent livrées pendant la guerre de sept ans.",
+        "ARENBERG avait le commandement de l'aile droite de l'armée impériale.",
+        "Le comte de Daun lui donna l'ordre d'attaquer l'aile gauche des ennemis et de se rendre maître des redoutes qui la couvraient.",
+        "ARENBERG aborda les Prussiens avec une telle résolution que, malgré une défense opiniâtre, il obligea les Prussiens de reculer.",
+        "SA infanterie enfonçait leurs rangs le sabre à la main ou la baïonnette au bout du fusil."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "APRÈS QUE ARENBERG se fut emparé des redoutes, il força et franchit les défilés qu'il lui avait été prescrit de passer. La bataille, commencée à cinq heures, était terminée à neuf. ARENBERG prit excellentes dispositions mentionnés comte de Daun dans rapport Impératrice. IMPÉRIALE armée comte de Daun présidence du grand'croix ordre Marie-Thérèse réuni 19 et 20 novembre ARENBERG élut. ARENBERG reçut plus belle récompense ambitionner : chapitre ordre Marie-Thérèse. IMPÉRIALE armée comte de Daun présidence du grand'croix cet ordre réservé mérite et services militaires. ARENBERG figura chefs armée autrichienne suivantes campagnes. ARENBERG non heureux 29 octobre 1759 essuya échec. ARENBERG voulut couper à l'armée du roi de Prusse la communication de Wittenberg, et donna de marcher à Kemberg à Daun. Daun avait avec lui seize à dix-sept mille hommes.",
+      "start_char": 27557,
+      "end_char": 28608,
+      "sentences": [
+        "Après qu'il se fut emparé des redou tes, il força et franchit les défilés qu'il lui avait été prescrit de passer.",
+        "La ba taille, commencée à cinq heures, était terminée à neuf : la victoire était com plète.",
+        "Dans son rapport à l'Impératrice, le comte de Daun mentionna spéciale ment les excellentes dispositions que le duc d'Arenberg avait prises.",
+        "A l'issue de cette campagne, le duc reçut la plus belle récompense qu'il pût ambitionner : le chapitre de l'ordre de Marie-Thérèse, réuni, les 19 et 20 novembre, au quar tier général de l'armée impériale, sous la présidence du comte de Daun, l'élut grand'croix de cet ordre, réservé au mé rite et aux services militaires, et l'Empe reur l'autorisa à en porter les insignes avec ceux de la Toison d'or.",
+        "Les deux campagnes suivantes le virent encore figurer parmi les chefs de l'armée autrichienne;",
+        "mais il n'y fut pas aussi heureux:1e 29 octobre 1759, il essuya un échec.",
+        "Le maréchal Daun, voulant couper à l'armée du roi de Prusse la com munication de Wittenberg, lui avait or donné de marcher à Kemberg ;"
+      ],
+      "coherence_score": 0.6921768188476562,
+      "atomic_facts": [
+        "APRÈS QUE ARENBERG se fut emparé des redoutes, il força et franchit les défilés qu'il lui avait été prescrit de passer.",
+        "La bataille, commencée à cinq heures, était terminée à neuf.",
+        "ARENBERG prit excellentes dispositions mentionnés comte de Daun dans rapport Impératrice.",
+        "IMPÉRIALE armée comte de Daun présidence du grand'croix ordre Marie-Thérèse réuni 19 et 20 novembre ARENBERG élut.",
+        "ARENBERG reçut plus belle récompense ambitionner : chapitre ordre Marie-Thérèse.",
+        "IMPÉRIALE armée comte de Daun présidence du grand'croix cet ordre réservé mérite et services militaires.",
+        "ARENBERG figura chefs armée autrichienne suivantes campagnes.",
+        "ARENBERG non heureux 29 octobre 1759 essuya échec.",
+        "ARENBERG voulut couper à l'armée du roi de Prusse la communication de Wittenberg, et donna de marcher à Kemberg à Daun.",
+        "Daun avait avec lui seize à dix-sept mille hommes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG arrivé sur les hauteurs de Schmölling trouva les ennemis rangés en bataille dans la plaine. LA MEURTRISSURE qu'ARENBERG a reçue fut cependant assez grave pour l'obliger à quitter l'armée. ARENBERG a été obligé de quitter l'armée. Soit que ARENBERG ne se soit pas entièrement rétabli de sa blessure, soit pour toute autre raison, il ne fut pas employé dans la campagne de 1761 : c'est vainement, du moins, que nous avons cherché son nom entre ceux des généraux dont par lent les gazettes du temps comme y ayant pris part. ARENBERG n'a pas été employé dans la campagne de 1761. En 1762, les hostilités en Allemagne se sont ralenties, et des négociations de paix ont été entamées entre les parties belligérantes; ARENBERG aboutit aux préliminaires de Fontai nebleau d'abord (δ novembre), et ensuite aux traités de Paris et de Hubertsbourg (10 et 15 février 1763), cesquels furent suivis de longues années de paix. ARENBERG ne parut plus sur les champs de bataille. Marie-Thérèse, ap préciant les services qu'il lui avait rendus, le revêtit des deux plus hautes dignités qu'il y eût dans l'ordre civil et dans l'or dre militaire de son Empire : ARENBERG est conseiller d'État intime actuel (10 jan vier 1765)",
+      "start_char": 28609,
+      "end_char": 30757,
+      "sentences": [
+        "il avait avec lui seize à dix-sept mille hom mes.",
+        "La meurtrissure qu'il reçut fut cependant assez grave pour l'obliger à quitter l'armée.",
+        "Soit qu'il ne se fût pas entièrement rétabli de sa blessure, soit pour toute autre raison, il ne fut pas employé dans la campagne de 1761 : c'est vainement, du moins, que nous avons cherché son nom entre ceux des généraux dont par lent les gazettes du temps comme y ayant pris part.",
+        "En 1762, les hostilités en Al lemagne se ralentirent, et des négocia tions de paix furent entamées entre les parties belligérantes;",
+        "ces négociations aboutirent aux préliminaires de Fontai nebleau d'abord (δ novembre), et ensuite aux traités de Paris et de Hubertsbourg (10 et 15 février 1763), lesquels furent suivis de longues années de paix.",
+        "Le duc d'Arenberg ne parut donc plus sur les champs de bataille.",
+        "Marie-Thérèse, ap préciant les services qu'il lui avait rendus, le revêtit des deux plus hautes dignités qu'il y eût dans l'ordre civil et dans l'or dre militaire de son Empire :"
+      ],
+      "coherence_score": 0.7277941703796387,
+      "atomic_facts": [
+        "ARENBERG arrivé sur les hauteurs de Schmölling trouva les ennemis rangés en bataille dans la plaine.",
+        "LA MEURTRISSURE qu'ARENBERG a reçue fut cependant assez grave pour l'obliger à quitter l'armée.",
+        "ARENBERG a été obligé de quitter l'armée.",
+        "Soit que ARENBERG ne se soit pas entièrement rétabli de sa blessure, soit pour toute autre raison, il ne fut pas employé dans la campagne de 1761 : c'est vainement, du moins, que nous avons cherché son nom entre ceux des généraux dont par lent les gazettes du temps comme y ayant pris part.",
+        "ARENBERG n'a pas été employé dans la campagne de 1761.",
+        "En 1762, les hostilités en Allemagne se sont ralenties, et des négociations de paix ont été entamées entre les parties belligérantes;",
+        "ARENBERG aboutit aux préliminaires de Fontai nebleau d'abord (δ novembre), et ensuite aux traités de Paris et de Hubertsbourg (10 et 15 février 1763), cesquels furent suivis de longues années de paix.",
+        "ARENBERG ne parut plus sur les champs de bataille.",
+        "Marie-Thérèse, ap préciant les services qu'il lui avait rendus, le revêtit des deux plus hautes dignités qu'il y eût dans l'ordre civil et dans l'or dre militaire de son Empire :",
+        "ARENBERG est conseiller d'État intime actuel (10 jan vier 1765)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG est feld-maréchal (10 fé vrier 1766) ARENBERG prit possession du grand bailliage de Ilainaut et elle continua la faveur qu'elle avait accordée à son père, de pouvoir nommer le magistrat de Mons. Charles-Marie-Raymond d'Arenberg (i) UN EVENEMENT FUNESTE le força, lorsqu'il n'avait encore que vingtquatre ans, d'abandonner : ARENBERG etait a la chasse, dans le parc d'Enghien, avec plusieurs de ses amis UN DE SES AMIENS lui tira un coup de fusil qui le frappa au visage et lui fit perdre la vue ARENBERG recevit la charge de grand bailli de Hainaut le 15 avril 1779. Marie-Thérèse voulut que les actes et pièces qui émaneraient de ARENBERG en cette qualité soient également signés par un secrétaire ayant prêté serment en tre les mains du chef et président du conseil privé. Marie-Thérèse conserva à ARENBERG, comme elle l'avait fait à ses deux prédécesseurs, le pouvoir de nommer le magistrat de Mons. Le charge de grand bailli de Hainaut formait une des plus belles prérogatives attachées au grand bailliage (11 juillet 1779).",
+      "start_char": 30579,
+      "end_char": 32865,
+      "sentences": [
+        "Marie-Thérèse, ap préciant les services qu'il lui avait rendus, le revêtit des deux plus hautes dignités qu'il y eût dans l'ordre civil et dans l'or dre militaire de son Empire :",
+        "Lorsqu'en 1754, il avait pris possession du grand bailliage de Ilainaut, elle lui avait continué la faveur, qu'elle avait accordée à son père, de pou voir nommer le magistrat de Mons.",
+        "Charles-Marie-Raymond d'Arenberg (i)",
+        "mais un événement funeste le força, lorsqu'il n'avait encore que vingtquatre ans, de l'abandonner :",
+        "il était à la chasse, dans le parc d'Enghien, avec plusieurs de ses amis;",
+        "l'un d'eux, par mégarde, lui tira un coup de fusil qui le frappa au visage et lui fit perdre la vue.",
+        "Sa cécité n'empêcha point Marie-Thérèse de lui conférer, après la mort de son père, la charge de grand bailli de Hainaut (15 avril 1779); seulement, pour prévenir toute surprise, elle voulut que les actes et pièces qui émaneraient de lui en cette qualité fussent oontre-signés par un secrétaire ayant prêté serment en tre les mains du chef et président du con seil privé : elle lui conserva, du reste, comme elle l'avait fait à ses deux prédé cesseurs, le pouvoir de nommer le ma gistrat de Mons, qui formait l'une des plus belles prérogatives attachées au grand bailliage (11 juillet 1779)."
+      ],
+      "coherence_score": 0.6537294983863831,
+      "atomic_facts": [
+        "ARENBERG est feld-maréchal (10 fé vrier 1766)",
+        "ARENBERG prit possession du grand bailliage de Ilainaut et elle continua la faveur qu'elle avait accordée à son père, de pouvoir nommer le magistrat de Mons.",
+        "Charles-Marie-Raymond d'Arenberg (i)",
+        "UN EVENEMENT FUNESTE le força, lorsqu'il n'avait encore que vingtquatre ans, d'abandonner :",
+        "ARENBERG etait a la chasse, dans le parc d'Enghien, avec plusieurs de ses amis",
+        "UN DE SES AMIENS lui tira un coup de fusil qui le frappa au visage et lui fit perdre la vue",
+        "ARENBERG recevit la charge de grand bailli de Hainaut le 15 avril 1779.",
+        "Marie-Thérèse voulut que les actes et pièces qui émaneraient de ARENBERG en cette qualité soient également signés par un secrétaire ayant prêté serment en tre les mains du chef et président du conseil privé.",
+        "Marie-Thérèse conserva à ARENBERG, comme elle l'avait fait à ses deux prédécesseurs, le pouvoir de nommer le magistrat de Mons.",
+        "Le charge de grand bailli de Hainaut formait une des plus belles prérogatives attachées au grand bailliage (11 juillet 1779)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Jo seph II créa ARENBERG chevalier de la Toison d'or le 30 décembre 1782. ARENBERG ne considérait pas qu'une charge aussi éminente que celle de grand bailli pouvait être exercée par quelqu'un qui était privé de la vue. Marie-Thérèse était extrêmement affectée de la mort de M. le duc d'Arenberg. Marie-Thérèse venait d'apprendre que ARENBERG était mort en bon chrétien. ARENBERG donna l'ordre au comte de Trauttmansdorff, son ministre plénipotentiaire à Bruxelles, de faire immédiatement rendre vacant le grand bailliage de Hainaut. ARENBERG fit cela sans avoir égard aux services que le père, l'aïeul et le bisaïeul du duc avaient rendus à sa maison. Le comte de Trauttmansdorff signifia au duc la volonté de l'Empereur en des termes qui ne souffraient point de réplique. Le duc lui fit une réponse pleine de dignité et de patriotisme : Mon serment et mon dévouement vis-à-vis de Sa Majesté, lui dit-il, m'ont empêché de lui offrir plus tôt ma démission du grand bailliage de Hainaut. Mon attachement pour l'auguste maison et mon zèle pourraient ramener la confiance, et par là concourir aux vues bienfaisantes de Sa Majesté. ARENBERG me suffit que ses services ne peuvent plus être agréables pour que sur-le-champ je vous prie de lui présenter l'acceptation de ma démission.",
+      "start_char": 32866,
+      "end_char": 34572,
+      "sentences": [
+        "Jo seph II, le 30 décembre 1782, le créa chevalier de la Toison d'or.",
+        "Ce mo narque avait, en matière d'administra tion publique, des principes rigoureux: il n'admettait pas qu'une charge aussi éminente que celle de grand bailli pût être exercée par quelqu'un qui était privé de la vue ;",
+        "il trouvait mauvais aussi que le grand bailli de Hainaut ne résidât point à Mons : au mois de décembre » qu'elle étoit extrêmement affectée de la mort » de M. le duc d'Arenberg, en ajoutant que ce qui » la consoloit encore, c'étoil qu'elle venoit d'apprendre qu'il était mort en bon chrétien.",
+        ") 427 ARENBERG 428 1787, sans avoir égard aux services que le père, l'aïeul et le bisaïeul du duc avaient rendus à sa maison, niauxmécontentements que sa décision allait causer, alors que son système de réformes susci tait déjà tant d'opposition, il donna l'or dre au comte de Trauttmansdorff, son ministre plénipotentiaire à Bruxelles, « de faire immédiatement rendre vacant « le grand bailliage de Hainaut.",
+        "Trautt mansdorff signifia au duc la volonté de l'Empereur en des termes qui ne souf fraient point de réplique.",
+        "Le duc lui fit une réponse pleine de dignité et de pa triotisme : » Mon serment et mon de li voir vis-à-vis de Sa Majesté, lui dit-il, » m'ont empêché de lui offrir plus tôt ma » démission du grand bailliage de Hai- » naut, persuadé que, dans ces derniers « embarras, mon attachement pour l'au- » guste maison et mon zèle pourraient » ramener la confiance, et par là concou- » rir aux vues bienfaisantes de Sa Ma il jesté.",
+        "Il me suffit que mes services ne « puissent plus lui être agréables pour » que sur-le-champ je vous prie de lui « présenter l'acceptation de ma démis- » sion."
+      ],
+      "coherence_score": 0.7300757765769958,
+      "atomic_facts": [
+        "Jo seph II créa ARENBERG chevalier de la Toison d'or le 30 décembre 1782.",
+        "ARENBERG ne considérait pas qu'une charge aussi éminente que celle de grand bailli pouvait être exercée par quelqu'un qui était privé de la vue.",
+        "Marie-Thérèse était extrêmement affectée de la mort de M. le duc d'Arenberg.",
+        "Marie-Thérèse venait d'apprendre que ARENBERG était mort en bon chrétien.",
+        "ARENBERG donna l'ordre au comte de Trauttmansdorff, son ministre plénipotentiaire à Bruxelles, de faire immédiatement rendre vacant le grand bailliage de Hainaut.",
+        "ARENBERG fit cela sans avoir égard aux services que le père, l'aïeul et le bisaïeul du duc avaient rendus à sa maison.",
+        "Le comte de Trauttmansdorff signifia au duc la volonté de l'Empereur en des termes qui ne souffraient point de réplique.",
+        "Le duc lui fit une réponse pleine de dignité et de patriotisme : Mon serment et mon dévouement vis-à-vis de Sa Majesté, lui dit-il, m'ont empêché de lui offrir plus tôt ma démission du grand bailliage de Hainaut.",
+        "Mon attachement pour l'auguste maison et mon zèle pourraient ramener la confiance, et par là concourir aux vues bienfaisantes de Sa Majesté.",
+        "ARENBERG me suffit que ses services ne peuvent plus être agréables pour que sur-le-champ je vous prie de lui présenter l'acceptation de ma démission."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG avait des principes rigoureux en matière d'administration publique. ARENBERG état pénible pour moi m'a fait sentir en ces derniers instants tout son poids et son amertume : maison a des forces quand c'est l'honneur et l'attachement pour la patrie et le souverain qui nous guident, et ce sont eux qui ont présidé à toutes mes actions. ARENBERG état pénible pour moi m'a fait sentir en ces derniers instants tout son poids et son amertume : maison a des forces quand c'est l'honneur et l'attachement pour la patrie et le souverain qui nous guident, et ce sont eux qui ont présidé à toutes mes actions. ARENBERG est vrai que mon état m'a fait sentir en ces derniers instants tout son poids et son amertume. Deux années après, toutes les provinces des Pays-Bas se soulevaient contre Jo seph II et prononçaient sa déchéance. Le duc d'Arenberg, à la suite de sa rupture avec l'Empereur,avait quitté la Belgique. ARENBERG se hâta d'y revenir, et prit, clans les premiers temps, une part active à la révolution. ARENBERG réintégré, par les états de Hainaut, dans la charge de grand bailli de la province, il se rendit, le 2 janvier 1790, à Mons, dont les habitants lui firent une réception enthousiaste. ARENBERG vint à Bruxelles le 4 ARENBERG y fut accueilli avec toute sorte d'honneurs : des volontaires à pied, ces sermcnls claicnl : le grand serment des arbalétriers, le petit serment des arbalétriers ou serment de Saint-Georges, le serment des ar chers ou de Saint-Sébastien et de Saint-Antoine, et à cheval allèrent à sa rencontre ;",
+      "start_char": 32936,
+      "end_char": 35669,
+      "sentences": [
+        "Ce mo narque avait, en matière d'administra tion publique, des principes rigoureux: il n'admettait pas qu'une charge aussi éminente que celle de grand bailli pût être exercée par quelqu'un qui était privé de la vue ;",
+        "Il me suffit que mes services ne « puissent plus lui être agréables pour » que sur-le-champ je vous prie de lui « présenter l'acceptation de ma démis- » sion.",
+        "Mon état, il est vrai, pénible pour moi, m'a fait sentir en ces der- » niers instants tout son poids et son « amertume : maison a des forces quand » c'est l'honneur et l'attachement pour la « patrie et le souverain qui nous guident, » et ce sont eux qui ont présidé à toutes » mes actions.",
+        "« Deux années après, toutes les provinces des Pays-Bas se soulevaient contre Jo seph II et prononçaient sa déchéance.",
+        "Le duc d'Arenberg, à la suite de sa rupture avec l'Empereur,avait quitté la Belgique;",
+        "il se hâta d'y revenir, et prit, clans les premiers temps, une part active à la ré volution.",
+        "Réintégré, par les états de Hainaut, dans la charge de grand bailli de la province, il se rendit, le 2 janvier 1790, àMons,dontles habitants lui firent une réception enthousiaste.",
+        "Le 4, il vint à Bruxelles ;",
+        "il y fut accueilli avec toute sorte d'honneurs : des volontaires à pied (I) Ces sermcnls claicnl : le grand serment des arbalétriers, le petit serment des arbalétriers ou serment de Saint-Georges, le serment des ar chers ou de Saint-Sébastien et de Saint-Antoine, et à cheval allèrent à sa rencontre ;"
+      ],
+      "coherence_score": 0.6961816549301147,
+      "atomic_facts": [
+        "ARENBERG avait des principes rigoureux en matière d'administration publique.",
+        "ARENBERG état pénible pour moi m'a fait sentir en ces derniers instants tout son poids et son amertume : maison a des forces quand c'est l'honneur et l'attachement pour la patrie et le souverain qui nous guident, et ce sont eux qui ont présidé à toutes mes actions.",
+        "ARENBERG état pénible pour moi m'a fait sentir en ces derniers instants tout son poids et son amertume : maison a des forces quand c'est l'honneur et l'attachement pour la patrie et le souverain qui nous guident, et ce sont eux qui ont présidé à toutes mes actions.",
+        "ARENBERG est vrai que mon état m'a fait sentir en ces derniers instants tout son poids et son amertume.",
+        "Deux années après, toutes les provinces des Pays-Bas se soulevaient contre Jo seph II et prononçaient sa déchéance.",
+        "Le duc d'Arenberg, à la suite de sa rupture avec l'Empereur,avait quitté la Belgique.",
+        "ARENBERG se hâta d'y revenir, et prit, clans les premiers temps, une part active à la révolution.",
+        "ARENBERG réintégré, par les états de Hainaut, dans la charge de grand bailli de la province, il se rendit, le 2 janvier 1790, à Mons, dont les habitants lui firent une réception enthousiaste.",
+        "ARENBERG vint à Bruxelles le 4",
+        "ARENBERG y fut accueilli avec toute sorte d'honneurs : des volontaires à pied, ces sermcnls claicnl : le grand serment des arbalétriers, le petit serment des arbalétriers ou serment de Saint-Georges, le serment des ar chers ou de Saint-Sébastien et de Saint-Antoine, et à cheval allèrent à sa rencontre ;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG avait épousé les opinions démocratiques de l'avocat Vonck. ARENBERG se fit agréger au serment de Saint-Sébastien. Le comte de la Marck fut choisi pour chef-doyen du serment de Saint-Sébastien. ARENBERG fut élu chef. ARENBERG fut élu doyen du grand serment. ARENBERG installation dans cette dignité eut lieu le 10 février. Il s'est produit un incident qui a produit une grande sensation. ARENBERG s'était présenté, à la tête des cinq serments (1), à la Maison du Roi (Broothuys), sur la grand'place, lieu fixé pour la cérémonie. Un vin d'honneur lui avait été offert. Un compliment lui avait été adressé, qui se terminait par ces paroles : »",
+      "start_char": 36031,
+      "end_char": 36746,
+      "sentences": [
+        "comme son frère le comte de la Marck et le duc d'Ursel, son beau-frère (voyez ces noms), il avait épousé les opinions démocratiques de l'avocat Vonck (voyez ce nom).",
+        "Le 11 janvier, il se fit agréger au serment de Saint-Sébastien, qui choisit le comte de la Marck pour son chef-doyen ;",
+        "lui-même il fut élu chef",
+        "doyen du grand serment",
+        "Son installation dans cette dignité eut lieu le 10 février ;",
+        "elle fut marquée par un incident qui produisit une grande sen sation.",
+        "Il s'était présenté, à la tête des cinq serments (1), à la Maison du Roi (Broothuys), sur la grand'place, lieu fixé pour la cérémonie;",
+        "le vin d'honneur lui avait été offert, et un compliment lui avait été adressé, qui se terminait'par ces paroles : »"
+      ],
+      "coherence_score": 0.6340435147285461,
+      "atomic_facts": [
+        "ARENBERG avait épousé les opinions démocratiques de l'avocat Vonck.",
+        "ARENBERG se fit agréger au serment de Saint-Sébastien.",
+        "Le comte de la Marck fut choisi pour chef-doyen du serment de Saint-Sébastien.",
+        "ARENBERG fut élu chef.",
+        "ARENBERG fut élu doyen du grand serment.",
+        "ARENBERG installation dans cette dignité eut lieu le 10 février.",
+        "Il s'est produit un incident qui a produit une grande sensation.",
+        "ARENBERG s'était présenté, à la tête des cinq serments (1), à la Maison du Roi (Broothuys), sur la grand'place, lieu fixé pour la cérémonie.",
+        "Un vin d'honneur lui avait été offert.",
+        "Un compliment lui avait été adressé, qui se terminait par ces paroles : »"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG ennemi nos Provinces-Unies ose disputer nos droits, mon-seigneur ! SI l'ennemi de nos Provinces-Unies ose disputer nos droits, mon-seigneur ? Victoire à nous : nous en avons pour garant votre patriotisme, le sang héroïque que tant d'illustres aïeux vous ont transmis, notre valeur, celle de nos intrépides volontaires agréés, et notre cri de guerre : Vive Armi li berg ! SI victoire à nous : SI nous en avons pour garant votre patriotisme, SI le sang héroïque que tant d'illustres aïeux vous ont transmis, SI notre valeur, celle de nos intrépides volontaires agréés, ET notre cri de guerre : Vive Armi li berg ! Alors on lui lut la formule du serment qu'il avait à prêter. Lorsqu'il eut entendu qu'il s'agissait de reconnaître la souveraineté des états de Brabant et d'y rendre hommage, il se refusa à ce qu'on réclamait de lui. ARENBERG écrivit au commissaire du grand serment et aux chefs-doyens des autres une lettre. ARENBERG la livra à la publicité. Vous devez me rendre la justice de croire, vous à qui mes actions ont toujours été connues. Aucune considération au monde ne peut me faire oublier pour un seul le serment des arquebusiers ou de Saint-Chris tophe.",
+      "start_char": 36747,
+      "end_char": 37743,
+      "sentences": [
+        "Si l'ennemi de nos Provinces- » Unies ose disputer nos droits..., mon- « seigneur !",
+        "la victoire est à nous : nous « en avons pour garant votrepatriotisme, « le sang héroïque que tant d'illustres » aïeux vous ont transmis, notre valeur, » celle de nos intrépides volontaires agré- « gés, et notre cri de guerre : Vive Armi li berg !",
+        "» Alors on lui lut la formule du serment qu'il avait à prêter.",
+        "Lorsqu'il eut entendu qu'il s'agissait de reconnaître la souveraineté des états de Brabant et d'y rendre hommage, il se refusa à ce qu'on réclamait de lui.",
+        "Le lendemain il écrivit au commissaire du grand serment et aux chefs",
+        "-doyens des autres une lettre, qu'il livra à la publicité, pour expliquer sa conduite : » Vous devez, leur dit-il, me » rendre la justice de croire, vous à qui « mes actions ont toujours été connues, « qu'aucune considération au monde ne « peut me faire oublier pour un seul le serment des arquebusiers ou de Saint-Chris tophe, cl le serment des escrimeurs ou de Saint- Michel."
+      ],
+      "coherence_score": 0.7163455486297607,
+      "atomic_facts": [
+        "ARENBERG ennemi nos Provinces-Unies ose disputer nos droits, mon-seigneur !",
+        "SI l'ennemi de nos Provinces-Unies ose disputer nos droits, mon-seigneur ?",
+        "Victoire à nous : nous en avons pour garant votre patriotisme, le sang héroïque que tant d'illustres aïeux vous ont transmis, notre valeur, celle de nos intrépides volontaires agréés, et notre cri de guerre : Vive Armi li berg !",
+        "SI victoire à nous : SI nous en avons pour garant votre patriotisme, SI le sang héroïque que tant d'illustres aïeux vous ont transmis, SI notre valeur, celle de nos intrépides volontaires agréés, ET notre cri de guerre : Vive Armi li berg !",
+        "Alors on lui lut la formule du serment qu'il avait à prêter.",
+        "Lorsqu'il eut entendu qu'il s'agissait de reconnaître la souveraineté des états de Brabant et d'y rendre hommage, il se refusa à ce qu'on réclamait de lui.",
+        "ARENBERG écrivit au commissaire du grand serment et aux chefs-doyens des autres une lettre.",
+        "ARENBERG la livra à la publicité.",
+        "Vous devez me rendre la justice de croire, vous à qui mes actions ont toujours été connues.",
+        "Aucune considération au monde ne peut me faire oublier pour un seul le serment des arquebusiers ou de Saint-Chris tophe."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le serment des escrimeurs ou de Saint Michel. Vous à qui les états ont une existence effective. 429 ARENBERG 430 instant ce que je dois à la patrie Quand tous les vrais amis de la liberté se réunissent pour assurer son bonheur. Pouvez-vous me croire capable de balancer entre mes propres intérêts comme membre des états et le grand intérêt du public, qui se demande aujourd'hui si les états ont une existence effective? ARENBERG table est deux cent quarante couverts. Cette table est Arenberg. Toasts sont portés en l'honneur du parti démocratique et des chefs ; ARENBERG. ARENBERG lui-même proclame suprématie de la nation sur les états. ARENBERG se vit désigné à la colère du peuple, quoiqu'il n'eût point signé cette adresse (1).",
+      "start_char": 37366,
+      "end_char": 39472,
+      "sentences": [
+        "-doyens des autres une lettre, qu'il livra à la publicité, pour expliquer sa conduite : » Vous devez, leur dit-il, me » rendre la justice de croire, vous à qui « mes actions ont toujours été connues, « qu'aucune considération au monde ne « peut me faire oublier pour un seul le serment des arquebusiers ou de Saint-Chris tophe, cl le serment des escrimeurs ou de Saint- Michel.",
+        "429 ARENBERG 430 » instant ce que je dois à la patrie, quand « tous les vrais amis de la liberté se réu- « nissent pour assurer son bonheur.",
+        "Pou- » vez-vous me croire capable de balancer » entre mes propres intérêts comme mem- « bre des états et le grand intérêt du pu- » blic, qui se demande aujourd'hui si « les états ont une existence effective? »",
+        "la table était de deux cent quarante couverts.",
+        "A celte",
+        "fête des toasts furent portés en l'honneur du parti démocratiqueetdeses chefs ;",
+        "le duc lui-même proclama la suprématie de la nation sur les états.",
+        "On peut juger si, par cette con duite, il s'était attiré l'animadversion des fanatiques partisans de Vander Noot : aussi, à la suite de la fameuse adresse où la société patriotique demandait que la nation fût consultée à l'égard de la forme de gouvernement à établir, se vit-il dé signé à la colère du peuple, quoiqu'il n'eût point signé cette adresse (1)."
+      ],
+      "coherence_score": 0.646461009979248,
+      "atomic_facts": [
+        "Le serment des escrimeurs ou de Saint Michel.",
+        "Vous à qui les états ont une existence effective.",
+        "429 ARENBERG 430 instant ce que je dois à la patrie",
+        "Quand tous les vrais amis de la liberté se réunissent pour assurer son bonheur.",
+        "Pouvez-vous me croire capable de balancer entre mes propres intérêts comme membre des états et le grand intérêt du public, qui se demande aujourd'hui si les états ont une existence effective?",
+        "ARENBERG table est deux cent quarante couverts.",
+        "Cette table est Arenberg.",
+        "Toasts sont portés en l'honneur du parti démocratique et des chefs ; ARENBERG.",
+        "ARENBERG lui-même proclame suprématie de la nation sur les états.",
+        "ARENBERG se vit désigné à la colère du peuple, quoiqu'il n'eût point signé cette adresse (1)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ON peut juger si, par cette conduite, ARENBERG s'était attiré l'animadversion des fanatiques partisans de Vander Noot (1). Ce n'est pas ici le lieu de parler des pillages et des scènes de désordre dont Bruxelles fut le théâtre durant trois jours, les 16, 17 et 18 mars 1790, LE duc d'Arenberg voyait avec douleur qu'une révolution faite pour rétablir le règne des lois et de la liberté aboutissait aux actes de violence (1) Les Vandernootisles firent circuler cette horrible provocation Vonck, d'Arenberg, d'Ursel, Walcklers, la Marck, [ ARENBERG est soutenu par la Societé patriotique Les lèces sont les plus scandaleux ARENBERG s'établit à son château d'Enghien dans le Hainaut ARENBERG cessa de s'occuper des affaires publiques à ce moment. ARENBERG cessa d'être occupé par des affaires publiques à ce moment.",
+      "start_char": 39116,
+      "end_char": 40098,
+      "sentences": [
+        "On peut juger si, par cette con duite, il s'était attiré l'animadversion des fanatiques partisans de Vander Noot : aussi, à la suite de la fameuse adresse où la société patriotique demandait que la nation fût consultée à l'égard de la forme de gouvernement à établir, se vit-il dé signé à la colère du peuple, quoiqu'il n'eût point signé cette adresse (1).",
+        "Ce n'est pas ici le lieu de parler des pillages et des scènes de désordre dont Bruxelles fut le théâtre",
+        "durant trois jours, les 16, 17 et 18 mars 1790 : le duc d'Arenberg, voyant avec douleur qu'une révolution faite pour rétablir le règne des lois et de la liberté aboutissait aux actes de vio (1) Les Vandernootisles firent circuler celte",
+        "horrible provocation : Vonck, d'Arenberg, d'Ursel, Walcklers, la Marck, [",
+        ", Sont de la Societé patriotique les soutiens ;",
+        "lence les plus scandaleux",
+        ", alla s'établir à son château d'Enghien dans le Hainaut.",
+        "A dater de ce moment, il cessa de s'occu per des affaires publiques;"
+      ],
+      "coherence_score": 0.6217008233070374,
+      "atomic_facts": [
+        "ON peut juger si, par cette conduite, ARENBERG s'était attiré l'animadversion des fanatiques partisans de Vander Noot (1).",
+        "Ce n'est pas ici le lieu de parler des pillages et des scènes de désordre dont Bruxelles fut le théâtre",
+        "durant trois jours, les 16, 17 et 18 mars 1790, LE duc d'Arenberg voyait avec douleur qu'une révolution faite pour rétablir le règne des lois et de la liberté aboutissait aux actes de violence (1)",
+        "Les Vandernootisles firent circuler cette horrible provocation",
+        "Vonck, d'Arenberg, d'Ursel, Walcklers, la Marck, [",
+        "ARENBERG est soutenu par la Societé patriotique",
+        "Les lèces sont les plus scandaleux",
+        "ARENBERG s'établit à son château d'Enghien dans le Hainaut",
+        "ARENBERG cessa de s'occuper des affaires publiques à ce moment.",
+        "ARENBERG cessa d'être occupé par des affaires publiques à ce moment."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG est Herries Godin ARENBERG est 431. Il y a 431 ARENBERG. ARENBERG est 432 de Cologne. ARENBERG est originaire de Cologne et son numéro est 432. ARENBERG est le 432 de Cologne. Il y a un ARENBERG, numéro 432, qui vient de Cologne. ARENBERG population est d'environ soixante et dix mille âmes, FORMENT aujourd'hui le duché d'Arenberg. Le bailliage de Meppen est placé sous la souveraineté du roi de Hanovre. Le comté de Kecklinghausen est placé sous celle de la Prusse.",
+      "start_char": 39886,
+      "end_char": 42444,
+      "sentences": [
+        "Herries Godin",
+        "431",
+        "ARENBERG 432 de Cologne, et le bailliage de Meppen, dépendant de l'ancien évôché de Munster.",
+        "Ces deux pays, dont la population est d'environ soixante et dix mille âmes, forment aujourd'hui le duché d'Arenberg.",
+        "En 1815, le bailliage de Meppen a été placé sous la souveraineté du roi de Hanovre, et le comté de Kecklinghausen sous celle de la Prusse."
+      ],
+      "coherence_score": 0.548650860786438,
+      "atomic_facts": [
+        "ARENBERG est Herries Godin",
+        "ARENBERG est 431.",
+        "Il y a 431 ARENBERG.",
+        "ARENBERG est 432 de Cologne.",
+        "ARENBERG est originaire de Cologne et son numéro est 432.",
+        "ARENBERG est le 432 de Cologne.",
+        "Il y a un ARENBERG, numéro 432, qui vient de Cologne.",
+        "ARENBERG population est d'environ soixante et dix mille âmes, FORMENT aujourd'hui le duché d'Arenberg.",
+        "Le bailliage de Meppen est placé sous la souveraineté du roi de Hanovre.",
+        "Le comté de Kecklinghausen est placé sous celle de la Prusse."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG revint rarement à Bruxelles après ce moment. ARENBERG retourna rarement à Bruxelles après ce moment. Quelque temps avant la restauration autrichienne, ARENBERG partit pour l'Italie. Il y a quelque temps avant la restauration autrichienne, ARENBERG quitta l'Italie. Étant à Eome, ARENBERG se réconcilia avec l'empereur Leopold par l'entremise du cardinal d'Herzan. En Eome, ARENBERG se réconcilia avec l'empereur Leopold grâce aux efforts du cardinal d'Herzan. ARENBERG declina cette offre, en alléguant les embarras que sa cécité lui causerait. Les citoyens furent convoqués dans toutes les villes, pour se donner de nouveaux administrateurs. A la première entrée des Français en Belgique, sous le commandement de Dumouriez, cela eut lieu. les citoyens furent convoqués à Bruxelles",
+      "start_char": 40099,
+      "end_char": 40859,
+      "sentences": [
+        "il ue revint même que rarement à Bruxelles, où ses démarches étaient surveillées.",
+        "Quelque temps avant la restauration autrichienne, il partit pour l'Italie.",
+        "Étant à Eome, il se réconcilia, par l'entremise du cardinal d'Herzan, avec l'empereur Leopold, qui lui fit offrir de lui rendre le grand bail liage de Hainaut ;",
+        "il déclina cette offre, en alléguant les embarras que sa cécité lui causerait.",
+        "A la première entrée des Français en Belgique, sous le commandement de Dumouriez, les citoyens furent convoqués dans toutes les villes, pour se donner de nouveaux administrateurs : le 18 novem bre 1792 eut lieu à Bruxelles, en l'é glise de Sainte-Gudule, une assemblée populaire qui procéda à l'élection de quatre-vingts représentants provisoires de cette ville ;"
+      ],
+      "coherence_score": 0.7069346904754639,
+      "atomic_facts": [
+        "ARENBERG revint rarement à Bruxelles après ce moment.",
+        "ARENBERG retourna rarement à Bruxelles après ce moment.",
+        "Quelque temps avant la restauration autrichienne, ARENBERG partit pour l'Italie.",
+        "Il y a quelque temps avant la restauration autrichienne, ARENBERG quitta l'Italie.",
+        "Étant à Eome, ARENBERG se réconcilia avec l'empereur Leopold par l'entremise du cardinal d'Herzan.",
+        "En Eome, ARENBERG se réconcilia avec l'empereur Leopold grâce aux efforts du cardinal d'Herzan.",
+        "ARENBERG declina cette offre, en alléguant les embarras que sa cécité lui causerait.",
+        "Les citoyens furent convoqués dans toutes les villes, pour se donner de nouveaux administrateurs.",
+        "A la première entrée des Français en Belgique, sous le commandement de Dumouriez, cela eut lieu.",
+        "les citoyens furent convoqués à Bruxelles"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "en l'église de Sainte-Gudule, une assemblée populaire se tint cette assemblée procéda à l'élection de quatre-vingts représentants provisoires de cette ville ce fut le 18 novem bre 1792 le duc d'Arenberg était le vingtième sur la liste le duc d'Ursel siégea à l'hôtel de ville ARENBERG s'excusa sur sa situation et sa cécité de accepter les fonctions auxquelles il avait été appelé (2). LES FRANCAIS occupèrent une seconde fois la Belgique, ARENBERG se retira en Allemagne. Le traitéde Lunéville (9 février 1801) transféra à la république la souverai neté et propriété de tous les pays et domaines situés sur la rive gauche du Rhin, ARENBERG perdit avec son duché les comtés de Kerpen et de Kasselbourg, la seigneurie de Flöringen, la baronnie de Commern et la seigneurie de Harzeim, les seigneuries de Sassenbourg et de Schleyden dans l'Eyffel et quelques autres terres. Par le recez de la deputa tion de l'Empire du 25 février 1803, et en exécution de l'article 7 du traité que nous venons de citer, ARENBERG lui fut assigné, à titre d'indemnité, le comté de Reckling hausen, qui faisait partie de l'élcctorat Et comme ils prétendent être du pays de la lumière, 11 faut, pour les contenter, les mettre au réverbère. (2)",
+      "start_char": 40496,
+      "end_char": 41988,
+      "sentences": [
+        "A la première entrée des Français en Belgique, sous le commandement de Dumouriez, les citoyens furent convoqués dans toutes les villes, pour se donner de nouveaux administrateurs : le 18 novem bre 1792 eut lieu à Bruxelles, en l'é glise de Sainte-Gudule, une assemblée populaire qui procéda à l'élection de quatre-vingts représentants provisoires de cette ville ;",
+        "le duc d'Arenberg était le vingtième et le duc d'Ursel le vingtquatrième sur la liste.",
+        "Ce dernier siégea à l'hôtel de ville;",
+        "mais le duc d'Arenberg s'excusa, « sursa situation et nommément sa cécité, « d'accepter les fonctions auxquelles il avait été appelé (2).",
+        "Après que les Français eurent, en 1794, occupé une seconde fois la Belgique, il se retira en Allemagne.",
+        "Le traitéde Lunéville(9 février 1801), qui transféra à la république la souverai neté et propriété de tous les pays et do maines situés sur la rive gauche du Rhin, fit perdre au duc d'Arenberg, avec son duché, les comtés de Kerpen et de Kasselbourg, la seigneurie de Flöringen, la baronnie de Commern et la seigneurie de Harzeim, les seigneuries de Sassenbourg et de Schleyden dans l'Eyffel et quelques autres terres.",
+        "Par le recez de la deputa tion de l'Empire du 25 février 1803, et en exécution de l'article 7 du traité que nous venons de citer, il lui fut assigné, à titre d'indemnité, le comté de Reckling hausen, qui faisait partie de l'élcctorat Et comme ils prétendent être du pays de la lumière, 11 faut, pour les contenter, les mettre au réverbère. (2)"
+      ],
+      "coherence_score": 0.6744740605354309,
+      "atomic_facts": [
+        "en l'église de Sainte-Gudule, une assemblée populaire se tint",
+        "cette assemblée procéda à l'élection de quatre-vingts représentants provisoires de cette ville",
+        "ce fut le 18 novem bre 1792",
+        "le duc d'Arenberg était le vingtième",
+        "sur la liste",
+        "le duc d'Ursel siégea à l'hôtel de ville",
+        "ARENBERG s'excusa sur sa situation et sa cécité de accepter les fonctions auxquelles il avait été appelé (2).",
+        "LES FRANCAIS occupèrent une seconde fois la Belgique, ARENBERG se retira en Allemagne.",
+        "Le traitéde Lunéville (9 février 1801) transféra à la république la souverai neté et propriété de tous les pays et domaines situés sur la rive gauche du Rhin, ARENBERG perdit avec son duché les comtés de Kerpen et de Kasselbourg, la seigneurie de Flöringen, la baronnie de Commern et la seigneurie de Harzeim, les seigneuries de Sassenbourg et de Schleyden dans l'Eyffel et quelques autres terres.",
+        "Par le recez de la deputa tion de l'Empire du 25 février 1803, et en exécution de l'article 7 du traité que nous venons de citer, ARENBERG lui fut assigné, à titre d'indemnité, le comté de Reckling hausen, qui faisait partie de l'élcctorat Et comme ils prétendent être du pays de la lumière, 11 faut, pour les contenter, les mettre au réverbère. (2)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG représen provisoires de Bruxelles tient séance le 19 no vembre 1792. Procès-verbaux des séances des représentants provisoires de Bruxelles est du 19 novembre 1792. ARENBERG représen provisoires de Bruxelles se réunit le 19 novembre 1792. Séance du 19 novembre 1792 de la représentation provisoire de Bruxelles est des représentants. Les biens du duc d'Arenberg en France et en Belgique sont sous le séquestre depuis 1794. Il se vit dans l'alternative, ou de les vendre dans le délai de deux ans. Il se voit abandonner à ses fils, alors mineurs. Il préfère céder à son fils aîné ses possessions d'Allemagne. Il rentrer en France avec ses fils puînés. ARENBERG adopta ce dernier parti.",
+      "start_char": 41989,
+      "end_char": 42924,
+      "sentences": [
+        "Procès-verbaux des séances des représen",
+        "- Innls provisoires de Bruxelles, séance du 19 no vembre 1792.",
+        "Les biens du duc d'Arenberg en France et en Belgique étaient sous le séquestre depuis 1794.",
+        "Pour les recouvrer, il se vit dans l'alternative, ou de les vendre dans le délai de deux ans, ou de les abandonner à ses fils, alors mineurs, à moins qu'il ne préférât céder à son fils aîné ses possessions d'Allemagne, avec tous les droits politiques qui lui compétaicnt comme membre del'empire germanique, et rentrer en France avec ses fils puînés.",
+        "Ce fut ce dernier parti qu'il adop- ."
+      ],
+      "coherence_score": 0.7002208828926086,
+      "atomic_facts": [
+        "ARENBERG représen provisoires de Bruxelles tient séance le 19 no vembre 1792.",
+        "Procès-verbaux des séances des représentants provisoires de Bruxelles est du 19 novembre 1792.",
+        "ARENBERG représen provisoires de Bruxelles se réunit le 19 novembre 1792.",
+        "Séance du 19 novembre 1792 de la représentation provisoire de Bruxelles est des représentants.",
+        "Les biens du duc d'Arenberg en France et en Belgique sont sous le séquestre depuis 1794.",
+        "Il se vit dans l'alternative, ou de les vendre dans le délai de deux ans.",
+        "Il se voit abandonner à ses fils, alors mineurs.",
+        "Il préfère céder à son fils aîné ses possessions d'Allemagne.",
+        "Il rentrer en France avec ses fils puînés.",
+        "ARENBERG adopta ce dernier parti."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Un arrêté du gouvernement de la république, le 6 brumaire an XII (29 octobre 1803), leva le séquestre existant sur les biens d'ARENBERG sans toutefois lui accorder d'indemnité pour ceux qui avaient été aliénés. ARENBERG dut renoncer à son titre de duc. Napoléon, devenu empereur, ARENBERG fut fait comte de l'empire, sénateur, chevalier, puis officier de la Légion d'honneur et grand officier de l'ordre de la Réunion. POUR LE FIT ATTIRER À PARIS, IL FIT. APRES LES ÉVÉNEMENTS DE 1814, ARENBERG REVINT EN BELGIQUE. LE 23 SEPTEMBRE DE CETTE ANNÉE, IL REÇUT, À SON CHÂTEAU D'HÉVERLÉ, LE PRINCE SOVERAIN DES PAYS-BAS, GUILLAUME D'ORANGE, QUI VISITAIT, POUR LA PREMIÈRE FOIS, LA VILLE DE LOUVAIN. DANS LE MÊME TEMPS, D'ACCORD AVEC SON FILS, LE DUC PROSPER-LOUIS, IL RENTRA EN POSSESSION DU DUCHÉ D'ARENBERG. ARENBERG mourut à Bruxelles le 7 mars 1820. Un grand nombre de vertus et de qualités fit respecter et chérir ARENBERG... Noble par caractère, bon par naturel, d'une humeur égale et douce, ses amis et tous ceux qui l'ont connu perdent en lui un des hommes dont chaque parole est l'empreinte d'une belle âme.",
+      "start_char": 42925,
+      "end_char": 44083,
+      "sentences": [
+        "ta : en conséquence, un arrêté du gouvernement de la république, du 6 brumaire an XII (29 octobre 1803) leva le séquestre existant sur ses biens, sans toutefois lui accorder d'indemnité pour ceux qui avaient été aliénés.",
+        "Il avait dû aussi renoncer à son titre de duc.",
+        "Napoléon, devenu empereur,",
+        "pour l'attirer à Paris, le fit comte de l'empire, sénateur, chevalier, puis officier de la Légion d'honneur et grand officier de l'ordre de la Réunion.",
+        "Après les événements de 1814, il revint en Belgique;",
+        "le 23 septembre de cette année, il reçut, à son château d'Héverlé, le prince souverain des Pays-Bas, Guillaume d'Orange, qui visitait, pour la première fois, la ville de Louvain.",
+        "Il mourut à Bruxelles le 7 mars 1820. »",
+        "Un grand » nombre de vertus et de qualités aima- « blés, dit un journal du temps, l'avaient « fait respecter et chérir... Noble par » caractère, bon par naturel, d'une hu- » meur égale et douce, ses amis et tous « ceux qui l'ont connu perdent en lui » l'un de ces hommes dont chaque parole » est l'empreinte d'une belle âme (1)."
+      ],
+      "coherence_score": 0.6867955327033997,
+      "atomic_facts": [
+        "Un arrêté du gouvernement de la république, le 6 brumaire an XII (29 octobre 1803), leva le séquestre existant sur les biens d'ARENBERG sans toutefois lui accorder d'indemnité pour ceux qui avaient été aliénés.",
+        "ARENBERG dut renoncer à son titre de duc.",
+        "Napoléon, devenu empereur,",
+        "ARENBERG fut fait comte de l'empire, sénateur, chevalier, puis officier de la Légion d'honneur et grand officier de l'ordre de la Réunion.",
+        "POUR LE FIT ATTIRER À PARIS, IL FIT.",
+        "APRES LES ÉVÉNEMENTS DE 1814, ARENBERG REVINT EN BELGIQUE.",
+        "LE 23 SEPTEMBRE DE CETTE ANNÉE, IL REÇUT, À SON CHÂTEAU D'HÉVERLÉ, LE PRINCE SOVERAIN DES PAYS-BAS, GUILLAUME D'ORANGE, QUI VISITAIT, POUR LA PREMIÈRE FOIS, LA VILLE DE LOUVAIN.",
+        "DANS LE MÊME TEMPS, D'ACCORD AVEC SON FILS, LE DUC PROSPER-LOUIS, IL RENTRA EN POSSESSION DU DUCHÉ D'ARENBERG.",
+        "ARENBERG mourut à Bruxelles le 7 mars 1820.",
+        "Un grand nombre de vertus et de qualités fit respecter et chérir ARENBERG... Noble par caractère, bon par naturel, d'une humeur égale et douce, ses amis et tous ceux qui l'ont connu perdent en lui un des hommes dont chaque parole est l'empreinte d'une belle âme."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ses contemporains témoignèrent que ARENBERG faisait, avec une dextérité singulière, servir ses autres sens à remplacer celui dont il était privé depuis sa jeunesse. ARENBERG épousa Pauline-Louise-Antoinette-Candide le 19 janvier 1773. Pauline-Louise-Antoinette-Candide était fille du duc de Brancas- Villars, comte de Lauraguais. ARENBERG eut quatre fils et une fille. Il en eut quatre fils. ARENBERG (Auguste-Marie-Raymond, prince D') et comte de la Marck naquit à Bruxelles le 30 août 1753. ARENBERG était le deuxième fils issu du mariage de Charles-Marie- Eaymond d'Arenberg avec Louise-Marguerite, fille et héritière unique de Louis - Engelbert, dernier descendant mâle des comtes de la Marck. ARENBERG disposa en faveur de son petit-fils du régiment d'infanterie allemande (le régiment de la Marck) qu'il possédait en pleine propriété au service de France. À la mort de son aïeul, le prince Auguste prit le titre de comte de la Marck. ARENBERG fut envoyé dans l'Inde avec son régiment et prit part au combat de Gondelour, où il fut grièvement blessé d'un coup de fusil dans la poitrine.",
+      "start_char": 44086,
+      "end_char": 45179,
+      "sentences": [
+        "Au témoignage de ses contemporains, il (!",
+        "Le duc Louis-Engelbert avait épousé, le 19 janvier 1773, Pauline-Louise-Antoinette-Candide, fille du ducdeBrancas- Villars, comte de Lauraguais ;",
+        "il en eut quatre fils et une fille.",
+        "ARENBERG (Auguste-Marie-Raymond, prince D') et comte de la Marck, général et diplomate, né à Bruxelles le 30 août 1753.",
+        "Il était le deuxième fils issu du mariage de Charles-Marie- Eaymond d'Arenberg avec Louise-Marguerite , fille et héritière unique de Louis - Engelbert, dernier descendant mâle des comtes de la Marck.",
+        "Ce seigneur disposa en faveur de son petit-fils du régiment d'infanterie allemande (le régiment de la Marck) qu'il possédait en pleine propriété au service de France.",
+        "A la mort de son aïeul, le prince Auguste prit le titre de comte de la Marck.",
+        "Il fut envoyé dans l'Inde avec son régiment et prit part au combat de Gondelour, où il fut grièvement blessé d'un coup de fusil dans la poitrine."
+      ],
+      "coherence_score": 0.6734281778335571,
+      "atomic_facts": [
+        "Ses contemporains témoignèrent que ARENBERG faisait, avec une dextérité singulière, servir ses autres sens à remplacer celui dont il était privé depuis sa jeunesse.",
+        "ARENBERG épousa Pauline-Louise-Antoinette-Candide le 19 janvier 1773.",
+        "Pauline-Louise-Antoinette-Candide était fille du duc de Brancas- Villars, comte de Lauraguais.",
+        "ARENBERG eut quatre fils et une fille.",
+        "Il en eut quatre fils.",
+        "ARENBERG (Auguste-Marie-Raymond, prince D') et comte de la Marck naquit à Bruxelles le 30 août 1753.",
+        "ARENBERG était le deuxième fils issu du mariage de Charles-Marie- Eaymond d'Arenberg avec Louise-Marguerite, fille et héritière unique de Louis - Engelbert, dernier descendant mâle des comtes de la Marck.",
+        "ARENBERG disposa en faveur de son petit-fils du régiment d'infanterie allemande (le régiment de la Marck) qu'il possédait en pleine propriété au service de France.",
+        "À la mort de son aïeul, le prince Auguste prit le titre de comte de la Marck.",
+        "ARENBERG fut envoyé dans l'Inde avec son régiment et prit part au combat de Gondelour, où il fut grièvement blessé d'un coup de fusil dans la poitrine."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG rentre en France. ARENBERG reçoit une seconde blessure dans un duel où ARENBERG est provoqué par un officier suédois. Cet officier suédois reçoit un coup d'épée dans l'œil et tombe mort. ARENBERG est impliqué dans un duel qui cause la mort de cet officier suédois. Quelque temps après, ARENBERG est nommé maréchal de camp et inspecteur général d'infanterie. ARENBERG obtient une promotion à la fonction de maréchal de camp et inspecteur général d'infanterie. ARENBERG épouse, en 1774, la marquise de Cernay. La marquise de Cernay apporte en dot à ARENBERG la magnifique terre de Raismes entre Valenciennes et Tournai. ARENBERG possédait ce domaine en 1789, qui lui permit de représenter le Quesnoy aux états généraux. Bien qu'il ne fût point naturalisé français, ARENBERG put représenter le Quesnoy aux états généraux.",
+      "start_char": 45180,
+      "end_char": 45730,
+      "sentences": [
+        "Rentré en France, il reçut une seconde blessure dans un duel où il avait été provoqué par un officier suédois ;",
+        "celui-ci reçut un coup d'épée dans l'œil et tomba mort.",
+        "Quelque temps après, le comte de la Marck fut nommé maréchal de camp et inspecteur général d'infanterie.",
+        "Il avait épousé, en 1774, la marquise de Cernay,quilui avait apporté en dot la magnifique terre de Raismes, entre Valenciennes et Tournai.",
+        "La possession de ce domaine lui permit, en 1789, quoiqu'il ne fût point naturalisé français, de représenter le Quesnoy aux états généraux."
+      ],
+      "coherence_score": 0.714180588722229,
+      "atomic_facts": [
+        "ARENBERG rentre en France.",
+        "ARENBERG reçoit une seconde blessure dans un duel où ARENBERG est provoqué par un officier suédois.",
+        "Cet officier suédois reçoit un coup d'épée dans l'œil et tombe mort.",
+        "ARENBERG est impliqué dans un duel qui cause la mort de cet officier suédois.",
+        "Quelque temps après, ARENBERG est nommé maréchal de camp et inspecteur général d'infanterie.",
+        "ARENBERG obtient une promotion à la fonction de maréchal de camp et inspecteur général d'infanterie.",
+        "ARENBERG épouse, en 1774, la marquise de Cernay.",
+        "La marquise de Cernay apporte en dot à ARENBERG la magnifique terre de Raismes entre Valenciennes et Tournai.",
+        "ARENBERG possédait ce domaine en 1789, qui lui permit de représenter le Quesnoy aux états généraux.",
+        "Bien qu'il ne fût point naturalisé français, ARENBERG put représenter le Quesnoy aux états généraux."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG reprit ses relations avec Mirabeau l'année précédente. ARENBERG avait fait la connaissance de Mirabeau l'année précédente et partageait, à certains égards, les opinions politiques de Mirabeau. Comme Mirabeau, ARENBERG voulut établir en France le gouvernement monarchique constitutionnel. ARENBERG avait le désir d'établir en France le gouvernement monarchique constitutionnel. Necker fit échouer les premières tentatives du comte de la Marck pour rallier Mirabeau à la cour. Le comte de la Marck tenta de rallier Mirabeau à la cour, mais ses tentatives furent échouées par Necker. ARENBERG quitta la France et se rendit dans les Pays-Bas. ARENBERG prit une part assez notable à la révolution qui venait d'éclater contre Joseph II. ARENBERG fut un des chefs du parti démocratique. ARENBERG apposa sa signature sur l'adresse célèbre que Vonck, au nom de la Société patriotique, présenta, le 15 mars 1790, aux états de Brabant pour obtenir une représentation plus équitable des trois ordres.",
+      "start_char": 45731,
+      "end_char": 46521,
+      "sentences": [
+        "Ce fut là qu'il reprit ses relations avec Mirabeau dont il avait fait la connaissance l'année précédente et dont il partageait, à certains égards, les opinions politiques.",
+        "De même que Mirabeau, il aurait voulu établir en France le gouvernement monarchique constitutionnel.",
+        "Necker fit échouer les premières tentatives du comte de la Marck pour rallier Mirabeau à la cour.",
+        "Le comte de la Marck quitta la France et se rendit dans les Pays-Bas, où il prit une part assez notable à la révolution qui venait d'éclater433 ARENBERG 434 contre Joseph II.",
+        "Il fut un des chefs du parti démocratique et apposa sa signature sur l'adresse célèbre que Vonck, au nom de la Société patriotique, présenta, le 15 mars 1790, aux états de Brabant pour obtenir une représentation plus équitable des trois ordres."
+      ],
+      "coherence_score": 0.7420831918716431,
+      "atomic_facts": [
+        "ARENBERG reprit ses relations avec Mirabeau l'année précédente.",
+        "ARENBERG avait fait la connaissance de Mirabeau l'année précédente et partageait, à certains égards, les opinions politiques de Mirabeau.",
+        "Comme Mirabeau, ARENBERG voulut établir en France le gouvernement monarchique constitutionnel.",
+        "ARENBERG avait le désir d'établir en France le gouvernement monarchique constitutionnel.",
+        "Necker fit échouer les premières tentatives du comte de la Marck pour rallier Mirabeau à la cour.",
+        "Le comte de la Marck tenta de rallier Mirabeau à la cour, mais ses tentatives furent échouées par Necker.",
+        "ARENBERG quitta la France et se rendit dans les Pays-Bas.",
+        "ARENBERG prit une part assez notable à la révolution qui venait d'éclater contre Joseph II.",
+        "ARENBERG fut un des chefs du parti démocratique.",
+        "ARENBERG apposa sa signature sur l'adresse célèbre que Vonck, au nom de la Société patriotique, présenta, le 15 mars 1790, aux états de Brabant pour obtenir une représentation plus équitable des trois ordres."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG protesta ensuite, avec énergie. ARENBERG protesta contre les violences dont furent victimes les signataires de cette adresse et les adhérents de Vonck. ARENBERG fut proscrit luimême. ARENBERG dut faire valoir sa qualité d'officier général au service de France pour échapper à la rage du parti victorieux. ARENBERG retourna enfin dans sa terre de Raismes. ARENBERG regretta amèrement le rôle qu'il venait de jouer. CE FUT POUR ARENBERG UN REMORDS QUI LE TOURMENTA LONGTEMPS. ARENBERG DIT-IL, CECIREVOLUTION, DANS SES SOUVENIRS, NE CONVENAIT POINT À MES SENTIMENTS ET N'ÉTAIT PAS D'ACCORD AVEC MES PRINCIPES. ARENBERG FUT APPELÉ À PARIS PAR M. DE MERCY ARENBERG apprit que LOUIS XVI et MARIE-ANTOINETTE voulaient se servir de l'influence de MIRABEAU.",
+      "start_char": 46522,
+      "end_char": 47274,
+      "sentences": [
+        "Il protesta ensuite, avec énergie, contre les violences dont furent victimes les signataires de cette adresse et les adhérents de Vonck.",
+        "Proscrit luimême, il dut faire valoir sa qualité d'offi cier général au service de France pour échapper à la rage du parti victorieux.",
+        "Il retourna enfin dans sa terre de Raismes, regrettant amèrement le rôle qu'il venait de jouer.",
+        "Ce fut même pour lui un re mords qui le tourmenta longtemps.",
+        "— » Cette révolution, dit-il, dans ses Souve- » nirs, ne convenait point à mes sentiments et n'était pas d'accord avec mes • principes.",
+        "Appelé à Paris par M. de Mercy",
+        "- Argenteau , ambassadeur d'Au triche, le comte de la Marck apprit que Louis XVI et Marie-Antoinette voulaient enfin se servir de l'influence de Mirabeau."
+      ],
+      "coherence_score": 0.7096993327140808,
+      "atomic_facts": [
+        "ARENBERG protesta ensuite, avec énergie.",
+        "ARENBERG protesta contre les violences dont furent victimes les signataires de cette adresse et les adhérents de Vonck.",
+        "ARENBERG fut proscrit luimême.",
+        "ARENBERG dut faire valoir sa qualité d'officier général au service de France pour échapper à la rage du parti victorieux.",
+        "ARENBERG retourna enfin dans sa terre de Raismes.",
+        "ARENBERG regretta amèrement le rôle qu'il venait de jouer.",
+        "CE FUT POUR ARENBERG UN REMORDS QUI LE TOURMENTA LONGTEMPS.",
+        "ARENBERG DIT-IL, CECIREVOLUTION, DANS SES SOUVENIRS, NE CONVENAIT POINT À MES SENTIMENTS ET N'ÉTAIT PAS D'ACCORD AVEC MES PRINCIPES.",
+        "ARENBERG FUT APPELÉ À PARIS PAR M. DE MERCY",
+        "ARENBERG apprit que LOUIS XVI et MARIE-ANTOINETTE voulaient se servir de l'influence de MIRABEAU."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG fut l'ambassadeur d'AUTRICHE. ARENBERG devint alors l'intermédiaire des secrètes négociations de MIRABEAU avec LA COUR. ARENBERG se conforma au désir de LA REINE. ARENBERG fut aussi dépositaire du million que LOUIS XVI avait promis au redoutable orateur MIRABEAU. ARENBERG était le comte de la MARCK. MIRABEAU mourut, le 2 avril 1791. ARENBERG mourut dans les bras de MIRABEAU. ARENBERG fut nommé exécuteur testamentaire par MIRABEAU. ARENBERG confia les minutes de ses correspondances avec LA COUR à MIRABEAU. ARENBERG aurait voulu se remettre dès lors au service de l'Autriche à la suite des instances de M. de Mercy.",
+      "start_char": 47120,
+      "end_char": 47792,
+      "sentences": [
+        "- Argenteau , ambassadeur d'Au triche, le comte de la Marck apprit que Louis XVI et Marie-Antoinette voulaient enfin se servir de l'influence de Mirabeau.",
+        "Pour se conformer au désir de la reine, il devint alors l'intermédiaire des secrètes négociations de Mirabeau avec la cour.",
+        "Il fut aussi dépositaire du million que Louis XVI avait promis au redoutable orateur.",
+        "Mirabeau mourut, le 2 avril 1791, dans les bras du comte de la Marck qu'il avait nommé son exécuteur testamentaire et à qui il avait confié les minutes de ses correspondances avec la cour.",
+        "Cédant aux instances de M. de Mercy, le comte de la Marck aurait voulu se re mettre dès lors au service de l'Autriche;"
+      ],
+      "coherence_score": 0.7237420082092285,
+      "atomic_facts": [
+        "ARENBERG fut l'ambassadeur d'AUTRICHE.",
+        "ARENBERG devint alors l'intermédiaire des secrètes négociations de MIRABEAU avec LA COUR.",
+        "ARENBERG se conforma au désir de LA REINE.",
+        "ARENBERG fut aussi dépositaire du million que LOUIS XVI avait promis au redoutable orateur MIRABEAU.",
+        "ARENBERG était le comte de la MARCK.",
+        "MIRABEAU mourut, le 2 avril 1791.",
+        "ARENBERG mourut dans les bras de MIRABEAU.",
+        "ARENBERG fut nommé exécuteur testamentaire par MIRABEAU.",
+        "ARENBERG confia les minutes de ses correspondances avec LA COUR à MIRABEAU.",
+        "ARENBERG aurait voulu se remettre dès lors au service de l'Autriche à la suite des instances de M. de Mercy."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG fut décliné par l'empereur Leopold II. l'empereur Leopold II déclina les offres de ARENBERG. Après la clôture de l'assemblée constituante, ARENBERG quitta définitivement la France. ARENBERG vint rejoindre M. de Mercy à Bruxelles. M. de Mercy fit travailler avec ARENBERG à ses correspondances les plus secrètes. ARENBERG fut rappelé officiellement au service par l'empe reur François II avec le grade de général-major au mois d'août 1792. ARENBERG prit son premier titre de prince d'Arenberg. ARENBERG ne fut pas appelé sur les champs de bataille. ARENBERG s'efforça de servir l'Autriche pendant les années 1792 et 1793 en tant que négociateur adjoint à M. de Mercy. ARENBERG se signala principalement par ses démarches incessantes.",
+      "start_char": 47674,
+      "end_char": 48473,
+      "sentences": [
+        "Cédant aux instances de M. de Mercy, le comte de la Marck aurait voulu se re mettre dès lors au service de l'Autriche;",
+        "mais ses offres furent déclinées par l'em pereur Leopold II.",
+        "Toutefois, après la clôture de l'assemblée constituante, le comte de la Marck quitta -définitivement la France et vint rejoindre M. de Mercy à Bruxelles;",
+        "ce ministre le fit travailler avec lui à ses correspondances les plus secrètes.",
+        "Au mois d'août 1792, l'empe reur François II rappela officiellement le comte de la Marck au service de l'Au triche avec le grade de général-major.",
+        "Le comte, qui avait repris son premier titre de prince d'Arenberg, ne fut pourtant pas appelé sur les champs de bataille.",
+        "Ce fut comme négociateur adjoint à M. de Mercy qu'il s'efforça de servir l'Autriche pendant les années 1792 et 1793."
+      ],
+      "coherence_score": 0.7055611610412598,
+      "atomic_facts": [
+        "ARENBERG fut décliné par l'empereur Leopold II.",
+        "l'empereur Leopold II déclina les offres de ARENBERG.",
+        "Après la clôture de l'assemblée constituante, ARENBERG quitta définitivement la France.",
+        "ARENBERG vint rejoindre M. de Mercy à Bruxelles.",
+        "M. de Mercy fit travailler avec ARENBERG à ses correspondances les plus secrètes.",
+        "ARENBERG fut rappelé officiellement au service par l'empe reur François II avec le grade de général-major au mois d'août 1792.",
+        "ARENBERG prit son premier titre de prince d'Arenberg.",
+        "ARENBERG ne fut pas appelé sur les champs de bataille.",
+        "ARENBERG s'efforça de servir l'Autriche pendant les années 1792 et 1793 en tant que négociateur adjoint à M. de Mercy.",
+        "ARENBERG se signala principalement par ses démarches incessantes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG s'efforça de sauver la reine Marie-Antoinette avec des efforts courageux. ARENBERG suivit M. de Mercy au château de Brühl, près Colo gne. APRÈS LA SECONDE INVASION DES FRANÇAIS EN BEL GIQUE, ARENBERG était à Brühl. ARENBERG fut appelé' à Vienne ARENBERG fut chargé d'une mission confidentielle près des armées autrichiennes qui se trouvaient en Italie. LORSQUE CES ARMEES EHAVENT QUITTÉ L'ITALIE, ARENBERG était à Zurich au COMMENCEMENT DE L'ANNÉE 1796 ARENBERG prit la résolution d'ABANDONNER LE SERVICE ACTIF. IL PASSA DEUX ANS EN SUISSE APRÈS TWO ANS EN SUISSE, ARENBERG retourna à Vienne ARENBERG se fixa définitivement à Vienne",
+      "start_char": 48474,
+      "end_char": 49215,
+      "sentences": [
+        "Il se signala principalement par ses démarches incessantes et ses efforts courageux pour sauver la reine Marie-Antoinette.",
+        "Après la seconde invasion des Français en Bel gique, le prince d'Arenberg suivit M. de Mercy au château de Brühl, près Colo gne.",
+        "Il fut ensuite appelé' à Vienne et chargé d'une mission confidentielle près des armées autrichiennes qui se trou vaient en Italie.",
+        "Lorsque ces armées eurent quitté l'Italie, le prince Auguste, qui était à Zurich au commencement de l'année 1796, prit la résolution d'aban donner le service actif.",
+        "Il passa deux ans en Suisse, puis il retourna à Vienne, où il se fixa définitivement, ayant perdu toute sa fortune et n'ayant pour res source que son traitement de généralmajor en non-activité."
+      ],
+      "coherence_score": 0.6995965242385864,
+      "atomic_facts": [
+        "ARENBERG s'efforça de sauver la reine Marie-Antoinette avec des efforts courageux.",
+        "ARENBERG suivit M. de Mercy au château de Brühl, près Colo gne.",
+        "APRÈS LA SECONDE INVASION DES FRANÇAIS EN BEL GIQUE, ARENBERG était à Brühl.",
+        "ARENBERG fut appelé' à Vienne",
+        "ARENBERG fut chargé d'une mission confidentielle près des armées autrichiennes qui se trouvaient en Italie.",
+        "LORSQUE CES ARMEES EHAVENT QUITTÉ L'ITALIE, ARENBERG était à Zurich au COMMENCEMENT DE L'ANNÉE 1796",
+        "ARENBERG prit la résolution d'ABANDONNER LE SERVICE ACTIF.",
+        "IL PASSA DEUX ANS EN SUISSE",
+        "APRÈS TWO ANS EN SUISSE, ARENBERG retourna à Vienne",
+        "ARENBERG se fixa définitivement à Vienne"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYANT PERDU TOUTE SA FORTUNE ET N'AYANT POUR RES SOURCE QUE SON TRAITEMENT DE GENERALMAJOR EN NON-ACTIVITÉ, ARENBERG était à Vienne. IL DIDA SA DÉMISSION DU SERVICE D'AUTRICE ET FUT ADMIS COMO GÉNÉRAL DANS L'ARMEE NATIONALE DES PAYS-BAS. LE PRINCE AUGUSTE NE OUBLIAIT PAS L'ENGAGEMENT QUE ARENBERG AVAIT CONTRACTÉ AVEC MIRA BEAU, SUR SON LIT DE MORT, DE SOUMETRE À LA POSTÉRITÉ, SELON SES PROPRES EXPRESSIONS, LES PIÈCES DU PROCÈS QUE L'ON VOULDRAIT FAIRE À SA MÉMOIRE ET DE RENDRE LE TÉMOIGNAGE QU'IL DEVRAIT À SES ÉNERGIQUES ET LOYAUX EFFORTS POUR SAUVER SA PATRIE ET SON ROI. EN 1826, LE PRINCE COMMENÇA RÉDACTION DE SES SOUVENIRS ET LE CLASSAGEMENT DES PAPIERS QUE MIRA BEAU LUI AVAIT CONFIÉS. Le prince Auguste d'Arenberg mourut à Bruxelles ARENBERG mourut à Bruxelles le 26 septembre 1833 M. de Bacourt laissa au soin pieux de mettre au jour la correspondance du comte de la Marck avec le comte de Mirabeau Ce recueil, d'une importance capitale, a été publié en 1851. ARENBERG correspondit avec le comte de Mirabeau et le comte de la Marck, prince d'Arenberg pendant les années 1789, 1790 et 1791. Cette correspondance est recueillie, mise en ordre et publiee par M. Ad. de Bacourt.",
+      "start_char": 49022,
+      "end_char": 50521,
+      "sentences": [
+        "Il passa deux ans en Suisse, puis il retourna à Vienne, où il se fixa définitivement, ayant perdu toute sa fortune et n'ayant pour res source que son traitement de généralmajor en non-activité.",
+        "Il donna sa démission du service d'Autriche et fut admis comme général dans l'armée nationale des Pays-Bas.",
+        "Le prince Auguste n'oubliait point l'enga gement qu'il avait contracté avec Mira beau, sur son lit de mort, de soumettre à la postérité, selon ses propres expres sions, les pièces du procès qu'on voudrait faire à sa mémoire et de rendre le témoi gnage qu'il devait à ses énergiques et loyaux efforts pour sauver sa patrie et son roi.",
+        "En 1826, leprince commençala rédac tion de ses souvenirs et le classement des papiers que Mirabeau lui avait confiés.",
+        "Le prince Auguste d'Arenberg mourut à Bruxelles le 26 septembre 1833, laissant à M. de Bacourt le soin pieux de mettre au jour la correspondance du comte de la Marck avec le comte de Mirabeau.",
+        "Ce recueil, d'une importance capitale, a été publié en 1851.",
+        "Juste.",
+        "Correspondance entre le comte de Mirabeau et le comte de la Marck, prince d'Arenberg, pendant les années 1789, 1790 et 1791, recueillie, mise en ordre cl publiée par M. Ad."
+      ],
+      "coherence_score": 0.6660796403884888,
+      "atomic_facts": [
+        "AYANT PERDU TOUTE SA FORTUNE ET N'AYANT POUR RES SOURCE QUE SON TRAITEMENT DE GENERALMAJOR EN NON-ACTIVITÉ, ARENBERG était à Vienne.",
+        "IL DIDA SA DÉMISSION DU SERVICE D'AUTRICE ET FUT ADMIS COMO GÉNÉRAL DANS L'ARMEE NATIONALE DES PAYS-BAS.",
+        "LE PRINCE AUGUSTE NE OUBLIAIT PAS L'ENGAGEMENT QUE ARENBERG AVAIT CONTRACTÉ AVEC MIRA BEAU, SUR SON LIT DE MORT, DE SOUMETRE À LA POSTÉRITÉ, SELON SES PROPRES EXPRESSIONS, LES PIÈCES DU PROCÈS QUE L'ON VOULDRAIT FAIRE À SA MÉMOIRE ET DE RENDRE LE TÉMOIGNAGE QU'IL DEVRAIT À SES ÉNERGIQUES ET LOYAUX EFFORTS POUR SAUVER SA PATRIE ET SON ROI.",
+        "EN 1826, LE PRINCE COMMENÇA RÉDACTION DE SES SOUVENIRS ET LE CLASSAGEMENT DES PAPIERS QUE MIRA BEAU LUI AVAIT CONFIÉS.",
+        "Le prince Auguste d'Arenberg mourut à Bruxelles",
+        "ARENBERG mourut à Bruxelles le 26 septembre 1833",
+        "M. de Bacourt laissa au soin pieux de mettre au jour la correspondance du comte de la Marck avec le comte de Mirabeau",
+        "Ce recueil, d'une importance capitale, a été publié en 1851.",
+        "ARENBERG correspondit avec le comte de Mirabeau et le comte de la Marck, prince d'Arenberg pendant les années 1789, 1790 et 1791.",
+        "Cette correspondance est recueillie, mise en ordre et publiee par M. Ad. de Bacourt."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG permittra de rentrer dans sa patrie à cause des événements de 1815. LES ÉVÉNEMENTS DE 1815 lui permirent d'être admis dans sa patrie. ARENBERG donna sa démission du service d'Autriche et fut admis comme général dans l'armée nationale des Pays-Bas. Le prince Auguste ne oubliait point l'engagement qu'ARENBERG avait contracté avec MIRA BEAU, sur son lit de mort, de soumettre à la postérité, selon ses propres expressions, les pièces du procès qu'on voudrait faire à sa mémoire et de rendre le témoignage qu'il devait à ses énergiques et loyaux efforts pour sauver sa patrie et son roi. En 1826, le prince commença rédaction de ses souvenirs et le classement des papiers que MIRA BEAU lui avait confiés. ARENBERG occupa cette tâche pendant les dernières années de sa vie ARENBERG ne voulait rien publier de son vivant ARENBERG dit-il lui-même qu'il avait ré solu de laisser à d'au tres le soin de faire de ces Souvenirs et de ces matériaux un usage convenable. M. Ad. de Bacourt est ancien ambassadeur de France a la cour de Sardaigne. ARENBERG est 435 et 436 (18il, 2 vol.in-8°). ARENBERG est en correspondance avec le comte de Mirabeau.",
+      "start_char": 49216,
+      "end_char": 50655,
+      "sentences": [
+        "Les événements de 1815 lui permirent de rentrer dans sa patrie.",
+        "Il donna sa démission du service d'Autriche et fut admis comme général dans l'armée nationale des Pays-Bas.",
+        "Le prince Auguste n'oubliait point l'enga gement qu'il avait contracté avec Mira beau, sur son lit de mort, de soumettre à la postérité, selon ses propres expres sions, les pièces du procès qu'on voudrait faire à sa mémoire et de rendre le témoi gnage qu'il devait à ses énergiques et loyaux efforts pour sauver sa patrie et son roi.",
+        "En 1826, leprince commençala rédac tion de ses souvenirs et le classement des papiers que Mirabeau lui avait confiés.",
+        "Cette tâche l'occupa pendant les derniè res années de sa vie ;",
+        "mais il ne voulait rien publier de son vivant : il avait ré solu, dit-il lui-même, de laisser à d'au tres le soin de faire de ces Souvenirs et de ces matériaux un usage convenable.",
+        "de Bacourt, ancien ambassadeur de France prés la cour de Sardaigne 435 ARENBERG 436 (18îil, 2 vol.in-8°).",
+        "— Briefwechsel zwischen dem"
+      ],
+      "coherence_score": 0.6486412286758423,
+      "atomic_facts": [
+        "ARENBERG permittra de rentrer dans sa patrie à cause des événements de 1815.",
+        "LES ÉVÉNEMENTS DE 1815 lui permirent d'être admis dans sa patrie.",
+        "ARENBERG donna sa démission du service d'Autriche et fut admis comme général dans l'armée nationale des Pays-Bas.",
+        "Le prince Auguste ne oubliait point l'engagement qu'ARENBERG avait contracté avec MIRA BEAU, sur son lit de mort, de soumettre à la postérité, selon ses propres expressions, les pièces du procès qu'on voudrait faire à sa mémoire et de rendre le témoignage qu'il devait à ses énergiques et loyaux efforts pour sauver sa patrie et son roi.",
+        "En 1826, le prince commença rédaction de ses souvenirs et le classement des papiers que MIRA BEAU lui avait confiés.",
+        "ARENBERG occupa cette tâche pendant les dernières années de sa vie",
+        "ARENBERG ne voulait rien publier de son vivant",
+        "ARENBERG dit-il lui-même qu'il avait ré solu de laisser à d'au tres le soin de faire de ces Souvenirs et de ces matériaux un usage convenable.",
+        "M. Ad. de Bacourt est ancien ambassadeur de France a la cour de Sardaigne. ARENBERG est 435 et 436 (18il, 2 vol.in-8°).",
+        "ARENBERG est en correspondance avec le comte de Mirabeau."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "le comte de Mirabeau est Grafen. Mirabeau est de von. ARENBERG est en correspondance avec Mirabeau de von. ARENBERG est Fürsten A. von Arenberg, Grafen von der Mark, clc, selon la française Ausgabe des Hern. ARENBERG est Fürsten A. von Arenberg, Grafen von der Mark, clc, selon la française edition de la Ausgabe des Hern. ARENBERG est traduit en allemand par Bacourt J.-Ph. le traduit en allemand Städtler était auparavant secrétaire du prince Städtler était anciennement secrétaire du prince Arenberg ARENBERG est publié à Brussel et Leipzig, en 1854, dans 2 volumes.",
+      "start_char": 50656,
+      "end_char": 50919,
+      "sentences": [
+        "Grafen",
+        "von",
+        "Mirabeau",
+        "Fürsten A. von Arenberg, Grafen von der Mark, clc, nach der franzosischen",
+        "Ausgabe",
+        "Ad",
+        "von Bacourt deutsch bearbeitet von J.-Ph.",
+        "Städtler, ehemaliger Geh.",
+        "Sekretär des Fürsten A. von Arenberg.",
+        "(Brussel und Leipzig, 1854, 2 vol."
+      ],
+      "coherence_score": 0.6441247463226318,
+      "atomic_facts": [
+        "le comte de Mirabeau est Grafen.",
+        "Mirabeau est de von.",
+        "ARENBERG est en correspondance avec Mirabeau de von.",
+        "ARENBERG est Fürsten A. von Arenberg, Grafen von der Mark, clc, selon la française Ausgabe des Hern.",
+        "ARENBERG est Fürsten A. von Arenberg, Grafen von der Mark, clc, selon la française edition de la Ausgabe des Hern.",
+        "ARENBERG est traduit en allemand par Bacourt",
+        "J.-Ph. le traduit en allemand",
+        "Städtler était auparavant secrétaire du prince",
+        "Städtler était anciennement secrétaire du prince Arenberg",
+        "ARENBERG est publié à Brussel et Leipzig, en 1854, dans 2 volumes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERG est publié en format in-12. ARENBERG se trouve aux Archives de l'État. (Restauration autrichienne, 1702-1794), etc , etc. sont présents.",
+      "start_char": 50920,
+      "end_char": 51000,
+      "sentences": [
+        "in-12).",
+        "Archives de l'État.",
+        "(Restauration autrichienne, 1702-1794), etc , etc."
+      ],
+      "coherence_score": 0.49825453758239746,
+      "atomic_facts": [
+        "ARENBERG est publié en format in-12.",
+        "ARENBERG se trouve aux Archives de l'État.",
+        "(Restauration autrichienne, 1702-1794), etc , etc. sont présents."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

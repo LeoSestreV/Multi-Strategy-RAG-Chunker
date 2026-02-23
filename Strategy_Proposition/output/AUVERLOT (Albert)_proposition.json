@@ -1,0 +1,399 @@
+{
+  "source_file": "AUVERLOT (Albert).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:16:02.120388",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 14,
+  "chunks": [
+    {
+      "text": "AUVERLOT (Albert) naquit à Tournai, le 8 juillet 1762. Dans les rangs les plus humbles de la société. AUVERLOT n'en eut que plus de mérite pour conquérir une position indépendante dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien. Dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien. Après avoir fait ses humanités au collège de sa ville natale, AUVERLOT entra comme clerc chez un procureur dont il fut bientôt le confrère. AUVERLOT se ressentait déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France. Les Pays-Bas se ressentaient déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France. AUVERLOT embrassa avec ardeur les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée. Les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée furent embrassées avec ardeur par AUVERLOT. Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires.",
+      "start_char": 0,
+      "end_char": 839,
+      "sentences": [
+        "AUVERLOT (Albert)",
+        ", naquit à Tournai, le 8 juillet 1762, dans les rangs les plus humbles de la société.",
+        "Il n'en eut que plus de mérite à conquérir une position indépendante dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien.",
+        "A cette époque, les Pays- Bas se ressentaient déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France.",
+        "Auverlot embrassa avec ardeur les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée.",
+        "Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793)."
+      ],
+      "coherence_score": 0.6704720854759216,
+      "atomic_facts": [
+        "AUVERLOT (Albert) naquit à Tournai, le 8 juillet 1762.",
+        "Dans les rangs les plus humbles de la société.",
+        "AUVERLOT n'en eut que plus de mérite pour conquérir une position indépendante dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien.",
+        "Dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien.",
+        "Après avoir fait ses humanités au collège de sa ville natale, AUVERLOT entra comme clerc chez un procureur dont il fut bientôt le confrère.",
+        "AUVERLOT se ressentait déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France.",
+        "Les Pays-Bas se ressentaient déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France.",
+        "AUVERLOT embrassa avec ardeur les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée.",
+        "Les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée furent embrassées avec ardeur par AUVERLOT.",
+        "Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les troupes républicaines entrèrent à Tournai, le 8 novembre 1792. Les habitants furent convoqués en assemblées primaires par ces troupes. Lorsque les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793), neuf noms étaient sortis d'une élection plus ou moins libre. Neuf noms étaient sortis d'une élection plus ou moins libre lorsque les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793). Les commissaires de la nation renforcèrent la nouvelle régence en y adjoignant onze individus non désignés par les électeurs. AUVERLOT fut membre du351 La solidité et la ferveur des convictions d'AUVERLOT sont clairement prouvées par le nombre AUVIN 552. AUVERLOT fut rentré pour trois mois dans le néant à cause de la retraite précipitée des Français, trahis par la victoire. La retraite précipitée des Français, trahis par la victoire, fit rentrer AUVERLOT pour trois mois dans le néant. La victoire de Fleurus rendit auverLOT le pouvoir. AUVERLOT fut promu aux fonctions de fiscal et d'accusateur public de la commune en l'an 1794.",
+      "start_char": 650,
+      "end_char": 1542,
+      "sentences": [
+        "Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793).",
+        "Neuf noms étaient sortis d'une élection plus ou moins libre.",
+        "Les commissaires de la nation, par un de ces coups d'autorité familiers au régime de l'époque, crurent bon de renforcer la nouvelle régence en y adjoignant onze individus non désignés par les électeurs.",
+        "Auverlot fut du351",
+        "AUVERLOT —",
+        "Cependant, dès le 30 mars, la retraite précipitée des Français, trahis par la victoire, fit rentrer pour trois mois dans le néant les nouveaux administrateurs.",
+        "La victoire de Fleurus leur rendit le pouvoir :",
+        "Auverlot fut promu alors aux fonctions de fiscal et d'accusateur public de la commune (1794)."
+      ],
+      "coherence_score": 0.6417818665504456,
+      "atomic_facts": [
+        "Les troupes républicaines entrèrent à Tournai, le 8 novembre 1792. Les habitants furent convoqués en assemblées primaires par ces troupes.",
+        "Lorsque les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793), neuf noms étaient sortis d'une élection plus ou moins libre.",
+        "Neuf noms étaient sortis d'une élection plus ou moins libre lorsque les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793).",
+        "Les commissaires de la nation renforcèrent la nouvelle régence en y adjoignant onze individus non désignés par les électeurs.",
+        "AUVERLOT fut membre du351",
+        "La solidité et la ferveur des convictions d'AUVERLOT sont clairement prouvées par le nombre AUVIN 552.",
+        "AUVERLOT fut rentré pour trois mois dans le néant à cause de la retraite précipitée des Français, trahis par la victoire.",
+        "La retraite précipitée des Français, trahis par la victoire, fit rentrer AUVERLOT pour trois mois dans le néant.",
+        "La victoire de Fleurus rendit auverLOT le pouvoir.",
+        "AUVERLOT fut promu aux fonctions de fiscal et d'accusateur public de la commune en l'an 1794."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "En l'an 1794, AUVERLOT fut promu aux fonctions de fiscal et d'accusateur public de la commune. Les connaissances juridiques d'AUVERLOT le désignèrent pour faire partie de la commission provisoire de justice. La même année, les connaissances juridiques d'AUVERLOT le désignèrent pour faire partie de la commission provisoire de justice. La commission provisoire de justice fut destinée à remplacer, jusqu'à la constitution des nouveaux tribunaux, l'ancienne organisation judiciaire balayée par la tourmente. AUVERLOT est nommé commissaire du pouvoir exécutif près la municipalité de Tournai, le directoire témoigne de la confiance la plus étendue dans son énergie et dans son civisme. AUVERLOT est estimé en lui un des hommes que leur présence d'esprit et leur décision rendent si précieux aux jours d'orage; AUVERLOT est un des citoyens dévoués qui, sous la domination étrangère, ne se laissent pas aller à une égoïste abstention, et aiment mieux accepter les chances redoutables de l'autorité que de la laisser tomber en des mains indignes et devenir un instrument d'anarchie. Après le coup d'État de fructidor, il y a un retour de terreur, avec le cortège ordinaire d'aveugle vandalisme. AUVERLOT courait le danger d'être septembrisés dans le large portique de la vieille cathédrale. Les saints de pierre qui peuplent le large portique de la vieille cathédrale étaient inoffensifs.",
+      "start_char": 1449,
+      "end_char": 2689,
+      "sentences": [
+        "Auverlot fut promu alors aux fonctions de fiscal et d'accusateur public de la commune (1794).",
+        "Ses connaissances juridiques le désignèrent, la même année, au choix de l'administration centrale de la ci-devant Belgique, pour faire partie de la commission provisoire de justice, destinée à remplacer, jusqu'à la constitution des nouveaux tribunaux, l'ancienne organisation judiciaire, balayée par la tourmente.",
+        "En le nommant ensuite commissaire du pouvoir exécutif près la municipalité deTournai, le directoire témoignait la confiance la plus étendue dans son énergie et dans son civisme.",
+        "Un trait de sa carrière administrative nous fait estimer en lui un de ces hommes que leur présence d'esprit et leur décision rendent si précieux aux jours d'orage;",
+        "un de ces citoyens dévoués qui, sous la domination étrangère, ne se laissent pas aller à une égoïste abstention, et aiment mieux accepter les chances redoutables de l'autorité que de la laisser tomber en des mains indignes et devenir un instrument d'anarchie.",
+        "Après le coup d'État de fructidor, il y eut un retour de terreur,avec le cortège ordinaire d'aveugle vandalisme.",
+        "Les saints de pierre qui peuplent le large portique de la vieille cathédrale couraient le danger d'être septembrisés."
+      ],
+      "coherence_score": 0.7072804570198059,
+      "atomic_facts": [
+        "En l'an 1794, AUVERLOT fut promu aux fonctions de fiscal et d'accusateur public de la commune.",
+        "Les connaissances juridiques d'AUVERLOT le désignèrent pour faire partie de la commission provisoire de justice.",
+        "La même année, les connaissances juridiques d'AUVERLOT le désignèrent pour faire partie de la commission provisoire de justice.",
+        "La commission provisoire de justice fut destinée à remplacer, jusqu'à la constitution des nouveaux tribunaux, l'ancienne organisation judiciaire balayée par la tourmente.",
+        "AUVERLOT est nommé commissaire du pouvoir exécutif près la municipalité de Tournai, le directoire témoigne de la confiance la plus étendue dans son énergie et dans son civisme.",
+        "AUVERLOT est estimé en lui un des hommes que leur présence d'esprit et leur décision rendent si précieux aux jours d'orage;",
+        "AUVERLOT est un des citoyens dévoués qui, sous la domination étrangère, ne se laissent pas aller à une égoïste abstention, et aiment mieux accepter les chances redoutables de l'autorité que de la laisser tomber en des mains indignes et devenir un instrument d'anarchie.",
+        "Après le coup d'État de fructidor, il y a un retour de terreur, avec le cortège ordinaire d'aveugle vandalisme.",
+        "AUVERLOT courait le danger d'être septembrisés dans le large portique de la vieille cathédrale.",
+        "Les saints de pierre qui peuplent le large portique de la vieille cathédrale étaient inoffensifs."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUVERLOT n'hésita pas à faire murer les baies ogivales donnant accès dans le saint lieu. Les baies ogivales donnant accès dans le saint lieu étaient protégées par AUVERLOT. Les Tournaisiens ne se montrèrent pas ingrats envers l'intrépide commissaire AUVERLOT. AUVERLOT fut élu en 1798, membre du conseil des Cinq-Cents. AUVERLOT alla ensuite siéger au Corps législatif jusqu'en l'an xn (1803). Une mort subite mit fin, en 1820, à une carrière si bien remplie de la part d'AUVERLOT. Les dernières années d'AUVERLOT se sont passées dans l'exercice paisible d'une charge de notaire qu'il possédait depuis l'an V. F' Henncberl. AUVERLOT aimait. Histoire de Tournai. AUVERLOT, Histoire de Tournai — Documents inédits. AUVIGNY (Jean DE CASTRE D') naquit en 1712 dans le Hainaut et fut tué au combat de Dettingen en 1743.",
+      "start_char": 2700,
+      "end_char": 3420,
+      "sentences": [
+        "pour protéger ces hôtes inoffensifs, n'hésita pas à faire murer les baies ogivales donnant accès dans le saint lieu.",
+        "Les Tournaisiens ne se montrèrent pas ingrats envers l'intrépide commissaire.",
+        "Élu en 17 9 8, membre du conseil des Cinq-Cents, il alla ensuite siéger au Corps législatif jusqu'en l'an xn (1803).",
+        "Une mort subite mit fin, en 1820, à une carrière si bien remplie : ses dernières années s'é- taientpasséesdansl'exercicepaisibled'une charge de notaire qu'il possédait depuis l'an V. F' Henncberl.",
+        "Ilovcrlant.",
+        "Histoire de Tournai.",
+        "Cliolin, Histoire de Tournai —",
+        "Documents inédits.",
+        "AUVIGNY (Jean DE CASTRE D'), écrivain et militaire, naquit, en 1712, dans le Hainaut et fut tué au combat de Dettingen en 1743."
+      ],
+      "coherence_score": 0.720747172832489,
+      "atomic_facts": [
+        "AUVERLOT n'hésita pas à faire murer les baies ogivales donnant accès dans le saint lieu.",
+        "Les baies ogivales donnant accès dans le saint lieu étaient protégées par AUVERLOT.",
+        "Les Tournaisiens ne se montrèrent pas ingrats envers l'intrépide commissaire AUVERLOT.",
+        "AUVERLOT fut élu en 1798, membre du conseil des Cinq-Cents. AUVERLOT alla ensuite siéger au Corps législatif jusqu'en l'an xn (1803).",
+        "Une mort subite mit fin, en 1820, à une carrière si bien remplie de la part d'AUVERLOT. Les dernières années d'AUVERLOT se sont passées dans l'exercice paisible d'une charge de notaire qu'il possédait depuis l'an V. F' Henncberl.",
+        "AUVERLOT aimait.",
+        "Histoire de Tournai.",
+        "AUVERLOT, Histoire de Tournai —",
+        "Documents inédits.",
+        "AUVIGNY (Jean DE CASTRE D') naquit en 1712 dans le Hainaut et fut tué au combat de Dettingen en 1743."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUVERLOT servit avec distinction dans les chevau-légers. AUVERLOT se fit un nom dans les lettres par la publication de plusieurs ouvrages historiques. AUVERLOT a encore de Jean de Castre, qui travaillait en collaboration avec l'abbé Desfontaines, deux volumes d'Amusements historiques et les Mémoires (prétendus) de Mademoiselle de Barneveldt, 2 volumes. Victor baron D') ou DAUVIN, homme de lettres, né à Burdinne (comté de Namur), est AUVERLOT. AUVERLOT naquit le 31 juillet 1756, des parents Jean Charles d'Auvin et Françoise de Hamal. AUVERLOT appartenait à une ancienne famille namuroise qui a donné, au siège épiscopal de Namur, un sixième évêque (qui suit). Dans des actes du xvie et du xvne siècle, les ancêtres d'AUVERLOT sont qualifiés de nobles, de chevaliers et d'écuyers. Un de ses ancêtres est désigné sous le titre de baron Ch. AUVERLOT est d'Auvin. On voit AUVERLOT figurer lui-même dans la liste des personnes admises à siéger à l'état noble de Namur, en 1788, sous la désignation de M. d'Auvin, seigneur d'Hodoumont.",
+      "start_char": 3421,
+      "end_char": 4662,
+      "sentences": [
+        "Il servit avec distinction dans les chevau-légers et se fit un nom dans les lettres par la publication de plusieurs ouvrages historiques dont quelques-uns ne sont pas sans mérite, notamment les trois premiers volumes d'une Histoire de Paris et les huit premiers volumes des Vies des Hommes illustres de la France, ouvrage qui fut continué par l'abbé Perau et par Turpin.",
+        "On a encore de Jean de Castre, qui travaillait en collaboration avec l'abbé Desfontaines, deux volumes d1'Amusements historiques et les Mémoires (prétendus) de Mademoiselle de Barneveldt, 2 volumes.",
+        "Victor baron D') ou DAUVIN, homme de lettres, né à Burdinne (comté de Namur),",
+        "le 31 juillet 1756, de Jean Charles d'Auvin et de Françoise de Hamal.",
+        "Il appartenait à une ancienne famille namuroise qui a donné, au siège épiscopal de Namur, Jean d'Auvin, son sixième évêque (qui suit).",
+        "Dans des actes du xvie et du xvne siècle, ses ancêtres sont qualifiés de nobles, de chevaliers et d'écuyers;",
+        "l'un d'eux même est désigné sous le titre de baron Ch.",
+        "d'Auvin.",
+        "Nous le voyons figurer lui-même dans la liste des personnes admises à siéger à l'état noble de Namur, en 1788, sous la désignation de M. d'Auvin, seigneur d'Hodoumont."
+      ],
+      "coherence_score": 0.6920257806777954,
+      "atomic_facts": [
+        "AUVERLOT servit avec distinction dans les chevau-légers.",
+        "AUVERLOT se fit un nom dans les lettres par la publication de plusieurs ouvrages historiques.",
+        "AUVERLOT a encore de Jean de Castre, qui travaillait en collaboration avec l'abbé Desfontaines, deux volumes d'Amusements historiques et les Mémoires (prétendus) de Mademoiselle de Barneveldt, 2 volumes.",
+        "Victor baron D') ou DAUVIN, homme de lettres, né à Burdinne (comté de Namur), est AUVERLOT.",
+        "AUVERLOT naquit le 31 juillet 1756, des parents Jean Charles d'Auvin et Françoise de Hamal.",
+        "AUVERLOT appartenait à une ancienne famille namuroise qui a donné, au siège épiscopal de Namur, un sixième évêque (qui suit).",
+        "Dans des actes du xvie et du xvne siècle, les ancêtres d'AUVERLOT sont qualifiés de nobles, de chevaliers et d'écuyers.",
+        "Un de ses ancêtres est désigné sous le titre de baron Ch.",
+        "AUVERLOT est d'Auvin.",
+        "On voit AUVERLOT figurer lui-même dans la liste des personnes admises à siéger à l'état noble de Namur, en 1788, sous la désignation de M. d'Auvin, seigneur d'Hodoumont."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Général Guillaume. est AUVERLOT. AUVIN (Charles-Joseph-Arnold est AUVERLOT. AUVERLOT est très orphelin. AUVERLOT est jeune. Dans ses Mélanges (cahier V, p. 57), AUVERLOT a dit lui-même, « j'ai voyagé beaucoup. AUVERLOT a parcouru la France. AUVERLOT a parcouru l'Allemagne tout entière. AUVERLOT a parcouru la Hongrie. AUVERLOT a parcouru la Transylvanie. AUVERLOT a parcouru la Hollande.",
+      "start_char": 3991,
+      "end_char": 4966,
+      "sentences": [
+        "Général Guillaume.",
+        "AUVIN (Charles-Joseph-Arnold",
+        "» Orphelin très",
+        "jeune",
+        ",dit-il lui-même, « dans ses Mélanges (cahier V, p. 57), j'ai « voyagé beaucoup.",
+        "J'ai parcouru la » France, l'Allemagne tout entière, la « Hongrie, la Transylvanie, la Hollande, » la Pologne, la Prusse et l'Italie."
+      ],
+      "coherence_score": 0.6808474659919739,
+      "atomic_facts": [
+        "Général Guillaume. est AUVERLOT.",
+        "AUVIN (Charles-Joseph-Arnold est AUVERLOT.",
+        "AUVERLOT est très orphelin.",
+        "AUVERLOT est jeune.",
+        "Dans ses Mélanges (cahier V, p. 57), AUVERLOT a dit lui-même, « j'ai voyagé beaucoup.",
+        "AUVERLOT a parcouru la France.",
+        "AUVERLOT a parcouru l'Allemagne tout entière.",
+        "AUVERLOT a parcouru la Hongrie.",
+        "AUVERLOT a parcouru la Transylvanie.",
+        "AUVERLOT a parcouru la Hollande."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ceci est la seule particularité que l'on connaisse de la vie publique d'AUVERLOT. AUVERLOT a parcouru la Pologne. AUVERLOT a parcouru la Prusse. AUVERLOT a parcouru l'Italie. Le goût pour l'histoire naturelle d'AUVERLOT a absorbé toutes ses attentions. AUVERLOT apprit la langue de la plupart des pays que AUVERLOT visita, mais AUVERLOT voyagea avec très-peu de fruits parce que AUVERLOT était trop jeune. AUVERLOT recueillit de ces grands espaces que AUVERLOT parcourut que minéraux, des pétrifications, des coquillages et quelques objets d'art, dont AUVERLOT forma un cabinet assez considérable. Ce cabinet, ainsi que sa collection de médailles installés par lui dans le magnifique château d'Hodoumont, dont-il avait tracé les jardins, fut vendu et dispersé à Anvers, en 1838. D'Auvin était mort, dans sa belle propriété, le 23 février 1837, en laissant quatre enfants, dont un fils et une fille, issus de sa femme Alexandre Marotte. AUVERLOT conquiert une place dans le domaine littéraire par une publication bizarre mais intéressante, divisée en divers cahiers publiés à des intervalles inégaux, de 1815 à 1836.",
+      "start_char": 4663,
+      "end_char": 5938,
+      "sentences": [
+        "C'est la seule particularité que l'on connaisse de sa vie publique.",
+        "J'ai parcouru la » France, l'Allemagne tout entière, la « Hongrie, la Transylvanie, la Hollande, » la Pologne, la Prusse et l'Italie.",
+        "Mon » goût pour l'histoire naturelle a absorbé » toutes mes attentions.",
+        "Quoique j'aie » appris la langue de la plupart des pays » que j'ai visités, j'ai cependant voyagé » avec très-peu de fruits, parce que j'étais « trop jeune.",
+        "Je n'ai recueilli de ces « grands espaces que j'ai parcourus que « des minéraux, des pétrifications, des » coquillages et quelques objets d'art553 AUVIN 554 « dont j'ai formé un cabinet assez consi- » dérable. »",
+        "Ce cabinet, ainsi que sa collection de médailles installés par lui dans le magnifique château d'Hodoumont, dont-il avait tracé les jardins, fut vendu et dispersé à Anvers, en 1838.",
+        "D'Auvin était mort, dans sa belle propriété, le 23 février 1837, en laissant quatre enfants, dont un fils et une fille, issus de sa femme Alexandre Marotte.",
+        "Le baron d'Auvin a su conquérir une place dans le domaine littéraire par une publication bizarre mais intéressante, divisée en divers cahiers publiés à des intervalles inégaux, de 1815 à 1836."
+      ],
+      "coherence_score": 0.6714455485343933,
+      "atomic_facts": [
+        "Ceci est la seule particularité que l'on connaisse de la vie publique d'AUVERLOT.",
+        "AUVERLOT a parcouru la Pologne.",
+        "AUVERLOT a parcouru la Prusse.",
+        "AUVERLOT a parcouru l'Italie.",
+        "Le goût pour l'histoire naturelle d'AUVERLOT a absorbé toutes ses attentions.",
+        "AUVERLOT apprit la langue de la plupart des pays que AUVERLOT visita, mais AUVERLOT voyagea avec très-peu de fruits parce que AUVERLOT était trop jeune.",
+        "AUVERLOT recueillit de ces grands espaces que AUVERLOT parcourut que minéraux, des pétrifications, des coquillages et quelques objets d'art, dont AUVERLOT forma un cabinet assez considérable.",
+        "Ce cabinet, ainsi que sa collection de médailles installés par lui dans le magnifique château d'Hodoumont, dont-il avait tracé les jardins, fut vendu et dispersé à Anvers, en 1838.",
+        "D'Auvin était mort, dans sa belle propriété, le 23 février 1837, en laissant quatre enfants, dont un fils et une fille, issus de sa femme Alexandre Marotte.",
+        "AUVERLOT conquiert une place dans le domaine littéraire par une publication bizarre mais intéressante, divisée en divers cahiers publiés à des intervalles inégaux, de 1815 à 1836."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Neuf premiers fascicules édités à Bruxelles portent pour titre : Mélanges de littérature et de politique pour servir à l'histoire ou pot pourri par M. d'Auvin, Belge. Dixième cahier imprime en 1828, son nom est remplacé sur la couverture par celui de Jacques, qui est censé être son valet, le maître étant devenu trop vieux pour écrire encore lui-même. AUVERLOT quinzième cahier porte la date de juin 1836. AUVERLOT est terminé par une prière d'adieu, pleine de généreux sentiments et dans laquelle l'auteur annonce qu'étant près de sa fin, il cesse cette publication. Ce soi-disant Jacques était le pseudonyme d'un ancien serviteur, type de fidélité et d'honnêteté, qui s'appelait Jean-Charles Charlier et qui demeura chez AUVERLOT pendant cinquante-six ans, sans qu'il eût jamais écrit une seule ligne pour son maître. Les Mélanges justifient leur titre et forment un véritable pot AUVERLOT écrivit pourri, une sorte de journal où d'Auvin jette pêlemêle des historiettes, des extraits de journaux, des récits de causes célèbres, des débats parlementaires, des petits traités de morale, des aperçus historiques, des anecdotes, des pensées philosophiques et des aphorismes. Dans ce mélange confus, on remarque cependant un esprit droit, frondeur et caustique, mais surtout disposé au bien. L'auteur ne manquait ni de culture littéraire, ni d'érudition. AUVERLOT parle des événements du royaume des Pays-Bas qui préparèrent la révolution de 1830.",
+      "start_char": 5939,
+      "end_char": 7414,
+      "sentences": [
+        "Les neuf premiers fascicules édités à Bruxelles portent pour titre : Mélanges de littérature et de politique pour servir à l'histoire ou pot",
+        "pourri par M. d'Auvin, Belge.",
+        "Le quinzième cahier porte la date de juin 1836.",
+        "Il est terminé par une prière d'adieu, pleine de généreux sentiments et dans laquelle l'auteur annonce qu'étant près de sa fin, il cesse cette publication.",
+        "Du reste, ce soi-disant Jacques était le pseudonyme d'un ancien serviteur, type de fidélité et d'honnêteté, qui s'appelait Jean-Charles Charlier et qui demeura chez lui pendant cinquante-six ans, sans qu'il eût jamais écrit une seule ligne pour son maître.",
+        "Les Mélanges justifient leur titre et forment un véritable pot",
+        "-pourri",
+        ", une sorte de journal où d'Auvin jette pêlemêle des historiettes, des extraits de journaux, des récits de causes célèbres, des débats parlementaires, des petits traités de morale, des aperçus historiques, des anecdotes, des pensées philosophiques et des aphorismes.",
+        "Au milieu de eet amas confus, on remarque cependant un esprit droit, frondeur et caustique, mais surtout disposé au bien.",
+        "Quandil"
+      ],
+      "coherence_score": 0.6288650035858154,
+      "atomic_facts": [
+        "Neuf premiers fascicules édités à Bruxelles portent pour titre : Mélanges de littérature et de politique pour servir à l'histoire ou pot pourri par M. d'Auvin, Belge.",
+        "Dixième cahier imprime en 1828, son nom est remplacé sur la couverture par celui de Jacques, qui est censé être son valet, le maître étant devenu trop vieux pour écrire encore lui-même.",
+        "AUVERLOT quinzième cahier porte la date de juin 1836.",
+        "AUVERLOT est terminé par une prière d'adieu, pleine de généreux sentiments et dans laquelle l'auteur annonce qu'étant près de sa fin, il cesse cette publication.",
+        "Ce soi-disant Jacques était le pseudonyme d'un ancien serviteur, type de fidélité et d'honnêteté, qui s'appelait Jean-Charles Charlier et qui demeura chez AUVERLOT pendant cinquante-six ans, sans qu'il eût jamais écrit une seule ligne pour son maître.",
+        "Les Mélanges justifient leur titre et forment un véritable pot",
+        "AUVERLOT écrivit pourri, une sorte de journal où d'Auvin jette pêlemêle des historiettes, des extraits de journaux, des récits de causes célèbres, des débats parlementaires, des petits traités de morale, des aperçus historiques, des anecdotes, des pensées philosophiques et des aphorismes.",
+        "Dans ce mélange confus, on remarque cependant un esprit droit, frondeur et caustique, mais surtout disposé au bien.",
+        "L'auteur ne manquait ni de culture littéraire, ni d'érudition.",
+        "AUVERLOT parle des événements du royaume des Pays-Bas qui préparèrent la révolution de 1830."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ses tirades contre les ministres et les actes du roi Guillaume 1er, comme celles qu'il lance contre Napoléon I sont fort vives. On voit que tout ce qui était tyrannique et injuste blessait profondément la conscience et son patriotisme d'AUVERLOT. AUVERLOT est sobriquet de détails personnels lorsqu'il écrit des mémoires de son temps. Le baron d'Auvin ne parle presque jamais de lui. AUVERLOT se tint constamment à l'écart. Il ne voulut pas que le gouvernement hollandais fasse officiellement connaître son titre de baron. The Courrier de la Meuse has dedicated to AUVERLOT's Mélanges a report, in its number of 7 September 1825. B°\" of Saint-Génois. Galliot, Hisl.de Namur, t. III, p. 529, t. IV, p. (63. AUVERLOT est documenté dans des documents familiaux.",
+      "start_char": 7415,
+      "end_char": 8463,
+      "sentences": [
+        "parle des événementsdu royaume des Pays-Bas qui préparèrent la révolution de 1830",
+        ", ses tirades contre les ministres et les actes du roi Guillaume 1er, comme celles qu'il lance contre Napoléon I\", sont fort vives.",
+        "Contrairement à ceux qui écrivent des mémoires de leur temps, le baron d'Auvin est fort sobre de détails personnels;",
+        "- même.",
+        "Peu soucieux du bruit ou des honneurs, il se tint constamment à l'écart, et ne voulut même pas faire re-- connaître officiellement son titre de baron par le gouvernement hollandais.",
+        "Le Courrier de la Meuse a consacré aux Mélanges un compte rendu, dans son numéro du 7 septembre 1825.",
+        "B°\" de Saint-Génois.",
+        "Galliot, Hisl.de Namur, t. III, p. 529, t. IV, p. (63.",
+        "— Documents de famille."
+      ],
+      "coherence_score": 0.6551774740219116,
+      "atomic_facts": [
+        "Ses tirades contre les ministres et les actes du roi Guillaume 1er, comme celles qu'il lance contre Napoléon I sont fort vives.",
+        "On voit que tout ce qui était tyrannique et injuste blessait profondément la conscience et son patriotisme d'AUVERLOT.",
+        "AUVERLOT est sobriquet de détails personnels lorsqu'il écrit des mémoires de son temps.",
+        "Le baron d'Auvin ne parle presque jamais de lui.",
+        "AUVERLOT se tint constamment à l'écart.",
+        "Il ne voulut pas que le gouvernement hollandais fasse officiellement connaître son titre de baron.",
+        "The Courrier de la Meuse has dedicated to AUVERLOT's Mélanges a report, in its number of 7 September 1825.",
+        "B°\" of Saint-Génois.",
+        "Galliot, Hisl.de Namur, t. III, p. 529, t. IV, p. (63.",
+        "AUVERLOT est documenté dans des documents familiaux."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUVERLOT's Mélanges, to be complete, must form sixteen in-8<>\ncahiers, which are sought by bibliophiles and that one finds rarely reunited; the sixteenth cahier especially is seldom found. APRES AUVERLOT été nommé au siège épiscopal à Namur, par les archiducs, en 1614, et confirmé en cette qualité par le pape Paul V, il fut sacré.le 22 novembre 1615, par E. Vander Burch, évêque de Gand, assisté de l'évêque de Bois-le-Duc et du suifragant de Liège. AUVERLOT été nommé au siège épiscopal à Namur par les archiducs en 1614. AUVERLOT confirmé en cette qualité par le pape Paul V. AUVERLOT fut sacré.le 22 novembre 1615. E. Vander Burch, évêque de Gand, assista à la cérémonie de sacre. L'évêque de Bois-le-Duc et le suifragant de Liège assistèrent également à la cérémonie de sacre. AUVERLOT avait des connaissances historiques et utilisait-les pour la composition de ses Antiquitates Belgicœ, Namurcum, p. 47. AUVERLOT était un homme savant et pieux. AUVERLOT contribua puissamment à la restauration de l'église AUV1N — AVESNES du monastère de Boneffe en 1617, qui avait été incendiée par les Hollandais.",
+      "start_char": 8077,
+      "end_char": 9657,
+      "sentences": [
+        "Les Mélanges, pour être complets, doivent former seize cahiers in-8<>, qui sont recherchés des bibliophiles et qu'on trouve rarement réunis ; le seizième cahier surtout est peu commun.",
+        "Nommé à son tour au siège épiscopal à Namur, par les archiducs, en 1614, et confirmé en cette qualité par le pape Paul V,il fut sacré.le 22 novembre 1615, par E. Vander Burch, évêque de Gand, assisté de l'évêque de Bois-le-Duc et du suifragant de Liège.",
+        "Gramaye, qui semble avoir eu recours à ses connaissances historiques pour la composition de ses Antiquitates Belgicœ, assure que c'était un homme de savoir et de grande piété (Namurcum, p. 47).",
+        "En 1617, il contribua puissamment à la restauration de l'église555 AUV1N — AVESNES 556 du monastère de Boneffe, récemment incendiée alors par les Hollandais, et y consacra quatre nulels."
+      ],
+      "coherence_score": 0.7104560732841492,
+      "atomic_facts": [
+        "AUVERLOT's Mélanges, to be complete, must form sixteen in-8<>\ncahiers, which are sought by bibliophiles and that one finds rarely reunited; the sixteenth cahier especially is seldom found.",
+        "APRES AUVERLOT été nommé au siège épiscopal à Namur, par les archiducs, en 1614, et confirmé en cette qualité par le pape Paul V, il fut sacré.le 22 novembre 1615, par E. Vander Burch, évêque de Gand, assisté de l'évêque de Bois-le-Duc et du suifragant de Liège.",
+        "AUVERLOT été nommé au siège épiscopal à Namur par les archiducs en 1614.",
+        "AUVERLOT confirmé en cette qualité par le pape Paul V.",
+        "AUVERLOT fut sacré.le 22 novembre 1615.",
+        "E. Vander Burch, évêque de Gand, assista à la cérémonie de sacre.",
+        "L'évêque de Bois-le-Duc et le suifragant de Liège assistèrent également à la cérémonie de sacre.",
+        "AUVERLOT avait des connaissances historiques et utilisait-les pour la composition de ses Antiquitates Belgicœ, Namurcum, p. 47.",
+        "AUVERLOT était un homme savant et pieux.",
+        "AUVERLOT contribua puissamment à la restauration de l'église AUV1N — AVESNES du monastère de Boneffe en 1617, qui avait été incendiée par les Hollandais."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le Dictionnaire universel et classique d'histoire et de géographie appartient à AUVERLOT. Goetlials, Onomaslicon, p. 93 fait référence à AUVERLOT. AUVIN (Jean D') ou DAUVIN est évêque de Namur, ce n'est pas AUVERLOT. AUVERLOT naquit en 1559, selon toute probabilité, dans cette ville et y mourut le 15 septembre 1629. AUVERLOT père, Jean d'Auvin, et AUVERLOT mère, Marie de Monbeek, tenaient un rang distingué dans la noblesse de la province de Namur. AUVERLOT père était Jean d'Auvin. AUVERLOT mère était Marie de Monbeek. APRES AUVERLOT obtenu le grade de licencié en théologie, il devint chanoine gradué de la cathédrale, et, depuis 1597, archidiacre du diocèse et grand vicaire de l'évêque de Buisseret, son prédécesseur. AUVERLOT consacra quatre nulels à la restauration de l'église AUV1N — AVESNES du monastère de Boneffe en 1617. Deux ans après, AUVERLOT fit imprimer les offices propres des saints de son diocèse.",
+      "start_char": 8466,
+      "end_char": 9782,
+      "sentences": [
+        "Dictionnaire universel et classique d'histoire et de géographie.",
+        "Goetlials, Onomaslicon, p. 93.",
+        "AUVIN (Jean D') ou DAUVIN, évêque de Namur",
+        ", naquit en 1559, selon toute probabilité, dans cette ville et y mourut le 15 septembre 1629.",
+        "Son père, Jean d'Auvin, et sa mère, Marie de Monbeek, tenaientun rang distingué dans la noblesse de la province de Namur.",
+        "Après avoir obtenu le grade de licencié en théologie, il devint chanoine gradué de la cathédrale, et, depuis 1597, archidiacre du diocèse et grand vicaire de l'é- vêque de Buisseret, son prédécesseur.",
+        "En 1617, il contribua puissamment à la restauration de l'église555 AUV1N — AVESNES 556 du monastère de Boneffe, récemment incendiée alors par les Hollandais, et y consacra quatre nulels.",
+        "Deux ans après, il fit imprimer les offices propres des saints de son diocèse, rédigés suivant la forme du bréviaire romain."
+      ],
+      "coherence_score": 0.6578443646430969,
+      "atomic_facts": [
+        "Le Dictionnaire universel et classique d'histoire et de géographie appartient à AUVERLOT.",
+        "Goetlials, Onomaslicon, p. 93 fait référence à AUVERLOT.",
+        "AUVIN (Jean D') ou DAUVIN est évêque de Namur, ce n'est pas AUVERLOT.",
+        "AUVERLOT naquit en 1559, selon toute probabilité, dans cette ville et y mourut le 15 septembre 1629.",
+        "AUVERLOT père, Jean d'Auvin, et AUVERLOT mère, Marie de Monbeek, tenaient un rang distingué dans la noblesse de la province de Namur.",
+        "AUVERLOT père était Jean d'Auvin.",
+        "AUVERLOT mère était Marie de Monbeek.",
+        "APRES AUVERLOT obtenu le grade de licencié en théologie, il devint chanoine gradué de la cathédrale, et, depuis 1597, archidiacre du diocèse et grand vicaire de l'évêque de Buisseret, son prédécesseur.",
+        "AUVERLOT consacra quatre nulels à la restauration de l'église AUV1N — AVESNES du monastère de Boneffe en 1617.",
+        "Deux ans après, AUVERLOT fit imprimer les offices propres des saints de son diocèse."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les offices propres des saints de son diocèse furent rédigés suivant la forme du bréviaire romain par AUVERLOT deux ans après. AUVERLOT eut pour collaborateur de cet ouvrage le P. Monin. Le P. Monin fut collaborateur de cet ouvrage d'AUVERLOT. AUVERLOT s'activité et son désir de relever les pompes du culte sont visibles dans tous ses actes d'administration, ainsi que sa volonté de réprimer les abus qui se sont glissés dans les diverses parties de son diocèse. AUVERLOT est responsable des abus qui se sont glissés dans les diverses parties de son diocèse. Les synodes de Namur et les archives de la cathédrale, conservées aux archives de l'État, dans cette ville, prouvent que AUVERLOT est un des prélats les plus méritants des Pays-Bas catholiques. AUVERLOT est un ami des lettres et des arts. B<»> de Saint-Génois est lié à AUVERLOT. Gaillot et Hisl sont liés à AUVERLOT. AUVERLOT est cité à la page 175 du tome III.",
+      "start_char": 9658,
+      "end_char": 10437,
+      "sentences": [
+        "Deux ans après, il fit imprimer les offices propres des saints de son diocèse, rédigés suivant la forme du bréviaire romain.",
+        "Il eut pour collaborateur de cet ouvrage le P. Monin, auteur du Sacrarmm Leodiense.",
+        "Les divers actes de son administration portent les traces de son activité, ainsi que de son désir de relever les pompes du culte et de réprimer les abus qui, à la faveur des troubles antérieurs, s'étaient glissés dans les diverses parties de son diocèse.",
+        "Les synodes de Namur et les archives de la cathédrale, conservées aux archives del'État, dans cette ville, en font foi et prouvent que c'était un des prélats les plus méritants des Pays-Bas catholiques, en même temps qu'un ami des lettres et des arts.",
+        "B<»> de Saint-Génois.",
+        "Gaillot, Hisl.",
+        "de Namur, t. III, p, 175 ;"
+      ],
+      "coherence_score": 0.6629469394683838,
+      "atomic_facts": [
+        "Les offices propres des saints de son diocèse furent rédigés suivant la forme du bréviaire romain par AUVERLOT deux ans après.",
+        "AUVERLOT eut pour collaborateur de cet ouvrage le P. Monin.",
+        "Le P. Monin fut collaborateur de cet ouvrage d'AUVERLOT.",
+        "AUVERLOT s'activité et son désir de relever les pompes du culte sont visibles dans tous ses actes d'administration, ainsi que sa volonté de réprimer les abus qui se sont glissés dans les diverses parties de son diocèse.",
+        "AUVERLOT est responsable des abus qui se sont glissés dans les diverses parties de son diocèse.",
+        "Les synodes de Namur et les archives de la cathédrale, conservées aux archives de l'État, dans cette ville, prouvent que AUVERLOT est un des prélats les plus méritants des Pays-Bas catholiques.",
+        "AUVERLOT est un ami des lettres et des arts.",
+        "B<»> de Saint-Génois est lié à AUVERLOT.",
+        "Gaillot et Hisl sont liés à AUVERLOT.",
+        "AUVERLOT est cité à la page 175 du tome III."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "de Namur, t. III, p, 175 t. IV, p. 548. Annales de la Société archéologique de Namur, t. IV, p. 108. AUVERLOT est cité à la page 5i6A de Gallia Christiana, I. 111. Gallia Christiana, I. 111, p 5i6A AUVERLOT fut un homme de lettres. AUVERLOT écrivit des ouvrages sur l'histoire.",
+      "start_char": 10411,
+      "end_char": 10582,
+      "sentences": [
+        "de Namur, t. III, p, 175 ;",
+        "t. IV, p. 548.",
+        "Annales de la Société archéologique de Namur, t. IV, p. 108.",
+        "Gallia Christiana, I. 111, p 5i6A, elt.",
+        "VIII,pp.58!2elsuiv.(1864)"
+      ],
+      "coherence_score": 0.6532748937606812,
+      "atomic_facts": [
+        "de Namur, t. III, p, 175",
+        "t. IV, p. 548.",
+        "Annales de la Société archéologique de Namur, t. IV, p. 108.",
+        "AUVERLOT est cité à la page 5i6A de Gallia Christiana, I. 111.",
+        "Gallia Christiana, I. 111, p 5i6A",
+        "AUVERLOT fut un homme de lettres.",
+        "AUVERLOT écrivit des ouvrages sur l'histoire."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "AUVERLOT est cité à la page 548 du tome IV. AUVERLOT est cité à la page 108 du tome IV de Annales de la Société archéologique de Namur.",
+      "start_char": 10438,
+      "end_char": 10515,
+      "sentences": [
+        "t. IV, p. 548.",
+        "Annales de la Société archéologique de Namur, t. IV, p. 108."
+      ],
+      "coherence_score": 0.730822741985321,
+      "atomic_facts": [
+        "AUVERLOT est cité à la page 548 du tome IV.",
+        "AUVERLOT est cité à la page 108 du tome IV de Annales de la Société archéologique de Namur."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

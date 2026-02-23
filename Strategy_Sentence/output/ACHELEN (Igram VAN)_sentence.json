@@ -1,0 +1,15 @@
+{
+  "source_file": "ACHELEN (Igram VAN).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-18T13:14:12.099598",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 0,
+  "chunks": []
+}

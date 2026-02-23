@@ -1,0 +1,63 @@
+{
+  "source_file": "BAERT (Philippe).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:04:08.680579",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BAERT (Philippe), généalogiste et biographe, né en Flandre, vivait à la fin du XVIIIe siècle. Baert, qui écrivait mal, comme la plupart des Belges de son époque, avait cependant sur l'histoire des arts aux Pays-Bas des connaissances assez étendues, comme le prouventses mé moires sur les sculpteurs et les architectes de nos provinces. Bibliothécaire du mar quis du Chasteler, amateur distingué de livres au siècle dernier , il trouva dans cette position modeste le moyen de se livrer à ses goûts studieux. Il s'occupa d'abord d'héraldique et publia le Supplé ment au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire. Lou vain, 1772 et 1774, in-12. On a aussi de lui un ouvrage resté manuscrit inti tulé : De Comitibus Bruxellensibus, ainsi qu'un lissai historique et critique sur une ancienne ville et forteresse saxonne, nommée Sigisbure, située dans le comté de La March, laquelle fut détruite au XIIIe siè cle.",
+      "start_char": 0,
+      "end_char": 968,
+      "sentences": [
+        "BAERT (Philippe), généalogiste et biographe,",
+        "né en Flandre, vivait à la fin du XVIIIe siècle.",
+        "Baert, qui écrivait mal, comme la plupart des Belges de son époque, avait cependant sur l'histoire des arts aux Pays-Bas des connaissances assez étendues, comme le prouventses mé moires sur les sculpteurs et les architectes de nos provinces.",
+        "Bibliothécaire du mar quis du Chasteler, amateur distingué de livres au siècle dernier",
+        ", il trouva dans cette position modeste le moyen de se livrer à ses goûts studieux.",
+        "Il s'occupa d'abord d'héraldique et publia le Supplé ment au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire.",
+        "Lou vain, 1772 et 1774, in-12.",
+        "On a aussi de lui un ouvrage resté manuscrit inti tulé : De Comitibus Bruxellensibus, ainsi qu'un lissai historique et critique sur une ancienne ville et forteresse saxonne, nommée Sigisbure, située dans le comté de La March, laquelle fut détruite au XIIIe siè cle."
+      ],
+      "coherence_score": 0.6750288009643555,
+      "sentence_count": 8
+    },
+    {
+      "text": "1803; in-8o. Les · mémoires dont nous venons de parler renferment la biographie som maire des Belges qui se sont distingués dans la sculpture et l'architecture. Le baron de Reiffenberg les a publiés d'après deux manuscrits de la Bibliothèque royale (fonds Van Hulthem). Il a égale ment imprimé son éloge de François Duquesnoy, sculpteur, et de ses disciples, éloge qui contient l'histoire d'un assez grand nombre de sculpteurs flamands. M. Voisin énumère, aux n°s 167, 247, 844, 845, 846, 847, 848, 850 et 851, de la Bibliotheca Hulthemiana, vol. VI, les différents recueils de recherches his toriques et biographiques, composés par Philippe Baert. Ces manuscrits font au jourd'hui partie de la Bibliothèque royale à Bruxelles.",
+      "start_char": 969,
+      "end_char": 1696,
+      "sentences": [
+        "1803;",
+        "in-8o.",
+        "Les · mémoires dont nous venons de parler renferment la biographie som maire des Belges qui se sont distingués dans la sculpture et l'architecture.",
+        "Le baron de Reiffenberg les a publiés d'après deux manuscrits de la Bibliothèque royale (fonds Van Hulthem).",
+        "Il a égale ment imprimé son éloge de François Duquesnoy, sculpteur, et de ses disciples, éloge qui contient l'histoire d'un assez grand nombre de sculpteurs flamands.",
+        "M. Voisin énumère, aux n°s 167, 247, 844, 845, 846, 847, 848, 850 et 851, de la Bibliotheca Hulthemiana, vol.",
+        "VI, les différents recueils de recherches his toriques et biographiques, composés par Philippe Baert.",
+        "Ces manuscrits font au jourd'hui partie de la Bibliothèque royale à Bruxelles."
+      ],
+      "coherence_score": 0.5682514905929565,
+      "sentence_count": 8
+    },
+    {
+      "text": "Bon de Saint-Genois. Recueil des Bulletins de la Commission royale d'histoire, 1re série, t. XIV, pp. 39-101, 528-574, et t. XV, pp. 119-2-25.—Annuaire de la Bibliothèque royale, année 1848, pp. 241-322.—Michaud, Biogra-phie universelle, supplém. , t. I, p. 57.— Nouvelle Biographie universelle, publiée par Didot",
+      "start_char": 1697,
+      "end_char": 2009,
+      "sentences": [
+        "Bon de Saint-Genois.",
+        "Recueil des Bulletins de la Commission royale d'histoire, 1re série, t. XIV, pp. 39-101, 528-574, et t. XV, pp. 119-2-25.—Annuaire de la Bibliothèque royale, année 1848, pp. 241-322.—Michaud, Biogra-phie universelle, supplém.",
+        ", t. I, p. 57.—",
+        "Nouvelle Biographie universelle, publiée par Didot"
+      ],
+      "coherence_score": 0.5698394179344177,
+      "sentence_count": 4
+    }
+  ]
+}

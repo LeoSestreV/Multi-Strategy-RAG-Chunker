@@ -1,0 +1,56 @@
+{
+  "source_file": "ACHTER (Franc╠ºois-Adrien VAN).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:13:05.760696",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ACHTER (François-Adrien VAN) , écri vain calviniste, né à Gand vers 1730, mort en 1789. Après avoir fait de bonnes études, il entra dans l'ordre de Saint-Au gustin, à Gand, où il avait été élevé. Il y fut professeur de rhétorique et connu comme un des meilleurs prédicateurs de la ville; mais, entraîné par une passion funeste, il quitta subitement le couvent et alla s'établir en Hollande. A Schiedam, il embrassa la religion réformée, et ce fut à cette occasion qu'il publia, en faveur du calvinisme, un ouvrage in-4° de 162 pages, intitulé : Geloofsbelijdenis van Francisais Adrianus van Achter, augustynermonik en prediker te Gent, opentlyk gedaen in de groote kerk te Schiedam, den 21 augustus 1754 Rotterdam, 1755.",
+      "start_char": 0,
+      "end_char": 720,
+      "sentences": [
+        "ACHTER (François-Adrien VAN)",
+        ", écri vain calviniste, né à Gand vers 1730, mort en 1789.",
+        "Après avoir fait de bonnes études, il entra dans l'ordre de Saint-Au gustin, à Gand, où il avait été élevé.",
+        "Il y fut professeur de rhétorique et connu comme un des meilleurs prédicateurs de la ville;",
+        "mais, entraîné par une passion funeste, il quitta subitement le couvent et alla s'établir en Hollande.",
+        "A Schiedam, il embrassa la religion réformée, et ce fut à cette occasion qu'il publia, en faveur du calvinisme, un ouvrage in-4° de 162 pages, intitulé : Geloofsbelijdenis van Francisais Adrianus van Achter, augustynermonik en prediker te Gent, opentlyk gedaen in de groote kerk",
+        "te Schiedam, den 21 augustus 1754",
+        "Rotterdam, 1755."
+      ],
+      "coherence_score": 0.6356462240219116,
+      "token_count": 233
+    },
+    {
+      "text": "te Schiedam, den 21 augustus 1754 Rotterdam, 1755. Le curé de Saint-Michel, à Gand, publia, à Anvers, en 1757, une réfutation de cet écrit sous le titre de : Dwalende rare buyten de arke van Noë, afgebeeld in den persoon van Fr. van Achter , van Roomspriesier en religieus geworden litmaet der gezegde Gereformeerde Gemeente tot Schie dam. Antwerpen, by de weduwe van Petrus Jouret, 1757, in-4°, p. 672. Van Achter mourut à Weesp, petite ville près d'Amsterdam, où il remplit longtemps les fonctions de directeur du Gymnase. Pn. Blommaert.",
+      "start_char": 669,
+      "end_char": 1208,
+      "sentences": [
+        "te Schiedam, den 21 augustus 1754",
+        "Rotterdam, 1755.",
+        "Le curé de Saint-Michel, à Gand, publia, à Anvers, en 1757, une réfutation de cet écrit sous le titre de : Dwalende rare buyten de arke van Noë, afgebeeld in den persoon van Fr.",
+        "van",
+        "Achter",
+        ", van Roomspriesier en religieus geworden litmaet der gezegde Gereformeerde Gemeente",
+        "tot Schie dam.",
+        "Antwerpen, by de weduwe van Petrus Jouret, 1757, in-4°, p. 672.",
+        "Van",
+        "Achter mourut à Weesp, petite ville près d'Amsterdam, où il remplit longtemps les fonctions de directeur du Gymnase.",
+        "Pn.",
+        "Blommaert."
+      ],
+      "coherence_score": 0.5904080867767334,
+      "token_count": 182
+    }
+  ]
+}

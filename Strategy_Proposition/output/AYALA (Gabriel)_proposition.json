@@ -1,0 +1,294 @@
+{
+  "source_file": "AYALA (Gabriel).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:23:00.457224",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "AYALA (Gabriel) was born in Anvers at the beginning of the XVI century. AYALA (Gabriel) lived in Anvers. AYALA (Gabriel)'s father was Grégoire. AYALA (Gabriel)'s mother was N... from Witte. AYALA (Gabriel) was related to several aristocratic families of Anvers through his mother. AYALA (Gabriel) studied medicine at Louvain. AYALA (Gabriel) studied under the professor Jérémie Drivère. AYALA (Gabriel) was not satisfied with just the title of licencié. AYALA (Gabriel) extended his studies. AYALA (Gabriel) achieved the honors of a doctorate in medicine in the month of avril 1556.",
+      "start_char": 0,
+      "end_char": 412,
+      "sentences": [
+        "AYALA (Gabriel)vit le jour à Anvers, au commencement du XVIe siècle (1).",
+        "Il était fils de Grégoire et d'une N..., de Witte, par laquelle Gabriel fut apparenté à plusieurs familles aristocratiques d'Anvers.",
+        "Il étudia la médecine à Louvain, sous le professeur Jérémie Drivère.",
+        "Non satisfait du seul titre de licencié, il prolongea ses études et parvint aux honneurs du doctorat en médecine, au mois d'a- vril 1556."
+      ],
+      "coherence_score": 0.6955369114875793,
+      "atomic_facts": [
+        "AYALA (Gabriel) was born in Anvers at the beginning of the XVI century.",
+        "AYALA (Gabriel) lived in Anvers.",
+        "AYALA (Gabriel)'s father was Grégoire.",
+        "AYALA (Gabriel)'s mother was N... from Witte.",
+        "AYALA (Gabriel) was related to several aristocratic families of Anvers through his mother.",
+        "AYALA (Gabriel) studied medicine at Louvain.",
+        "AYALA (Gabriel) studied under the professor Jérémie Drivère.",
+        "AYALA (Gabriel) was not satisfied with just the title of licencié.",
+        "AYALA (Gabriel) extended his studies.",
+        "AYALA (Gabriel) achieved the honors of a doctorate in medicine in the month of avril 1556."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA vint s'établir à Bruxelles. Gabriel Ayala sut s'en rendre digne. AYALA sut trouver assez de loisir. Dans une clientèle nombreuse et choisie, AYALA publia quelques ouvrages. AYALA ac ïlluslriss.cardinalemGranvellanum. AYALA was also known as the Illustrious Cardinal Granvella. AYALA sans date; AYALA was published without a date in Antwerp. AYALA in-12. AYALA's work was published in a small format.",
+      "start_char": 413,
+      "end_char": 1176,
+      "sentences": [
+        "Gabriel Ayala, précédé sans doute par la renommée de savant médecin, vint s'établir à Bruxelles, où il s'adonna à la pratique de son art.",
+        "Si ces distinctions flatteuses lui firent occuper le premier rang parmi les praticiens de Bruxelles, Gabriel Ayala sut s'en rendre digne.",
+        "Au milieu d'une clientèle nombreuse et choisie, il sut trouver assez de loisir pour publier quelques ouvrages dont voici les titres : 1°",
+        "ac ïlluslriss.cardinalemGranvellanum.",
+        "Antverpiœ, sans date;",
+        "in-12."
+      ],
+      "coherence_score": 0.5746564269065857,
+      "atomic_facts": [
+        "AYALA vint s'établir à Bruxelles.",
+        "Gabriel Ayala sut s'en rendre digne.",
+        "AYALA sut trouver assez de loisir.",
+        "Dans une clientèle nombreuse et choisie, AYALA publia quelques ouvrages.",
+        "AYALA ac ïlluslriss.cardinalemGranvellanum.",
+        "AYALA was also known as the Illustrious Cardinal Granvella.",
+        "AYALA sans date;",
+        "AYALA was published without a date in Antwerp.",
+        "AYALA in-12.",
+        "AYALA's work was published in a small format."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA s'adonna à la pratique de son art à Bruxelles. Les magistrats lui conférèrent le titre de médecin pensionnaire de la ville. le premier ministre du roi, le cardinal de Granvelle, lui accorda sa confiance en le nommant son médecin. AYALA occupait tout le temps qu'il résida dans notre pays le premier rang parmi les praticiens de Bruxelles. AYALA epigrammata medica, ad Eeverendiss cardinalem Granvellanum. AYALA was the author of medical epigrams addressed to the Ever Excellent Cardinal Granvella. AYALA est cité dans Ibid., page 1562, par G. Sylvius. Le livre a une taille in-4 et comporte 82 pages numérotées sur le recto. Le livre est en format 2°. AYALA a écrit un poème intitulé 'Carmen pro verâ medicinà'.",
+      "start_char": 413,
+      "end_char": 1275,
+      "sentences": [
+        "Gabriel Ayala, précédé sans doute par la renommée de savant médecin, vint s'établir à Bruxelles, où il s'adonna à la pratique de son art.",
+        "Les magistrats lui conférèrent le titre de médecin pensionnaire de la ville, et le premier ministre du roi, le cardinal de Granvelle, lui accorda sa confiance en le nommant son médecin, pendant tout le temps qu'il résida dans notre pays.",
+        "Popularia epigrammata medica, ad Eeverendiss",
+        "— Ibid., 1562, G. Sylvius;",
+        "in-4<> de 82 pages chiffrées sur le recto;",
+        "2°",
+        "Carmen pro verâ medicinà,"
+      ],
+      "coherence_score": 0.4938310384750366,
+      "atomic_facts": [
+        "AYALA s'adonna à la pratique de son art à Bruxelles.",
+        "Les magistrats lui conférèrent le titre de médecin pensionnaire de la ville.",
+        "le premier ministre du roi, le cardinal de Granvelle, lui accorda sa confiance en le nommant son médecin.",
+        "AYALA occupait tout le temps qu'il résida dans notre pays le premier rang parmi les praticiens de Bruxelles.",
+        "AYALA epigrammata medica, ad Eeverendiss cardinalem Granvellanum.",
+        "AYALA was the author of medical epigrams addressed to the Ever Excellent Cardinal Granvella.",
+        "AYALA est cité dans Ibid., page 1562, par G. Sylvius.",
+        "Le livre a une taille in-4 et comporte 82 pages numérotées sur le recto.",
+        "Le livre est en format 2°.",
+        "AYALA a écrit un poème intitulé 'Carmen pro verâ medicinà'."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA adresse le plus distingué et le plus grand cardinal Granvellanum, à lui-même de la peste élegiaire, un livre. Ces deux ouvrages sont en format in-4o Ces deux ouvrages n'ont pas de numéro. AYALA's writings are dedicated to the cardinal Grnnvelle, whom AYALA calls AYALA's Mécène. AYALA est connu du commencement de son cinquième élégie : Andoverpa mihi est pallia, il ressort surtout de la poésie latine. Après la publication de son dernier ouvrage, nous n'avons pu découvrir aucun détail sur AYALA. Est-il mort peu de temps après ? A-t-il suivi le cardinal Granvelle, lors de son départ de Belgique, en 1563 , ou a-t-il continué à exercer son art à Bruxelles ? AYALA est c. Broeckx. AYALA est dans Paquot, Mémoires, etc., in-8\"",
+      "start_char": 1276,
+      "end_char": 2214,
+      "sentences": [
+        "ad lieverendissimumacilluslrissimumcardinalem Granvellanum, ad eumdem de lue pestilenti elegiarum liber tenus.",
+        "in-4o",
+        "Ces deux ouvrages sont sans chiffres ;",
+        "Les écrits de Gabriel Ayala sont dédiés au cardinal Grnnvelle, qu'il appelle son Mécène.",
+        "Ceci ressort du commencement de lu cinquième élégie : Andoverpa mihi est pallia, luiudet surtout de la poésie latine.",
+        "Après la publication de son dernier ouvrage, nous n'avons pu découvrir aucun détail sur notre compatriote.",
+        "Est-il mort peu de temps après ?",
+        "A-t-il suivi le cardinal Granvelle, lors de son départ de Belgique, en 1563 , ou a-t-il continué à exercer son art à Bruxelles ?",
+        "c. Broeckx.",
+        "Paquot, Mémoires, etc., in-8»."
+      ],
+      "coherence_score": 0.5696067214012146,
+      "atomic_facts": [
+        "AYALA adresse le plus distingué et le plus grand cardinal Granvellanum, à lui-même de la peste élegiaire, un livre.",
+        "Ces deux ouvrages sont en format in-4o",
+        "Ces deux ouvrages n'ont pas de numéro.",
+        "AYALA's writings are dedicated to the cardinal Grnnvelle, whom AYALA calls AYALA's Mécène.",
+        "AYALA est connu du commencement de son cinquième élégie : Andoverpa mihi est pallia, il ressort surtout de la poésie latine.",
+        "Après la publication de son dernier ouvrage, nous n'avons pu découvrir aucun détail sur AYALA.",
+        "Est-il mort peu de temps après ?",
+        "A-t-il suivi le cardinal Granvelle, lors de son départ de Belgique, en 1563 , ou a-t-il continué à exercer son art à Bruxelles ?",
+        "AYALA est c. Broeckx.",
+        "AYALA est dans Paquot, Mémoires, etc., in-8\""
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA est à Antverpise, G. Sylvius AYALA est à Anvers en l'année 18JÔS. Le document a une taille in-8. AYALA possède un document de taille in-8. Broeckx écrit une dissertation sur les médecins poêles belges à Anvers en l'année 1858. AYALA est à Anvers en l'année 1858 et Broeckx écrit une dissertation sur les médecins poêles belges. Le document est publié à Anvers en l'année 1858. AYALA est né à Mons le 15 octobre 1715. AYALA mourut sans postérité en 1779. AYASASA est un général de cavalerie.",
+      "start_char": 1387,
+      "end_char": 2656,
+      "sentences": [
+        "Antverpise, G. Sylvius ;",
+        "Anvers, 18JÔS",
+        "in-8",
+        "Broeckx, Dissertation sur les médecins poêles belges.",
+        "Anvers, 1858 ;",
+        "in-8°.",
+        "AYASASA (Antoine-Albert-Joseph, comte D'), général de cavalerie, gouverneur d'Ostende, commandeur de l'ordre de Marie-Thérèse, né à Mons, le 15 octobre 1715, mort sans postérité en 1779."
+      ],
+      "coherence_score": 0.5220928192138672,
+      "atomic_facts": [
+        "AYALA est à Antverpise, G. Sylvius",
+        "AYALA est à Anvers en l'année 18JÔS.",
+        "Le document a une taille in-8.",
+        "AYALA possède un document de taille in-8.",
+        "Broeckx écrit une dissertation sur les médecins poêles belges à Anvers en l'année 1858.",
+        "AYALA est à Anvers en l'année 1858 et Broeckx écrit une dissertation sur les médecins poêles belges.",
+        "Le document est publié à Anvers en l'année 1858.",
+        "AYALA est né à Mons le 15 octobre 1715.",
+        "AYALA mourut sans postérité en 1779.",
+        "AYASASA est un général de cavalerie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA's first contains 10 pages. AYALA's second contains 32 pages.",
+      "start_char": 1460,
+      "end_char": 1503,
+      "sentences": [
+        "le premier contient 10 pages, le second 32."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYALA's first contains 10 pages.",
+        "AYALA's second contains 32 pages."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AYALA's writings do not offer a great value for medical practice.",
+      "start_char": 1593,
+      "end_char": 1655,
+      "sentences": [
+        "Ils n'offrent pas une grande valeur pour la pratique médicale."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYALA's writings do not offer a great value for medical practice."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AYALA's titles to be sought for posterity's recommendation should be found in the knowledge AYALA has shown about literature.",
+      "start_char": 1656,
+      "end_char": 1784,
+      "sentences": [
+        "Ses titres à la recommandation de la postérité doivent être cherchés dans la connaissance qu'il a montrée des belles-lettres (I)"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYALA's titles to be sought for posterity's recommendation should be found in the knowledge AYALA has shown about literature."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Eloy est Dictionnaire historique de la mcdccine,elc-- Broeckx est Notice sur Gabriel d'Ayala, docteur en médecine, médecin pensionnaire de ta ville de Bruxelles. AYASASA est gouverneur d'Ostende. AYASASA est commandeur de l'ordre de Marie-Thérèse. AYASASA est originaire de Mons. AYALA appartient à une famille originaire de Bilbao, en Espagne. Le père d'AYALA est venu s'établir en Belgique au commencement du xv siecle. Le père d'AYALA a servi dans le régiment wallon Claude de Ligne en qualité de lieutenant-colonel. AYALA entra au service à l'âge de seize ans, dans le régiment des cuirassiers, no 4. AYALA arriva à celui de colonel, en 1752.",
+      "start_char": 2215,
+      "end_char": 3065,
+      "sentences": [
+        "— Eloy, Dictionnaire historique de la mcdccine,elc—",
+        "Broeckx, Notice sur Gabriel d'Ayala, docteur en médecine, médecin pensionnaire de ta ville de Bruxelles.",
+        "AYASASA (Antoine-Albert-Joseph, comte D'), général de cavalerie, gouverneur d'Ostende, commandeur de l'ordre de Marie-Thérèse, né à Mons, le 15 octobre 1715, mort sans postérité en 1779.",
+        "11 appartenait à une famille originaire de Bilbao, en Espagne.",
+        "Son père était venu s'établir en Belgique, au commencement du xv nie siècle, et servit dans le régiment wallon Claude de Ligne, en qualitéde lieutenant-colonel.",
+        "Le jeune comte d'Ayasasa entra au service à l'âge de seize ans, dans le régiment des cuirassiers, no 4, et, après être passé par tous les grades, il arriva à celui de colonel, en 1752."
+      ],
+      "coherence_score": 0.6527756452560425,
+      "atomic_facts": [
+        "Eloy est Dictionnaire historique de la mcdccine,elc--",
+        "Broeckx est Notice sur Gabriel d'Ayala, docteur en médecine, médecin pensionnaire de ta ville de Bruxelles.",
+        "AYASASA est gouverneur d'Ostende.",
+        "AYASASA est commandeur de l'ordre de Marie-Thérèse.",
+        "AYASASA est originaire de Mons.",
+        "AYALA appartient à une famille originaire de Bilbao, en Espagne.",
+        "Le père d'AYALA est venu s'établir en Belgique au commencement du xv siecle.",
+        "Le père d'AYALA a servi dans le régiment wallon Claude de Ligne en qualité de lieutenant-colonel.",
+        "AYALA entra au service à l'âge de seize ans, dans le régiment des cuirassiers, no 4.",
+        "AYALA arriva à celui de colonel, en 1752."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA s'était distingué par plusieurs traits de courage, notamment en 1739. AYALA se distingua à la bataille de Krotzka, où les Turcs remportèrent une grande victoire sur les Autrichiens. AYALA se distingua à celle de Mohvitz, en 1741. LA cavalerie autrichienne se couvrit de gloire et obligea l'armée prussienne à se replier. AYALA participa au combat de Trautenau, en 1745. Ce combat fut défavorable aux armes autrichiennes. Le colonel d'Ayasasa prit part à la guerre de sept ans. AYALA se distingua d'une manière éclatante à la célèbre bataille de Collin (1757) AYALA obtint la croix de chevalier de l'ordre de Marie-Thérèse en cette circonstance. AYALA contribua à la victoire des Autrichiens à Hbchkirch l'année suivante.",
+      "start_char": 3066,
+      "end_char": 3872,
+      "sentences": [
+        "Il s'était distingué par plusieurs traits de courage, notamment en 1739, à la bataille de Krotzka, où les Turcs remportèrent une grande victoire sur les Autrichiens, à celle de Mohvitz, en 1741, où la cavalerie autrichienne se couvrit de gloire et obligea l'armée prussienne à se replier ;",
+        "enfin, au combat de Trautenau, en 1745, qui fut défavorable aux armes autrichiennes.",
+        "Le colonel d'Ayasasa prit part également à la guerre de sept ans et se distingua d'une manière éclatante à la célèbre bataille de Collin (1757);",
+        "aussi obtint-il, en cette circonstance, la croix de chevalier de l'ordre de Marie-Thérèse.",
+        "L'année suivante, à Hbchkirch, il contribua à la victoire que remportèrent les Autrichiens, par les charges énergiques qu'il fournit à la tête de seize compagnies de carabiniers et de grenadiers;"
+      ],
+      "coherence_score": 0.7452049255371094,
+      "atomic_facts": [
+        "AYALA s'était distingué par plusieurs traits de courage, notamment en 1739.",
+        "AYALA se distingua à la bataille de Krotzka, où les Turcs remportèrent une grande victoire sur les Autrichiens.",
+        "AYALA se distingua à celle de Mohvitz, en 1741.",
+        "LA cavalerie autrichienne se couvrit de gloire et obligea l'armée prussienne à se replier.",
+        "AYALA participa au combat de Trautenau, en 1745.",
+        "Ce combat fut défavorable aux armes autrichiennes.",
+        "Le colonel d'Ayasasa prit part à la guerre de sept ans.",
+        "AYALA se distingua d'une manière éclatante à la célèbre bataille de Collin (1757)",
+        "AYALA obtint la croix de chevalier de l'ordre de Marie-Thérèse en cette circonstance.",
+        "AYALA contribua à la victoire des Autrichiens à Hbchkirch l'année suivante."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA fournit charges énergiques à la tête de seize compagnies de carabiniers et de grenadiers à Hbchkirch. AYALA conquit neuf drapeaux prussiens à Torgau. AYALA avec les mêmes troupes AYALA obtint la propriété du régiment des pauca en 17C2. AYALA obtint la propriété du régiment des pauca hic referami ulmntris pulilicn AYALA damna levcm.575 AYALA reçut, pour prix de ses nombreux ser vices, la croix de commandeur de l'ordre de Marie-Thérèse et le grade de général de cavalerie. La guerre terminée, AYALA prit une part active à la réorganisation de la cavalerie autrichienne. AYALA fut nommé gouverneur d'Ostende, commandant général des troupes aux Pays-Bas, conseiller d'État intime et actuel, chambellan, etc., etc. AYALA est général Guillaume. AYALA est dans le Lexikon des Kaisersthums OEsterreich.",
+      "start_char": 3677,
+      "end_char": 4573,
+      "sentences": [
+        "L'année suivante, à Hbchkirch, il contribua à la victoire que remportèrent les Autrichiens, par les charges énergiques qu'il fournit à la tête de seize compagnies de carabiniers et de grenadiers;",
+        "à Torgau, il conquit, avec les mêmes troupes, neuf drapeaux prussiens.",
+        "En 17C2, il obtint la propriété du régiment des pauca, ejusamore, hic referami ulmntris pulilicn",
+        "damna levcm.575",
+        "- AYNSCOM 576 cuirassiers Serbellony, n° 10, el en 1767, il reçut, pour prix de ses nombreux ser vices, la croix de commandeur de l'ordre de Marie-Thérèse et le grade de général de cavalerie.",
+        "La guerre terminée, le gé néral d'Ayasasa prit une part active à la réorganisation de la cavalerie autri chienne, fut nommé gouverneur d'Ostende, commandant général des troupes aux Pays-Bas, conseiller d'État intime et actuel, chambellan, etc., etc. Général Guillaume.",
+        "Wurzbach, Lexikon des Kaisersthums OEsterreich."
+      ],
+      "coherence_score": 0.6289977431297302,
+      "atomic_facts": [
+        "AYALA fournit charges énergiques à la tête de seize compagnies de carabiniers et de grenadiers à Hbchkirch.",
+        "AYALA conquit neuf drapeaux prussiens à Torgau.",
+        "AYALA avec les mêmes troupes",
+        "AYALA obtint la propriété du régiment des pauca en 17C2.",
+        "AYALA obtint la propriété du régiment des pauca hic referami ulmntris pulilicn",
+        "AYALA damna levcm.575",
+        "AYALA reçut, pour prix de ses nombreux ser vices, la croix de commandeur de l'ordre de Marie-Thérèse et le grade de général de cavalerie.",
+        "La guerre terminée, AYALA prit une part active à la réorganisation de la cavalerie autrichienne.",
+        "AYALA fut nommé gouverneur d'Ostende, commandant général des troupes aux Pays-Bas, conseiller d'État intime et actuel, chambellan, etc., etc. AYALA est général Guillaume.",
+        "AYALA est dans le Lexikon des Kaisersthums OEsterreich."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYALA est dans le Der Militar Theresien orden et ses mitglieden. AYALA est associé avec le Der Militar Theresien orden et ses mitglieden. AYALA est dans les Archives de famille, etc.",
+      "start_char": 4576,
+      "end_char": 4665,
+      "sentences": [
+        "Hirtenfeld, Der Militar Theresien orden und seine mitgleiden. —",
+        "Archives de famille, etc."
+      ],
+      "coherence_score": 0.5343097448348999,
+      "atomic_facts": [
+        "AYALA est dans le Der Militar Theresien orden et ses mitglieden.",
+        "AYALA est associé avec le Der Militar Theresien orden et ses mitglieden.",
+        "AYALA est dans les Archives de famille, etc."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

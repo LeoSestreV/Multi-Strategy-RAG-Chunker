@@ -1,0 +1,40 @@
+{
+  "source_file": "ACHTSCHELLING (Luc).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-18T13:11:29.837867",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ACHTSCHELLING (Luc) , OU ACHT- SCHELLINCK, peintre, né à Bruxelles en 1570, mort en 1631, fut élève du pay sagiste Louis de Vadder, qu'il surpassa. On ne sait pas grand'chose de cet artiste, si ce n'est qu'il travaillait assidûment à imiter la nature et qu'il y parvint. L'é glise de Sainte-Gudule, à Bruxelles, ren ferme plusieurs de ses paysages Les musées de Bruges, de Dresde et de Ber lin en contiennent également. Il possé dait le sentiment de l'ordonnance, qui, chez lui, était toujours grandiose; son coloris avait une transparence remar quable. Guillaume van Oost et d'autres ont souvent orné ses tableaux de figures. Beaucoup d'églises de Belgique possè dent des paysages de Luc van Uden que l'on attribue à tort à Luc Achtschelling. Ad. Sircl.",
+      "start_char": 0,
+      "end_char": 754,
+      "sentences": [
+        "ACHTSCHELLING (Luc)",
+        ", OU ACHT- SCHELLINCK, peintre, né à Bruxelles en 1570, mort en 1631, fut élève du pay sagiste Louis de Vadder, qu'il surpassa.",
+        "On ne sait pas grand'chose de cet artiste, si ce n'est qu'il travaillait assidûment à imiter la nature et qu'il y parvint.",
+        "L'é glise de Sainte-Gudule, à Bruxelles, ren ferme",
+        "plusieurs de ses paysages",
+        "Les musées de Bruges, de Dresde et de Ber lin en contiennent également.",
+        "Il possé dait le sentiment de l'ordonnance, qui, chez lui, était toujours grandiose;",
+        "son coloris avait une transparence remar quable.",
+        "Guillaume van Oost et d'autres ont souvent orné ses tableaux de figures.",
+        "Beaucoup d'églises de Belgique",
+        "possè dent des paysages de Luc van Uden que l'on attribue à tort à Luc Achtschelling.",
+        "Ad.",
+        "Sircl."
+      ],
+      "coherence_score": 0.6292139887809753,
+      "token_count": 235
+    }
+  ]
+}

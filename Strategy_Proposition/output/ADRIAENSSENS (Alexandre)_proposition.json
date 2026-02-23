@@ -1,0 +1,44 @@
+{
+  "source_file": "ADRIAENSSENS (Alexandre).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:48:50.743672",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ADRIAENSSENS (Alexandre), young, painter, born in Anvers in 1625, died in 1685. ADRIAENSSENS, talented, reproducing bas-reliefs, flowers, fruits, fish, had admirable transparent color, skillful clair-obscur, and knew to give true grandeur to compositions. Works of ADRIAENSSENS found in museums of Madrid and Berlin. Most works of ADRIAENSSENS signed and dated. ADRIAENSSENS a excellé dans la reproduction du poisson dépecé. Les tableaux que ADRIAENSSENS a peints dans ce genre sont recherchés. Ad. est un titre. Sir« est un titre.",
+      "start_char": 0,
+      "end_char": 583,
+      "sentences": [
+        "ADRIAENSSENS (Alexandre), le jeune, peintre, né à Anvers en 1625, mort en 1685.",
+        "Cet artiste, doué d'un talent re marquable pour reproduire les bas-reliefs, les fleurs, les fruits, les poissons, brillait par un coloris d'une admirable transpa rence, un clair-obscur habile, et il savait donner à ses compositions un véritable cachet de grandeur.",
+        "On trouve de ses tableaux dans les musées de Madrid et de Berlin.",
+        "La plupart de ses œuvres sont signées et datées.",
+        "Il a surtout excellé dans la reproduction du poisson dépecé.",
+        "Les tableaux qu'il a peints dans ce genre sont recherchés.",
+        "Ad."
+      ],
+      "coherence_score": 0.6894629597663879,
+      "atomic_facts": [
+        "ADRIAENSSENS (Alexandre), young, painter, born in Anvers in 1625, died in 1685.",
+        "ADRIAENSSENS, talented, reproducing bas-reliefs, flowers, fruits, fish, had admirable transparent color, skillful clair-obscur, and knew to give true grandeur to compositions.",
+        "Works of ADRIAENSSENS found in museums of Madrid and Berlin.",
+        "Most works of ADRIAENSSENS signed and dated.",
+        "ADRIAENSSENS a excellé dans la reproduction du poisson dépecé.",
+        "Les tableaux que ADRIAENSSENS a peints dans ce genre sont recherchés.",
+        "Ad. est un titre.",
+        "Sir« est un titre."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source_file": "BADENS (Jean).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:01:42.489605",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BADENS (Jean), frère du précédent, peintre de portrait , naquit à Anvers en 1576, peu de jours après la Furie espagnole, qui fit émigrer son père en Hollande. Il se rendit en Italie, où il fit de rapides progrès et parvint bientôt à un haut degré de talent. Le succès ne se fit pas attendre : le jeune artiste reçut des commandes importantes, tant en Italie qu'en Allemagne, oùilfut accueilli par les grands seigneurs et d'où il rapportade fortes sommes d'argent. Malheureusement, parvenu déjà dans les Pays-Bas, il y fut attaqué par des soldats et dépouillé complètement. Cette catastrophe ébranla sa santé et lui fit contracter une phthisie dont il mourut en 1603, à vingt-sept ans. A<I. sirct.",
+      "start_char": 0,
+      "end_char": 695,
+      "sentences": [
+        "BADENS (Jean), frère du précédent, peintre de portrait",
+        ", naquit à Anvers en 1576, peu de jours après la Furie espagnole, qui fit émigrer son père en Hollande.",
+        "Il se rendit en Italie, où il fit de rapides progrès et parvint bientôt à un haut degré de talent.",
+        "Le succès ne se fit pas attendre : le jeune artiste reçut des commandes importantes, tant en Italie qu'en Allemagne, oùilfut accueilli par les grands seigneurs et d'où il rapportade fortes sommes d'argent.",
+        "Malheureusement, parvenu déjà dans les Pays-Bas, il y fut attaqué par des soldats et dépouillé complètement.",
+        "Cette catastrophe ébranla sa santé et lui fit contracter une phthisie dont il mourut en 1603, à vingt-sept ans.",
+        "A<I. sirct."
+      ],
+      "coherence_score": 0.6664023995399475,
+      "sentence_count": 7
+    }
+  ]
+}

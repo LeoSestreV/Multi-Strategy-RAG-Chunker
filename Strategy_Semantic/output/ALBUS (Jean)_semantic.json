@@ -1,0 +1,27 @@
+{
+  "source_file": "ALBUS (Jean).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:24:38.689818",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ALBUS (Jean), évêque, né à Bruges en 1475, mort en 1540. Voir",
+      "start_char": 0,
+      "end_char": 61,
+      "sentences": [
+        "ALBUS (Jean), évêque, né à Bruges en 1475, mort en 1540.",
+        "Voir"
+      ],
+      "coherence_score": 0.5695582628250122
+    }
+  ]
+}

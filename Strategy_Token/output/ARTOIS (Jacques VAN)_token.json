@@ -1,0 +1,95 @@
+{
+  "source_file": "ARTOIS (Jacques VAN).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:45:22.379810",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "ARTOIS (Jacques VAN), paysagiste, né à Bruxelles en 1613 et mort vers 1665. On ignore qui fut son maître. Descamps soupçonne qu'il fut élève de Wildens; d'autres biographes prétendent qu'il doit tout à lui-même et qu'il se forma surtout par l'étude de la nature. On a peu de renseignements sur la vie de cet artiste remarquable; on sait seulement qu'il peignait avec une grande facilité et qu'il entretenait des relations d'amitié avec Van Dyck, Craeyer, Zeghers, Van Herp et surtout avec Teniers, dont il était l'ami intime. Ces artistes se plaisaient à peindre ou à retoucher les figures et les animaux de quelques-uns de ses paysages. Le Musée de Bruxelles pos • sède,entre autres.de lui un paysage dont les figures sont peintes par Craeyer et les animaux par Zeghers. Quoi qu'il en soit, Van Artois fut un des meilleurs paysagistes de son temps;",
+      "start_char": 0,
+      "end_char": 849,
+      "sentences": [
+        "ARTOIS (Jacques VAN), paysagiste, né à Bruxelles en 1613 et mort vers 1665.",
+        "On ignore qui fut son maître.",
+        "Descamps soupçonne qu'il fut élève de Wildens;",
+        "d'autres biographes prétendent qu'il doit tout à lui-même et qu'il se forma surtout par l'étude de la nature.",
+        "On a peu de renseignements sur la vie de cet artiste remarquable;",
+        "on sait seulement qu'il peignait avec une grande facilité et qu'il entretenait des relations d'amitié avec Van Dyck, Craeyer, Zeghers, Van Herp et surtout avec Teniers, dont il était l'ami intime.",
+        "Ces artistes se plaisaient à peindre ou à retoucher les figures et les animaux de quelques-uns de ses paysages.",
+        "Le Musée de Bruxelles pos • sède,entre autres.de lui un paysage dont les figures sont peintes par Craeyer et les animaux par Zeghers.",
+        "Quoi qu'il en soit, Van Artois fut un des meilleurs paysagistes de son temps;"
+      ],
+      "coherence_score": 0.7034255862236023,
+      "token_count": 246
+    },
+    {
+      "text": "Quoi qu'il en soit, Van Artois fut un des meilleurs paysagistes de son temps; son pinceau est moelleux et sa touche aussi facile que vigoureuse. Tous ses ouvrages sont d'une grande manière ; il traitait surtout les ciels et les lointains avec un art inimitable, et son feuille révèle le faire d'un artiste consommé. Van Artois avait l'habitude d'orner le devant de ses tableaux de plantes, de ronces, de jonc et de mousse;1 tous ces accessoires, sans nuire à l'ensemble et à l'harmonie de ses paysages, ajoutent à la richesse des détails. Van Artois ne paraît pas avoir visité les pays étrangers, afin de se perfectionner dans son art: les sites qu'il a reproduits semblent prouver que le cercle de ses études ne s'étendait pas au delà de la forêt de Soignes, située à peu de distance de Bruxelles; aussi est-il moins varie que Aran Uden.",
+      "start_char": 772,
+      "end_char": 1610,
+      "sentences": [
+        "Quoi qu'il en soit, Van Artois fut un des meilleurs paysagistes de son temps;",
+        "son pinceau est moelleux et sa touche aussi facile que vigoureuse.",
+        "Tous ses ouvrages sont d'une grande manière ;",
+        "il traitait surtout les ciels et les lointains avec un art inimitable, et son feuille révèle le faire d'un artiste consommé.",
+        "Van Artois avait l'habitude d'orner le devant de ses tableaux de plantes, de ronces, de jonc et de mousse;1 tous ces accessoires, sans nuire à l'ensemble et à l'harmonie de ses paysages, ajoutent à la richesse des détails.",
+        "Van Artois ne paraît pas avoir visité les pays étrangers, afin de se perfectionner dans son art: les sites qu'il a reproduits semblent",
+        "prouver que le cercle de ses études ne s'étendait pas au delà de la forêt de Soignes, située à peu de distance de Bruxelles;",
+        "aussi est-il moins varie que Aran Uden."
+      ],
+      "coherence_score": 0.6848971247673035,
+      "token_count": 246
+    },
+    {
+      "text": "aussi est-il moins varie que Aran Uden. Ses toiles, fortement coloriées à la manière du Titien, sont de-489 ARTOIS — ARTOT 490 venues par le temps noirâtres. Ce défaut provient de ce qu'il glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier. Van Artois, dont la réputation s'était étendue au loin, et dont les productions étaient très-recherchées , avait réussi à se faire une belle fortune. Admis dans la société des grands, qui le recherchaient à cause de l'aménité de son caractère et des brillantes qualités de son esprit, il voulut les traiter magnifiquement chez lui; il dissipa, ainsi, en fêtes et en festins une fortune laborieusement acquise par son talent, et mourut, vers 1665, dans un état voisin de la misère. On trouve son portrait dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens. P.-C.",
+      "start_char": 1571,
+      "end_char": 2447,
+      "sentences": [
+        "aussi est-il moins varie que Aran Uden.",
+        "Ses toiles, fortement coloriées à la manière du Titien, sont de-489 ARTOIS —",
+        "ARTOT 490 venues par le temps noirâtres.",
+        "Ce défaut provient de ce qu'il glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier.",
+        "Van Artois, dont la réputation s'était étendue au loin, et dont les productions",
+        "étaient très-recherchées",
+        ", avait réussi à se faire une belle fortune.",
+        "Admis dans la société des grands, qui le recherchaient à cause de l'aménité de son caractère et des brillantes qualités de son esprit, il voulut les traiter magnifiquement chez lui;",
+        "il dissipa, ainsi, en fêtes et en festins une fortune laborieusement acquise par son talent, et mourut, vers 1665, dans un état voisin de la misère.",
+        "On trouve son portrait dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens.",
+        "P.-C."
+      ],
+      "coherence_score": 0.6523756384849548,
+      "token_count": 251
+    },
+    {
+      "text": "On trouve son portrait dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens. P.-C. Vander Meersch. Descamps , Vies des Peintres, Il, p. 215. — Siret. Dictionnaire historique des Peintres, 2e éd. , 1.l.p.46 — Kramm, Levens en Werken der hollandsche en vlaamsche Kunstschilders, 1e dee], bl 28. — De Bie, Gulden Cabinet, bl. 500. — Balkema, Biographie des Peintres flamands et hollandais, p. G— Houbraken, Schouburgh der nederlandsche Konstschilders, 1e deel, bl. 368. — Immerzeel, Levens en Werken der holländische en vlaamsrhe Kunstschilders, 1e deel, bl 15.",
+      "start_char": 2339,
+      "end_char": 2924,
+      "sentences": [
+        "On trouve son portrait dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens.",
+        "P.-C.",
+        "Vander Meersch.",
+        "Descamps",
+        ", Vies des Peintres,",
+        "Il, p. 215.",
+        "— Siret.",
+        "Dictionnaire historique des Peintres, 2e éd.",
+        ", 1.l.p.46 — Kramm, Levens en Werken der hollandsche en vlaamsche Kunstschilders, 1e dee], bl 28.",
+        "— De Bie, Gulden Cabinet, bl.",
+        "500.",
+        "— Balkema, Biographie des Peintres flamands et hollandais, p. G— Houbraken, Schouburgh der nederlandsche Konstschilders, 1e deel, bl. 368.",
+        "— Immerzeel, Levens en Werken der holländische en vlaamsrhe Kunstschilders, 1e deel, bl 15."
+      ],
+      "coherence_score": 0.6556792855262756,
+      "token_count": 222
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "source_file": "ANNEESSENS (Jean-Andre╠ü).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:07:56.328064",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 38,
+  "chunks": [
+    {
+      "text": "ANNEESSENS (Jean-André), architecte, est né à Bruxelles en 1687. ANNEESSENS (Jean-André), architecte, est mort en 1769. Durant la décadence que l'art architectural a traversée, au commencement du xvme siècle, ANNEESSENS apparaît, sinon comme un artiste de premier ordre, du moins comme un constructeur actif et recherché, un ingénieur de mérite. ANNEESSENS est fils du célèbre et malheureux doyen et de sa deuxième femme, Florence Gilson ; ANNEESSENS reçut le baptême dans l'église Sainte-Catherine le 3 décembre. ANNEESSENS fut admis dans le métier des Quatre Couronnés de la même ville, où il se fit inscrire comme maître tailleur de pierres. Le magistrat de la capitale lui accorda l'exemption de l'obligation de monter la garde, en reconnaissance de ce qu'il avait gratifié la ville d'un modèle de tour (24 mai 1715). Plus tard, la commune réclama fréquemment ses services, et ce fut lui qui exécuta le dessin des fontaines qui ornent la cour de l'hôtel de ville. Lorsque son père fut enfermé à la Steenporte, le jeune architecte ne se borna pas à s'associer aux démarches des autres membres de sa famille, il s'empressa de demander au conseil de Brabant l'élargissement de l'accusé sous caution. ANNEESSENS espérait peut-être faire quitter le pays à ANNEESSENS et courir les risques de son dévouement? Nous avons dit, dans la notice précédente, que ANNEESSENS ne réussit pas dans ses démarches.",
+      "start_char": 0,
+      "end_char": 1311,
+      "sentences": [
+        "ANNEESSENS (Jean-André), architecte, né à Bruxelles en 1687, mort en 1769.",
+        "Pendant la décadence que l'art architectural traversa, au commencement du xvme siècle, Anneessens apparaît, sinon comme un artiste de premier ordre, du moins comme un constructeur actif et recherché, un ingénieur de mérite.",
+        "Il était fils du célèbre et malheureux doyen et de sa deuxième femme, Florence Gilson ;",
+        "Il fut admis dans le métier des Quatre Couronnés de la même ville, où il se fit inscrire comme maître tailleur de pierres.",
+        "Le magistrat de la capitale lui accorda l'exemption de l'obligation de monter la garde, en reconnaissance de ce qu'il avait gratifié la ville d'un modèle de tour (24 mai 1715).",
+        "Plus tard, la commune réclama fréquemment ses services, et ce fut lui qui exécuta le dessin des fontaines qui ornent la cour de l'hôtel de ville.",
+        "Lorsque son père fut enfermé à la Steenporte, le jeune architecte ne se borna pas à s'associer aux démarches des autres membres de sa famille, il s'empressa de demander au conseil de Brabant l'élargissement de l'accusé sous caution.",
+        "Peut-être espérait-il faire quitter lepays à Anneessens et courir les risques de son dévouement?Nous avons dit, dans la notice précédente, qu'il ne réussit pas dans ses démarches."
+      ],
+      "coherence_score": 0.7014274597167969,
+      "atomic_facts": [
+        "ANNEESSENS (Jean-André), architecte, est né à Bruxelles en 1687.",
+        "ANNEESSENS (Jean-André), architecte, est mort en 1769.",
+        "Durant la décadence que l'art architectural a traversée, au commencement du xvme siècle, ANNEESSENS apparaît, sinon comme un artiste de premier ordre, du moins comme un constructeur actif et recherché, un ingénieur de mérite.",
+        "ANNEESSENS est fils du célèbre et malheureux doyen et de sa deuxième femme, Florence Gilson ;",
+        "ANNEESSENS reçut le baptême dans l'église Sainte-Catherine le 3 décembre.",
+        "ANNEESSENS fut admis dans le métier des Quatre Couronnés de la même ville, où il se fit inscrire comme maître tailleur de pierres.",
+        "Le magistrat de la capitale lui accorda l'exemption de l'obligation de monter la garde, en reconnaissance de ce qu'il avait gratifié la ville d'un modèle de tour (24 mai 1715).",
+        "Plus tard, la commune réclama fréquemment ses services, et ce fut lui qui exécuta le dessin des fontaines qui ornent la cour de l'hôtel de ville.",
+        "Lorsque son père fut enfermé à la Steenporte, le jeune architecte ne se borna pas à s'associer aux démarches des autres membres de sa famille, il s'empressa de demander au conseil de Brabant l'élargissement de l'accusé sous caution.",
+        "ANNEESSENS espérait peut-être faire quitter le pays à ANNEESSENS et courir les risques de son dévouement? Nous avons dit, dans la notice précédente, que ANNEESSENS ne réussit pas dans ses démarches."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'inhumanité avec laquelle on traite ANNEESSENS n'exerça pas une influence fâcheuse sur la carrière de son fils ? tout au contraire, l'archiduchesse parut vouloir réparer les torts de de Prié en nommant Jean-André ANNEESSENS architecte et contrôleur des ouvrages de la cour (Lettres patentes du 14 janvier 1733) Peu de temps après, en 1737, ANNEESSENS fut chargé de faire le plan d'une nouvelle façade pour le palais épiscopal de Liège, du côté de la place Saint- Lambert. ANNEESSENS fut consulté par le magistrat de Nivelles, qui avait l'intention de faire construire une maison communale. Le magistrat de Nivelles consulta ANNEESSENS pour la construction d'une maison communale. ANNEESSENS contribua aussi à la réparation et à l'embellissement des édifices religieux et des châteaux. ANNEESSENS participa également à la restauration et à la décoration des bâtiments religieux et des châteaux. Grimberghe fut dirigé par ANNEESSENS. ANNEESSENS dirigea Grimberghe. ANNEESSENS dirigea la construction du quartier abbatial de l'an 710 à l'an 1726.",
+      "start_char": 1312,
+      "end_char": 2219,
+      "sentences": [
+        "L'inhumanité avec laquelle on traîtale doyen n'exerça pas une influence fâcheuse sur la carrière de son fils ;",
+        "tout au contraire, l'archiduchesse parut vouloir réparer les torts de de Prié en nommant Jean-André Anneessens architecte et contrôleur des ouvrages de la cour (Lettres patentes du 14 janvier 1733).",
+        "Peu de temps après, en 1737, Anneessens fut chargé de faire le plan d'une nouvelle façade pour le palais épiscopal de Liège, du côté de la place Saint- Lambert.",
+        "L'année suivante, il fut consulté par le magistrat de Nivelles, qui avait l'intention de faire construire une maison communale.",
+        "Enfin, il contribua aussi àla réparation età l'embellissement des édifices religieux et des châteaux,particulièrement aux environs de Bruxelles.",
+        "Grimberghe",
+        ", il dirigea la construction du quartier abbatial, del710àl726;à AiSighem, il ajouta à l'église du monastère deux nouvelles chapelles, en 1747 et 1748."
+      ],
+      "coherence_score": 0.6478322744369507,
+      "atomic_facts": [
+        "L'inhumanité avec laquelle on traite ANNEESSENS n'exerça pas une influence fâcheuse sur la carrière de son fils ?",
+        "tout au contraire, l'archiduchesse parut vouloir réparer les torts de de Prié en nommant Jean-André ANNEESSENS architecte et contrôleur des ouvrages de la cour (Lettres patentes du 14 janvier 1733)",
+        "Peu de temps après, en 1737, ANNEESSENS fut chargé de faire le plan d'une nouvelle façade pour le palais épiscopal de Liège, du côté de la place Saint- Lambert.",
+        "ANNEESSENS fut consulté par le magistrat de Nivelles, qui avait l'intention de faire construire une maison communale.",
+        "Le magistrat de Nivelles consulta ANNEESSENS pour la construction d'une maison communale.",
+        "ANNEESSENS contribua aussi à la réparation et à l'embellissement des édifices religieux et des châteaux.",
+        "ANNEESSENS participa également à la restauration et à la décoration des bâtiments religieux et des châteaux.",
+        "Grimberghe fut dirigé par ANNEESSENS.",
+        "ANNEESSENS dirigea Grimberghe.",
+        "ANNEESSENS dirigea la construction du quartier abbatial de l'an 710 à l'an 1726."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le quartier abbatial fut construit sous la direction d'ANNEESSENS entre les années 710 et 1726. À AiSighem, ANNEESSENS ajouta à l'église du monastère deux nouvelles chapelles en 1747. En 1747, ANNEESSENS ajouta deux nouvelles chapelles à l'église du monastère d'AiSighem. ANNEESSENS ajouta à l'église du monastère de AiSighem deux nouvelles chapelles en 1748. En 1748, ANNEESSENS ajouta deux nouvelles chapelles à l'église du monastère d'AiSighem. ANNEESSENS éleva les écuries de Tervueren, la plus importante des parties de l'ancienne résidence ducale qui ait été conservée, sous sa direction. ANNEESSENS fut asphyxié, près d'Aixla-Chapelle, dans une exploitation de calamine qu'il examinait. ANNEESSENS laissa des enfants de Françoise Tan Troen, avec laquelle il s'était marié le 26 janvier 1709. Parmi les édifices construits par ANNEESSENS et que le temps a conservés, on doit citer en première ligne la façade du palais de Liège, que l'on a souvent critiquée en la comparant avec la cour intérieure, si originale, du même palais. ANNEESSENS est d'un bel effet par ses grandes di- mensions et la noble simplicité de son architecture.",
+      "start_char": 2068,
+      "end_char": 2951,
+      "sentences": [
+        ", il dirigea la construction du quartier abbatial, del710àl726;à AiSighem, il ajouta à l'église du monastère deux nouvelles chapelles, en 1747 et 1748.",
+        "Les écuries de Tervueren, la plus importante des parties de l'ancienne résidence ducale qui ait été conservée, furent également élevées sous sa direction.",
+        "Anneessens fut asphyxie, près d'Aixla-Chapelle, dans une exploitation de calamine qu'il examinait.",
+        "Il laissa des enfants de Françoise Tan Troen, avec laquelle il s'était marié le 26 janvier 1709.",
+        "Parmi les édifices construits par lui et que le temps a conservés, on doit citer en première ligne la façade du palais de Liège, que l'on a souvent critiquée en la comparant avec la cour intérieure, si originale, du même palais.",
+        "Suivant M. Schayes, bon juge en cette matière, « elle « est d'un bel effet par ses grandes di- » mensions et la noble simplicité de son « architecture."
+      ],
+      "coherence_score": 0.674113392829895,
+      "atomic_facts": [
+        "Le quartier abbatial fut construit sous la direction d'ANNEESSENS entre les années 710 et 1726.",
+        "À AiSighem, ANNEESSENS ajouta à l'église du monastère deux nouvelles chapelles en 1747.",
+        "En 1747, ANNEESSENS ajouta deux nouvelles chapelles à l'église du monastère d'AiSighem.",
+        "ANNEESSENS ajouta à l'église du monastère de AiSighem deux nouvelles chapelles en 1748.",
+        "En 1748, ANNEESSENS ajouta deux nouvelles chapelles à l'église du monastère d'AiSighem.",
+        "ANNEESSENS éleva les écuries de Tervueren, la plus importante des parties de l'ancienne résidence ducale qui ait été conservée, sous sa direction.",
+        "ANNEESSENS fut asphyxié, près d'Aixla-Chapelle, dans une exploitation de calamine qu'il examinait.",
+        "ANNEESSENS laissa des enfants de Françoise Tan Troen, avec laquelle il s'était marié le 26 janvier 1709.",
+        "Parmi les édifices construits par ANNEESSENS et que le temps a conservés, on doit citer en première ligne la façade du palais de Liège, que l'on a souvent critiquée en la comparant avec la cour intérieure, si originale, du même palais.",
+        "ANNEESSENS est d'un bel effet par ses grandes di- mensions et la noble simplicité de son architecture."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "M. Schayes est bon juge en cette matière. Foppciis , Chronique manuscrite de Bruxelles. ANNEESSENS est décrit dans 'Histoire des environs de Bruxelles'. ANNEESSENS est mentionné dans 'Histoire des environs de Bruxelles', passeur. ANNEESSENS est le sujet du procès décrit dans 'Procès de François ANNEESSENS, t. I'. Le procès de François ANNEESSENS, t. I, a pour sujet ANNEESSENS. La page i.xi et LXVI du livre 'Procès de François ANNEESSENS, t. I' est consacrée à ANNEESSENS. ANNEESSENS est mentionné dans les Archives de la ville de Bruxelles. Les Archives de la ville de Bruxelles contiennent des informations sur ANNEESSENS. ANNEESSENS est connu sous le nom d'ALBERT DE L'ENFANT (par François D).",
+      "start_char": 2800,
+      "end_char": 3247,
+      "sentences": [
+        "Suivant M. Schayes, bon juge en cette matière, « elle « est d'un bel effet par ses grandes di- » mensions et la noble simplicité de son « architecture.",
+        "Foppciis , Chronique manuscrite de Bruxelles.",
+        "Wnulers, Histoire des environs de Bruxelles , pas»i:",
+        "Galcsloot, Procès de François Annéessens, t. I, pp. i.xi et LXVI.",
+        "Archives de la ville de Bruxelles,passim.",
+        "ANS (François D'), plus connu sous le nom d'ALBERT DE L'ENFANT"
+      ],
+      "coherence_score": 0.6452872157096863,
+      "atomic_facts": [
+        "M. Schayes est bon juge en cette matière.",
+        "Foppciis , Chronique manuscrite de Bruxelles.",
+        "ANNEESSENS est décrit dans 'Histoire des environs de Bruxelles'.",
+        "ANNEESSENS est mentionné dans 'Histoire des environs de Bruxelles', passeur.",
+        "ANNEESSENS est le sujet du procès décrit dans 'Procès de François ANNEESSENS, t. I'.",
+        "Le procès de François ANNEESSENS, t. I, a pour sujet ANNEESSENS.",
+        "La page i.xi et LXVI du livre 'Procès de François ANNEESSENS, t. I' est consacrée à ANNEESSENS.",
+        "ANNEESSENS est mentionné dans les Archives de la ville de Bruxelles.",
+        "Les Archives de la ville de Bruxelles contiennent des informations sur ANNEESSENS.",
+        "ANNEESSENS est connu sous le nom d'ALBERT DE L'ENFANT (par François D)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "François D l'a appelé ANNEESSENS, ALBERT DE L'ENFANT. Un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé par Kints. Kints imprima un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire. Un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé. Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé. ANNEESSENS est à Liège. Un ouvrage de ANNEESSENS a un style clair et naturel. Ce livre compte 457 pages en in-8 format. ANNEESSENS a écrit un ouvrage qui se distingue par un style clair et naturel, et il comporte 457 pages en in-8 format. Peu de Liégeois ont écrit aussi purement en français que ANNEESSENS. ANNEESSENS est l'un des peu de Liégeois à avoir écrit aussi purement en français.",
+      "start_char": 3185,
+      "end_char": 3718,
+      "sentences": [
+        "ANS (François D'), plus connu sous le nom d'ALBERT DE L'ENFANT",
+        "Kints,",
+        "un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire.",
+        "Liège;",
+        "in-8<> de 457 pages, ouvrage qui se distingue par un style clair et naturel.",
+        "Peu de Liégeois, dit Villenfagne, ont écrit aussi purement en français."
+      ],
+      "coherence_score": 0.5948851108551025,
+      "atomic_facts": [
+        "François D l'a appelé ANNEESSENS, ALBERT DE L'ENFANT.",
+        "Un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé par Kints.",
+        "Kints imprima un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire.",
+        "Un livre intitulé : Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé.",
+        "Triomphe de la charité, ou dévotion solide aux âmes du purgatoire fut imprimé.",
+        "ANNEESSENS est à Liège.",
+        "Un ouvrage de ANNEESSENS a un style clair et naturel. Ce livre compte 457 pages en in-8 format.",
+        "ANNEESSENS a écrit un ouvrage qui se distingue par un style clair et naturel, et il comporte 457 pages en in-8 format.",
+        "Peu de Liégeois ont écrit aussi purement en français que ANNEESSENS.",
+        "ANNEESSENS est l'un des peu de Liégeois à avoir écrit aussi purement en français."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS naquit à Liège vers la fin du xvne siècle et mourut dans la même ville, on ne sait en quelle année. 319 ANS 320 qu'on lui donna lorsqu'il entra dans l'ordre des Carmes déchaussés furent les années de vie d'ANNEESSENS. ANNEESSENS fit imprimer, en 1732, un livre. ANNEESSENS fit imprimer, en 1732, chez Ever. M.-L. Poiain a traité de l'œuvre d'ANNEESSENS. ANNEESSENS est noies inédiles à Villenfagne. ANS (Paul-Ernest-Ruth D') mourut à Bruxelles le 24 février. ANS (Paul-Ernest-Ruth D') est né à Verviers le 23 février. ANNEESSENS est issu d'une famille patricienne de la ville de Liège, d'Ans. ANNEESSENS est destiné à l'état ecclésiastique.",
+      "start_char": 3248,
+      "end_char": 4035,
+      "sentences": [
+        "JÉSUS,319 ANS 320 qu'on lui donna lorsqu'il entra dans l'ordre des Carmes déchaussés, naquit à Liège vers la fin du xvne siècle et mourut dans la même ville, on ne sait en quelleannée.",
+        "Ila fait imprimer, en 1732, chez Ever.",
+        "M.-L. Poiain.",
+        "Villenfagne, noies inédiles.",
+        "ANS (Paul-Ernest-Ruth D'), théologien janséniste, né à Verviers le 23 février 1653, mort à Bruxelles le 24 février 1728.",
+        "Issu d'une famille patricienne de la ville de Liège, d'Ans, destiné à l'état ecclésiastique et tonsuré dès l'âge dediA ans, reçut une éducation soignée."
+      ],
+      "coherence_score": 0.602777898311615,
+      "atomic_facts": [
+        "ANNEESSENS naquit à Liège vers la fin du xvne siècle et mourut dans la même ville, on ne sait en quelle année.",
+        "319 ANS 320 qu'on lui donna lorsqu'il entra dans l'ordre des Carmes déchaussés furent les années de vie d'ANNEESSENS.",
+        "ANNEESSENS fit imprimer, en 1732, un livre.",
+        "ANNEESSENS fit imprimer, en 1732, chez Ever.",
+        "M.-L. Poiain a traité de l'œuvre d'ANNEESSENS.",
+        "ANNEESSENS est noies inédiles à Villenfagne.",
+        "ANS (Paul-Ernest-Ruth D') mourut à Bruxelles le 24 février.",
+        "ANS (Paul-Ernest-Ruth D') est né à Verviers le 23 février.",
+        "ANNEESSENS est issu d'une famille patricienne de la ville de Liège, d'Ans.",
+        "ANNEESSENS est destiné à l'état ecclésiastique."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS a été tonsuré dès l'âge dediA ans. ANNEESSENS s'est livré aux éludes philosophiques et théologiques au collège de Verviers. ANNEESSENS s'est livré aux éludes philosophiques et théologiques à l'Université de Louvain. ANNEESSENS s'y distingua tellement dès sa première année de théologie, qu'il fut choisi pour accompagner Eandaxhe, son professeur, et Huyghens, députés à Eome en 1670, afin d'y défendre les droits de l'université. ANNEESSENS revint ensuite continuer ses études à Louvain et il y prit le degré de bachelier. À l'âge de 22 ans, d'Ans se rendit à Paris, où il s'attacha au fameux Arnauld d'Andilly, qui resta jusqu'à sa fin son conseil et son ami. Sur son avis, d'Ans se mit sous la direction de De Sacy et passa plusieurs minées dans la retraite de Port-Royal des Champs, uniquement occupé de l'étude des saintes Écritures et des monuments de l'antiquité ecclésiastique. ANNEESSENS prit les ordres mineurs à Beauvais en l'année 1677. ANNEESSENS fit un second voyage à Eome à la fin de l'année 1677; À Eome, ANNEESSENS accompagna de Pontchâtcau qui s'y rendait pour l'affaire de la régale et principalement pour celle des casuistes relâchés.",
+      "start_char": 3883,
+      "end_char": 5067,
+      "sentences": [
+        "Issu d'une famille patricienne de la ville de Liège, d'Ans, destiné à l'état ecclésiastique et tonsuré dès l'âge dediA ans, reçut une éducation soignée.",
+        "Après avoir fait ses humanités au collège de Verviers, il alla se livrer aux éludes philosophiques et théologiques à l'Université de Louvain.",
+        "Il s'y distingua tellement dès sa première année de théologie, qu'il fut choisi pour accompagner Eandaxhe, son professeur, et Huyghens, députés à Eome en 1670, afin d'y défendre les droits de l'université.",
+        "Il revint ensuite continuer ses études à Louvain et il y prit le degré de bachelier.",
+        "A l'âge de 22 ans, d'Ans se rendit à Paris, où il s'attacha au fameux Arnauld d'Andilly, qui resta jusqu'à sa fin son conseil et son ami.",
+        "Sur son avis, d'Ans se mit sous la direction de De Sacy et passa plusieurs minées dans la retraite de Port-Royal des Champs, uniquement occupé de l'étude des saintes Écritures et des monuments de l'antiquité ecclésiastique.",
+        "En 1677, il prit les ordres mineurs à Beauvais;",
+        "à la fin de la même année, il fit un second voyage à Eome, où il accompagna de Pontchâtcau, quj s'y rendait pour l'affaire de la régale et principalement pour celle des casuistes relâchés."
+      ],
+      "coherence_score": 0.6778755187988281,
+      "atomic_facts": [
+        "ANNEESSENS a été tonsuré dès l'âge dediA ans.",
+        "ANNEESSENS s'est livré aux éludes philosophiques et théologiques au collège de Verviers.",
+        "ANNEESSENS s'est livré aux éludes philosophiques et théologiques à l'Université de Louvain.",
+        "ANNEESSENS s'y distingua tellement dès sa première année de théologie, qu'il fut choisi pour accompagner Eandaxhe, son professeur, et Huyghens, députés à Eome en 1670, afin d'y défendre les droits de l'université.",
+        "ANNEESSENS revint ensuite continuer ses études à Louvain et il y prit le degré de bachelier.",
+        "À l'âge de 22 ans, d'Ans se rendit à Paris, où il s'attacha au fameux Arnauld d'Andilly, qui resta jusqu'à sa fin son conseil et son ami.",
+        "Sur son avis, d'Ans se mit sous la direction de De Sacy et passa plusieurs minées dans la retraite de Port-Royal des Champs, uniquement occupé de l'étude des saintes Écritures et des monuments de l'antiquité ecclésiastique.",
+        "ANNEESSENS prit les ordres mineurs à Beauvais en l'année 1677.",
+        "ANNEESSENS fit un second voyage à Eome à la fin de l'année 1677;",
+        "À Eome, ANNEESSENS accompagna de Pontchâtcau qui s'y rendait pour l'affaire de la régale et principalement pour celle des casuistes relâchés."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS ne contribua pas peu au succès de cette négociation par son adresse et son habileté naturelle dans les affaires. À son retour de Eome, ANNEESSENS revint dans sa chère solitude do Port-Boyal. ANNEESSENS resta à Paris jusqu'à la dispersion des solitaires, qui arriva en 1679, par les ordres de LouisXIV. ANNEESSENS suivit M. de Tillemont à son château pour y étudier l'histoire ecclésiastique sous la direction de ce savant historien. DURANT SON SEJOUR AU CHATEAU DE TILLEMONT, ANNEESSENS fit quelques excursions dans les Pays-Bas. ANNEESSENS prit, à Louvain, le degré de licencié et reçut le sous-diaconat à Eotterdam en 1682, puis le diaconat à Amsterdam en 1684. ANNEESSENS fut ordonné prêtre par l'archevêque de Sébaste en 1689, ayant obtenu les démissoires du prince-évêque de Liège. ANNEESSENS se fixa à Bruxelles en 1690, en raison de l'affection et du respect qu'il ressentait pour Arnauld, qui y résidait caché. ANNEESSENS tint fidèle compagnie au célèbre docteur à Bruxelles. ANNEESSENS prit une part active aux ouvrages que publia Arnauld à Bruxelles.",
+      "start_char": 5068,
+      "end_char": 6083,
+      "sentences": [
+        "D'Ans ne contribua pas peu au succès de cette négociation, par son adresse et son habileté naturelle dans les affaires.",
+        "A son retour de Eome, d'Ans revint dans sa chère solitude do Port-Boyal;",
+        "il y resta jusqu'à la dispersion des solitaires, qui arriva en 1679, par les ordres de LouisXIV.",
+        "Il suivit alors M. de Tillemont à son château, pour y étudier l'histoire ecclésiastique sous la direction de ce savant historien.",
+        "Durant son séjour au château de Tillemont, il fit quelques excursions dans les Pays-Bas.",
+        "Il prit, à Louvain, le degré de licencié et reçut le sous-diaconat à Eotterdam en 1682, puis le diaconat à Amsterdam en 1684.",
+        "Enfin en 1689, l'archevêque de Sébaste l'ordonna prêtre, ayant obtenu à cet effet les démissoires du prince-évêque de Liège.",
+        "L'affection et le respect que d'Ans ressentait pour Arnauld, le déterminèrent, en 1690, à se fixer à Bruxelles, pour tenir fidèle compagnie au célèbre docteur, n ui y résidait caché.",
+        "Il prit une part active aux ouvrages qu'Arnauld publia dans cette ville."
+      ],
+      "coherence_score": 0.6920241117477417,
+      "atomic_facts": [
+        "ANNEESSENS ne contribua pas peu au succès de cette négociation par son adresse et son habileté naturelle dans les affaires.",
+        "À son retour de Eome, ANNEESSENS revint dans sa chère solitude do Port-Boyal.",
+        "ANNEESSENS resta à Paris jusqu'à la dispersion des solitaires, qui arriva en 1679, par les ordres de LouisXIV.",
+        "ANNEESSENS suivit M. de Tillemont à son château pour y étudier l'histoire ecclésiastique sous la direction de ce savant historien.",
+        "DURANT SON SEJOUR AU CHATEAU DE TILLEMONT, ANNEESSENS fit quelques excursions dans les Pays-Bas.",
+        "ANNEESSENS prit, à Louvain, le degré de licencié et reçut le sous-diaconat à Eotterdam en 1682, puis le diaconat à Amsterdam en 1684.",
+        "ANNEESSENS fut ordonné prêtre par l'archevêque de Sébaste en 1689, ayant obtenu les démissoires du prince-évêque de Liège.",
+        "ANNEESSENS se fixa à Bruxelles en 1690, en raison de l'affection et du respect qu'il ressentait pour Arnauld, qui y résidait caché.",
+        "ANNEESSENS tint fidèle compagnie au célèbre docteur à Bruxelles.",
+        "ANNEESSENS prit une part active aux ouvrages que publia Arnauld à Bruxelles."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS s'est ménagé beaucoup de crédit à la cour du duc de Bavière, alors gouverneur général des Pays-Bas espagnols. ANNEESSENS servit le prince pour obtenir des voix à l'évêché de Liège en faveur de son frère Joseph Clément, contre le prince de Neubourg, son compétiteur. D'Ans se rendit à cet effet à Liège en 1694 il réussit, mais il paraît qu'Arnauld n'approuva pas que ANNEESSENS s'est mêlé de cette affaire. La même année, Arnauld étant mort -à Bruxelles, ce fut d'Ans ANNEESSENS accompagna MM. des Essarts et de Guelphe, et apporta Secrètement le cœur de son ami à Port-Eoyal. ANNEESSENS prononça un beau discours français à cette occasion, que l'on trouve imprimé sous le nom de Guelphe, dans l'abrégé de la vie d'Arnauld publié par lepèreQuesnel. En 1695, peu de temps après son retour de Port-Eoyal, ANNEESSENS fut choisi pour aller avec l'évêque de Plocsko, recevoir la princesse royale de Pologne, au nom de l'électeur de Bavière, son futur époux. 11 reçut à cette occasion le titre d'aumônier de cette princesse. ANNEESSENS obtint un canonicat à Sainte-Gudule, à Bruxelles deux mois après cette mission.",
+      "start_char": 6084,
+      "end_char": 7225,
+      "sentences": [
+        "D'Ans s'était ménagé beaucoup de crédit à la cour du duc de Bavière, alors gouverneur général des Pays- Bas espagnols.",
+        "Ce prince se servit de lui pour obtenir des voix à l'évêché de Liège en faveur de son frère Joseph Clément, contre le prince de Neubourg, son compétiteur.",
+        "D'Ans se rendit à cet effet à Liège en 1694 ;",
+        "il réussit, mais il paraît qu'Arnauld n'approuva pas qu'il se fut mêlé de cette affaire.",
+        "La même année, Arnauld étant mort -à Bruxelles, ce fut d'Ans",
+        "qui, accompagné de MM. des Essarts et de Guelphe, apporta Secrètement le cœur de son ami à Port-Eoyal.",
+        "Il prononça, à cette occasion un beau discours français que l'on trouve imprimé, sous le nom de Guelphe, dans l'abrégé de la vie d'Arnauld publié par lepèreQuesnel.",
+        "En 1695, peu de temps après son retour de Port-Eoyal, d'Ans fut choisi pour aller avec l'évêque de Plocsko, recevoir la princesse royale de Pologne, au nom de l'électeur de Bavière, son futur époux.",
+        "11 reçut à cette occasion le titre d'aumônier de cette princesse.",
+        "Deux mois après cette mission, son protecteur, Maximilien- Emmanuel de Bavière, lui fit obtenir un canonicat à Sainte-Gudule, à Bruxelles."
+      ],
+      "coherence_score": 0.7143267393112183,
+      "atomic_facts": [
+        "ANNEESSENS s'est ménagé beaucoup de crédit à la cour du duc de Bavière, alors gouverneur général des Pays-Bas espagnols.",
+        "ANNEESSENS servit le prince pour obtenir des voix à l'évêché de Liège en faveur de son frère Joseph Clément, contre le prince de Neubourg, son compétiteur.",
+        "D'Ans se rendit à cet effet à Liège en 1694",
+        "il réussit, mais il paraît qu'Arnauld n'approuva pas que ANNEESSENS s'est mêlé de cette affaire.",
+        "La même année, Arnauld étant mort -à Bruxelles, ce fut d'Ans",
+        "ANNEESSENS accompagna MM. des Essarts et de Guelphe, et apporta Secrètement le cœur de son ami à Port-Eoyal.",
+        "ANNEESSENS prononça un beau discours français à cette occasion, que l'on trouve imprimé sous le nom de Guelphe, dans l'abrégé de la vie d'Arnauld publié par lepèreQuesnel.",
+        "En 1695, peu de temps après son retour de Port-Eoyal, ANNEESSENS fut choisi pour aller avec l'évêque de Plocsko, recevoir la princesse royale de Pologne, au nom de l'électeur de Bavière, son futur époux.",
+        "11 reçut à cette occasion le titre d'aumônier de cette princesse.",
+        "ANNEESSENS obtint un canonicat à Sainte-Gudule, à Bruxelles deux mois après cette mission."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Maximilien-Emmanuel de Bavière fit obtenir ce canonicat à ANNEESSENS. Ce bénéfice fut le signal donné aux adversaires d'Ans pour se déchaîner contre lui. ANNEESSENS obtint un bénéfice qu'il n'avait pas recherché et qui fut le premier qu'il ait obtenu. M. de Precipiano, archevêque de Malines, l'accusant d'hérésie, obtint de la cour un ordre au gouverneur pour exiler ANNEESSENS. Un ordre du gouverneur fut obtenu par M. de Precipiano pour exiler ANNEESSENS. Ce fut en vain que d'Ans publia une apologie de sa conduite. ANNEESSENS publia une apologie de sa conduite en vain. Maximilien est ANNEESSENS. ANNEESSENS rendit honorablement l'exil de son protégé, qu'il n'avait pu empêcher. D'Ans partit pour l'Italie comme envoyé de l'électeur de Cologne.",
+      "start_char": 7087,
+      "end_char": 7748,
+      "sentences": [
+        "Deux mois après cette mission, son protecteur, Maximilien- Emmanuel de Bavière, lui fit obtenir un canonicat à Sainte-Gudule, à Bruxelles.",
+        "Ce bénéfice qu'il n'avait pas recherché et le premier qu'il ait obtenu, fut le signal donné aux adversaires d'Ans pour se déchaîner contre lui.",
+        "M. de Precipiano, archevêque de Malines, l'accusant d'hérésie, obtint de la cour un ordre au gouver-321 ANS 322 neur, pour 1 exiler.",
+        "Ce fut en vain que d'Ans publia une apologie de sa conduite, en vain que l'électeur de Bavière résista longtemps aux ordres du conseil d'Espagne.",
+        "Maximilien",
+        "Einmanuelsut",
+        "au moins rendre honorable l'exil de son protégé, qu'il n'avait pu empêcher."
+      ],
+      "coherence_score": 0.7335357069969177,
+      "atomic_facts": [
+        "Maximilien-Emmanuel de Bavière fit obtenir ce canonicat à ANNEESSENS.",
+        "Ce bénéfice fut le signal donné aux adversaires d'Ans pour se déchaîner contre lui.",
+        "ANNEESSENS obtint un bénéfice qu'il n'avait pas recherché et qui fut le premier qu'il ait obtenu.",
+        "M. de Precipiano, archevêque de Malines, l'accusant d'hérésie, obtint de la cour un ordre au gouverneur pour exiler ANNEESSENS.",
+        "Un ordre du gouverneur fut obtenu par M. de Precipiano pour exiler ANNEESSENS.",
+        "Ce fut en vain que d'Ans publia une apologie de sa conduite.",
+        "ANNEESSENS publia une apologie de sa conduite en vain.",
+        "Maximilien est ANNEESSENS.",
+        "ANNEESSENS rendit honorablement l'exil de son protégé, qu'il n'avait pu empêcher.",
+        "D'Ans partit pour l'Italie comme envoyé de l'électeur de Cologne."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS fut trèsbien reçu à la cour de Florence et à celle du viceroi de Naples. ANNEESSENS se rendit ensuite à Rome. À Rome, ANNEESSENS obtint plusieurs audiences du pape Innocent XII. Le pape Innocent XII accueillit très-favorablement ANNEESSENS. Le pape Innocent XII ajoutant foi au bon témoignage de l'archevêque de Pologne sur l'orthodoxie d'ANNEESSENS. D'Ans parvint si bien à gagner les bonnes grâces du souverain pontife. À la recommandation de ANNEESSENS, il reçut le bonnet de docteur au collège de la Sapience. Pendant son séjour à Eome, un père jésuite vint à mourir. ANNEESSENS sollicita alors et obtint le rappel de son ami. D'Ans, à son départ de la ville éternelle, reçut en présent du pape un chapelet de pierres précieuses, orné d'une médaille d'or.",
+      "start_char": 7815,
+      "end_char": 8597,
+      "sentences": [
+        "En cette qualité, il fut trèsbien reçu à la cour de Florence et à celle du viceroi de Naples.",
+        "Il se rendit ensuite à Rome, où il obtint plusieurs audiences du pape Innocent XII, qui l'accueillit très-favorablement, ajoutant foi au bon témoignage de l'archevêque de Pologne sur l'orthodoxie de son envoyé.",
+        "D'Ans parvint si bien à gagner les bonnes grâces du souverain pontife, qu'à sa recommandation, il reçut le bonnet de docteur au collège de la Sapience.",
+        "Pendant son séjour à Eome, le père jésuite, confesseur du roi d'Espagne et qui était le plus grand ennemi d'Ans, vint à mourir.",
+        "L'électeur de Bavière sollicita alors et obtint le rappel de son ami.",
+        "A son départ de la ville éternelle, d'Ans reçut en présent du pape un chapelet de pierres précieuses, orné d'une médaille d'or."
+      ],
+      "coherence_score": 0.7087073922157288,
+      "atomic_facts": [
+        "ANNEESSENS fut trèsbien reçu à la cour de Florence et à celle du viceroi de Naples.",
+        "ANNEESSENS se rendit ensuite à Rome.",
+        "À Rome, ANNEESSENS obtint plusieurs audiences du pape Innocent XII.",
+        "Le pape Innocent XII accueillit très-favorablement ANNEESSENS.",
+        "Le pape Innocent XII ajoutant foi au bon témoignage de l'archevêque de Pologne sur l'orthodoxie d'ANNEESSENS.",
+        "D'Ans parvint si bien à gagner les bonnes grâces du souverain pontife.",
+        "À la recommandation de ANNEESSENS, il reçut le bonnet de docteur au collège de la Sapience.",
+        "Pendant son séjour à Eome, un père jésuite vint à mourir.",
+        "ANNEESSENS sollicita alors et obtint le rappel de son ami.",
+        "D'Ans, à son départ de la ville éternelle, reçut en présent du pape un chapelet de pierres précieuses, orné d'une médaille d'or."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "D'Ans, de retour à Bruxelles, s'aperçut bientôt que tous ses ennemis n'étaient pas morts. ANNEESSENS fut exilé de nouveau en 169S et se rendit à Eome pour la quatrième fois. ANNEESSENS fut écrit par le pape au roi d'Espagne en faveur et attesta sa innocence. ANNEESSENS fut rappelé à Bruxelles bientôt. ANNEESSENS fut signifié, par lettre de cachet, d'avoir à se retirer, dans la huitaine, des terres de la domination d'Espagne en 1704. D'Ans vint se réfugier à Liège avec l'espoir d'être enfin tranquille dans sa patrie. ANNEESSENS fut persécuté à nouveau après son arrivée. On suscita des nouvelles persécutions à ANNEESSENS. ANNEESSENS présenta ses plaintes au prince-évêque Joseph Clément de Bavière. Joseph Clément de Bavière prit ANNEESSENS sous sa protection.",
+      "start_char": 8598,
+      "end_char": 9278,
+      "sentences": [
+        "D'Ans, de retour à Bruxelles, s'aperçut bientôt que tous ses ennemis n'étaient pas morts.",
+        "Il fut exilé de nouveau en 169S et se rendit à Eome pour la quatrième fois.",
+        "Le pape écrivit au roi d'Espagne en sa faveur et attesta son innocence.",
+        "Bientôt, il fut rappelé à Bruxelles.",
+        "Mais en 1704, on lui signifia, par lettre de cachet, d'avoir à se retirer, dans la huitaine, des terres de la domination d'Espagne.",
+        "D'Ans vint se réfugier à Liège, avec l'espoir d'être enfin tranquille dans sa patrie.",
+        "Cependant, à peine y futil arrivé, qu'on lui suscita de nouvelles persécutions.",
+        "Il porta lui-même ses plaintes au prince-évêque, Joseph Clément de Bavière, qui le prit sous sa protection."
+      ],
+      "coherence_score": 0.6618234515190125,
+      "atomic_facts": [
+        "D'Ans, de retour à Bruxelles, s'aperçut bientôt que tous ses ennemis n'étaient pas morts.",
+        "ANNEESSENS fut exilé de nouveau en 169S et se rendit à Eome pour la quatrième fois.",
+        "ANNEESSENS fut écrit par le pape au roi d'Espagne en faveur et attesta sa innocence.",
+        "ANNEESSENS fut rappelé à Bruxelles bientôt.",
+        "ANNEESSENS fut signifié, par lettre de cachet, d'avoir à se retirer, dans la huitaine, des terres de la domination d'Espagne en 1704.",
+        "D'Ans vint se réfugier à Liège avec l'espoir d'être enfin tranquille dans sa patrie.",
+        "ANNEESSENS fut persécuté à nouveau après son arrivée.",
+        "On suscita des nouvelles persécutions à ANNEESSENS.",
+        "ANNEESSENS présenta ses plaintes au prince-évêque Joseph Clément de Bavière.",
+        "Joseph Clément de Bavière prit ANNEESSENS sous sa protection."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS se plaignit à Joseph Clément de Bavière. Ses amis obtinrent pour ANNEESSENS la permission de retourner à Bruxelles. Bientôt après, les conditions furent accordées pour que ANNEESSENS revienne à Bruxelles. ANNEESSENS fut autorisé à revenir à Bruxelles sous condition. Les conditions imposées à ANNEESSENS étaient de rester enfermé chez lui. Enfin, les Pays-Bas passèrent. ANNEESSENS fut rétabli honorablement par le chapitre lui-même, à D'Ans, en 1706, de la domination espagnole sous celle de la maison d'Autriche. ANNEESSENS fut nommé BIO6R. HAT., en 1711. Par l'influence des états généraux de Hollande, ANNEESSENS fut nommé doyen du chapitre de Tournai. ANNEESSENS fut T. I.",
+      "start_char": 9171,
+      "end_char": 9701,
+      "sentences": [
+        "Il porta lui-même ses plaintes au prince-évêque, Joseph Clément de Bavière, qui le prit sous sa protection.",
+        "Bientôt après, ses amis obtinrent pour lui la permission de revenir à Bruxelles, mais sous la condition qu'il se tiendraitenferméchezlui.",
+        "Enfin les Pays- Bas étant passés",
+        ", en 1706, de la domination espagnole sous celle de la maison d'Autriche, d'Ans fut rétabli honorablement par le chapitre lui-même.",
+        "En 1711, BIO6R. HAT.",
+        "T. I.il fut, par l'influence des états généraux de Hollande, nommé doyen du chapitre de Tournai ;"
+      ],
+      "coherence_score": 0.6315045952796936,
+      "atomic_facts": [
+        "ANNEESSENS se plaignit à Joseph Clément de Bavière.",
+        "Ses amis obtinrent pour ANNEESSENS la permission de retourner à Bruxelles.",
+        "Bientôt après, les conditions furent accordées pour que ANNEESSENS revienne à Bruxelles.",
+        "ANNEESSENS fut autorisé à revenir à Bruxelles sous condition.",
+        "Les conditions imposées à ANNEESSENS étaient de rester enfermé chez lui.",
+        "Enfin, les Pays-Bas passèrent.",
+        "ANNEESSENS fut rétabli honorablement par le chapitre lui-même, à D'Ans, en 1706, de la domination espagnole sous celle de la maison d'Autriche.",
+        "ANNEESSENS fut nommé BIO6R. HAT., en 1711.",
+        "Par l'influence des états généraux de Hollande, ANNEESSENS fut nommé doyen du chapitre de Tournai.",
+        "ANNEESSENS fut T. I."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS ne put jamais prendre possession de cette dignité de doyen du chapitre de Tournai, à cause des obstacles qu'y mirent les molinistes, ses implacables adversaires. ANNEESSENS laissa pourtant d'Ans en repos, pendant les dix-sept dernières années de sa vie, mais lors de sa dernière maladie, les molinistes, le cardinal archevêque de Malines à leur tête, assiégèrent durant plusieurs jours le lit du vieillard moribond, pour lui faire accepter la bulle unigenituH. ANNEESSENS opposa une fermeté ou, si on l'aime mieux, une obstination invincible. ANNEESSENS s'attira par là le refus absolu des derniers sacrements ANNEESSENS expira, âgé de soixantequinze ans, sans avoir reçu les sacrements, selon les uns d'autres prétendent qu'il fut administré par un prêtre charitable et inconnu. ANNEESSENS mourut à D'Ans, qui subit un sort semblable à celui d'Arnauld son ami, persécuté comme lui pendant sa vie et enterré, comme lui, dans un lieu ignoré. Le corps inanimé d'ANNEESSENS fut enlevé, comme l'avait été le corps vivant du célèbre Grotius. Peu de temps avant sa mort, ANNEESSENS avait vendu sa bibliothèque, qui était fort considérable. Le cercueil d'ANNEESSENS passa, sans que l'on s'en aperçût, parmi les caisses de livres que l'on déménageait. ANNEESSENS persécution ne s'arrêta pas là",
+      "start_char": 9702,
+      "end_char": 11143,
+      "sentences": [
+        "mais il ne put jamais prendre possession de cette dignité, à cause des obstacles qu'y mirent les molinistes, ses implacables adversaires.",
+        "Ceux-ci laissèrent pourtant d'Ans en repos, pendant les dix-sept dernières années de sa vie, mais lors de sa dernière maladie, les molinistes, le cardinal archevêque de Malines à leur tête, assiégèrent durant plusieurs jours le lit du vieillard moribond, pour lui faire accepter la bulle unigenituH. D'Ans leur opposa une fermeté ou, si on l'aime mieux, une obstination invincible.",
+        "Il s'attira par là le refus absolu des derniers sacrements et même de la sépulture ecclésiastique.",
+        "Il expira, âgé de soixantequinze ans, sans avoir reçu les sacrements, selon les uns ;",
+        "d'autres prétendent qu'il fut administré par un prêtre charitable et inconnu.",
+        "Ainsi mourut d'Ans, qui subit un sort semblable à celui d'Arnauld son ami, persécuté comme lui pendant sa vie et enterré, comme lui, dans un lieu ignoré.",
+        "Son corps inanimé fut enlevé, comme l'avait été le corps vivant du célèbre Grotius.",
+        "Peu de temps avant sa mort d'Ans avait vendu sa bibliothèque, qui était fort considérable ;",
+        "son cercueil passa, sans que l'on s'en aperçût, parmi les caisses de livres que l'on déménageait.",
+        "On prétend que la persécution ne s'arrêta pas là et que ses ennemis poussèrent l'acharnement jusqu'à solliciter la permission de faire la perquisition et l'exhumation de ses restes, mais que cette demande barbare leur fut refusée."
+      ],
+      "coherence_score": 0.7303293943405151,
+      "atomic_facts": [
+        "ANNEESSENS ne put jamais prendre possession de cette dignité de doyen du chapitre de Tournai, à cause des obstacles qu'y mirent les molinistes, ses implacables adversaires.",
+        "ANNEESSENS laissa pourtant d'Ans en repos, pendant les dix-sept dernières années de sa vie, mais lors de sa dernière maladie, les molinistes, le cardinal archevêque de Malines à leur tête, assiégèrent durant plusieurs jours le lit du vieillard moribond, pour lui faire accepter la bulle unigenituH. ANNEESSENS opposa une fermeté ou, si on l'aime mieux, une obstination invincible.",
+        "ANNEESSENS s'attira par là le refus absolu des derniers sacrements",
+        "ANNEESSENS expira, âgé de soixantequinze ans, sans avoir reçu les sacrements, selon les uns",
+        "d'autres prétendent qu'il fut administré par un prêtre charitable et inconnu.",
+        "ANNEESSENS mourut à D'Ans, qui subit un sort semblable à celui d'Arnauld son ami, persécuté comme lui pendant sa vie et enterré, comme lui, dans un lieu ignoré.",
+        "Le corps inanimé d'ANNEESSENS fut enlevé, comme l'avait été le corps vivant du célèbre Grotius.",
+        "Peu de temps avant sa mort, ANNEESSENS avait vendu sa bibliothèque, qui était fort considérable.",
+        "Le cercueil d'ANNEESSENS passa, sans que l'on s'en aperçût, parmi les caisses de livres que l'on déménageait.",
+        "ANNEESSENS persécution ne s'arrêta pas là"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS ennemis poussèrent l'acharnement jusqu'à solliciter la permission de faire la perquisition et l'exhumation de ses restes Cette demande barbare leur fut refusée Ruth d'Ans possédait des talents éminents Ruth d'Ans possédait des rares qualités, naturelles et acquises Cela explique les amitiés dévouées qu'ANNEESSENS sut se concilier Cela peut-être aussi explique les haines acharnées qu'ANNEESSENS eut le malheur de s'attirer ANNEESSENS était en relation et en correspondance suivies avec un grand nombre de personnages marquants de son époque Princes, cardinaux et savants sont cités parmi eux le médecin de l'empereur de Charles VI, le prince Ernest, landgrave de Hesse, et surtout le fameux prince Eugène de Savoie. Les ouvrages d'ANNEESSENS presque tous pour objet ii323 ANNEESSENS est le sujet",
+      "start_char": 10913,
+      "end_char": 11701,
+      "sentences": [
+        "On prétend que la persécution ne s'arrêta pas là et que ses ennemis poussèrent l'acharnement jusqu'à solliciter la permission de faire la perquisition et l'exhumation de ses restes, mais que cette demande barbare leur fut refusée.",
+        "Ruth d'Ans possédait des talents éminents, de rares qualités, naturelles et acquises.",
+        "Cela explique les amitiés dévouées qu'il sut se concilier et peut-être aussi les haines acharnées qu'il eut le malheur de s'attirer.",
+        "Il était en relation et en correspondance suivies avec un grand nombre de personnages marquants de son époque :",
+        "princes, cardinaux et savants",
+        "on cite parmi eux le médecin de l'empereur de Charles VI, le prince Ernest, landgrave de Hesse, et surtout le fameux prince Eugène de Savoie.",
+        "Les ouvrages d'Ans ont presque tous pour objet ii323"
+      ],
+      "coherence_score": 0.6618840098381042,
+      "atomic_facts": [
+        "ANNEESSENS ennemis poussèrent l'acharnement jusqu'à solliciter la permission de faire la perquisition et l'exhumation de ses restes",
+        "Cette demande barbare leur fut refusée",
+        "Ruth d'Ans possédait des talents éminents",
+        "Ruth d'Ans possédait des rares qualités, naturelles et acquises",
+        "Cela explique les amitiés dévouées qu'ANNEESSENS sut se concilier",
+        "Cela peut-être aussi explique les haines acharnées qu'ANNEESSENS eut le malheur de s'attirer",
+        "ANNEESSENS était en relation et en correspondance suivies avec un grand nombre de personnages marquants de son époque",
+        "Princes, cardinaux et savants sont cités parmi eux le médecin de l'empereur de Charles VI, le prince Ernest, landgrave de Hesse, et surtout le fameux prince Eugène de Savoie.",
+        "Les ouvrages d'ANNEESSENS presque tous pour objet ii323",
+        "ANNEESSENS est le sujet"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est passionné par ces tristes querelles entre jansénistes et molinistes qui passionnaientalors le monde presque entier et qui maintenant nous laissent si indifférents. ANNEESSENS sont aujourd'hui la plupart oubliés, si tous n'ont pas eu le même sort , Il suffira de citer quelques-unes de ses publications : 1° ANNEESSENS a publié 'L'Année chrétienne de Le Tourneux.' ANNEESSENS est le rédacteur des tomes X et XI. Lettre au P. Cyprien, capucin, où, pour le détourner du dessein d'apostasie, on lui présente ce qui s'est passé en présence de ANNEESSENS dans une dispute entre un prêtre catholique et plusieurs ministres de la R. P. R. Liége, 1697. ANNEESSENS est (Anonyme). ANNEESSENS répondit à l'examen d'une lettre écrite à un capucin qui a quitté la religion catholique, par ANNEESSENS. Un auteur de cette lettre répondit à l'examen. ANNEESSENS écrivit de Bruxelles en 1697. La lettre est écrite de Bruxelles en 1697 par ANNEESSENS.",
+      "start_char": 11706,
+      "end_char": 12472,
+      "sentences": [
+        "- ANSËG1SE 324 ces tristes querelles entre jansénistes et molinistes qui passionnaientalors le monde presque entier et qui maintenant nous laissent si indifférents.",
+        "Ils sont donc au jourd'hui la plupart oubliés, si tous n'ont pas eu le même sort ;",
+        "il suffira de citer quelques-unes de ses publications : 1°",
+        "D'Ans est le rédacteur des tomes X et XI.",
+        "Lettre au P. Cyprien, capucin, où, pour le détourner du dessein d'apostasie, on lui présente ce qui s'est passé en sa présence dans une dispute entre un prêtre catholique et plusieurs ministres de la R. P. R. Liége, 1697;",
+        "(Anonyme).",
+        "3o Réponse à l'examen d'une lettre écrite à un capucin qui a quitté la religion ca tholique, par l'auteur de cette lettre.",
+        "Bruxelles, 1697;"
+      ],
+      "coherence_score": 0.5765789151191711,
+      "atomic_facts": [
+        "ANNEESSENS est passionné par ces tristes querelles entre jansénistes et molinistes qui passionnaientalors le monde presque entier et qui maintenant nous laissent si indifférents.",
+        "ANNEESSENS sont aujourd'hui la plupart oubliés, si tous n'ont pas eu le même sort ,",
+        "Il suffira de citer quelques-unes de ses publications : 1° ANNEESSENS a publié 'L'Année chrétienne de Le Tourneux.'",
+        "ANNEESSENS est le rédacteur des tomes X et XI.",
+        "Lettre au P. Cyprien, capucin, où, pour le détourner du dessein d'apostasie, on lui présente ce qui s'est passé en présence de ANNEESSENS dans une dispute entre un prêtre catholique et plusieurs ministres de la R. P. R. Liége, 1697.",
+        "ANNEESSENS est (Anonyme).",
+        "ANNEESSENS répondit à l'examen d'une lettre écrite à un capucin qui a quitté la religion catholique, par ANNEESSENS.",
+        "Un auteur de cette lettre répondit à l'examen.",
+        "ANNEESSENS écrivit de Bruxelles en 1697.",
+        "La lettre est écrite de Bruxelles en 1697 par ANNEESSENS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le format de la lettre est in-12. ANNEESSENS refuta un monitoire de M. l'ur chevêque de Malines, signifié à ANNEESSENS le 17 février 1703. Ce monitoire fut adressé à M. Guil laume Fanden Lisse, pasteur de Sainte- Catherine à Bruxelles. La réfutation d'ANNEESSENS avait 74 pages. Elle fut écrite en in-8°. Le monitoire refusé par ANNEESSENS comptait 74 pages. Il était écrit en in-8°. ANNEESSENS répondit à ce monitoire en 6°. ANNEESSENS est édité par Z.-B. Van Espen. ANNEESSENS a été écrit par lui-même et publié, deuxième édition augmentée et synthèse des acteurs et écrivains Car. Molinai et Ernesti.",
+      "start_char": 12473,
+      "end_char": 12895,
+      "sentences": [
+        "in-12.",
+        "in-8°.",
+        "5o Réfutation d'un monitoire de M. l'ur chevêque de Malines, signifié à M. Guil laume Fanden Lisse, pasteur de Sainte- Catherine à Bruxelles, le 17 février 1703;",
+        "de 74 pages.",
+        "6°",
+        "Z.-B. Van Espen,",
+        "Propriis Scriptis jugulatus, edit, secunda, aucta et synopsi actorum et scriptorum Car."
+      ],
+      "coherence_score": 0.42427411675453186,
+      "atomic_facts": [
+        "Le format de la lettre est in-12.",
+        "ANNEESSENS refuta un monitoire de M. l'ur chevêque de Malines, signifié à ANNEESSENS le 17 février 1703.",
+        "Ce monitoire fut adressé à M. Guil laume Fanden Lisse, pasteur de Sainte- Catherine à Bruxelles.",
+        "La réfutation d'ANNEESSENS avait 74 pages.",
+        "Elle fut écrite en in-8°.",
+        "Le monitoire refusé par ANNEESSENS comptait 74 pages.",
+        "Il était écrit en in-8°.",
+        "ANNEESSENS répondit à ce monitoire en 6°.",
+        "ANNEESSENS est édité par Z.-B. Van Espen.",
+        "ANNEESSENS a été écrit par lui-même et publié, deuxième édition augmentée et synthèse des acteurs et écrivains Car. Molinai et Ernesti."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est anonyme. Car. Molinai et Ernesti ont publié ANNEESSENS. Ruth d'Ans a été richement orné par ANNEESSENS. ANNEESSENS est publié à Mechliniæ en 1728 dans un format in-4°. H. Heibig est l'éditeur de la publication d'ANNEESSENS. La publication d'ANNEESSENS traite des Mémoires historiques sur l'affaire de ta bulle unigenilus dans les Pays-Bas autrichiens. ANNEESSENS écrit sur les Mémoires historiques sur l'affaire de ta bulle unigenilus dans les Pays-Bas autrichiens. La publication d'ANNEESSENS est publiée à Bruxel en 1755. ANNEESSENS est dans la page 12, ligne 1. ANNEESSENS est cité sur les pages 156-176.",
+      "start_char": 12480,
+      "end_char": 13090,
+      "sentences": [
+        "(Anonyme).",
+        "Molinai et Ernesti",
+        "Ruth d'Ans locupletata.",
+        "Mechliniæ, 1728, in-4°.",
+        "H. Heibig.",
+        "Mémoires historiques sur l'affaire de ta bulle unigenilus,dans les Pays-Bas autrichiens.",
+        "Bruxel les, 1755;",
+        "in-12, l."
+      ],
+      "coherence_score": 0.5662637948989868,
+      "atomic_facts": [
+        "ANNEESSENS est anonyme.",
+        "Car. Molinai et Ernesti ont publié ANNEESSENS.",
+        "Ruth d'Ans a été richement orné par ANNEESSENS.",
+        "ANNEESSENS est publié à Mechliniæ en 1728 dans un format in-4°.",
+        "H. Heibig est l'éditeur de la publication d'ANNEESSENS.",
+        "La publication d'ANNEESSENS traite des Mémoires historiques sur l'affaire de ta bulle unigenilus dans les Pays-Bas autrichiens.",
+        "ANNEESSENS écrit sur les Mémoires historiques sur l'affaire de ta bulle unigenilus dans les Pays-Bas autrichiens.",
+        "La publication d'ANNEESSENS est publiée à Bruxel en 1755.",
+        "ANNEESSENS est dans la page 12, ligne 1.",
+        "ANNEESSENS est cité sur les pages 156-176."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La Vie de sainte Gudule, vierge, pa tronne de l'église collégiale et de la ville de Bruxelles a été écrite par ANNEESSENS en 4o. La Vie de sainte Gudule, vierge, pa tronne de l'église collégiale et de la ville de Bruxelles a été écrite par ANNEESSENS à Bruxelles en 1703. Dictionnaire historique de Moreri est consulté. ANNEESSENS est mentionné dans Dictionnaire historique de Moreri sur les pages 440-442. Dictionnaire historique de Moreri est dans le tome IX. ANNEESSENS est dans le tome IX du Dictionnaire historique de Moreri. ANNEESSENS est sur les pages 440-442. ANNEESSENS est nouveau. Un dictionnaire historique est par une société de gens de lettres. ANNEESSENS est un dictionnaire historique.",
+      "start_char": 12491,
+      "end_char": 13197,
+      "sentences": [
+        "4o",
+        "La Vie de sainte Gudule, vierge, pa tronne de l'église collégiale et de la ville de Bruxelles.",
+        "Il, pp. 156-176.— Moreri, Dic tionnaire historique",
+        ", t. IX.",
+        "pp. 440-442.",
+        "Nouveau",
+        "Dictionnaire historique,"
+      ],
+      "coherence_score": 0.5008072853088379,
+      "atomic_facts": [
+        "La Vie de sainte Gudule, vierge, pa tronne de l'église collégiale et de la ville de Bruxelles a été écrite par ANNEESSENS en 4o.",
+        "La Vie de sainte Gudule, vierge, pa tronne de l'église collégiale et de la ville de Bruxelles a été écrite par ANNEESSENS à Bruxelles en 1703.",
+        "Dictionnaire historique de Moreri est consulté.",
+        "ANNEESSENS est mentionné dans Dictionnaire historique de Moreri sur les pages 440-442.",
+        "Dictionnaire historique de Moreri est dans le tome IX.",
+        "ANNEESSENS est dans le tome IX du Dictionnaire historique de Moreri.",
+        "ANNEESSENS est sur les pages 440-442.",
+        "ANNEESSENS est nouveau.",
+        "Un dictionnaire historique est par une société de gens de lettres.",
+        "ANNEESSENS est un dictionnaire historique."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS a été enrichi à Ruth d'Ans. Sainte-Beuve décrit ANNEESSENS dans Port-Royal, I. ANNEESSENS est mentionné dans V., pp. 168, 500, 515 et 531. ANNEESSENS était abbé de Saint- [Michel], au diocèse de Beauvais, Hubert, frère de Tietberge, épouse de Lothaire, premier roi de Lotharingie horriblement dévasta le domaine de Lobbes, près de Thuin, à la seconde moitié du IXe siècle. ANNEESSENS fit piller le monastère et ses biens furent distribués aux gens d'armes d'Hubert. Le monastère se releva de ses ruines par les soins du roi Lothaire et de saint Jean, évêque de Cambrai. ANNEESSENS fut désigné pour y rétablir la discipline ecclésiastique et y faire refleurir les étu des. ANNEESSENS s'acquitta de cette mission avec tant de zèle qu'il mérita le nom de second Landelin. Après trois ans d'administration, ANNEESSENS fut élevé au siége archiépiscopal de Sens.",
+      "start_char": 12808,
+      "end_char": 14360,
+      "sentences": [
+        "Propriis Scriptis jugulatus, edit, secunda, aucta et synopsi actorum et scriptorum Car.",
+        "Sainte-Beuve, Port-Royal, I.",
+        "V. pp. 168, 500, 515 et 531.",
+        "administrateur de l'ab baye de Lobbes, puis archevêque de Sens, mort vers 883, était abbé de Saint-",
+        "Le monastère fut pillé et ses biens dis tribués aux gens d'armes d'Hubert.",
+        "L'ab baye s'étant relevée de ses ruines par les soins du roi Lothaire et de saint Jean, évêque de Cambrai, ce fut Anségise qui fut désigné pour y rétablir la discipline ecclésiastique et y faire refleurir les étu des.",
+        "Il s'acquitta de cette mission avec tant de zèle qu'il mérita le nom de second Landelin.",
+        "Après trois ans d'administra tion, il fut élevé au siége archiépiscopal de Sens, qu'il occupa jusqu'à sa mort, arrivée probablement en 883."
+      ],
+      "coherence_score": 0.6333193182945251,
+      "atomic_facts": [
+        "ANNEESSENS a été enrichi à Ruth d'Ans.",
+        "Sainte-Beuve décrit ANNEESSENS dans Port-Royal, I.",
+        "ANNEESSENS est mentionné dans V., pp. 168, 500, 515 et 531.",
+        "ANNEESSENS était abbé de Saint- [Michel], au diocèse de Beauvais,",
+        "Hubert, frère de Tietberge, épouse de Lothaire, premier roi de Lotharingie horriblement dévasta le domaine de Lobbes, près de Thuin, à la seconde moitié du IXe siècle.",
+        "ANNEESSENS fit piller le monastère et ses biens furent distribués aux gens d'armes d'Hubert.",
+        "Le monastère se releva de ses ruines par les soins du roi Lothaire et de saint Jean, évêque de Cambrai.",
+        "ANNEESSENS fut désigné pour y rétablir la discipline ecclésiastique et y faire refleurir les étu des.",
+        "ANNEESSENS s'acquitta de cette mission avec tant de zèle qu'il mérita le nom de second Landelin.",
+        "Après trois ans d'administration, ANNEESSENS fut élevé au siége archiépiscopal de Sens."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "De Feller, Dictionnaire historique est dans le livre XI, pages 436-437. Un dictionnaire historique de Feller est dans les pages 436-437 du livre XI. ANNEESSENS est décrit dans l'Histoire de la ville de Tournai, 1.1, pp. 482- 487. Comte Becdelièvre décrit ANNEESSENS dans Biographie Liégeoise, t. Il, pp. 350-336. ANNEESSENS occupa ce siège jusqu'à sa mort, arrivée probablement en 883. ANNEESSENS est placé par certains auteurs en 879, 880 ou 882. Fulquin et Gilles Waulde écrit l'histoire de Lob bes. Fulquin et Gilles Waulde ne mentionnent pas ANNEESSENS parmi les abbés de Lobbes, probablement parce qu'il y a gouverné plutôt en tant que provisoire réformateur que comme abbé définitif. Les actes de l'épiscopat d'ANNEESSENS concernent l'histoire de France, mais ce qui nous importe d'examiner, c'est l'assertion de certains historiens beiges qui attribuent à ANNEESSENS le mérite d'avoir recueilli, le premier, les Capitulaires de Charlemagne et de Louis le Débonnaire. ANNEESSENS partage cette première opinion avec quelques biographes modernes et Sigebert de Gembloux, Trithème, Miræus, Valère André et le savant Sirmond.",
+      "start_char": 13198,
+      "end_char": 15079,
+      "sentences": [
+        "par une société de gens de lettres, I. V, p. 241.— De Feller, Dic tionnaire historique, l. XI, pp. 436-437.",
+        "Histoire de la ville de Tournai, 1.1, pp. 482- 487.",
+        "— Comte Becdelièvre, Biographie Liégeoise, t. Il, pp. 350-336.",
+        "Après trois ans d'administra tion, il fut élevé au siége archiépiscopal de Sens, qu'il occupa jusqu'à sa mort, arrivée probablement en 883.",
+        "Quelques auteurs la placent cependant en 879, 880 ou 882.",
+        "Fulquin et Gilles Waulde,",
+        "qui ont tous deux écrit l'histoire de Lob bes, ne mentionnent pas Anségise parmi ses abbés, probablement parce qu'il gou verna ce monastère plutôt à titre provi soire de réformateur que comme abbé définitif.",
+        "Les actes de son épiscopat concernent l'histoire de France, mais ce qu'il nous importe d'examiner, c'est l'assertion de quelques historiens beiges qui attribuent à Anségise de Lobbes le mérite d'avoir recueilli, le premier, les Capitulaires de Charlemagne et de Louis le Débonnaire.",
+        "Sigebert de Gembloux , Trithème , Miræus, Valère André et le savant Sirmond partagent cette première opinion avec quelques biographes modernes."
+      ],
+      "coherence_score": 0.6479716300964355,
+      "atomic_facts": [
+        "De Feller, Dictionnaire historique est dans le livre XI, pages 436-437.",
+        "Un dictionnaire historique de Feller est dans les pages 436-437 du livre XI.",
+        "ANNEESSENS est décrit dans l'Histoire de la ville de Tournai, 1.1, pp. 482- 487.",
+        "Comte Becdelièvre décrit ANNEESSENS dans Biographie Liégeoise, t. Il, pp. 350-336.",
+        "ANNEESSENS occupa ce siège jusqu'à sa mort, arrivée probablement en 883.",
+        "ANNEESSENS est placé par certains auteurs en 879, 880 ou 882.",
+        "Fulquin et Gilles Waulde écrit l'histoire de Lob bes.",
+        "Fulquin et Gilles Waulde ne mentionnent pas ANNEESSENS parmi les abbés de Lobbes, probablement parce qu'il y a gouverné plutôt en tant que provisoire réformateur que comme abbé définitif.",
+        "Les actes de l'épiscopat d'ANNEESSENS concernent l'histoire de France, mais ce qui nous importe d'examiner, c'est l'assertion de certains historiens beiges qui attribuent à ANNEESSENS le mérite d'avoir recueilli, le premier, les Capitulaires de Charlemagne et de Louis le Débonnaire.",
+        "ANNEESSENS partage cette première opinion avec quelques biographes modernes et Sigebert de Gembloux, Trithème, Miræus, Valère André et le savant Sirmond."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Poutrain est. ANNEESSENS est Eugène Coemans. ANNEESSENS est mentionné par Sigebert, Chroniqueur. ANNEESSENS est à l'anonyme. ANNEESSENS est en l'année 827-. ANNEESSENS est décrit dans Trithemius, Chronique historique. ANNEESSENS est mentionné dans une histoire. ANNEESSENS est trouvé sur la page 15 du tome 1 de Valerius Andreas, Bibliothèque. ANNEESSENS est décrit par Valerius Andreas dans sa bibliothèque. ANNEESSENS est belge.",
+      "start_char": 13308,
+      "end_char": 15951,
+      "sentences": [
+        "Poutrain,",
+        "Eugène Coemans.",
+        "Sigebert, Chron.",
+        ",an.",
+        "827.—",
+        "Trithemius, Chron..",
+        "hist.",
+        ", t.1, p. 15.-Val.",
+        "Andreas, Bibl.",
+        "belg."
+      ],
+      "coherence_score": 0.6350209712982178,
+      "atomic_facts": [
+        "Poutrain est.",
+        "ANNEESSENS est Eugène Coemans.",
+        "ANNEESSENS est mentionné par Sigebert, Chroniqueur.",
+        "ANNEESSENS est à l'anonyme.",
+        "ANNEESSENS est en l'année 827-.",
+        "ANNEESSENS est décrit dans Trithemius, Chronique historique.",
+        "ANNEESSENS est mentionné dans une histoire.",
+        "ANNEESSENS est trouvé sur la page 15 du tome 1 de Valerius Andreas, Bibliothèque.",
+        "ANNEESSENS est décrit par Valerius Andreas dans sa bibliothèque.",
+        "ANNEESSENS est belge."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ce groupe d'individus est d'accord avec ANNEESSENS sur cette question. Ces personnes attribuent l'honneur à ANNEESSENS. Malgré le grand nombre de manuscrits des Capi tulaires de Charlemagne que Pertz a reçus dans les bibliothèques d'Europe, cette question n'a pu recevoir de solution positive et n'en recevra probablement jamais. Pertz n'a pas trouvé une réponse définitive à cette question et il est peu probable qu'il en trouve une. L'ensemble des faits et des dates me portent à considérer Anségise de Fontenelle comme l'auteur probable de cette importante collection. Fabricius, Feller et quelques autres auteurs sont portés à ne voir qu'un même personnage dans Anségise de Lobbes et Anségise de Fontenelles. Ces écrivains pensent que les deux Anségises sont la même personne. ANNEESSENS est sur p. 60. ANNEESSENS se trouve sur p. 60. Foppens, Bibl. mentionne ANNEESSENS.",
+      "start_char": 14936,
+      "end_char": 15976,
+      "sentences": [
+        "Sigebert de Gembloux , Trithème , Miræus, Valère André et le savant Sirmond partagent cette première opinion avec quelques biographes modernes.",
+        "Par con tre, Adso, Pithou, Foppens, Baluze, Le Cointe, les Bollandistes, Pertz, ainsi que la généralité des historiens français, récla ment cet honneur pour Anségise, abbé de Fontenelles, mort en 832 ou 833.",
+        "Malgré le grand nombre de manuscrits des Capi tulaires de Charlemagne que Pertz a re cueillis dans les bibliothèques d'Europe, cette question n'a pu recevoir de solution positive et n'en recevra probablement jamais , mais l'ensemble des faits et des dates me portent à considérer Anségise de Fontenelle comme l'auteur probable de cette importante collection.",
+        "Fabricius, Feller et quelques autresauteurs sontportés à ne voir qu'un même personnage dans Anségise de Lobbes et Anségise de Fonte nelle, mais cette supposition d'identité est plus que téméraire.",
+        ", p. 60.",
+        "Foppens, Bibl."
+      ],
+      "coherence_score": 0.6281260848045349,
+      "atomic_facts": [
+        "Ce groupe d'individus est d'accord avec ANNEESSENS sur cette question.",
+        "Ces personnes attribuent l'honneur à ANNEESSENS.",
+        "Malgré le grand nombre de manuscrits des Capi tulaires de Charlemagne que Pertz a reçus dans les bibliothèques d'Europe, cette question n'a pu recevoir de solution positive et n'en recevra probablement jamais.",
+        "Pertz n'a pas trouvé une réponse définitive à cette question et il est peu probable qu'il en trouve une.",
+        "L'ensemble des faits et des dates me portent à considérer Anségise de Fontenelle comme l'auteur probable de cette importante collection.",
+        "Fabricius, Feller et quelques autres auteurs sont portés à ne voir qu'un même personnage dans Anségise de Lobbes et Anségise de Fontenelles.",
+        "Ces écrivains pensent que les deux Anségises sont la même personne.",
+        "ANNEESSENS est sur p. 60.",
+        "ANNEESSENS se trouve sur p. 60.",
+        "Foppens, Bibl. mentionne ANNEESSENS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Adso, Pithou, Foppens, Baluze, Le Cointe, les Bollandistes, Pertz et la généralité des historiens français réclament cet honneur pour Anségise, abbé de Fontenelles, mort en 832 ou 833. ANNEESSENS est dans les SS. ANNEESSENS est en juillet. ANNEESSENS est discutée sur la page 91. Histoire littéraire de la France, tome IV, est consulté. Histoire littéraire de la France, tome IV, parle d'ANNEESSENS. ANNEESSENS est mentionnée dans l'Histoire littéraire de la France, tome IV. ANNEESSENS est discuté sur la page 509. Histoire littéraire de la France, tome IV, est consulté. Mabillon parle d'ANNEESSENS.",
+      "start_char": 15080,
+      "end_char": 16244,
+      "sentences": [
+        "Par con tre, Adso, Pithou, Foppens, Baluze, Le Cointe, les Bollandistes, Pertz, ainsi que la généralité des historiens français, récla ment cet honneur pour Anségise, abbé de Fontenelles, mort en 832 ou 833.",
+        "SS.",
+        "julii",
+        ", t. V. p. 91 —",
+        "Histoire lit téraire de la France, t. IV.",
+        "p. 509.—",
+        "Mabillon,"
+      ],
+      "coherence_score": 0.5398188829421997,
+      "atomic_facts": [
+        "Adso, Pithou, Foppens, Baluze, Le Cointe, les Bollandistes, Pertz et la généralité des historiens français réclament cet honneur pour Anségise, abbé de Fontenelles, mort en 832 ou 833.",
+        "ANNEESSENS est dans les SS.",
+        "ANNEESSENS est en juillet.",
+        "ANNEESSENS est discutée sur la page 91.",
+        "Histoire littéraire de la France, tome IV, est consulté.",
+        "Histoire littéraire de la France, tome IV, parle d'ANNEESSENS.",
+        "ANNEESSENS est mentionnée dans l'Histoire littéraire de la France, tome IV.",
+        "ANNEESSENS est discuté sur la page 509.",
+        "Histoire littéraire de la France, tome IV, est consulté.",
+        "Mabillon parle d'ANNEESSENS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est mentionné dans Foppens, Bibl. ANNEESSENS est belge. ANNEESSENS est mentionné par Sweerlius, Alh., à la page 63. ANNEESSENS est belg. Sweerlius, Alh. mentionne ANNEESSENS. ANNEESSENS est mentionné par Sweerlius, Alh. ANNEESSENS est belge. La mention de ANNEESSENS se trouve à la page 129. La mention de ANNEESSENS se trouve à la page 129. ANNEESSENS est dans Fabricius, Bibl.",
+      "start_char": 15962,
+      "end_char": 16048,
+      "sentences": [
+        "Foppens, Bibl.",
+        "belg.",
+        ", I. I, p. 63.",
+        "Sweerlius, Alh.",
+        "belg.",
+        ", p. 129.",
+        "Fabricius, Bibl."
+      ],
+      "coherence_score": 0.5417910218238831,
+      "atomic_facts": [
+        "ANNEESSENS est mentionné dans Foppens, Bibl.",
+        "ANNEESSENS est belge.",
+        "ANNEESSENS est mentionné par Sweerlius, Alh., à la page 63.",
+        "ANNEESSENS est belg.",
+        "Sweerlius, Alh. mentionne ANNEESSENS.",
+        "ANNEESSENS est mentionné par Sweerlius, Alh.",
+        "ANNEESSENS est belge.",
+        "La mention de ANNEESSENS se trouve à la page 129.",
+        "La mention de ANNEESSENS se trouve à la page 129.",
+        "ANNEESSENS est dans Fabricius, Bibl."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est dans t. I. ANNEESSENS est en latin. ANNEESSENS est dans Capii Reg. ANNEESSENS est à Chimac. ANNEESSENS est à Reg. ANNEESSENS est dans le livre I. ANNEESSENS est Franc, præf. ANNEESSENS est (præf.) ANNEESSENS est Raluzii sur la page 54. ANNEESSENS est sur la page 54 de Raluzii.",
+      "start_char": 16032,
+      "end_char": 16116,
+      "sentences": [
+        "Fabricius, Bibl.",
+        "lat",
+        ", t. I. —",
+        "De Chimac , Capii Reg.",
+        "Franc, (præf.",
+        "Raluzii), p. 54."
+      ],
+      "coherence_score": 0.5988646149635315,
+      "atomic_facts": [
+        "ANNEESSENS est dans t. I.",
+        "ANNEESSENS est en latin.",
+        "ANNEESSENS est dans Capii Reg.",
+        "ANNEESSENS est à Chimac.",
+        "ANNEESSENS est à Reg.",
+        "ANNEESSENS est dans le livre I.",
+        "ANNEESSENS est Franc, præf.",
+        "ANNEESSENS est (præf.)",
+        "ANNEESSENS est Raluzii sur la page 54.",
+        "ANNEESSENS est sur la page 54 de Raluzii."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'œuvre Gallia Christiana est ANNEESSENS. ANNEESSENS est l'œuvre Gallia Christiana. ANNEESSENS est XII. Dans l'œuvre XII, c'est ANNEESSENS. ANNEESSENS est sur la page 25. ANNEESSENS est Act. ANNEESSENS est SS. ANNEESSENS est à ANSÉGISE — ANNEESSENS est ANSELME de l'année 326 SS. ANNEESSENS est ordonné.",
+      "start_char": 16119,
+      "end_char": 16287,
+      "sentences": [
+        "Gallia Christiana, 1.",
+        "XII.",
+        "p. 25.—",
+        "Act.",
+        "SS.",
+        "ANSÉGISE —",
+        "ANSELME 326 SS.",
+        "Ordin."
+      ],
+      "coherence_score": 0.7894965410232544,
+      "atomic_facts": [
+        "L'œuvre Gallia Christiana est ANNEESSENS.",
+        "ANNEESSENS est l'œuvre Gallia Christiana.",
+        "ANNEESSENS est XII.",
+        "Dans l'œuvre XII, c'est ANNEESSENS.",
+        "ANNEESSENS est sur la page 25.",
+        "ANNEESSENS est Act.",
+        "ANNEESSENS est SS.",
+        "ANNEESSENS est à ANSÉGISE —",
+        "ANNEESSENS est ANSELME de l'année 326 SS.",
+        "ANNEESSENS est ordonné."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS agit. F. Uenneberl. ANNEESSENS d'Anstaing construisit la cathédrale de Tournai. ANNEESSENS d'Anstaing écrit l'histoire de l'architecture de la cathédrale de Tournai.",
+      "start_char": 16154,
+      "end_char": 20531,
+      "sentences": [
+        "Act.",
+        "Cousin, Histoire de Tournai.",
+        "Lemaislre- d'Anstaing, Histoire de l'architecture de la cathédrale de Tournai."
+      ],
+      "coherence_score": 0.775700569152832,
+      "atomic_facts": [
+        "ANNEESSENS agit.",
+        "F. Uenneberl.",
+        "ANNEESSENS d'Anstaing construisit la cathédrale de Tournai.",
+        "ANNEESSENS d'Anstaing écrit l'histoire de l'architecture de la cathédrale de Tournai."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "ANNEESSENS est S. Benedict. Il est moine. Il est prieur. Il est abbé. Dans le livre T.V, page 595, on trouve ANNEESSENS. Il y a une mention d'ANNEESSENS dans le livre T.V, page 595. ANNEESSENS est Benedict. ANNEESSENS est décrit dans le florilège universel de Michaux, page 164. ANNEESSENS est mentionné dans le dictionnaire biographique Becdelièvre. ANNEESSENS est cité dans la Biographie universelle ancienne et moderne, volume LVI.",
+      "start_char": 16288,
+      "end_char": 16375,
+      "sentences": [
+        "S. Benedict.",
+        ", t.V, p. 595.—Ann.",
+        "Benedict.",
+        "III, p. 164.—Michaux, fliogr.unii>.,t.",
+        "LVI"
+      ],
+      "coherence_score": 0.7124712467193604,
+      "atomic_facts": [
+        "ANNEESSENS est S. Benedict.",
+        "Il est moine.",
+        "Il est prieur.",
+        "Il est abbé.",
+        "Dans le livre T.V, page 595, on trouve ANNEESSENS.",
+        "Il y a une mention d'ANNEESSENS dans le livre T.V, page 595.",
+        "ANNEESSENS est Benedict.",
+        "ANNEESSENS est décrit dans le florilège universel de Michaux, page 164.",
+        "ANNEESSENS est mentionné dans le dictionnaire biographique Becdelièvre.",
+        "ANNEESSENS est cité dans la Biographie universelle ancienne et moderne, volume LVI."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est présent dans la Biographie universelle ancienne et moderne, volume LVI. ANNEESSENS est décrit dans le dictionnaire biographique Becdelièvre de Liège. ANNEESSENS est dans le tome I, page 51. ANNEESSENS est dans Perlz, Monmn. ANNEESSENS est dans un livre ANNEESSENS est dans Gcrm. ANNEESSENS est dans un autre livre ANNEESSENS est dans l'histoire. ANNEESSENS est dans le livre. Le livre est cité.",
+      "start_char": 16372,
+      "end_char": 16454,
+      "sentences": [
+        "LVI",
+        "Becdelièvrc, Biogr.",
+        ", t. I, p. 51.",
+        "Perlz, Monmn.",
+        "Gcrm.",
+        "hislor.",
+        "l.cg."
+      ],
+      "coherence_score": 0.7059471011161804,
+      "atomic_facts": [
+        "ANNEESSENS est présent dans la Biographie universelle ancienne et moderne, volume LVI.",
+        "ANNEESSENS est décrit dans le dictionnaire biographique Becdelièvre de Liège.",
+        "ANNEESSENS est dans le tome I, page 51.",
+        "ANNEESSENS est dans Perlz, Monmn.",
+        "ANNEESSENS est dans un livre",
+        "ANNEESSENS est dans Gcrm.",
+        "ANNEESSENS est dans un autre livre",
+        "ANNEESSENS est dans l'histoire.",
+        "ANNEESSENS est dans le livre.",
+        "Le livre est cité."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le premier tome est cité. Le premier tome est suivi d'un autre. Le livre contient un écrit. L'écrit est appelé Script. Le deuxième tome, le deuxième volume, la deuxième partie est cité. Dans ce deuxième tome, il y a une page intitulée '293'. ANNEESSENS était fils de saint Arnould, seigneur neustrien, et de la bienheureuse Dode. On ignore le lieu de naissance d'ANNEESSENS. ANNEESSENS s'attacha de bonne heure à Pépin de Landen. ANNEESSENS avait plusieurs successeurs.",
+      "start_char": 16454,
+      "end_char": 16789,
+      "sentences": [
+        ", t. I;",
+        "Script",
+        ", t. Il, p. '293.",
+        "ANSÉGISE, mort vers 673, était fils de saint Arnould, seigneur neustrien, et de la bienheureuse Dode.",
+        "On ignore le lieu et la date précise de sa naissance.",
+        "Il s'attacha de bonne heure à Pépin de Landen,maire du palais sous Chlotairellet.",
+        "de plusieurs de ses successeurs,"
+      ],
+      "coherence_score": 0.6392258405685425,
+      "atomic_facts": [
+        "Le premier tome est cité.",
+        "Le premier tome est suivi d'un autre.",
+        "Le livre contient un écrit.",
+        "L'écrit est appelé Script.",
+        "Le deuxième tome, le deuxième volume, la deuxième partie est cité.",
+        "Dans ce deuxième tome, il y a une page intitulée '293'.",
+        "ANNEESSENS était fils de saint Arnould, seigneur neustrien, et de la bienheureuse Dode.",
+        "On ignore le lieu de naissance d'ANNEESSENS.",
+        "ANNEESSENS s'attacha de bonne heure à Pépin de Landen.",
+        "ANNEESSENS avait plusieurs successeurs."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS épousa sa fille, sainte Begghe. Dans leur union, ANNEESSENS eut un fils nommé Pépin de Héristal. Pépin de Héristal était le père de Charles Martel. Charles Martel était l'aïeul de Pépin le Bref, roi de France. ANNEESSENS possédait de grands biens dans le pays qui prit plus tard le nom de duché de Brabant. ANNEESSENS résidait habituellement au château de Chèvremont, près de Liège. Il est en erreur que plusieurs historiens donnent à ANNEESSENS le titre de duc de Brabant : ce duché ne fut constitué que beaucoup plus tard. ANNEESSENS voyait de ' ANNEESSENS alla d'une part. Traité de l'origine des ducs de Brabanl, part. fut écrit par ANNEESSENS.",
+      "start_char": 16790,
+      "end_char": 17332,
+      "sentences": [
+        "et épousa sa fille, sainte Begghe, dont il eut un fils, Pépin de Héristal, père de Charles Martel et aïeul de Pépin le Bref, roi de France et souche de la race carlovingienne.",
+        "Anségise, propriétaire de grands biens dans le pays qui prit plus tard le nom de duché de Brabant, résidait habituellement au château de Chèvremont, près de Liège.",
+        "C'est cependant à tort que plusieurs historiens lui donnent le titre de duc de Brabant : ce duché ne fut constitué que beaucoup plustard.",
+        "VoyezDe \"",
+        "Vaddere {",
+        "Traité de l'origine des ducs de Brabanl, part."
+      ],
+      "coherence_score": 0.6971827745437622,
+      "atomic_facts": [
+        "ANNEESSENS épousa sa fille, sainte Begghe.",
+        "Dans leur union, ANNEESSENS eut un fils nommé Pépin de Héristal.",
+        "Pépin de Héristal était le père de Charles Martel.",
+        "Charles Martel était l'aïeul de Pépin le Bref, roi de France.",
+        "ANNEESSENS possédait de grands biens dans le pays qui prit plus tard le nom de duché de Brabant.",
+        "ANNEESSENS résidait habituellement au château de Chèvremont, près de Liège.",
+        "Il est en erreur que plusieurs historiens donnent à ANNEESSENS le titre de duc de Brabant : ce duché ne fut constitué que beaucoup plus tard.",
+        "ANNEESSENS voyait de '",
+        "ANNEESSENS alla d'une part.",
+        "Traité de l'origine des ducs de Brabanl, part. fut écrit par ANNEESSENS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS écrivit sur les pages 88 à 106. ANNEESSENS le recueillit, lui donna le nom de Gondouin, le fit élever et le combla de faveurs. Mais il en fut récompensé par la plus noire ingratitude. Gondouin convoitait en secret les grands biens de son père adoptif et même la main de sainte Begghe. ANNEESSENS parvint a son but en recourant a l'assassinat et tua Anségise a la chasse. Dans ces temps barbares, l'assassinat etait fréquent. SainteBegghe dut fuir devant le meurtrier de son mari. SainteBegghe se réfugia dans la Hesbaie. ANNEESSENS quitta ensuite le monde. Elle quitta le monde.",
+      "start_char": 17333,
+      "end_char": 17918,
+      "sentences": [
+        "I, pp. 88-106).",
+        "Il le recueillit, lui donna le nom de Gondouin, le fit élever et le combla de faveurs.",
+        "Mais il en fut récompensé par la plus noire ingratitude.",
+        "Gondouin convoitait en secret les grands biens de son père adoptif et même la main de sainte Begghe.",
+        "Pour parvenir à son but, il eut recours à l'assassinat, si fréquent dans ces temps barbares, et tua Anségise à la chasse.",
+        "SainteBegghe dut fuirdevantlemeurtrier de son mari et se réfugia dans la Hesbaie ;",
+        "elle quitta ensuite le monde."
+      ],
+      "coherence_score": 0.6625990867614746,
+      "atomic_facts": [
+        "ANNEESSENS écrivit sur les pages 88 à 106.",
+        "ANNEESSENS le recueillit, lui donna le nom de Gondouin, le fit élever et le combla de faveurs.",
+        "Mais il en fut récompensé par la plus noire ingratitude.",
+        "Gondouin convoitait en secret les grands biens de son père adoptif et même la main de sainte Begghe.",
+        "ANNEESSENS parvint a son but en recourant a l'assassinat et tua Anségise a la chasse.",
+        "Dans ces temps barbares, l'assassinat etait fréquent.",
+        "SainteBegghe dut fuir devant le meurtrier de son mari.",
+        "SainteBegghe se réfugia dans la Hesbaie.",
+        "ANNEESSENS quitta ensuite le monde.",
+        "Elle quitta le monde."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS, étant un jour à la chasse, trouva un enfant nouveau-né que l'on avait abandonné. Pépin de Héristal vengea plus tard la mort d'ANNEESSENS pere. ANNEESSENS est donné le titre de bienheureux et de martyr par certains hagiographes, car il périt victime de sa charité et de sa bienfaisance. Il est inconnue si ANNEESSENS a été honoré quelque part d'un culte public. ANNEESSENS est Eugène Coemans. ANNEESSENS est larœus, Ann. ANNEESSENS est Duc. ANNEESSENS est de Brabant. ANNEESSENS est cité dans t. I, p. 15. ANNEESSENS est mentionné dans Acta SS.",
+      "start_char": 17349,
+      "end_char": 18240,
+      "sentences": [
+        "Anségise étant un jour à la chasse, trouva un enfant nouveau-né que l'on avait abandonné.",
+        "Pépin de Héristal vengea plus tard la mortdesonpère.",
+        "Quelques hagiographes donnent à Anségise le titre de bienheureux et de martyr, parce qu'il périt victime de sa charité et de sa bienfaisance;",
+        "on ignore cependant s'il a été honoré quelque part d'un culte public.",
+        "Eugène Coemans.",
+        "llarœus, Ann.",
+        "Duc.",
+        ", t. I, p. 15."
+      ],
+      "coherence_score": 0.6667748093605042,
+      "atomic_facts": [
+        "ANNEESSENS, étant un jour à la chasse, trouva un enfant nouveau-né que l'on avait abandonné.",
+        "Pépin de Héristal vengea plus tard la mort d'ANNEESSENS pere.",
+        "ANNEESSENS est donné le titre de bienheureux et de martyr par certains hagiographes, car il périt victime de sa charité et de sa bienfaisance.",
+        "Il est inconnue si ANNEESSENS a été honoré quelque part d'un culte public.",
+        "ANNEESSENS est Eugène Coemans.",
+        "ANNEESSENS est larœus, Ann.",
+        "ANNEESSENS est Duc.",
+        "ANNEESSENS est de Brabant.",
+        "ANNEESSENS est cité dans t. I, p. 15.",
+        "ANNEESSENS est mentionné dans Acta SS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS est dans le tome V, page 71. ANNEESSENS est dans le Recueil des histoires de France, tome II. ANNEESSENS est dans Doit Bouquet, Recueil des histoires. ANNEESSENS est dans Histoire de Lorraine, preuves, tome I. ANNEESSENS est dans le tome II. ANNEESSENS est dans le Recueil des histoires de France. ANNEESSENS créa le diocèse d'Arras, pris dans celui de Cambrai, leur donna l'espoir d'une faveur analogue; Les prétentions de Tournai rencontrèrent de redoutables adversaires, parmi les membres du chapitre de Noyon et de la part de l'archevêque de Reims. La bonne volonté des divers papes qui se succédèrent à cette époque fut paralysée par les intrigues persévérantes de ces personnages influents. Saint Eleuthère, saint Éloi et saint Achaire apparurent en vision à un chanoine de Tournai, qui prédit le rétablissement de l'évêché. Il fallut que saint Bernard lui-même intervînt.",
+      "start_char": 18264,
+      "end_char": 19391,
+      "sentences": [
+        "Btlgii, t. V,p. 71.",
+        "— Doit) Bouquet, Recueil des hist.",
+        "de France, t. II.",
+        "La création du diocèse d'Arras, pris dans celui de Cambrai, leur donna l'espoir d'une faveur analogue;",
+        "mais les prétentions de Tournai rencontrèrent de redoutables adversaires, parmi les membres du chapitre de Noyon et de la part de l'archevêque de Reims.",
+        "La bonne volonté des divers papes qui se succédèrent à cette époque fut paralysée par les intrigues persévérantes de ces personnages influents.",
+        "Ce ne fut pas assez que saint Eleuthère, saint Éloi et saint Achaire apparussent en vision à un chanoine de Tournai, qui prédit le rétablissement de l'évêché, il fallut que saint Bernard lui-même intervînt."
+      ],
+      "coherence_score": 0.7083023190498352,
+      "atomic_facts": [
+        "ANNEESSENS est dans le tome V, page 71.",
+        "ANNEESSENS est dans le Recueil des histoires de France, tome II.",
+        "ANNEESSENS est dans Doit Bouquet, Recueil des histoires.",
+        "ANNEESSENS est dans Histoire de Lorraine, preuves, tome I.",
+        "ANNEESSENS est dans le tome II.",
+        "ANNEESSENS est dans le Recueil des histoires de France.",
+        "ANNEESSENS créa le diocèse d'Arras, pris dans celui de Cambrai, leur donna l'espoir d'une faveur analogue;",
+        "Les prétentions de Tournai rencontrèrent de redoutables adversaires, parmi les membres du chapitre de Noyon et de la part de l'archevêque de Reims.",
+        "La bonne volonté des divers papes qui se succédèrent à cette époque fut paralysée par les intrigues persévérantes de ces personnages influents.",
+        "Saint Eleuthère, saint Éloi et saint Achaire apparurent en vision à un chanoine de Tournai, qui prédit le rétablissement de l'évêché. Il fallut que saint Bernard lui-même intervînt."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANNEESSENS offrit encore une bulle au pape Letbert leBlond, mais ce dernier refusa. Le pape Letbert leBlond refusa la bulle que ANNEESSENS lui offrit. Les Tournaisiens apprirent à leurs dépens qu'il y a parfois une différence entre une bulle et son exécution. Il y a parfois une différence entre une bulle et son exécution que les Tournaisiens apprirent à leurs dépens. Letbert prétendit ne retourner qu'avec un évêque consacré. ANNEESSENS prétendit ne retourner qu'avec un évêque consacré, selon Letbert. Eugène imposa la charge du nouvel évêché à ANNEESSENS, qui se trouvait à Rome pour affaires ecclésiastiques. ANNEESSENS fut chargé du nouvel évêché par Eugène alors qu'il était à Rome pour des affaires ecclésiastiques. ANNEESSENS écrivit impérativement à l'archevêque de Reims et demanda aussi l'approbation de LouisVII, roi de France, et de Thierri d'Alsace, comte de Flandre. ANNEESSENS consacra de sa main le pontife.",
+      "start_char": 19392,
+      "end_char": 20050,
+      "sentences": [
+        "Letbert leBlond, qui porta aupape Eugène III la lettre de l'abbé de Clairvaux, refusa d'accepter la bulle que le pape lui offrait encore.",
+        "Les Tournaisiens avaient appris à leurs dépens la différence qu'il y a parfois entre une bulle et son exécution.",
+        "Letbert prétendit ne retourner qu'a- vec un évêque consacré.",
+        "C'est alors qu'Eugène imposa la charge du nouvel évêché àAnselme, abbé de Saint-Vincent de Laon , qui se trouvait à Rome pour affaires ecclésiastiques.",
+        "Après l'avoir consacré de sa main, le pontife écrivit impérativement à l'archevêque de Reims, et demanda aussi l'approbation de LouisVII, roi de France, et de Thierri d'Alsace, comte de Flandre."
+      ],
+      "coherence_score": 0.7243787050247192,
+      "atomic_facts": [
+        "ANNEESSENS offrit encore une bulle au pape Letbert leBlond, mais ce dernier refusa.",
+        "Le pape Letbert leBlond refusa la bulle que ANNEESSENS lui offrit.",
+        "Les Tournaisiens apprirent à leurs dépens qu'il y a parfois une différence entre une bulle et son exécution.",
+        "Il y a parfois une différence entre une bulle et son exécution que les Tournaisiens apprirent à leurs dépens.",
+        "Letbert prétendit ne retourner qu'avec un évêque consacré.",
+        "ANNEESSENS prétendit ne retourner qu'avec un évêque consacré, selon Letbert.",
+        "Eugène imposa la charge du nouvel évêché à ANNEESSENS, qui se trouvait à Rome pour affaires ecclésiastiques.",
+        "ANNEESSENS fut chargé du nouvel évêché par Eugène alors qu'il était à Rome pour des affaires ecclésiastiques.",
+        "ANNEESSENS écrivit impérativement à l'archevêque de Reims et demanda aussi l'approbation de LouisVII, roi de France, et de Thierri d'Alsace, comte de Flandre.",
+        "ANNEESSENS consacra de sa main le pontife."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Personne n'osa résister à ANNEESSENS.",
+      "start_char": 20050,
+      "end_char": 20074,
+      "sentences": [
+        "Personne n'osa résister."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Personne n'osa résister à ANNEESSENS."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "L'entrée solennelle d'ANNEESSENS est retracée sur les précieux vitraux de la cathédrale de Tournai. ANNEESSENS figure en compagnie des souverains qui avaient approuvé son élection. ANNEESSENS y figure en compagnie des souverains. Les précieux vitraux de la cathédrale de Tournai retracent l'entrée solennelle d'ANNEESSENS. ANNEESSENS consacra, en 1148, la chapelle souterraine de l'abbaye de Saint-Bavon, à Gand. ANNEESSENS mourut en 1149.",
+      "start_char": 20075,
+      "end_char": 20407,
+      "sentences": [
+        "L'entrée solennelle de cet évêque tant désiré est retracée sur les précieux vitraux de la cathédrale de Tournai.",
+        "Il y figure en compagnie des souverains qui avaient approuvé son élection.",
+        "Nous ajouterons que c'est l'évêque Anselme qui consacra, en 1148, la chapelle souterraine de l'abbaye de Saint-Bavon, à Gand.",
+        "Il mourut en 1149."
+      ],
+      "coherence_score": 0.7625272870063782,
+      "atomic_facts": [
+        "L'entrée solennelle d'ANNEESSENS est retracée sur les précieux vitraux de la cathédrale de Tournai.",
+        "ANNEESSENS figure en compagnie des souverains qui avaient approuvé son élection.",
+        "ANNEESSENS y figure en compagnie des souverains.",
+        "Les précieux vitraux de la cathédrale de Tournai retracent l'entrée solennelle d'ANNEESSENS.",
+        "ANNEESSENS consacra, en 1148, la chapelle souterraine de l'abbaye de Saint-Bavon, à Gand.",
+        "ANNEESSENS mourut en 1149."
+      ],
+      "proposition_count": 6
+    }
+  ]
+}

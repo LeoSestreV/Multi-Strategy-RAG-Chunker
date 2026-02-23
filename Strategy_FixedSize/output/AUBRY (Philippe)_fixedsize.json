@@ -1,0 +1,237 @@
+{
+  "source_file": "AUBRY (Philippe).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:52:31.679224",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 14,
+  "chunks": [
+    {
+      "text": "AUBRY (Philippe)naquit en 1740, à Bellevaux, près de Bouillon. Il descendait de jacobites réfugiés, d'origine irlandaise. A vingt-sept ans, il remplaçason oncle à la cuve de son village natal. Le jeune prêtre s'était déjà mêlé au mouvement dont était agitée à cette époque l'o- pinion publique en faveur du bas clergé à portion congrue (1765); quoique, personnellement, il n'eût pas intérêt à une répartition plus équitable des richesses ecclésiastiques. Ce même esprit de justice le guida dans un procès qu'il fit aux moines de Saint-Hubert, propriétaires des deux tiers de la commune, pour les forcer d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787).",
+      "start_char": 0,
+      "end_char": 690,
+      "sentences": [
+        "AUBRY (Philippe)naquit en 1740, à Bellevaux, près de Bouillon.",
+        "Il descendait de jacobites réfugiés, d'origine irlandaise.",
+        "A vingt-sept ans, il remplaçason oncle à la cuve de son village natal.",
+        "Le jeune prêtre s'était déjà mêlé au mouvement dont était agitée à cette époque l'o- pinion publique en faveur du bas clergé à portion congrue (1765);",
+        "quoique, personnellement, il n'eût pas intérêt à une répartition plus équitable des richesses ecclésiastiques.",
+        "Ce même esprit de justice",
+        "le guida dans un procès qu'il fit aux moines de Saint-Hubert, propriétaires des deux tiers de la commune, pour les forcer d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787)."
+      ],
+      "coherence_score": 0.6718535423278809,
+      "char_count": 690
+    },
+    {
+      "text": "d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787). La réunion du duché de Bouillon à la république française, en 1795, plaça le curé Aubry dans une position délicate. Fallait-il prêter serment au pouvoir révolutionnaire? Avec une droiture de sens et une indépendance courageuse, rares de tout temps, mais surtout à cette époque, Philippe Aubry se distingua de presque tous ses confrères en jurant obéissance aux lois nouvelles. Ce digne prêtre aimait à consacrer de courts loisirs à des travaux littéraires. Outre des mémoires écrits pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux, sur les défrichements, sur le .",
+      "start_char": 603,
+      "end_char": 1307,
+      "sentences": [
+        "La réunion du duché de Bouillon à la république française, en 1795, plaça le curé Aubry dans une position délicate.",
+        "Fallait-il prêter serment au pouvoir révolutionnaire?",
+        "Avec une droiture de sens et une indépendance courageuse, rares de tout temps, mais surtout à cette époque, Philippe Aubry se distingua de presque tous ses confrères en jurant obéissance aux lois nouvelles.",
+        "Ce digne prêtre aimait à consacrer de courts loisirs à des travaux littéraires.",
+        "Outre des mémoires écrits pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux, sur les défrichements, sur le ."
+      ],
+      "coherence_score": 0.6845531463623047,
+      "char_count": 704
+    },
+    {
+      "text": "français sur l'utilité du partage des biens communaux, sur les défrichements, sur le . droit de vain« pâture, il envoya à la Société d'agriculture de Paris un aperçu des progrès que cet art avait réalisés depuis cinquante ans dans le pays qu'il habitait (1808). En 1812, il donna à la même compagnie des renseignements sur les variétés de pommes de terre cultivées dans ledéparteraentdes Ardennes et dans celui des Forêts. Ces modestes élucubrations prouvent une parfaite connaissance du pays,une entente remarquable de l'économie rurale. Aubry est encore auteur â'Observations sur Vldstoire de Bouillon. Eicn de tout cela n'a été imprimé. L'crudition, qui n'était pour lui qu'un délassement, ne lui fit jamais oublier la charité.",
+      "start_char": 1221,
+      "end_char": 1951,
+      "sentences": [
+        "droit de vain« pâture, il envoya à la Société d'agriculture de Paris un aperçu des progrès que cet art avait réalisés depuis cinquante ans dans le pays qu'il habitait (1808).",
+        "En 1812, il donna à la même compagnie des renseignements sur les variétés de pommes de terre cultivées dans ledéparteraentdes Ardennes et dans celui des Forêts.",
+        "Ces modestes élucubrations prouvent une parfaite connaissance du pays,une entente remarquable de l'économie rurale.",
+        "Aubry est encore auteur â'Observations sur Vldstoire de Bouillon.",
+        "Eicn de tout cela n'a été imprimé.",
+        "L'crudition, qui n'était pour lui qu'un délassement, ne lui fit jamais oublier la charité."
+      ],
+      "coherence_score": 0.7018569707870483,
+      "char_count": 730
+    },
+    {
+      "text": "L'crudition, qui n'était pour lui qu'un délassement, ne lui fit jamais oublier la charité. Dès l'apparition de la vaccine, il se chargea gratuitement d'appliquer autour de lui cetteutile découverte, dont il avait compris sur-le-champ tout le prix, ce qui dénote un esprit exempt de routine. Il mérita ainsi la médaille d'or, qui lui fut décernée par le roi Guillaume en 1824. Le bon curé s'éteignit doucement en 1829, entouré des regrets de ses paroissiens. Il avait soixante-deux ans de ministère, et quatre-vingt-neuf ans d'existence. F. Henneberl. Ozeray, Gazette des miles, 15 fév. 1850. AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle. M.",
+      "start_char": 1861,
+      "end_char": 2518,
+      "sentences": [
+        "L'crudition, qui n'était pour lui qu'un délassement, ne lui fit jamais oublier la charité.",
+        "Dès l'apparition de la vaccine, il se chargea gratuitement d'appliquer autour de lui cetteutile découverte, dont il avait compris sur-le-champ tout le prix, ce qui dénote un esprit exempt de routine.",
+        "Il mérita ainsi la médaille d'or, qui lui fut décernée par le roi Guillaume en 1824.",
+        "Le bon curé s'éteignit doucement en 1829, entouré des regrets de ses paroissiens.",
+        "Il avait soixante-deux ans de ministère, et quatre-vingt-neuf ans d'existence.",
+        "F. Henneberl.",
+        "Ozeray, Gazette des miles, 15 fév.",
+        "1850.",
+        "AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle."
+      ],
+      "coherence_score": 0.5946449041366577,
+      "char_count": 657
+    },
+    {
+      "text": "15 fév. 1850. AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle. M. Dinaux est porté à croire qu'il était fils de Pierre du Mesnil qui suivit Philippe d'Alsace en Palestine et qui, à la journée de Bouvines, partagea la captivité de Ferrand de Portugal. Quoi qu'il en soit, il occupa un rang distingué parmi les chevaliers qui ne dédaignaient pas de lutter avec les trouvères dans l'art de composer des dits et des chansons. Malheureusement, le manuscrit de ses poésies qui existait à Douai, il y a quelques années, ne se retrouve plus, et l'on ne connaît ses œuvres que par la traduction moderne d'une seule chanson. Michel d'Auchy jouissait d'une grande influence à la cour de Gui de Dampierre.",
+      "start_char": 2439,
+      "end_char": 3146,
+      "sentences": [
+        "1850.",
+        "AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle.",
+        "M. Dinaux est porté à croire qu'il était fils de Pierre du Mesnil qui suivit Philippe d'Alsace en Palestine et qui, à la journée de Bouvines, partagea la captivité de Ferrand de Portugal.",
+        "Quoi qu'il en soit, il occupa un rang distingué parmi les chevaliers qui ne dédaignaient pas de lutter avec les trouvères dans l'art de composer des dits et des chansons.",
+        "Malheureusement, le manuscrit de ses poésies qui existait à Douai, il y a quelques années, ne se retrouve plus, et l'on ne connaît ses œuvres que par la traduction moderne d'une seule chanson.",
+        "Michel d'Auchy jouissait d'une grande influence à la cour de Gui de Dampierre."
+      ],
+      "coherence_score": 0.6631159782409668,
+      "char_count": 707
+    },
+    {
+      "text": "chanson. Michel d'Auchy jouissait d'une grande influence à la cour de Gui de Dampierre. Il fut l'une des cautions désignées par ce prince, lorsque son différend avec Béatrice de Courtrai fut soumis à l'arbitrage de Charles d'Anjou. En 1275, Gui de Dampierre lui donna plusieurs rentes féodales, notamment sur l'espier de Cassel. Des documents officiels nous apprennent que Michel d'Auchy remplit des missions importantes en Angleterre et fut, lors du traité conclu à Montreuil entre Gui et Edouard 1er, l'un des pièges qui se constituèrent prisonniers pour garantir l'exécution des engagements imposés au comte de Flandre. Faut-il, après avoir rappelé ces titres de Michel d'Auchy à l'estime de ses contemporains, reproduire une anecdote rapportée par M. Dinaux?",
+      "start_char": 3059,
+      "end_char": 3821,
+      "sentences": [
+        "Michel d'Auchy jouissait d'une grande influence à la cour de Gui de Dampierre.",
+        "Il fut l'une des cautions désignées par ce prince, lorsque son différend avec Béatrice de Courtrai fut soumis à l'arbitrage de Charles d'Anjou.",
+        "En 1275, Gui de Dampierre lui donna plusieurs rentes féodales, notamment sur l'espier de Cassel.",
+        "Des documents officiels nous apprennent que Michel d'Auchy remplit des missions importantes en Angleterre et fut, lors du traité conclu à Montreuil entre Gui et Edouard 1er, l'un des pièges qui se constituèrent prisonniers pour garantir l'exécution des engagements imposés au comte de Flandre.",
+        "Faut-il,",
+        "après avoir rappelé ces titres de Michel d'Auchy à l'estime de ses contemporains, reproduire une anecdote rapportée par M. Dinaux?"
+      ],
+      "coherence_score": 0.6104832887649536,
+      "char_count": 762
+    },
+    {
+      "text": "l'estime de ses contemporains, reproduire une anecdote rapportée par M. Dinaux? Michel d'Auchy aurait enlevé une châtelaine du Hainaut, la daine dé Maing. Poursuivi par l'époux outragé et atteiut près de Verberie, il se serait vu réduit, après avoir compromis son honneur, à verser son sang, et dès lors un profond remords se serait réveillé chez les deux coupables. La dame de333 AUCHY - AUDEFROY LE BASTARD 53 i Maing se serait retirée dans un monastère pour y finir ses jours dans la pénitence, et le sire du Mesnil aurait entrepris un voyage d'expiation en terresainte. Ce récit paraît peu digne de foi. En effet, dans son testament dicté le 6 novembre 1288 (le jour même de sa mort, selon M.",
+      "start_char": 3742,
+      "end_char": 4438,
+      "sentences": [
+        "Michel d'Auchy aurait enlevé une châtelaine du Hainaut, la daine dé Maing.",
+        "Poursuivi par l'époux outragé et atteiut près de Verberie, il se serait vu réduit, après avoir compromis son honneur, à verser son sang, et dès lors un profond remords se serait réveillé chez les deux coupables.",
+        "La dame de333 AUCHY",
+        "- AUDEFROY LE BASTARD",
+        "53 i",
+        "Maing se serait retirée dans un monastère pour y finir ses jours dans la pénitence, et le sire du Mesnil aurait entrepris un voyage d'expiation en terresainte.",
+        "Ce récit paraît peu digne de foi."
+      ],
+      "coherence_score": 0.5257249474525452,
+      "char_count": 696
+    },
+    {
+      "text": "effet, dans son testament dicté le 6 novembre 1288 (le jour même de sa mort, selon M. Dinaux), Michel d'Auchy lègue trois cents livres à son fils ou au chevalier qui acquittera le vœu d'un pèlerinage outre mer, qu'il n'a pu faire luimême, et il y nomme non-seulement sa sœur Isabelle et sa mère Flandrine, mais aussi sa femme Marguerite. Gui de Dampierre, en témoignage de son affection pour Michel d'Auchy , fit apposer son sceau sur l'acte de ses dernières volontés. Kervyn üe Lellenhove. AUDEFROY LE BASTARD, trouvère au XIIIe siècle, né en Artois ou en Flandre. A l'époque du moyeu âge, où la chevalerie jetait le plus grand éclat,on ne croyait pas déroger en s'adonnant aux Muses : et c'est parmi les plus vaillants hommes d'armes qu'on rencontre les meilleurs trouvères.",
+      "start_char": 4353,
+      "end_char": 5129,
+      "sentences": [
+        "Gui de Dampierre, en témoignage de son affection pour Michel d'Auchy",
+        ", fit apposer son sceau sur l'acte de ses dernières volontés.",
+        "Kervyn üe Lellenhove.",
+        "AUDEFROY LE BASTARD, trouvère au XIIIe siècle, né en Artois ou en Flandre.",
+        "A l'époque du moyeu âge, où la chevalerie jetait le plus grand éclat,on ne croyait pas déroger en s'adonnant aux Muses : et c'est parmi les plus vaillants hommes d'armes qu'on rencontre les meilleurs trouvères."
+      ],
+      "coherence_score": 0.6730232238769531,
+      "char_count": 776
+    },
+    {
+      "text": "parmi les plus vaillants hommes d'armes qu'on rencontre les meilleurs trouvères. Audefroy le Bastard était de noble maison, mais il ne paraît pas avoir jamais guerroyé. Tandis que son confrère en poésie, Quesncs de Béthune, plantait l'éteudard de Flandre sur les murs de Constantinople, Audefroy ne songeait qu'à chanter ses amours ou celles d'autrui. Appartenait-il à l'Artois, et, comme on l'a pensé, à la ville même d'Arras ? Quelques mots flamands mêlés à son langage autorisent à le faire remonter plus haut vers le nord. Il faut noter encore que plusieurs de ses compositions sont dédiées au seigneur de Nesle, et qu'un châtelain de Bruges, à cette époque, s'est nommé Jean de Nesle. Les meilleurs critiques sont d'accord pour saluer en lui un des princes de la poésie lyrique au moyen âge.",
+      "start_char": 5049,
+      "end_char": 5845,
+      "sentences": [
+        "Audefroy le Bastard était de noble maison, mais il ne paraît pas avoir jamais guerroyé.",
+        "Tandis que son confrère en poésie, Quesncs de Béthune, plantait l'éteudard de Flandre sur les murs de Constantinople, Audefroy ne songeait qu'à chanter ses amours ou celles d'autrui.",
+        "Appartenait-il à l'Artois, et, comme on l'a pensé, à la ville même d'Arras ?",
+        "Quelques mots flamands mêlés à son langage autorisent à le faire remonter plus haut vers le nord.",
+        "Il faut noter encore que plusieurs de ses compositions sont dédiées au seigneur de Nesle, et qu'un châtelain de Bruges, à cette époque, s'est nommé Jean de Nesle.",
+        "Les meilleurs critiques sont d'accord pour saluer en lui un des princes de la poésie lyrique au moyen âge."
+      ],
+      "coherence_score": 0.7104617357254028,
+      "char_count": 796
+    },
+    {
+      "text": "sont d'accord pour saluer en lui un des princes de la poésie lyrique au moyen âge. On peut même lui attribuer l'invention de la romance. En effet, une partie de ses poésies se signale par l'usage d'un refrain, qui vient clore chaque couplet, sans subir, en général, aucune variation. Ces romances se chantaient : on a conservé la musique de quelques - unes d'entre elles. Elles constituent le plus précieux fleuron de sa couronne poétique, Ce sontde courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs. Cinq d'entre elles ont été publiées : d'abord par Legrand d'Aussy, puis par M. Paulin Paris.",
+      "start_char": 5763,
+      "end_char": 6500,
+      "sentences": [
+        "On peut même lui attribuer l'invention de la romance.",
+        "En effet, une partie de ses poésies se signale par l'usage d'un refrain, qui vient clore chaque couplet, sans subir, en général, aucune variation.",
+        "Ces romances se chantaient : on a conservé la musique de quelques - unes d'entre elles.",
+        "Elles constituent le plus précieux fleuron de sa couronne poétique, Ce sontde courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs.",
+        "Cinq d'entre elles ont été publiées : d'abord par Legrand d'Aussy, puis par M. Paulin Paris."
+      ],
+      "coherence_score": 0.7114773392677307,
+      "char_count": 737
+    },
+    {
+      "text": "elles ont été publiées : d'abord par Legrand d'Aussy, puis par M. Paulin Paris. Ce sont : Bêle Isabeaus, Bêle Idoine, Argentine, Bêle Emmelos, Béa- Iris. Toutesces belles victimes de l'amour, mises en scène par l'auteur, finissent par recevoir la récompense de leur constance. Le poëte ne donne les beaux rôles de ses petits drames ni aux mères ni aux pères , il les réserve aux jeunes chevaliers. Le père de la belle Idoine commence par la faire fustiger jusqu'au sang. Puis il l'enferme : Or est la hele Idoine en la tour seule mise, .Mais pour ce ne changea son euer en nule guii-e : Qu'èle est si île l'amour (jarsilion esprise Qu'il n'est rien en cesl mont quele tant aime et [prise, En pleurant le regrette, quar bien en est aprisc. lié Uicx!",
+      "start_char": 6421,
+      "end_char": 7169,
+      "sentences": [
+        "Ce sont : Bêle Isabeaus, Bêle Idoine, Argentine, Bêle Emmelos, Béa- Iris.",
+        "Toutesces belles victimes de l'amour, mises en scène par l'auteur, finissent par recevoir la récompense de leur constance.",
+        "Le poëte ne donne les beaux rôles de ses petits drames ni aux mères ni aux pères",
+        ", il les réserve aux jeunes chevaliers.",
+        "Le père de la belle Idoine commence par la faire fustiger jusqu'au sang.",
+        "Puis il l'enferme : Or est la hele Idoine en la tour seule mise, .Mais pour ce ne changea son euer en nule guii-e :",
+        "Qu'èle est si île l'amour (jarsilion esprise",
+        "Qu'il n'est rien en cesl mont quele tant aime et [prise, En pleurant le regrette, quar bien en est aprisc.",
+        "lié Uicx!"
+      ],
+      "coherence_score": 0.6529394388198853,
+      "char_count": 748
+    },
+    {
+      "text": "tant aime et [prise, En pleurant le regrette, quar bien en est aprisc. lié Uicx! Qui d'aniour sent clolour et pninc Bien duit avoir joie prochaine. Le père, de guerre lasse, fait de sa tille l'enjeu d'un tournoi : Riches fu li tournois ilrsous la tour anlivc, Chasciins pur sa proesce veut qu'Idoine soit sive. Et la bêle s'escrie : « Cuins Garsile saîve ! » Li cui'ns qui chevalier ne duule ne esquive A fait le jour vuidier maint cheval cl main le yvc. Hé Diex! etc. Tout le tournoi veinqui, la pucèle a conquise, Kl li rois li donna, si l'a à femme pri-c, El sa terre l'emporte, à haute liouor l'a mise.clc. Nous admirerons en passant avec quelle aisance le poëte manie l'alexandrin, ce. vers si peu usité jusqu'à la renaissance.",
+      "start_char": 7089,
+      "end_char": 7821,
+      "sentences": [
+        "lié Uicx!",
+        "Qui d'aniour sent clolour et pninc Bien duit avoir joie prochaine.",
+        "Le père, de guerre lasse, fait de sa tille l'enjeu d'un tournoi : Riches fu li tournois ilrsous la tour anlivc, Chasciins pur sa proesce veut qu'Idoine soit sive.",
+        "Et la bêle s'escrie : « Cuins Garsile saîve ! »",
+        "Li cui'ns qui chevalier ne duule ne esquive A fait le jour vuidier maint cheval cl main le yvc.",
+        "Hé Diex! etc.",
+        "Tout le tournoi veinqui, la pucèle a conquise, Kl li rois li donna, si l'a à femme pri-c, El sa terre l'emporte, à haute liouor l'a mise.clc.",
+        "Nous admirerons en passant avec quelle aisance le poëte manie l'alexandrin, ce.",
+        "vers si peu usité jusqu'à la renaissance."
+      ],
+      "coherence_score": 0.6224290132522583,
+      "char_count": 732
+    },
+    {
+      "text": "aisance le poëte manie l'alexandrin, ce. vers si peu usité jusqu'à la renaissance. Peut-on rien trouver dp mieux coupé et de plus harmonieux que la première strophe d'Argentine : Au novel lems pascour que florist l'aubespine, Espuusu li cuens Guis la bien fuilc Argentine. Tans furent bonemest, bras à bras, souz courtine Que six biaus fils en ot. Puis li munslra haïne, l'our ce que inieus amoit sa pucèle Sabine. Qui convent a a mal mari Souvent s'en part ù euer marri. Les chansons d'Audefroy n'ont pas la variété ni l'intérêt de ses romances. Leur lyrisme amoureux est un peu monotone. Cependant les mêmes qualités de rhythme et de douce naïveté s'y font remarquer.",
+      "start_char": 7739,
+      "end_char": 8408,
+      "sentences": [
+        "vers si peu usité jusqu'à la renaissance.",
+        "Peut-on rien trouver dp mieux coupé et de plus harmonieux que la première strophe d'Argentine : Au novel lems pascour que florist l'aubespine, Espuusu li cuens Guis la bien fuilc Argentine.",
+        "Tans furent bonemest, bras à bras, souz courtine Que six biaus fils en ot.",
+        "Puis li munslra haïne, l'our ce que inieus amoit sa pucèle Sabine.",
+        "Qui convent a a mal mari Souvent s'en part ù euer marri.",
+        "Les chansons d'Audefroy n'ont pas la variété ni l'intérêt de ses romances.",
+        "Leur lyrisme amoureux est un peu monotone.",
+        "Cependant les mêmes qualités de rhythme et de douce naïveté s'y font remarquer."
+      ],
+      "coherence_score": 0.6615480780601501,
+      "char_count": 669
+    },
+    {
+      "text": "Cependant les mêmes qualités de rhythme et de douce naïveté s'y font remarquer. Témoin, ce couplet : Oncqucs n'a m ai a repentirNe si soi faire niespnson,535 AUDEFROY LE BASTARD - AUDENAERDE S36 Ains m'i fait loiaumenl Icuii' Espérance de guerredon, El sr j'ai servi en pardon Sans rien mérir Bien weil pour ma dame mourir, Si li est bon. 11 nous reste cl'Audefroid le Bastard dix-sept pièces conservées en manuscrit à la Bibliothèque impériale de France. F. Uenneberl. Le Romancero français, de M. Paulin Paris; 1835.",
+      "start_char": 8329,
+      "end_char": 8847,
+      "sentences": [
+        "Cependant les mêmes qualités de rhythme et de douce naïveté s'y font remarquer.",
+        "Témoin, ce couplet :",
+        "Oncqucs n'a m ai a repentirNe si soi faire niespnson,535 AUDEFROY LE BASTARD",
+        "- AUDENAERDE S36 Ains m'i fait loiaumenl Icuii' Espérance de guerredon, El sr j'ai servi en pardon Sans rien mérir Bien weil pour ma dame mourir, Si li est bon.",
+        "11 nous reste cl'Audefroid le Bastard dix-sept pièces conservées en manuscrit à la Bibliothèque impériale de France.",
+        "F. Uenneberl.",
+        "Le Romancero français, de M. Paulin Paris;",
+        "1835."
+      ],
+      "coherence_score": 0.6070484519004822,
+      "char_count": 518
+    }
+  ]
+}

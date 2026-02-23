@@ -1,0 +1,70 @@
+{
+  "source_file": "AKEN (Se╠übastien VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:03:04.865170",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AKEN naquit à Malines, vers 1656. AKEN mourut dans cette ville, le 21 novembre 1722. Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret ne mentionnent ce peintre d'histoire dans les publications qu'ils ont consacrées à des biographies d'artistes. Ce peintre d'histoire n'est pas mentionné par Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret dans leurs publications sur des biographies d'artistes. D'après M. Piron, à Malines aurait reçu le jour AKEN. Selon M. Piron, AKEN aurait reçu le jour à Malines. Il fut élève de Luc Franchoys le jeune, qui lui enseigna le dessin et la peinture. AKEN se rendit à Rome. AKEN s'y perfectionna sous la conduite de Carlo Maratti. AKEN quitta cette ville.",
+      "start_char": 0,
+      "end_char": 617,
+      "sentences": [
+        "AKEN (Sébastien VAN), peintre, né à Malines, vers 1656, mort dans cette ville, le 21 novembre 1722.",
+        "Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret ne mentionnent ce peintre d'histoire dans les publications qu'ils ont consacrées à des biographies d'artistes.",
+        "C'est, d'après M. Piron, à Malines qu'il aurait reçu le jour.",
+        "Il fut élève de Luc Franchoys le jeune, qui lui enseigna le dessin et la peinture.",
+        "Il se rendit à Rome et s'y perfectionna sous la conduite de Carlo Maratti.",
+        "Ayant quitté cette ville, il visita l'Espagne et le Portugal, où il épousa une demoiselle Durand, originaire de Bruxelles."
+      ],
+      "coherence_score": 0.6926188468933105,
+      "atomic_facts": [
+        "AKEN naquit à Malines, vers 1656.",
+        "AKEN mourut dans cette ville, le 21 novembre 1722.",
+        "Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret ne mentionnent ce peintre d'histoire dans les publications qu'ils ont consacrées à des biographies d'artistes.",
+        "Ce peintre d'histoire n'est pas mentionné par Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret dans leurs publications sur des biographies d'artistes.",
+        "D'après M. Piron, à Malines aurait reçu le jour AKEN.",
+        "Selon M. Piron, AKEN aurait reçu le jour à Malines.",
+        "Il fut élève de Luc Franchoys le jeune, qui lui enseigna le dessin et la peinture.",
+        "AKEN se rendit à Rome.",
+        "AKEN s'y perfectionna sous la conduite de Carlo Maratti.",
+        "AKEN quitta cette ville."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AKEN visita l'Espagne et le Portugal. AKEN épousa une demoiselle Durand, originaire de Bruxelles. Une des productions de l'artiste orne l'église du village de Düffel. Cette église se trouve dans les environs de Malines. Elle représente saint Norbert recevant des mains de la sainte Vierge le costume de l'ordre des Prémontrés. AKEN est Clieir. AKEN a été Clieir. L. de Burburc. est AKEN. L. de Burburc. a été AKEN.",
+      "start_char": 495,
+      "end_char": 846,
+      "sentences": [
+        "Ayant quitté cette ville, il visita l'Espagne et le Portugal, où il épousa une demoiselle Durand, originaire de Bruxelles.",
+        "Une des productions de l'artiste orne l'église du village de Düffel, dans les environs de Malines.",
+        "Elle représente saint Norbert recevant des mains de la sainte Vierge le costume de l'ordre des Prémontrés.",
+        "Clieir.",
+        "L. de Burburc."
+      ],
+      "coherence_score": 0.6698779463768005,
+      "atomic_facts": [
+        "AKEN visita l'Espagne et le Portugal.",
+        "AKEN épousa une demoiselle Durand, originaire de Bruxelles.",
+        "Une des productions de l'artiste orne l'église du village de Düffel.",
+        "Cette église se trouve dans les environs de Malines.",
+        "Elle représente saint Norbert recevant des mains de la sainte Vierge le costume de l'ordre des Prémontrés.",
+        "AKEN est Clieir.",
+        "AKEN a été Clieir.",
+        "L. de Burburc. est AKEN.",
+        "L. de Burburc. a été AKEN."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

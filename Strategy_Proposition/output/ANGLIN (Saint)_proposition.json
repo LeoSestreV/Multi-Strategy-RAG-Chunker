@@ -1,0 +1,200 @@
+{
+  "source_file": "ANGLIN (Saint).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:57:36.058385",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "ANGLIN est l'onzième abbé de Stavelot et est décédé en 746. ANGLIN a un règne de 44 ans, le plus long certainement de tous les princes-abbés. Selon le cartulaire abbatial des manuscrits de l'abbaye de Stavelot, ANGLIN a un règne de 44 ans. Les manuscrits de l'abbaye de Stavelot nous disent que ANGLIN a un règne de 44 ans. Selon le manuscrit du moine de Saint- Laurent à Liège, le règne d'ANGLIN dure 22 ans. Le manuscrit du moine de Saint- Laurent à Liège dit que le règne d'ANGLIN dure 22 ans. ANGLIN est le conseil de Plectrude, femme de Pépin. ANGLIN construisit dans quel endroit? Les propriétés de Plectrude, à Xhignesse, l'église ANGLIN — ANNEESSENS 300 de Saint-Pierre, dans laquelle repose son fils, le bienheureux Sylvain, et que ANGLIN y fut lui-même enterré.",
+      "start_char": 0,
+      "end_char": 572,
+      "sentences": [
+        "ANGLIN (Saint), onzième abbé de Stavelot, décédé en 746.",
+        "Les manuscrits de l'abbaye de Stavelot nous disent que, selon le cartulaire abbatial, Anglin eut un règne de 44 ans , le plus long certainement de tous les princes-abbés;",
+        "que, selon le manuscrit du moine de Saint- Laurent à Liège, son règne dura 22 ans;",
+        "qu'il fut le conseil de Plectrude, femme de Pépin ;",
+        "qu'il construisit dan?",
+        "les propriétés de Plectrude, à Xhignesse, l'église299 ANGLIN —",
+        "ANNEESSENS 300 de Saint-Pierre, dans laquelle repose son fils, le bienheureux Sylvain, et qu'Anglin y fut lui-même enterré."
+      ],
+      "coherence_score": 0.6747493743896484,
+      "atomic_facts": [
+        "ANGLIN est l'onzième abbé de Stavelot et est décédé en 746.",
+        "ANGLIN a un règne de 44 ans, le plus long certainement de tous les princes-abbés.",
+        "Selon le cartulaire abbatial des manuscrits de l'abbaye de Stavelot, ANGLIN a un règne de 44 ans.",
+        "Les manuscrits de l'abbaye de Stavelot nous disent que ANGLIN a un règne de 44 ans.",
+        "Selon le manuscrit du moine de Saint- Laurent à Liège, le règne d'ANGLIN dure 22 ans.",
+        "Le manuscrit du moine de Saint- Laurent à Liège dit que le règne d'ANGLIN dure 22 ans.",
+        "ANGLIN est le conseil de Plectrude, femme de Pépin.",
+        "ANGLIN construisit dans quel endroit?",
+        "Les propriétés de Plectrude, à Xhignesse, l'église ANGLIN —",
+        "ANNEESSENS 300 de Saint-Pierre, dans laquelle repose son fils, le bienheureux Sylvain, et que ANGLIN y fut lui-même enterré."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Saint Anglin rétablit la discipline et forma de nombreux disciples entre autres saint Agilolfe. On voit ce nom. On voit le nom d'ANGLIN. On possède deux diplômes accordés à ANGLIN, dans les années 746 ou 747, par Chilperic III, roi d'Austrasie. Deux diplômes ont été accordés à ANGLIN par Chilperic III, roi d'Austrasie, dans les années 746 ou 747. On possède deux diplômes. Ces diplômes ont été accordés à ANGLIN. Ils ont été accordés par Chilperic III, roi d'Austrasie, dans les années 746 ou 747. Ce prince, surnommé le Stupide, avoue lui-même, dans ces documents, qu'il a été élevé sur le trône par les fils de Charles Martel. ANGLIN, surnommé le Stupide, avoue lui-même, dans ces documents, que ses fils l'ont élevé sur le trône. Les fils de Charles Martel ont élevé ANGLIN sur le trône. Ce prince, surnommé le Stupide, avoue cela dans ces documents. ANGLIN est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères.",
+      "start_char": 573,
+      "end_char": 1297,
+      "sentences": [
+        "Saint Anglin rétablit la discipline et forma de nombreux disciples entre autres saint Agilolfe.",
+        "(Voir ce nom.",
+        ") On possède deux diplômes accordes à Anglin, dans les années 746 ou 747, par Chilperic III, roi d'Austrasie.",
+        "Ce prince, surnommé le Stupide, avoue lui-même, dans ces documents, qu'il a été élevé sur le trône par les fils de Charles Martel, qui, plus tard, après lui avoir rasé la tête, l'enfermèrent dans un couvent.",
+        "Le second a surtout une grande valeur historique, parce qu'il est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères."
+      ],
+      "coherence_score": 0.6693033576011658,
+      "atomic_facts": [
+        "Saint Anglin rétablit la discipline et forma de nombreux disciples entre autres saint Agilolfe.",
+        "On voit ce nom.",
+        "On voit le nom d'ANGLIN.",
+        "On possède deux diplômes accordés à ANGLIN, dans les années 746 ou 747, par Chilperic III, roi d'Austrasie.",
+        "Deux diplômes ont été accordés à ANGLIN par Chilperic III, roi d'Austrasie, dans les années 746 ou 747.",
+        "On possède deux diplômes. Ces diplômes ont été accordés à ANGLIN. Ils ont été accordés par Chilperic III, roi d'Austrasie, dans les années 746 ou 747.",
+        "Ce prince, surnommé le Stupide, avoue lui-même, dans ces documents, qu'il a été élevé sur le trône par les fils de Charles Martel.",
+        "ANGLIN, surnommé le Stupide, avoue lui-même, dans ces documents, que ses fils l'ont élevé sur le trône.",
+        "Les fils de Charles Martel ont élevé ANGLIN sur le trône. Ce prince, surnommé le Stupide, avoue cela dans ces documents.",
+        "ANGLIN est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ces monastères ont une grande valeur historique. On y trouve les sept assesseurs. Parmi eux, quatre sont évêques. Un est abbé. Un est comte. Ces diplômes fournissent la preuve que, dès l'origine des deux maisons monastiques, les abbés de Stavelot eurent des droits régaliens. Les abbés de Stavelot ont été considérés dès le principe sous le double aspect de chefs ecclésiastiques et de vassaux de l'Empire. A. de Noue. ANGLIN est médecin, soixante ans après Jésus-Christ. Ce personnage, que nous accueillons sous toute réserve, est le premier médecin belge connu; ANGLIN est ce personnage.",
+      "start_char": 1065,
+      "end_char": 1789,
+      "sentences": [
+        "Le second a surtout une grande valeur historique, parce qu'il est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères.",
+        "On y trouve les sept assesseurs, dont quatre évêques, un abbé et un comte.",
+        "En outre ces diplômes fournissent la preuve que, dès l'origine des deux maisons monastiques, les abbés de Stavelot eurent des droits régaliens et qu'ils ont été considérés dès le principe sous le double aspect de chefs ecclésiastiques et de vassaux de l'Empire.",
+        "A. de Noue.",
+        "ANICIUS, médecin, soixante ans après Jésus-Christ.",
+        "Ce personnage, que nous accueillons sous toute réserve, est le premier médecin belge connu;"
+      ],
+      "coherence_score": 0.6778772473335266,
+      "atomic_facts": [
+        "Ces monastères ont une grande valeur historique.",
+        "On y trouve les sept assesseurs.",
+        "Parmi eux, quatre sont évêques.",
+        "Un est abbé.",
+        "Un est comte.",
+        "Ces diplômes fournissent la preuve que, dès l'origine des deux maisons monastiques, les abbés de Stavelot eurent des droits régaliens.",
+        "Les abbés de Stavelot ont été considérés dès le principe sous le double aspect de chefs ecclésiastiques et de vassaux de l'Empire.",
+        "A. de Noue.",
+        "ANGLIN est médecin, soixante ans après Jésus-Christ.",
+        "Ce personnage, que nous accueillons sous toute réserve, est le premier médecin belge connu; ANGLIN est ce personnage."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANGLIN est natif de Tongres ou du pays des Tongrois. ANGLIN était attaché, en qualité de médecin, à la première cohorte tongroise. L'inscription que nous donnons ci-dessous prouve que ANGLIN était attaché, en qualité de médecin, à la première cohorte tongroise. ANGLIN paraît avoir passé avec Agricola dans la Grande-Bretagne. ANGLIN est mort en l'an 85. ANGLIN était âgé de vingt-cinq ans à sa mort. ANGLIN a trouvé une inscription latine dans le Northumberland, près de la muraille de Sévère. Cette inscription résume des détails. ANGLIN a trouvé l'inscription : 'HIC1O —' Cette inscription est : 'HIC1O —'",
+      "start_char": 1790,
+      "end_char": 2238,
+      "sentences": [
+        "il était natif de Tongres ou du pays des Tongrois.",
+        "Fils de parents libres et attaché, en qualité de médecin, à la première cohorte tongroise, comme le prouve l'inscription que nous donnons ci-dessous, il paraît avoir passé avec Agricola dans la Grande-Bretagne et y être mort en l'an 85, à l'âge de vingt-cinq ans.",
+        "Une inscription latine qu'on a trouvée dans le Northumberland, près de la muraille de Sévère, résume ces détails;",
+        "la voici : »HIC1O —"
+      ],
+      "coherence_score": 0.6952943801879883,
+      "atomic_facts": [
+        "ANGLIN est natif de Tongres ou du pays des Tongrois.",
+        "ANGLIN était attaché, en qualité de médecin, à la première cohorte tongroise.",
+        "L'inscription que nous donnons ci-dessous prouve que ANGLIN était attaché, en qualité de médecin, à la première cohorte tongroise.",
+        "ANGLIN paraît avoir passé avec Agricola dans la Grande-Bretagne.",
+        "ANGLIN est mort en l'an 85.",
+        "ANGLIN était âgé de vingt-cinq ans à sa mort.",
+        "ANGLIN a trouvé une inscription latine dans le Northumberland, près de la muraille de Sévère.",
+        "Cette inscription résume des détails.",
+        "ANGLIN a trouvé l'inscription : 'HIC1O —'",
+        "Cette inscription est : 'HIC1O —'"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'inscription contient : IKGF.MIO Cette inscription contient : MtDlCO. L'inscription se termine par : ORD. ANGLIN est COH. TUNGR.— ANGLIN vit encore ANS. ANGLIN a vécu pendant XXV ans. ANGLIN est Bnn de Snint. ANGLIN est né à Cassel (ancienne Flandre). ANGLIN décédé en 1462. ANGLIN est d'origine (Anien).",
+      "start_char": 2239,
+      "end_char": 2474,
+      "sentences": [
+        "IKGF.MIO — MtDlCO.",
+        "— ORD.",
+        "COH.",
+        "TUNGR.— VIX ANS.",
+        "XXV.",
+        "ANIEN, abbé d'Oudenbourg, chroniqueur, né à Cassel (ancienne Flandre),décédé en 1462.",
+        "{Anien)."
+      ],
+      "coherence_score": 0.7839264273643494,
+      "atomic_facts": [
+        "L'inscription contient : IKGF.MIO",
+        "Cette inscription contient : MtDlCO.",
+        "L'inscription se termine par : ORD.",
+        "ANGLIN est COH.",
+        "TUNGR.— ANGLIN vit encore ANS.",
+        "ANGLIN a vécu pendant XXV ans.",
+        "ANGLIN est Bnn de Snint.",
+        "ANGLIN est né à Cassel (ancienne Flandre).",
+        "ANGLIN décédé en 1462.",
+        "ANGLIN est d'origine (Anien)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANLY, historien, né à Montmédy (ancien Luxembourg), vers 1540, est ANGLIN. ANGLIN était de noble lignée et prenait le titre d'écuyer, seigneur de Mohimont. Aucun des ouvrages d'ANGLIN n'est imprimé. ANGLIN a laissé les manuscrits suivants : 1° liecueil et abbrégé de plusieurs histoires, contenant les faits et gestes des princes d'Ardenne, spécialement des ducs et comtes de Luxembourg et Chiny. ANGLIN a également laissé une table généalogique de la postérité de Clodion le C/tevelu. Ce manuscrit est conservé à la Bibliothèque de Bourgogne (Bibliothèque royale), à Bruxelles. ANGLIN est sommaire et brief Le discours des troubles et guerres civiles des Pays-Bas est extraiet de plusieurs histoires et mémoires Ce discours est écrit par ANGLIN à Montmédy en 1583. ANGLIN possédait, en 1641, ce manuscrit, probablement perdu aujourd'hui.",
+      "start_char": 2475,
+      "end_char": 3250,
+      "sentences": [
+        "ANLY (Jean D'), historien, né à Montmédy (ancien Luxembourg), vers 1540.",
+        "Il était de noble lignée, et prenait le titre d'écuyer, seigneur de Mohimont.",
+        "Aucun de ses ouvrages n'est imprimé.",
+        "Il a laissé les manuscrits suivants : 1° liecueil et abbrégé de plusieurs histoires, contenant les faits et gestes des princes d'Ardenne, spécialement des ducs et comtes de Luxembourg et Chiny.",
+        "une table généalogique de la postérité de Clodion le C/tevelu.",
+        "Ce manuscrit est conservé à la Bibliothèque de Bourgogne (Bibliothèque royale), à Bruxelles.",
+        "2°",
+        "Sommaire et brief",
+        "discours des troubles et guerres civiles des Pays-Bas, extraiet de plusieurs histoires et mémoires,",
+        "Mirseus possédait, en 1641, ce manuscrit, probablement perdu aujourd'hui."
+      ],
+      "coherence_score": 0.5894602537155151,
+      "atomic_facts": [
+        "ANLY, historien, né à Montmédy (ancien Luxembourg), vers 1540, est ANGLIN.",
+        "ANGLIN était de noble lignée et prenait le titre d'écuyer, seigneur de Mohimont.",
+        "Aucun des ouvrages d'ANGLIN n'est imprimé.",
+        "ANGLIN a laissé les manuscrits suivants : 1° liecueil et abbrégé de plusieurs histoires, contenant les faits et gestes des princes d'Ardenne, spécialement des ducs et comtes de Luxembourg et Chiny.",
+        "ANGLIN a également laissé une table généalogique de la postérité de Clodion le C/tevelu.",
+        "Ce manuscrit est conservé à la Bibliothèque de Bourgogne (Bibliothèque royale), à Bruxelles.",
+        "ANGLIN est sommaire et brief",
+        "Le discours des troubles et guerres civiles des Pays-Bas est extraiet de plusieurs histoires et mémoires",
+        "Ce discours est écrit par ANGLIN à Montmédy en 1583.",
+        "ANGLIN possédait, en 1641, ce manuscrit, probablement perdu aujourd'hui."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "F. HENNBCRT. possède le manuscrit. ANNAPES mourut à Jérusalem en 1291. Voir ANGLIN comme HANAPES.",
+      "start_char": 3251,
+      "end_char": 3328,
+      "sentences": [
+        "F. Henncbcrt.",
+        "ANNAPES, patriarche de Jérusalem, décédé en 1291.",
+        "Voir HANAPES."
+      ],
+      "coherence_score": 0.5396295785903931,
+      "atomic_facts": [
+        "F. HENNBCRT. possède le manuscrit.",
+        "ANNAPES mourut à Jérusalem en 1291.",
+        "Voir ANGLIN comme HANAPES."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

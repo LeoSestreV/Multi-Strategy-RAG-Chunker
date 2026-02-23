@@ -1,0 +1,27 @@
+{
+  "source_file": "BACHERIUS (Josse).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:59:59.930554",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BACHERIUS (Josse) , poëte latin, né à Bruxelles, vivait au XVIIe siècle. Voir",
+      "start_char": 0,
+      "end_char": 77,
+      "sentences": [
+        "BACHERIUS (Josse)",
+        ", poëte latin, né à Bruxelles, vivait au XVIIe siècle.",
+        "Voir"
+      ],
+      "coherence_score": 0.6785882711410522,
+      "char_count": 77
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "source_file": "BADIUS (Josse).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T11:03:00.259918",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 16,
+  "chunks": [
+    {
+      "text": "BADIUS (Josse)ou BADE, imprimeur, professeur, érudit, né à Assche, en Brabant, en 1462, mort à Paris en 1534 ou 1535. Il fit ses études latines à Gand, à l'école des Hiéronymites ou Frères de la vie commune, qui, on le sait, contribuèrent les premiers à répandre dans les Pays-Bas l'art typographique et qui inspirèrent peut-être, dès lors, à leur élève les goûts qui fondèrent sa réputation. Dans sa préface desœuvres de Thomas à Kempis, il déclare dédier tout particulièrement la vie de ce théologien, composée par lui, à ses maîtres : Pueritice meœ insiilutoribus domus divi Hieronymiapud Gandavvmfralribus. C'est sans doute son séjour à Gand qui a fait dire abusivement à Trithème et à Bulœus qu'il était Gantois de naissance. On suppose qu'il alla perfectionner ses études dans les sciences à Bruxelles. Quoi qu'il en soit, il partit très-jeune pour l'Italie, séjourna à Ferrare et y étudia, sous le célèbre Guarini, les belles-lettres et surtout la langue grecque. Ses cours étant terminés, on le retrouve bientôt à Lyon, enseignant le grec et le latin et expliquant, chez lui, à la jeunesse de cette ville, les auteurs anciens. Il employait, en outre, ses moments de loisir à la correction des épreuves de l'imprimerie de Jean ïrechsel, allemand d'origine, le premier typographe qui s'établit à Lyon et qui avait deviné en lui un véritable savant.",
+      "start_char": 0,
+      "end_char": 1354,
+      "sentences": [
+        "BADIUS (Josse)ou BADE, imprimeur, professeur, érudit,",
+        "né à Assche, en Brabant, en 1462, mort à Paris en 1534 ou 1535.",
+        "Il fit ses études latines à Gand, à l'école des Hiéronymites ou Frères de la vie commune, qui, on le sait, contribuèrent les premiers à répandre dans les Pays-Bas l'art typographique et qui inspirèrent peut-être, dès lors, à leur élève les goûts qui fondèrent sa réputation.",
+        "Dans sa préface desœuvres de Thomas à Kempis, il déclare dédier tout particulièrement la vie de ce théologien, composée par lui, à ses maîtres : Pueritice meœ insiilutoribus domus divi Hieronymiapud Gandavvmfralribus.",
+        "C'est sans doute son séjour à Gand qui a fait dire abusivement à Trithème et à Bulœus qu'il était Gantois de naissance.",
+        "On suppose qu'il alla perfectionner ses études dans les sciences à Bruxelles.",
+        "Quoi qu'il en soit, il partit très-jeune pour l'Italie, séjourna à Ferrare et y étudia, sous le célèbre Guarini, les belles-lettres et surtout la langue grecque.",
+        "Ses cours étant terminés, on le retrouve bientôt à Lyon, enseignant le grec et le latin et expliquant, chez lui, à la jeunesse de cette ville, les auteurs anciens.",
+        "Il employait, en outre, ses moments de loisir à la correction des épreuves de l'imprimerie de Jean ïrechsel, allemand d'origine, le premier typographe qui s'établit à Lyon et qui avait deviné en lui un véritable savant."
+      ],
+      "coherence_score": 0.6844035983085632
+    },
+    {
+      "text": "Dès l'année 1494, les soins apportés par Badius aux travaux d'impression de son patron firent la réputation des productions de celui-ci. Aussi, pour le récompenser de ses services, lui donna-t-il en mariage sa fille Thélife ou Thélèse, qui brillait par une instruction solide et variée. Dès ce moment, on le voit associé à son beau-père et occupé particulièrement d'éditer des auteurs latins. Après la mort de Trechsel, il prit le surnom611 RADIUS 612 d'Ascensius et travailla pour son propre compte. EoVjert Gaguin, bibliothécaire du Lou vre, qui avait apprécié ses productions typographiques, l'engagea à imprimer son Histoire de Trance et à venir se fixer à Paris, tant pour s'y perfectionner dans son art que pour y enseigner la langue grecque. Badius se rendit dans cette ville en 1499, y fut nommé professeur de belles-lettres à l'Université et établit son imprimerie, devenue si célèbre de puis sous le nom de Prœlum Ascensanum, dans la rue Saint-Jacques, à l'enseigne des Trois Loups. Il s'y appliqua .à réformer les caractères typographiques un peu carrés de la Sorbonne, usités jusqu'alors, fit graver de nouveaux poin çons et introduisit dans son art ces belles lettres rondes ou caractères romains qui remplacèrent successivement les carac tères gothiques. Sa réputation d'érudit grandit bientôt autant que celle de typographe habile. Trithème avait dit de lui :",
+      "start_char": 1355,
+      "end_char": 2729,
+      "sentences": [
+        "Dès l'année 1494, les soins apportés par Badius aux travaux d'impression de son patron firent la réputation des productions de celui-ci.",
+        "Aussi, pour le récompenser de ses services, lui donna-t-il en mariage sa fille Thélife ou Thélèse, qui brillait par une instruction solide et variée.",
+        "Dès ce moment, on le voit associé à son beau-père et occupé particulièrement d'éditer des auteurs latins.",
+        "Après la mort de Trechsel, il prit le surnom611 RADIUS 612 d'Ascensius et travailla pour son propre compte.",
+        "EoVjert Gaguin, bibliothécaire du Lou vre, qui avait apprécié ses productions typographiques, l'engagea à imprimer son Histoire de Trance et à venir se fixer à Paris, tant pour s'y perfectionner dans son art que pour y enseigner la langue grecque.",
+        "Badius se rendit dans cette ville en 1499, y fut nommé professeur de belles-lettres à l'Université et établit son imprimerie, devenue si célèbre de puis sous le nom de Prœlum Ascensanum, dans la rue Saint-Jacques, à l'enseigne des Trois Loups.",
+        "Il s'y appliqua .à réformer les caractères typographiques un peu carrés de la Sorbonne, usités jusqu'alors, fit graver de nouveaux poin çons et introduisit dans son art ces belles lettres rondes ou caractères romains qui remplacèrent successivement les carac tères gothiques.",
+        "Sa réputation d'érudit grandit bientôt autant que celle de typographe habile.",
+        "Trithème avait dit de lui :"
+      ],
+      "coherence_score": 0.7010743021965027
+    },
+    {
+      "text": "Vir in sœularibas Uteris eruditissimus et Divinarum Scripturarum non ignarus, philosophus, rhetor et poeta clarissimus, ingenio excel lais et disertus eloquio (De Scriploribus Ecclesiasticis, p. 393). Erasme, de son côté, ne tarit pas en éloges, dans son Dialogue Ciceronianus, sur le compte de Badius, qu'il compare, pour le savoir et l'érudition, à Budée qui, lui aussi, faisait grand cas de cet imprimeur et lui confiait la publication de ses œu vres. Les ouvrages composés par Josse Ba dius appartiennent à la première partie de sa vie, alors que n'ayant pas encore embrassé la carrière de typographe, il avait eu tous les loisirs nécessaires pour se livrer à ses goûts littéraires. En les énumérant, Trithème ajoute, en effet (De Script. ecclesiasticis, p. 393 in-4°, 1546), qu'en 1494, époque où il donna cette liste, Badius n'avait encore que trentedeux ans. Voici ses principaux écrits : 1o Stultiferæ naves sensns animosque",
+      "start_char": 2730,
+      "end_char": 3662,
+      "sentences": [
+        "Vir in sœularibas Uteris eruditissimus et Divinarum Scripturarum non ignarus, philosophus, rhetor et poeta",
+        "clarissimus, ingenio excel lais et disertus eloquio (De Scriploribus Ecclesiasticis, p. 393).",
+        "Erasme, de son côté, ne tarit pas en éloges, dans son Dialogue Ciceronianus, sur le compte de Badius, qu'il compare, pour le savoir et l'érudition, à Budée qui, lui aussi, faisait grand cas de cet imprimeur et lui confiait la publication de ses œu vres.",
+        "Les ouvrages composés par Josse Ba dius appartiennent à la première partie de sa vie, alors que n'ayant pas encore embrassé la carrière de typographe, il avait eu tous les loisirs nécessaires pour se livrer à ses goûts littéraires.",
+        "En les énumérant, Trithème ajoute, en effet (De Script.",
+        "ecclesiasticis, p. 393 in-4°, 1546), qu'en 1494, époque où il donna cette liste, Badius n'avait encore que trentedeux ans.",
+        "Voici ses principaux écrits :",
+        "1o Stultiferæ naves sensns animosque"
+      ],
+      "coherence_score": 0.6485844850540161
+    },
+    {
+      "text": "trahentes mortis in exitium, autore Jodoco Badio Ascensio. Ce livre fut imprimé à Paris, chez Thilmannus Kerver, en 1500, in-4o, réimprimé (1) en 1502 par J. Prutz, de Strasbourg, et traduit en français par Jean Droyn sous le titre de la Nef des Folles. Il existe trois éditions de cette traduction qui est plutôt une nou velle rédaction (Brunet, Manuel du li braire, 5e édition, au mot BADIUS).",
+      "start_char": 3663,
+      "end_char": 4058,
+      "sentences": [
+        "trahentes",
+        "mortis",
+        "in exitium, autore",
+        "Jodoco",
+        "Badio",
+        "Ascensio.",
+        "Ce livre fut imprimé à Paris, chez Thilmannus Kerver, en 1500, in-4o, réimprimé (1) en 1502 par J. Prutz, de Strasbourg, et traduit en français par Jean Droyn sous le titre de la Nef des Folles.",
+        "Il existe trois éditions de cette traduction qui est plutôt une nou velle rédaction (Brunet, Manuel du li braire, 5e édition, au mot BADIUS)."
+      ],
+      "coherence_score": 0.6592291593551636
+    },
+    {
+      "text": "2° Sylva morales sive excerpta ex variis auctoribus latinis, cum interpretatione Jos. Badii Ascensii. Impressum est hoc opus diligenti cura atque industria Johannis Trecksel, in civitate Lungdunensi, anno MCCCCXCII, in-4o.— 3° Badii Ascendi nec non Sulpitii de componendis epistolis cœraque opuscula.",
+      "start_char": 4061,
+      "end_char": 4361,
+      "sentences": [
+        "2°",
+        "Sylva morales sive excerpta ex variis auctoribus latinis, cum interpretatione Jos.",
+        "Badii Ascensii.",
+        "Impressum est hoc opus diligenti cura atque industria Johannis Trecksel, in civitate Lungdunensi, anno MCCCCXCII, in-4o.— 3° Badii Ascendi nec non Sulpitii de componendis epistolis cœraque opuscula."
+      ],
+      "coherence_score": 0.44175243377685547
+    },
+    {
+      "text": "Norimb. , impr. Joh. Rynman; 1504 4° Allegoriæ moralesque sententia in uirumque divinai legis instrumentum. Parisiis, 1529, in-fol. , Prœlum Ascensanum. Trithème (loco cit.",
+      "start_char": 4362,
+      "end_char": 4535,
+      "sentences": [
+        "Norimb.",
+        ", impr.",
+        "Joh.",
+        "Rynman;",
+        "1504",
+        "4°",
+        "Allegoriæ moralesque sententia in uirumque divinai legis instrumentum.",
+        "Parisiis, 1529, in-fol.",
+        ", Prœlum Ascensanum.",
+        "Trithème (loco cit."
+      ],
+      "coherence_score": 0.532680094242096
+    },
+    {
+      "text": ") lui attribue encore de son côté : 1° Contra Vincentium, lib. 2o Psalterium Β. Maria versibus Saphicis. 3o De Grammatica, lib.",
+      "start_char": 4535,
+      "end_char": 4669,
+      "sentences": [
+        ") lui attribue encore de son côté : 1°",
+        "Contra Vincentium, lib.",
+        "2o",
+        "Psalterium Β.",
+        "Maria versibus Saphicis.",
+        "3o De Grammatica, lib."
+      ],
+      "coherence_score": 0.5064200162887573
+    },
+    {
+      "text": "4° Epigrammata plura, lib. 5o Epis tola varia ou de Conscribendis epistolis Isagoge. Ce dernier ouvrage semble être le même que le n° 3 ci-dessus indiqué. Nous croyons cependant que ces der niers écrits appartiennent aux préfaces, , commentaires et épîtres dédicatoires dont Badius enrichit les nombreuses publica tions sorties de ses presses. Paquot (Mé moires manuscrits de la Bibl. Royale, pp. 954 et suiv. ) énumère la plupart des auteurs, tant sacrés que profanes, qu'il édita, expliqua ou commenta. Nous citerons Raymond Lulle, Laurent \"Valla, Baptista Mantuanus, Petrus Burrus, Juvencus, Béroald, Pétrarque, Pæanas, Térence, Horace , Cicéron , Salluste , Valère Maxime, Ovide, Perse, Sénèque, Lucain et Quintillien. On lui doit encore une vie de Thomas à Kempis mise en tête des œuvres de ce théologien célèbre, imprimées par lui, à Paris, in-fol., en 1523. Sa prose comme ses vers se distinguent par un goût épuré, une connaissance approfondie des clas siques et une grande élévation de pensée. (1) Sons le titre de : De Stullifera navicala scu scapita fatuarum mulierum circà sensus quinque",
+      "start_char": 4675,
+      "end_char": 5778,
+      "sentences": [
+        "4°",
+        "Epigrammata plura, lib.",
+        "5o",
+        "Epis tola varia ou de Conscribendis epistolis Isagoge.",
+        "Ce dernier ouvrage semble être le même que le n° 3 ci-dessus indiqué.",
+        "Nous croyons cependant que ces der niers écrits appartiennent aux préfaces, , commentaires et épîtres dédicatoires dont Badius enrichit les nombreuses publica tions sorties de ses presses.",
+        "Paquot (Mé moires manuscrits de la Bibl.",
+        "Royale, pp. 954 et suiv.",
+        ") énumère la plupart des auteurs, tant sacrés que profanes, qu'il édita, expliqua ou commenta.",
+        "Nous citerons Raymond Lulle, Laurent \"Valla, Baptista Mantuanus, Petrus Burrus, Juvencus, Béroald, Pétrarque, Pæanas, Térence, Horace , Cicéron , Salluste , Valère Maxime, Ovide, Perse, Sénèque, Lucain et Quintillien.",
+        "On lui doit encore une vie de Thomas à Kempis mise en tête des œuvres de ce théologien célèbre, imprimées par lui, à Paris, in-fol., en 1523.",
+        "Sa prose comme ses vers se distinguent par un goût épuré, une connaissance approfondie des clas siques et une grande élévation de pensée. (1)",
+        "Sons le titre de : De Stullifera navicala scu scapita fatuarum mulierum circà sensus quinque"
+      ],
+      "coherence_score": 0.5670865178108215
+    },
+    {
+      "text": "exteriores fraude navigantium. 613 BADIUS 614 Indépendamment de ces ouvrages, Badins composa une foule de préfaces et d'épîtres dédicatoires, placées en tête de ses diiférentes publications, et dans lesquelles on trouve sur sa manière de vivre, sur sa famille, sur ses relations littéraires, sur l'exercice de son art des détails, pleins d'intérêt, qui dépeignent à la fois l'homme et le siècle de réno vation sociale où il vivait. Le premier livre qu'il imprima à Paris porte la date de 1500, c'est le Philobiblion seu de amore librorum et institutione de Eichard de Bury. Depuis cette époque jusqu'à sa mort, on peut dire sans exagé ration qu'il fit gémir les presses sous le poids de ses productions, aussi est-il con sidéré comme l'imprimeur qui a le plus produit dans la première moitié du XVIe siècle.",
+      "start_char": 5779,
+      "end_char": 6586,
+      "sentences": [
+        "exteriores",
+        "fraude navigantium.",
+        "613 BADIUS 614 Indépendamment de ces ouvrages, Badins composa une foule de préfaces et d'épîtres dédicatoires, placées en tête de ses diiférentes publications, et dans lesquelles on trouve sur sa manière de vivre, sur sa famille, sur ses relations littéraires, sur l'exercice de son art des détails, pleins d'intérêt, qui dépeignent à la fois l'homme et le siècle de réno vation sociale où il vivait.",
+        "Le premier livre qu'il imprima à Paris porte la date de 1500, c'est le Philobiblion seu de amore librorum et institutione de Eichard de Bury.",
+        "Depuis cette époque jusqu'à sa mort, on peut dire sans exagé ration qu'il fit gémir les presses sous le poids de ses productions, aussi est-il con sidéré comme l'imprimeur qui a le plus produit dans la première moitié du XVIe siècle."
+      ],
+      "coherence_score": 0.5644872784614563
+    },
+    {
+      "text": "Ses impressions, ditM. E.Hoyois, qui a consacré une longue notice à Badius, » toutes imprimées avec un cer- « tain luxe, sont recherchées à cause de « leur exactitude. «En effet, son ambition était surtout d'imprimer sans fautes et de respecter religieusement les textes origi naux des classiques. Il cherchait à égaler, sinon à surpasser, sous ce rapport, son il lustre émule, Aide Manuce, établi à Ve nise vers 1495, et qui s'occupait plus spécialementd'éditer les auteurs grecs, tandis que Badius se consacrait à l'impression des écrivains latins. Nous citerons à ce propos un fait curieux. En 1526, il fit paraître à Paris une traduction d'un traité de saint Jean- Chrysostôme sous le titre confus de : Divi Johannis",
+      "start_char": 6588,
+      "end_char": 7308,
+      "sentences": [
+        "Ses impressions, ditM. E.Hoyois, qui a consacré une longue notice à Badius, » toutes imprimées avec un cer- « tain luxe, sont recherchées à cause de « leur exactitude.",
+        "«En effet, son ambition était surtout d'imprimer sans fautes et de respecter religieusement les textes origi naux des classiques.",
+        "Il cherchait à égaler, sinon à surpasser, sous ce rapport, son il lustre émule, Aide Manuce, établi à Ve nise vers 1495, et qui s'occupait plus spécialementd'éditer les auteurs grecs, tandis que Badius se consacrait à l'impression des écrivains latins.",
+        "Nous citerons à ce propos un fait curieux.",
+        "En 1526, il fit paraître à Paris une traduction d'un traité de saint Jean- Chrysostôme sous le titre confus de : Divi Johannis"
+      ],
+      "coherence_score": 0.6930717825889587
+    },
+    {
+      "text": "Chrysostomi quam multe quidem dignitatis sed difficile sit episcopum agere dialogus in sex libros partiius, Germano Brixio Altessiodorensi, canonico parisiensi, interprete. Ce petit volume fourmillait de fautes typographiques; Badius s'empressa de s'en excuser dans sa préface, et fit connaître qu'en commençantl'impression de ce traité, son fils aîné, doctus adolescens, qu'il avait préposé à la correction de ce traité, était devenu malade et avait succombé en peu de jours, laissant les ateliers de l'imprimerie et son père dans la plus profonde désolation, ce qui avait empêché ce dernier de s'occuper de la ré vision des épreuves. Toutes les éditions de Badius portent au frontispice et quelquefois à la fin sa marque gravée sur bois, représentant l'intérieur d'une imprimerie en activité; sur la presse on lit ces mots : Prœlum Ascensanum.",
+      "start_char": 7309,
+      "end_char": 8154,
+      "sentences": [
+        "Chrysostomi quam",
+        "multe quidem",
+        "dignitatis sed difficile",
+        "sit episcopum",
+        "agere dialogus in sex libros",
+        "partiius, Germano Brixio Altessiodorensi, canonico parisiensi, interprete.",
+        "Ce petit volume fourmillait de fautes typographiques;",
+        "Badius s'empressa de s'en excuser dans sa préface, et fit connaître qu'en commençantl'impression de ce traité, son fils aîné, doctus adolescens, qu'il avait préposé à la correction de ce traité, était devenu malade et avait succombé en peu de jours, laissant les ateliers de l'imprimerie et son père dans la plus profonde désolation, ce qui avait empêché ce dernier de s'occuper de la ré vision des épreuves.",
+        "Toutes les éditions de Badius portent au frontispice et quelquefois à la fin sa marque gravée sur bois, représentant l'intérieur d'une imprimerie en activité;",
+        "sur la presse on lit ces mots : Prœlum Ascensanum."
+      ],
+      "coherence_score": 0.5670531988143921
+    },
+    {
+      "text": "11 avait en outre adopté pour devise ce vers : Aere meret Badius laudem auctorum arte legentum. La contre-façon ne tarda pas à spéculer sur la renommée du Frœlum Ascensa num, et le célèbre typographe fut obligé de prémunir ses lecteurs contre l'abus que l'on faisait de son nom et de sa marque ; il prit donc le parti d'insérer un avis à ce sujet dans quelques-unes de ses publications. Cette réclamation, si bien justifiée, donna peut-être naissance à l'octroi de priviléges, accordés peu de temps après aux imprimeurs, pour assu rer d'une manière légale la propriété de leur industrie. Arrivé à l'apogée de sa réputation, Badius ambitionna l'honneur d'obtenir le titre, fort recherché alors, d'imprimeur de l'Université. Il en fut revêtu dès l'an 1507. Aussi le reproduisit-il de puis sur la plupart de ses livres. C'est en cette qualité que l'Université le char gea de publier, en 1521, la Censure des hérésies de Luther. Comme imprimeurlibraire-juré, il devait imprimer cette cé lèbre condamnation avec fidélité. Il était en même temps interdit à ses confrères de la réimprimer ou de la vendre. Les deux derniers ouvrages édités par notre compatriote sont : Alphonsus a Cas tro contrà",
+      "start_char": 8155,
+      "end_char": 9343,
+      "sentences": [
+        "11 avait en outre adopté pour devise ce vers : Aere meret Badius laudem auctorum arte legentum.",
+        "La contre-façon ne tarda pas à spéculer sur la renommée du Frœlum Ascensa num, et le célèbre typographe fut obligé de prémunir ses lecteurs contre l'abus que l'on faisait de son nom et de sa marque ;",
+        "il prit donc le parti d'insérer un avis à ce sujet dans quelques-unes de ses publications.",
+        "Cette réclamation, si bien justifiée, donna peut-être naissance à l'octroi de priviléges, accordés peu de temps après aux imprimeurs, pour assu rer d'une manière légale la propriété de leur industrie.",
+        "Arrivé à l'apogée de sa réputation, Badius ambitionna l'honneur d'obtenir le titre, fort recherché alors, d'imprimeur de l'Université.",
+        "Il en fut revêtu dès l'an 1507.",
+        "Aussi le reproduisit-il de puis sur la plupart de ses livres.",
+        "C'est en cette qualité que l'Université le char gea de publier, en 1521, la Censure des hérésies de Luther.",
+        "Comme imprimeurlibraire-juré, il devait imprimer cette cé lèbre condamnation avec fidélité.",
+        "Il était en même temps interdit à ses confrères de la réimprimer ou de la vendre.",
+        "Les deux derniers ouvrages édités par notre compatriote sont : Alphonsus a Cas tro contrà"
+      ],
+      "coherence_score": 0.6809566020965576
+    },
+    {
+      "text": "hæreseos in-fol. , 1534, et In epistolas Pauli, par Pierre Lombard. Nous ajouterons que Badius publia aussi plusieurs livres pour le compte de Jean Petit, un des principaux libraires de Paris. Comme homme privé, il jouissait pareillementd'unegrandeconsidération. Ses nombreuses dédicaces en font foi. Sa mai son étaitlerendez",
+      "start_char": 9344,
+      "end_char": 9667,
+      "sentences": [
+        "hæreseos in-fol.",
+        ", 1534, et In epistolas Pauli, par Pierre Lombard.",
+        "Nous ajouterons que Badius publia aussi plusieurs livres pour le compte de Jean Petit, un des principaux libraires de Paris.",
+        "Comme homme privé, il jouissait pareillementd'unegrandeconsidération.",
+        "Ses nombreuses dédicaces en font foi.",
+        "Sa mai son étaitlerendez"
+      ],
+      "coherence_score": 0.6237751841545105
+    },
+    {
+      "text": "voushabituel des lettrés de l'époque ; on le recherchait à cause de son savoir et de son expérience. Sa femme et ses enfants, instruits comme lui, agrandissaient ce centre littéraire, qui ne fut pas sans influence sur la re-615 BADIUS — BAECHEM DE EGMUNDA 616 naissance des auteurs classiques et sur le développement qu'elle prit. Badius mourut âgé de plus de soixantedouze ans et fut inhumé dans le charnier du cloître de Saint-Benoît. Après les dévastations faites au siècle dernier, à la suite de la révolution française, les osse ments de ceux qui avaient été enterrés dans les églises et les cloîtres détruits de cette partie de Paris , furent transportés dans l'église de Saint-Étienne-du-Mont. Des inscriptions, consacrées à ces person nages, ont été incrustées dans les mu railles, et l'on y voit, entre autres, les noms de Jean Racine, de Blaise Pascal, des graveurs Edelinck et d'autres illus trations du XVIe et du XVIIe siècle. C'est là également que sont déposés les restes de Josse Badius, qui ne pouvaient certes reposer en meilleure compagnie. Plusieurs épitaphes en vers furent com posées en l'honneur de Badius : on en a conservé le texte; l'une d'elles figurait sur sa tombe au cloître de Saint-Benoît (1). Le célèbre imprimeur, après avoir laissé un nom honoré, une réputation intacte, unegrande renomméelittéraire, s'éteignit avec la douce consolation que le Prœlum, Ascensanum trouverait de dignes conti nuateurs dans ses enfants.",
+      "start_char": 9668,
+      "end_char": 11119,
+      "sentences": [
+        "voushabituel",
+        "des lettrés de l'époque",
+        "; on le recherchait à cause de son savoir et de son expérience.",
+        "Sa femme et ses enfants, instruits comme lui, agrandissaient ce centre littéraire, qui ne fut pas sans influence sur la re-615 BADIUS — BAECHEM DE EGMUNDA 616 naissance des auteurs classiques et sur le développement qu'elle prit.",
+        "Badius mourut âgé de plus de soixantedouze ans et fut inhumé dans le charnier du cloître de Saint-Benoît.",
+        "Après les dévastations faites au siècle dernier, à la suite de la révolution française, les osse ments de ceux qui avaient été enterrés dans les églises et les cloîtres détruits de cette partie de Paris",
+        ", furent transportés dans l'église de Saint-Étienne-du-Mont.",
+        "Des inscriptions, consacrées à ces person nages, ont été incrustées dans les mu railles, et l'on y voit, entre autres, les noms de Jean Racine, de Blaise Pascal, des graveurs Edelinck et d'autres illus trations du XVIe et du XVIIe siècle.",
+        "C'est là également que sont déposés les restes de Josse Badius, qui ne pouvaient certes reposer en meilleure compagnie.",
+        "Plusieurs épitaphes en vers furent com posées en l'honneur de Badius : on en a conservé le texte;",
+        "l'une d'elles figurait sur sa tombe au cloître de Saint-Benoît (1).",
+        "Le célèbre imprimeur, après avoir laissé un nom honoré, une réputation intacte, unegrande renomméelittéraire, s'éteignit avec la douce consolation que le Prœlum, Ascensanum trouverait de dignes conti nuateurs dans ses enfants."
+      ],
+      "coherence_score": 0.7121516466140747
+    },
+    {
+      "text": "En effet, outre son fils aîné, qui mourut en 1526, comme nous l'avons déjà dit, il eut un second fils nommé Conrad, typo graphe comme lui, dont nous parle rons tantôt, et trois filles qui eurent pour maris des impimeurs célèbres : Cathe rine, l'aînée, épousa Michel Vascosan, Jeanne, Jean de Roigny et Perette, la cadette, l'illustre savant Robert Etienne, le deuxième de ce nom qui devait répan dre tant d'éclat en France sur l'art typo graphique et l'érudition classique. Il eut en outre un frère, nommé Jean, qui exerça la librairie à Paris, où nous le trouvons établi en 1516. CONRAD BADIUS, dont nous avons parlé plus haut, naquit à Paris en 1510. Il se livra de bonne heure à l'art (1) Elles sont rapportées par Paquot, Mémois manuscrits cités. (2) Paquot, Mémoires manuscrits, cite encore un Conrad Badius, ami de Théodore de Bèse, qui mourut de la peste avec toute sa famille à Orléans, exercé par son père et laissa des pro ductions typographiques très-estimées. Ayant embrassé la religion protestante, il se réfugia à Genève et s'y attacha à Jean Calvin pour lequel il imprima plusieurs livres importants. Il s'y associa bientôt à Jean Crépin, imprimeur distingué, et à Robert Étienne, son beau-frère, qui, lui aussi, s'était rendu àGenève pour échap per aux persécutions religieuses. Ils firent paraître ensemble un grand nom bre d'auteurs classiques. Conrad Badius traduisit en français le livre d'Erasme Albert, intitulé : Y Alcoran des Cordeliers, (Genève, 1556, in-12), et l'augmenta d'un second livre de sa composition qui fut souvent réimprimé. Les nombreuses préfaces qu'il mettait, comme son père, en tête de ses éditions, sont remarquables par leur forme littéraire élevée et pleine de goût. Ardent prosélyte des doctrines nouvelles, il composa en vers les Satyres chrétiennes de la cuisine papale (Genève, 1560,in-8o). Conrad Badius mourut à Genève en 1568, à l'âge de cinquante-huit ans (2). Bon de Saint-Genois. Bulæus, Historia univ.",
+      "start_char": 11120,
+      "end_char": 13077,
+      "sentences": [
+        "En effet, outre son fils aîné, qui mourut en 1526, comme nous l'avons déjà dit, il eut un second fils nommé Conrad, typo graphe comme lui, dont nous parle rons tantôt, et trois filles qui eurent pour maris des impimeurs célèbres : Cathe rine, l'aînée, épousa Michel Vascosan, Jeanne, Jean de Roigny et Perette, la cadette, l'illustre savant Robert Etienne, le deuxième de ce nom qui devait répan dre tant d'éclat en France sur l'art typo graphique et l'érudition classique.",
+        "Il eut en outre un frère, nommé Jean, qui exerça la librairie à Paris, où nous le trouvons établi en 1516.",
+        "CONRAD BADIUS, dont nous avons parlé plus haut, naquit à Paris en 1510.",
+        "Il se livra de bonne heure à l'art (1) Elles sont rapportées par Paquot, Mémois manuscrits cités. (2) Paquot, Mémoires manuscrits, cite encore un Conrad Badius, ami de Théodore de Bèse, qui mourut de la peste avec toute sa famille à Orléans, exercé par son père et laissa des pro ductions typographiques très-estimées.",
+        "Ayant embrassé la religion protestante, il se réfugia à Genève et s'y attacha à Jean Calvin pour lequel il imprima plusieurs livres importants.",
+        "Il s'y associa bientôt à Jean Crépin, imprimeur distingué, et à Robert Étienne, son beau-frère, qui, lui aussi, s'était rendu àGenève pour échap per aux persécutions religieuses.",
+        "Ils firent paraître ensemble un grand nom bre d'auteurs classiques.",
+        "Conrad Badius traduisit en français le livre d'Erasme Albert, intitulé : Y Alcoran des Cordeliers, (Genève, 1556, in-12), et l'augmenta d'un second livre de sa composition qui fut souvent réimprimé.",
+        "Les nombreuses préfaces qu'il mettait, comme son père, en tête de ses éditions, sont remarquables par leur forme littéraire élevée et pleine de goût.",
+        "Ardent prosélyte des doctrines nouvelles, il composa en vers les Satyres chrétiennes de la cuisine papale (Genève, 1560,in-8o).",
+        "Conrad Badius mourut à Genève en 1568, à l'âge de cinquante-huit ans (2).",
+        "Bon de Saint-Genois.",
+        "Bulæus, Historia univ."
+      ],
+      "coherence_score": 0.679694414138794
+    },
+    {
+      "text": "parisiensis , t. VI. Paot, Mémoires manuscrits (Bibl. Royale) Michaud. Biographie universelle. Mémoires de la Société du Hainaut, t. II, article de M. E. Hoyois. Trithemius, De Scriptoribus ecclesiasticis, p. 395.— Fougères, Caractères littéraires Il, p. 19. Paris, 1839. Miræus, Elogia Belgica, p. 121.— Graesse (J.-G.), Trésor des livres rares, t. I,p. 274.",
+      "start_char": 13078,
+      "end_char": 13450,
+      "sentences": [
+        "parisiensis",
+        ", t. VI.",
+        "Paot, Mémoires manuscrits (Bibl.",
+        "Royale)",
+        "Michaud.",
+        "Biographie universelle.",
+        "Mémoires de la Société du Hainaut, t. II, article de M. E. Hoyois.",
+        "Trithemius, De Scriptoribus ecclesiasticis, p. 395.—",
+        "Fougères, Caractères littéraires",
+        "Il, p. 19.",
+        "Paris, 1839.",
+        "Miræus, Elogia Belgica, p. 121.— Graesse (J.-G.), Trésor des livres rares, t. I,p. 274."
+      ],
+      "coherence_score": 0.6229066848754883
+    }
+  ]
+}

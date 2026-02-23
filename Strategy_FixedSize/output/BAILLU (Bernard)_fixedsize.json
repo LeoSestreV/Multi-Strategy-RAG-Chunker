@@ -1,0 +1,89 @@
+{
+  "source_file": "BAILLU (Bernard).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:05:41.893818",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "BAILLU (Bernard)ou BALLIU, graveur en taille-douce, né à Anvers dans les premières années du XVIIe siècle, en 1625, selon Immerseel junior (Levens der hollandsche en vlaamsche schilders, graveurs, etc.), vers 1625, dans les Pays-Bas, sans lieu natal précisé, d'après Huber et Martini (Manuel des curieux et des amateurs de l'art) qui lui donnent aussi les noms de Bern. Baleau et Bern. de Balen. Ce ne peut être que par une erreur typographique que Ch. Le Blanc (Manuel de l'amateur d'estampes) fixe sa naissance en 1645. Baillu florissait à Home del668àl673.",
+      "start_char": 0,
+      "end_char": 559,
+      "sentences": [
+        "BAILLU (Bernard)ou BALLIU, graveur en taille-douce, né à Anvers dans les premières années du XVIIe siècle, en 1625, selon Immerseel junior (Levens der hollandsche en vlaamsche schilders, graveurs, etc.), vers 1625, dans les Pays-Bas, sans lieu natal précisé, d'après Huber et Martini (Manuel des curieux et des amateurs de l'art)",
+        "qui lui donnent aussi les noms de Bern.",
+        "Baleau et Bern.",
+        "de Balen.",
+        "Ce ne peut être que par une erreur typographique que Ch.",
+        "Le Blanc (Manuel de l'amateur d'estampes) fixe sa naissance en 1645.",
+        "Baillu florissait à Home del668àl673.",
+        "Ch."
+      ],
+      "coherence_score": 0.6563476324081421,
+      "char_count": 559
+    },
+    {
+      "text": "l'amateur d'estampes) fixe sa naissance en 1645. Baillu florissait à Home del668àl673. Le portrait du cardinal-diacre Nicolas Acciaiolus est649 BAILLU 650 daté de 1669; le portrait du cardinal Ursini, qui devint pape sous le nom de Benoît III, porte le millésime de 1672, et le portrait du cardinal Petrus Basadona fut terminé en 1673. Il a gravé plusieurs de ces planches pour le recueil intitulé : Effigies cardinalium nunc viventium, publié à Eome. Ch. Le Blanc en cite cinq, eu même temps que celui du roi de Danemark Canut IV, ou saint Canut, d'après C. Panig. Parmi ses estampes, on distingue : Jésus-Chrkt entre saint Pierre d'Alcantara et sainte Marie Madeleine, d'après Lazzaro Balbi, pi. signée B.",
+      "start_char": 473,
+      "end_char": 1180,
+      "sentences": [
+        "Baillu florissait à Home del668àl673.",
+        "Le portrait du cardinal-diacre Nicolas Acciaiolus est649",
+        "BAILLU 650 daté de 1669;",
+        "le portrait du cardinal Ursini, qui devint pape sous le nom de Benoît III, porte le millésime de 1672, et le portrait du cardinal Petrus Basadona fut terminé en 1673.",
+        "Il a gravé plusieurs de ces planches pour le recueil intitulé :",
+        "Effigies cardinalium nunc",
+        "viventium, publié à Eome.",
+        "Ch.",
+        "Le Blanc en cite cinq, eu même temps que celui du roi de Danemark Canut IV, ou saint Canut, d'après C. Panig.",
+        "Parmi ses estampes, on distingue : Jésus-Chrkt entre saint Pierre d'Alcantara et sainte Marie Madeleine, d'après Lazzaro Balbi, pi."
+      ],
+      "coherence_score": 0.6044135093688965,
+      "char_count": 707
+    },
+    {
+      "text": "Pierre d'Alcantara et sainte Marie Madeleine, d'après Lazzaro Balbi, pi. signée B. BAILLU se, et la plus grande de ses œuvres ; les Cinq Saints canonisés par le pape Clément X, en 1674 : saint Cajetan, saint François Borgia, saint Philippe Benilius, saint Louis Bertrandus et sainte Rose, rangés en ligne avec leurs attributs. Sainte Rose porte l'enfant Jésus sur les bras. Cette planche, de dimension in-folio maximo, en travers, est signée : CYKÜS FERRUS inv. — ÏRANCISCUS BRU- NIES del. BERNARD DE BALEN,,SCKZ/>. On cite encore de ses estampes épisodiques : L'Apparition de la Vierge mère à saint Pierre d'Alcantara, d'après Lazzaro Balbi, B. BAILLTJ se, grand infolio ; —Sainte Marie-Madeleine de Pazzi devant la sainte Vierge, qui lui live le voile, id. ; — Saint-Louis Berlrandus, peint par J.",
+      "start_char": 1098,
+      "end_char": 1897,
+      "sentences": [
+        "signée B. BAILLU se, et la plus grande de ses œuvres ;",
+        "les Cinq Saints canonisés par le pape Clément X, en 1674 : saint Cajetan, saint François Borgia, saint Philippe Benilius, saint Louis Bertrandus et sainte Rose, rangés en ligne avec leurs attributs.",
+        "Sainte Rose porte l'enfant",
+        "Jésus sur les bras.",
+        "Cette planche, de dimension in-folio maximo, en travers, est signée : CYKÜS FERRUS inv.",
+        "— ÏRANCISCUS BRU- NIES del.",
+        "BERNARD DE BALEN,,SCKZ/>.",
+        "On cite encore de ses estampes épisodiques : L'Apparition de la Vierge mère à saint Pierre d'Alcantara, d'après Lazzaro Balbi, B. BAILLTJ",
+        "se, grand infolio ;",
+        "—Sainte Marie-Madeleine de Pazzi devant la sainte Vierge, qui lui live le voile, id. ;",
+        "folio"
+      ],
+      "coherence_score": 0.5743701457977295,
+      "char_count": 799
+    },
+    {
+      "text": "sainte Vierge, qui lui live le voile, id. ; — Saint-Louis Berlrandus, peint par J.-B. Gauli (Ch. Le Blanc), ou par Cyrus Ferrus (Huber et Martini), de format grand in folio C'est la reproduction du tableau de l'église de Sancta- Maria di Minerva, à Rome. Les planches des trois dernières gravures sont inscrites au livret de la calcographie romaine édité en 1797.Bernard Baillu était habile dans la partie mécanique de son art, qu'il entendait fort bien. Ses productions, portraits et estampes religieuses, sont toujours appréciées. Edm. De Busscher.",
+      "start_char": 1815,
+      "end_char": 2365,
+      "sentences": [
+        "Ch.",
+        "— Saint-Louis Berlrandus, peint par J.-B. Gauli (Ch.",
+        "Le Blanc), ou par Cyrus Ferrus (Huber et Martini), de format grand in",
+        "folio",
+        "C'est la reproduction du tableau de l'église de Sancta- Maria di Minerva, à Rome.",
+        "Les planches des trois dernières gravures sont inscrites au livret de la calcographie romaine édité en 1797.Bernard Baillu était habile dans la partie mécanique de son art, qu'il entendait fort bien.",
+        "Ses productions, portraits et estampes religieuses, sont toujours appréciées.",
+        "Edm.",
+        "De Busscher."
+      ],
+      "coherence_score": 0.6461924314498901,
+      "char_count": 550
+    }
+  ]
+}

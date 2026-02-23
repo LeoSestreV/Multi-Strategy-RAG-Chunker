@@ -1,0 +1,29 @@
+{
+  "source_file": "AULA (Barthe╠ülemy DE).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:53:24.428008",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AULA (Barthélemy DE), écrivain ecclésiastique, né à Hal, décédé en 1575. Voir",
+      "start_char": 0,
+      "end_char": 77,
+      "sentences": [
+        "AULA (Barthélemy DE), écrivain ecclésiastique, né à Hal, décédé en 1575.",
+        "Voir"
+      ],
+      "coherence_score": 0.5431303977966309,
+      "token_count": 35
+    }
+  ]
+}

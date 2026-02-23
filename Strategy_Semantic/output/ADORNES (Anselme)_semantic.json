@@ -1,0 +1,183 @@
+{
+  "source_file": "ADORNES (Anselme).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:20:15.491897",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "ADORNES (Anselme), ADORNE OU ADORNO, baron de Corthuy, magistrat, diplomate, ou plutôt négociateur, naquit à Bruges le 8 décembre 1424. Il était fils de Pierre Adornes et d'Elisabeth Braderickx, fille du seigneur de Vive, d'une bonne et ancienne famille flamande. Son grand-père, également nommé Pierre, descendait d'une illustre maison génoise, dont un membre avait été compagnon d'armes de Guy de Dampierre, en Afrique et en Syrie. Ce Pierre Adornes avait été surintendant des domaines de Philippe le Hardi, duc de Bourgogne, en Flandre et en Artois et deux fois bourgmestre de Bru ges. C'est à lui ainsi qu'au père d'Anselme qu'on doit la construction de l'église dite de Jérusalem,à Bruges, bâtie dans des proportionsplus petites, sur le plan del'église du Saint-Sépulcre de la ville sainte. Cet édifice fut achevé en 1435, et Anselme, enfant encore, avait pu assister à la con sécration de ce monument remarquable, dû à la piété de sa famille. Peu de vies furent plus remplies, plus agitées, plus variées que celle d'Anselme Adornes. Dès l'âge de 17 ans, il se distingua dans les joutes chevaleresques. Lors du fameux tournoi de l'Ours blanc, célébré à Bruges, il gagna le cor et eut l'honneur de se mesurer avec Jacques de Lalaing le Bon Chevalier et avec Corneille, le bâtard de Bourgogne. Il se maria, en 1443, avec Marguerite Vander Bank. Douze enfants naquirent de cetteunion; l'aîné, Jacques, qui accom pagna son père dans ses voyages, qui ré digea son itinéraire et qui devint plus tard chanoine de Saint-Pierre, à Lille, naquit le 16 août 1444. Anselme fut bientôt appelé à rendre des services à sa ville natale et y devint capitaine de l'un des six quartiers. Attaché à la cour de Philippe le Bon, où l'appelaient sa fortune et son nom, il eut l'honneur de donner asile, dans son hôtel dit de Jérusalem, à Marie Stuart, sœur de Jacques III, roi d'Ecosse, lorsqu'elle et son mari, lord Boyd, fuyaient ce royaume à la suite d'une révolution de palais.",
+      "start_char": 0,
+      "end_char": 1963,
+      "sentences": [
+        "ADORNES (Anselme), ADORNE OU ADORNO, baron de Corthuy, magistrat, diplomate, ou plutôt négociateur, naquit à Bruges le 8 décembre 1424.",
+        "Il était fils de Pierre Adornes et d'Elisabeth Braderickx, fille du seigneur de Vive, d'une bonne et ancienne famille flamande.",
+        "Son grand-père, également nommé Pierre, descendait d'une illustre maison génoise, dont un membre avait été compagnon d'armes de Guy de Dampierre, en Afrique et en Syrie.",
+        "Ce Pierre Adornes avait été surintendant des domaines de Philippe le Hardi, duc de Bourgogne, en Flandre et en Artois et deux fois bourgmestre de Bru ges.",
+        "C'est à lui ainsi qu'au père d'Anselme qu'on doit la construction de l'église dite de Jérusalem,à Bruges, bâtie dans des proportionsplus petites, sur le plan del'église du Saint-Sépulcre de la ville sainte.",
+        "Cet édifice fut achevé en 1435, et Anselme, enfant encore, avait pu assister à la con sécration de ce monument remarquable, dû à la piété de sa famille.",
+        "Peu de vies furent plus remplies, plus agitées, plus variées que celle d'Anselme Adornes.",
+        "Dès l'âge de 17 ans, il se distingua dans les joutes chevaleresques.",
+        "Lors du fameux tournoi de l'Ours blanc, célébré à Bruges, il gagna le cor et eut l'honneur de se mesurer avec Jacques de Lalaing le Bon Chevalier et avec Corneille, le bâtard de Bourgogne.",
+        "Il se maria, en 1443, avec Marguerite Vander Bank.",
+        "Douze enfants naquirent de cetteunion;",
+        "l'aîné, Jacques, qui accom pagna son père dans ses voyages, qui ré digea son itinéraire et qui devint plus tard chanoine de Saint-Pierre, à Lille, naquit le 16 août 1444.",
+        "Anselme fut bientôt appelé à rendre des services à sa ville natale et y devint capitaine de l'un des six quartiers.",
+        "Attaché à la cour de Philippe le Bon, où l'appelaient sa fortune et son nom, il eut l'honneur de donner asile, dans son hôtel dit de Jérusalem, à Marie Stuart, sœur de Jacques III, roi d'Ecosse, lorsqu'elle et son mari, lord Boyd, fuyaient ce royaume à la suite d'une révolution de palais."
+      ],
+      "coherence_score": 0.6872361302375793
+    },
+    {
+      "text": "Cette hospita lité, largement pratiquée, fournit l'occasion de le charger d'une mission de conci liation, fort delicate, qu'Anselme Adornes alla remplir eu Écosse à propos de ces evénements. Arrivé à Edimbourg, Adornes fut pré senté au roi Jacques, qui le combla de faveur? , le créa chevalier de Saint-André et lui donna la seigneurie de Corthuy ou Cortvick. Il devint même son conseiller, tout en restant au service du duc de Bour gogne. A son retour d'Ecosse, Charles le Téméraire le chargea d'aller examiner en quelle condition se trouvaient les États musulmans,dont ce prince projetait d'a battre la puissance, afin de délivrer le tombeau du Christ de la domination des infidèles. Anselme Adornes, dont les in structions sont restées secrètes, quitta Bruges le 19 février 1470, en compagnie de Lambert Vande Walle, Pierre Reyphins ou Reyphius, JeanGausin, Antoine Franqueville, chapelain du duc de Bourgogne, le père Odomaire, moine de Furnes, et Daniel Colebrant. Il traversa assez rapi dement l'Artois, la Picardie, la Cham pagne, la Bourgogne et la Savoie, et parvint le 20 mars à Milan, où il renoua d'anciennes relations de parenté avec Prosper Adornes, ex-doge de Gênes, qui le fit admettre auprès de Galéas, alors duc de Milan. De là il se rendit à Pavie, où, depuis cinq ans, son fils Jean se livrait à l'étude et, poursuivant son voyage avec lui vers Gênes, descendit chez Jacques Doria, un des grands noms de cette répu blique. Dans toute cette partie de l'Italie il reçut un accueil princier, tant à cause de sa qualité d'envoyé du duc dé Bour gogne qu'à cause de son origine génoise, dont les traditions ne s'étaient point perdues. Toutefois, il se hâta de quitter les fêtes de famille et les réceptions offi cielles, afin d'arriver bientôt à Rome, où il fit son entrée le 18 avril. Dès le lende main, le pape Paul II, qui connaissait le but de son voyage, l'admit à son audience. Le saint-père s'entretint longtemps avec lui des négociations qu'il était important d'entamer, préalablement à toutes autres, avec le roi de Perse, pour atteindre le but désiré. Une seconde audience lui fut ' accordée le deuxième jour de Pâques. Le 7 mai suivant, une caraque génoise 75 ADORNES",
+      "start_char": 1964,
+      "end_char": 4155,
+      "sentences": [
+        "Cette hospita lité, largement pratiquée, fournit l'occasion de le charger d'une mission de conci liation, fort delicate, qu'Anselme Adornes alla remplir eu Écosse à propos de ces evénements.",
+        "Arrivé à Edimbourg, Adornes fut pré senté au roi Jacques, qui le combla de faveur?",
+        ", le créa chevalier de Saint-André et lui donna la seigneurie de Corthuy ou Cortvick.",
+        "Il devint même son conseiller, tout en restant au service du duc de Bour gogne.",
+        "A son retour d'Ecosse, Charles le Téméraire le chargea d'aller examiner en quelle condition se trouvaient les États musulmans,dont ce prince projetait d'a battre la puissance, afin de délivrer le tombeau du Christ de la domination des infidèles.",
+        "Anselme Adornes, dont les in structions sont restées secrètes, quitta Bruges le 19 février 1470, en compagnie de Lambert Vande Walle, Pierre Reyphins ou Reyphius, JeanGausin, Antoine Franqueville, chapelain du duc de Bourgogne, le père Odomaire, moine de Furnes, et Daniel Colebrant.",
+        "Il traversa assez rapi dement l'Artois, la Picardie, la Cham pagne, la Bourgogne et la Savoie, et parvint le 20 mars à Milan, où il renoua d'anciennes relations de parenté avec Prosper Adornes, ex-doge de Gênes, qui le fit admettre auprès de Galéas, alors duc de Milan.",
+        "De là il se rendit à Pavie, où, depuis cinq ans, son fils Jean se livrait à l'étude et, poursuivant son voyage avec lui vers Gênes, descendit chez Jacques Doria, un des grands noms de cette répu blique.",
+        "Dans toute cette partie de l'Italie il reçut un accueil princier, tant à cause de sa qualité d'envoyé du duc dé Bour gogne qu'à cause de son origine génoise, dont les traditions ne s'étaient point perdues.",
+        "Toutefois, il se hâta de quitter les fêtes de famille et les réceptions offi cielles, afin d'arriver bientôt à Rome, où il fit son entrée le 18 avril.",
+        "Dès le lende main, le pape Paul II, qui connaissait le but de son voyage, l'admit à son audience.",
+        "Le saint-père s'entretint longtemps avec lui des négociations qu'il était important d'entamer, préalablement à toutes autres, avec le roi de Perse, pour atteindre le but désiré.",
+        "Une seconde audience lui fut ' accordée le deuxième jour de Pâques.",
+        "Le 7 mai suivant, une caraque génoise 75",
+        "ADORNES"
+      ],
+      "coherence_score": 0.683735728263855
+    },
+    {
+      "text": "76 cinglait avec nos voyageurs vers Tunis, où ils séjournèrent trois semaines . Ils abordent ensuite à Alexandrie d'Égypte, après une traversée des plus pénibles, ar rivent au Caire le 7 août, et après avoir visité le mont Sinai, le 24 du même mois, ils voient enfin cette ville de Jérusalem dont le père et le grand-père d'Anselme avaient consacré le souvenir dans leur ville natale, par la construction d'un mo nument religieux, comme nous l'avons déjà dit. Ici la relation qu'Adornes nous a laissée de son voyage est remplie de détails sur les lieux saints que tous les pè lerins avaient l'habitude de visiter dans ces occasions. Cette description est sèche et dans le goût de toutes celles de l'époque, qui semblent avoir été écrites d'après un même type : un sentiment pro fondément religieux en fait seul les frais. Ou y trouve cependant quelques éclair cissements curieux sur les diverses sectes qui divisaient alors l'Église d'Orient. C'est donc en pèlerins, pleins d'une piété ardente plutôt qu'en qualité de voyageurs curieux, qu'ils visitent Beth léem, Nazareth et tous les lieux consa crés par le souvenir du Sauveur. Après avoir séjourné dix jours à Damas, ils se rendent à Beyrouth, où ils rencontrent un compatriote, le frère Grifl'on, de Courtrai, religieux franciscain qui était parvenu en peu d'années à ramener à l'Eglise romaine plusieurs Maronites et entre autres leur patriarche. Ils voientensuite l'île de Chypre, qui est décrite avec quelque prolixité ; une autre description, celle de l'ile de Rhodes, est d'autant plus intéressante qu'elle n'estantérieure que de dix ans à la mémorable défense de Rhodes par le grand maître Pierre d'Aubusson. Les îles de l'Archipel attirent particu lièrement leur attention ; ils abordent à la côte du Péloponèse et séjournent quelque temps à Modon, qui était aux Vénitiens. Ils quittent enfin la Grèce et une navigation des plus pénibles les amène dans le port de Brindes, au royaume de Naples. Le 21 décembre 1470, An selme Adornes arrive à Naples et y sé journe quinze jours. Il est admis à l'au dience du roi Ferdinand, auquel il est probable qu'il vint également communiquer l'objet de sa mission; car cette réception eut un caractère tout officiel. Le 11 janvier suivant, il revient dans la capitale du monde chrétien, après avoir employé huit mois à visiter les côtes barbaresques, l'Égypte, une partie de l'Arabie, la terre sainte et la Grèce. A Rome, il est de nouveau reçu par Faul II, auquel il communique tous les éclaircissements qu'il avait recueillis sur la puissance musulmane pendant ses voyages. Four le récompenser de son zèle, le pape lui propose de s'attacher son fils Jean, ce qu'Anselme accepte avec recon naissance. Fendant son séjour à Rome, qui dure dix-huit jours, il s'y occupe surtout de recueillir les inscriptions con sacrées aux grands hommes. Il fait en fin ses préparatifs de voyage pour rentrer dans sa patrie, visite Sienne, Florence, Bologne, Ferrare, Padoue et Venise; traverse le Tyrol, descend le Rhin jus qu'à Cologne et revient à Bruges par Aix-la-Chapelle, Maestricht et Anvers. Nous oublions de mentionner qu'à Mois, dans le Tyrol, il a une rencontre offi cielle avec Sigismond d'Autriche, qui l'assure de ses bons sentiments pour Charles le Téméraire. C'est le 14 août qu'Adornes revient à Bruges.",
+      "start_char": 4156,
+      "end_char": 7456,
+      "sentences": [
+        "76",
+        "cinglait",
+        "avec nos voyageurs",
+        "vers Tunis, où ils séjournèrent trois semaines",
+        ". Ils abordent ensuite à Alexandrie d'Égypte, après une traversée des plus pénibles, ar rivent au Caire le 7 août, et après avoir visité le mont Sinai, le 24 du même mois, ils voient enfin cette ville de Jérusalem dont le père et le grand-père d'Anselme avaient consacré le souvenir dans leur ville natale, par la construction d'un mo nument religieux, comme nous l'avons déjà dit.",
+        "Ici la relation qu'Adornes nous a laissée de son voyage est remplie de détails sur les lieux saints que tous les pè lerins avaient l'habitude de visiter dans ces occasions.",
+        "Cette description est sèche et dans le goût de toutes celles de l'époque, qui semblent avoir été écrites d'après un même type : un sentiment pro fondément religieux en fait seul les frais.",
+        "Ou y trouve cependant quelques éclair cissements curieux sur les diverses sectes qui divisaient alors l'Église d'Orient.",
+        "C'est donc en pèlerins, pleins d'une piété ardente plutôt qu'en qualité de voyageurs curieux, qu'ils visitent Beth léem, Nazareth et tous les lieux consa crés par le souvenir du Sauveur.",
+        "Après avoir séjourné dix jours à Damas, ils se rendent à Beyrouth, où ils rencontrent un compatriote, le frère Grifl'on, de Courtrai, religieux franciscain qui était parvenu en peu d'années à ramener à l'Eglise romaine plusieurs Maronites et entre autres leur patriarche.",
+        "Ils voientensuite l'île de Chypre, qui est décrite avec quelque prolixité ;",
+        "une autre description, celle de l'ile de Rhodes, est d'autant plus intéressante qu'elle n'estantérieure que de dix ans à la mémorable défense de Rhodes par le grand maître Pierre d'Aubusson.",
+        "Les îles de l'Archipel attirent particu lièrement leur attention ;",
+        "ils abordent à la côte du Péloponèse et séjournent quelque temps à Modon, qui était aux Vénitiens.",
+        "Ils quittent enfin la Grèce et une navigation des plus pénibles les amène dans le port de Brindes, au royaume de Naples.",
+        "Le 21 décembre 1470, An selme Adornes arrive à Naples et y sé journe quinze jours.",
+        "Il est admis à l'au dience du roi Ferdinand, auquel il est probable qu'il vint également communiquer l'objet de sa mission;",
+        "car cette réception eut un caractère tout officiel.",
+        "Le 11 janvier suivant, il revient dans la capitale du monde chrétien, après avoir employé huit mois à visiter les côtes barbaresques, l'Égypte, une partie de l'Arabie, la terre sainte et la Grèce.",
+        "A Rome, il est de nouveau reçu par Faul II, auquel il communique tous les éclaircissements qu'il avait recueillis sur la puissance musulmane pendant ses voyages.",
+        "Four le récompenser de son zèle, le pape lui propose de s'attacher son fils Jean, ce qu'Anselme accepte avec recon naissance.",
+        "Fendant son séjour à Rome, qui dure dix-huit jours, il s'y occupe surtout de recueillir les inscriptions con sacrées aux grands hommes.",
+        "Il fait en fin ses préparatifs de voyage pour rentrer dans sa patrie, visite Sienne, Florence, Bologne, Ferrare, Padoue et Venise; traverse le Tyrol, descend le Rhin jus qu'à Cologne et revient à Bruges par Aix-la-Chapelle, Maestricht et Anvers.",
+        "Nous oublions de mentionner qu'à Mois, dans le Tyrol, il a une rencontre offi cielle avec Sigismond d'Autriche, qui l'assure de ses bons sentiments pour Charles le Téméraire.",
+        "C'est le 14 août qu'Adornes revient à Bruges."
+      ],
+      "coherence_score": 0.6928755640983582
+    },
+    {
+      "text": "Bien que l'itinéraire ne relate point ce qui se passa dans les diverses entrevues qu'A dornes eut avec les princes, le pape et les rois, il est facile de soupçonner que, dans ces divers entretiens, il portait un caractère officiel de la part du duc de Bourgogne. Il est probable que le diplo mate réservait ces notes secrètes pour les communiquer directement à Charles le Téméraire, qui n'aimait ni les indiscré tions ni les révélations prématurées. Le duc de Bourgogne, pour lui témoigner sa satisfaction, le nomma son conseiller et son chambellan. Bientôt il le chargea d'une nouvelle mission. Marie Stuart, réfugie'e à Bruges depuis deux ans, s'était réconciliée avec son frère Jacques III. Elle résolut donc de retourner en Ecosse avec lord Boyd, son époux. Elle quitta Bruges le 4 octobre 1471, accompagnée d'Anselme Adornes, qui devait ménager la première entrevue du frère et de la sœur. Sa femme,MargucriteVanderBank, 77 ADORNES 78 l'accompagna dans cette circonstance. Anselme conduisit donc la princesse à Édimbourg; il remit en même temps au roi d'Ecosse la relation de ses voyages, rédigée en latin par son tils Jacques et l'entretint aussi des renseignements poli tiques qu'il avait recueillis en Orient sur l'expédition projetée du duc de Bour gogne. Cette mission accomplie, Adornes reprit avec sa femme le chemin de la Flandre, laissant s'accomplir les desti nées de Marie Stuart et de lord Boyd, comte d'Arran, dont nous n'avons plus à nous occuper. Peu de temps après, la mort de sa femme le laissa veuf avec six fils et six filles. Vers cette époque, une nouvelle négociation politique de vait mettre son expérience à l'épreuve. Le projet d'une expédition ou croi sade contre les musulmans pour laquelle Adornes avait été envoyé une première fois en Orient, n'avait pas été aban donné. C'était un des rêves de Philippe le Bon qui, dès l'année 1461, cher chait à se ménager secrètement l'appui du roi de Perse dans cette affaire. Ce projet, soutenu par le pape, devait faire de nouveaux progrès sous un prince aussi belliqueux que Charles le Téméraire. Aussi celui-ci résolut-il d'expédier, com me l'avait conseillé le pape Paul II, lors d'une première visite à Rome en 1472, à Ussum-Cassan, alors roi de Perse, un ambassadeur chargé de renouer les anciennes négociations. Il en confia la charge à Anselme Adornes qui, deux ans auparavant, avait exploré les différentes parties de l'Orient pour connaître à fond l'état des populations musulmanes. Il quitta Bruges en mars 1474 (n. s.), avec une suite nombreuse. Mais dans l'in tervalle, des envoyés vénitiens l'avaient précédé dans cette négociation. Toute fois, n'ayant pu décider le roi Ussum à s'engager dans cette expedition, ces en voyés avaient quitté la Perse sans obte nir de résultat. En apprenant ce contre temps, Charles le Téméraire rappela Ador nes, qui était déjà au fond de l'Allemagne. A son retour dans sa ville natale, An selme fut nommé bourgmestre de Bruges, au milieu des circonstances les plus diffi ciles du règne orageux de Charles le Téméraire. Après la mort de ce prince, arri vée en 1477, sa fille, Marie de Bourgo gne, appréciant les services eminente rendus par Adornes à sa famille, l'attacha à sa personne. Mais il était arrivé à l'époque de sa carrière où la fortune, jusqu'alors favorable, lui devint con traire.",
+      "start_char": 7457,
+      "end_char": 10770,
+      "sentences": [
+        "Bien que l'itinéraire ne relate point ce qui se passa dans les diverses entrevues qu'A dornes eut avec les princes, le pape et les rois, il est facile de soupçonner que, dans ces divers entretiens, il portait un caractère officiel de la part du duc de Bourgogne.",
+        "Il est probable que le diplo mate réservait ces notes secrètes pour les communiquer directement à Charles le Téméraire, qui n'aimait ni les indiscré tions ni les révélations prématurées.",
+        "Le duc de Bourgogne, pour lui témoigner sa satisfaction, le nomma son conseiller et son chambellan.",
+        "Bientôt il le chargea d'une nouvelle mission.",
+        "Marie Stuart, réfugie'e à Bruges depuis deux ans, s'était réconciliée avec son frère Jacques III.",
+        "Elle résolut donc de retourner en Ecosse avec lord Boyd, son époux.",
+        "Elle quitta Bruges le 4 octobre 1471, accompagnée d'Anselme Adornes, qui devait ménager la première entrevue du frère et de la sœur.",
+        "Sa femme,MargucriteVanderBank, 77 ADORNES",
+        "78 l'accompagna dans cette circonstance.",
+        "Anselme conduisit donc la princesse à Édimbourg;",
+        "il remit en même temps au roi d'Ecosse la relation de ses voyages, rédigée en latin par son tils Jacques et l'entretint aussi des renseignements poli tiques qu'il avait recueillis en Orient sur l'expédition projetée du duc de Bour gogne.",
+        "Cette mission accomplie, Adornes reprit avec sa femme le chemin de la Flandre, laissant s'accomplir les desti nées de Marie Stuart et de lord Boyd, comte d'Arran, dont nous n'avons plus à nous occuper.",
+        "Peu de temps après, la mort de sa femme le laissa veuf avec six fils et six filles.",
+        "Vers cette époque, une nouvelle négociation politique de vait mettre son expérience à l'épreuve.",
+        "Le projet d'une expédition ou croi sade contre les musulmans pour laquelle Adornes avait été envoyé une première fois en Orient, n'avait pas été aban donné.",
+        "C'était un des rêves de Philippe le Bon qui, dès l'année 1461, cher chait à se ménager secrètement l'appui du roi de Perse dans cette affaire.",
+        "Ce projet, soutenu par le pape, devait faire de nouveaux progrès sous un prince aussi belliqueux que Charles le Téméraire.",
+        "Aussi celui-ci résolut-il d'expédier, com me l'avait conseillé le pape Paul II, lors d'une première visite à Rome en 1472, à Ussum-Cassan, alors roi de Perse, un ambassadeur chargé de renouer les anciennes négociations.",
+        "Il en confia la charge à Anselme Adornes qui, deux ans auparavant, avait exploré les différentes parties de l'Orient pour connaître à fond l'état des populations musulmanes.",
+        "Il quitta Bruges en mars 1474 (n. s.), avec une suite nombreuse.",
+        "Mais dans l'in tervalle, des envoyés vénitiens l'avaient précédé dans cette négociation.",
+        "Toute fois, n'ayant pu décider le roi Ussum à s'engager dans cette expedition, ces en voyés avaient quitté la Perse sans obte nir de résultat.",
+        "En apprenant ce contre temps, Charles le Téméraire rappela Ador nes, qui était déjà au fond de l'Allemagne.",
+        "A son retour dans sa ville natale, An selme fut nommé bourgmestre de Bruges, au milieu des circonstances les plus diffi ciles du règne orageux de Charles le Téméraire.",
+        "Après la mort de ce prince, arri vée en 1477, sa fille, Marie de Bourgo gne, appréciant les services eminente rendus par Adornes à sa famille, l'attacha à sa personne.",
+        "Mais il était arrivé à l'époque de sa carrière où la fortune, jusqu'alors favorable, lui devint con traire."
+      ],
+      "coherence_score": 0.6835594773292542
+    },
+    {
+      "text": "Des troubles graves éclatèrent à Bru ges. Les anciens magistrats, sous pré texte d'avoir mal geré les finances de la cité, furent jetes en prison et mis en accusation, comme dilapidateurs des de niers publics. Adornes partagea leur sort; mais, pour lui, le véritable motif de son arrestation fut d'avoir joui des faveurs de Charles le Téméraire, dont les parti sans étaient suspects au peuple. L'in struction de cette sombre affaire fit écla ter son innocence. La justice populaire voulut bien l'absoudre, toutefois le juge ment qui suivit le déclara inhabile à remplir aucune fonction publique à Bruges. Nous perdons, pendant quelque temps, Anselme Adornes de vue, mais, à la mort de Marie de Bourgogne, en 1482, nous le retrouvons en Ecosse. Il est pro bable que, dégoûté de la tournure qu'a vaient prise les affaires de son pays, il se rendit dans ce royaume pour servir les intérêts de Jacques III, qui avait été un des premiers instruments de son éléva tion, et qui, ainsi que nous l'apprend l'histoire, était depuis longtemps le point de mire de menées révolutionnaires des grands personnages de ce pays, acharnés à sa perte.",
+      "start_char": 10771,
+      "end_char": 11902,
+      "sentences": [
+        "Des troubles graves éclatèrent à Bru ges.",
+        "Les anciens magistrats, sous pré texte d'avoir mal geré les finances de la cité, furent jetes en prison et mis en accusation, comme dilapidateurs des de niers publics.",
+        "Adornes partagea leur sort;",
+        "mais, pour lui, le véritable motif de son arrestation fut d'avoir joui des faveurs de Charles le Téméraire, dont les parti sans étaient suspects au peuple.",
+        "L'in struction de cette sombre affaire fit écla ter son innocence.",
+        "La justice populaire voulut bien l'absoudre, toutefois le juge ment qui suivit le déclara inhabile à remplir aucune fonction publique à Bruges.",
+        "Nous perdons, pendant quelque temps, Anselme Adornes de vue, mais, à la mort de Marie de Bourgogne, en 1482, nous le retrouvons en Ecosse.",
+        "Il est pro bable que, dégoûté de la tournure qu'a vaient prise les affaires de son pays, il se rendit dans ce royaume pour servir les intérêts de Jacques III, qui avait été un des premiers instruments de son éléva tion, et qui, ainsi que nous l'apprend l'histoire, était depuis longtemps le point de mire de menées révolutionnaires des grands personnages de ce pays, acharnés à sa perte."
+      ],
+      "coherence_score": 0.6436606049537659
+    },
+    {
+      "text": "Le crédit dont Anselme Adornes jouissait auprès du roi devait lui être fatal. Il enflamma la haine d'un des ennemis secrets les plus implacables de Jacques III, d'Alexandre Gordon, comte de Huntley, alors justicier dans le nord de l'Écosse. Il attira Anselme Ador nes dans un piége et l'assassina le 23 janvierl483. Ainsi périt, à l'âge de 59 ans, un des hommes les plus considérables qui aient été attachés aux ducs de Bourgogne : négociateur, savant, magistrat, Adornes est resté un des beaux noms de l'histoire de Bruges. La relation de son voyage se trouve à 79 ADORNES - ADRIAENS 80 la section des manuscrits, à la Bibliothèque impériale, à Paris. En voici le titre :",
+      "start_char": 11903,
+      "end_char": 12575,
+      "sentences": [
+        "Le crédit dont Anselme Adornes jouissait auprès du roi devait lui être fatal.",
+        "Il enflamma la haine d'un des ennemis secrets les plus implacables de Jacques III, d'Alexandre Gordon, comte de Huntley, alors justicier dans le nord de l'Écosse.",
+        "Il attira Anselme Ador nes dans un piége et l'assassina le 23 janvierl483.",
+        "Ainsi périt, à l'âge de 59 ans, un des hommes les plus considérables qui aient été attachés aux ducs de Bourgogne : négociateur, savant, magistrat,",
+        "Adornes est resté un des beaux noms de l'histoire de Bruges.",
+        "La relation de son voyage se trouve à 79 ADORNES",
+        "- ADRIAENS 80 la section des manuscrits, à la Bibliothèque impériale, à Paris.",
+        "En voici le titre :"
+      ],
+      "coherence_score": 0.6736086010932922
+    },
+    {
+      "text": "Anselmi Adurni, equitis Hierosolymitani, ordinis Scotici et Cyprics, Jacobilll, Scoiorum régis et Caroli Burgundid ducis consiliarii, baronis in Corthuy et Eilekins, domini in Ronsele et G/tend- Irugge, Iiinerarium Hierosolymilanum et Sinaïcum, 1470.",
+      "start_char": 12576,
+      "end_char": 12826,
+      "sentences": [
+        "Anselmi Adurni, equitis Hierosolymitani, ordinis Scotici et Cyprics, Jacobilll, Scoiorum régis et Caroli Burgundid ducis consiliarii, baronis in Corthuy et Eilekins, domini in Ronsele et G/tend- Irugge, Iiinerarium Hierosolymilanum et Sinaïcum, 1470."
+      ],
+      "coherence_score": 1.0
+    },
+    {
+      "text": "Il en existe une copie à la Bibliothèque de Lille. Bon de Saint-Génois. Baron J. de Saint-Génois, tes Voyageurs belges (Bruxelles, 1817), t. I, pp 50-32.—K. De la Cosle, A nselme A dorncs,sire de Corlhuy, pèlerin de Jérusalem. Bruxelles, 1855; in-18.",
+      "start_char": 12827,
+      "end_char": 13077,
+      "sentences": [
+        "Il en existe une copie à la Bibliothèque de Lille.",
+        "Bon de Saint-Génois.",
+        "Baron J. de Saint-Génois, tes Voyageurs belges (Bruxelles, 1817), t. I, pp 50-32.—K. De la Cosle, A nselme A dorncs,sire de Corlhuy, pèlerin de Jérusalem.",
+        "Bruxelles, 1855;",
+        "in-18."
+      ],
+      "coherence_score": 0.6292192339897156
+    }
+  ]
+}

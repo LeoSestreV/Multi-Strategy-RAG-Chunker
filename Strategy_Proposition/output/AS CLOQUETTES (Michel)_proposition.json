@@ -1,0 +1,163 @@
+{
+  "source_file": "AS CLOQUETTES (Michel).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:36:38.670185",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "AS CLOQUETTES (Michel) est un négociateur. AS CLOQUETTES (Michel) est né dans le Hainaut. AS CLOQUETTES (Michel) est né au XIIIe siècle. Une famille de Tournay, dont le nom figure honorablement parmi la noblesse de cette ville, appartient à AS CLOQUETTES. AS CLOQUETTES appartient à une famille de Tournay. À la fin du XIIIe siècle, AS CLOQUETTES est revêtu des fonctions de chantre de Soignies. Dans le XIIIe siècle, AS CLOQUETTES est revêtu des fonctions de chantre de Soignies. AS CLOQUETTES exerce les fonctions de chantre de Soignies à la fin du XIIIe siècle. À la fin du siècle, AS CLOQUETTES exerce les fonctions de chantre de Soignies. Dans ce siècle, AS CLOQUETTES exerce les fonctions de chantre de Soignies.",
+      "start_char": 0,
+      "end_char": 308,
+      "sentences": [
+        "AS CLOQUETTES (Michel), négociateur, né dans le Hainaut, au XIIIe siècle.",
+        "Il appartenait à une famille de Tournay dont le nom figure honorablement parmi la noblesse de cette ville.",
+        "A la fin de ce siècle, on le voit revêtu des fonctions de chantre de Soignies et de chapelain de la maison du comte de Flandre;"
+      ],
+      "coherence_score": 0.6999465823173523,
+      "atomic_facts": [
+        "AS CLOQUETTES (Michel) est un négociateur.",
+        "AS CLOQUETTES (Michel) est né dans le Hainaut.",
+        "AS CLOQUETTES (Michel) est né au XIIIe siècle.",
+        "Une famille de Tournay, dont le nom figure honorablement parmi la noblesse de cette ville, appartient à AS CLOQUETTES.",
+        "AS CLOQUETTES appartient à une famille de Tournay.",
+        "À la fin du XIIIe siècle, AS CLOQUETTES est revêtu des fonctions de chantre de Soignies.",
+        "Dans le XIIIe siècle, AS CLOQUETTES est revêtu des fonctions de chantre de Soignies.",
+        "AS CLOQUETTES exerce les fonctions de chantre de Soignies à la fin du XIIIe siècle.",
+        "À la fin du siècle, AS CLOQUETTES exerce les fonctions de chantre de Soignies.",
+        "Dans ce siècle, AS CLOQUETTES exerce les fonctions de chantre de Soignies."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La mention de ce double titre constitue à peu près tout ce qu'on sait sur la vie privée d'AS CLOQUETTES. On ne sait presque rien sur la vie privée d'AS CLOQUETTES, sauf cette mention de ce double titre. AS CLOQUETTES est connu pour son rôle politique, mais des indications moins restreintes nous font connaître quel fut son rôle politique. Le comte Guy de Dampierre entreprit une lutte désespérée pour sauvegarder l'indépendance de la Flandre contre les prétentions de la France. Le nom de Michel AS CLOQUETTES se mêle brillamment à cette lutte, par la part qu'il prit aux négociations diplomatiques, destinées à y mettre un terme. Après avoir fait lire publiquement dans les églises de ses domaines, l'expose des griefs qu'il se croyait fondé à produire contre la mauvaise foi de Philippe le Bel, le comte Guy résolut d'envoyer des ambassadeurs au pape, dont l'interdit venait en ce moment de frapper la Flandre ; AS CLOQUETTES est impliqué dans ces événements. AS CLOQUETTES choisit Jean Beck, Jean de Tronchiennes et moi pour cette mission. Moi fut le chef de cette mission. Un quatrième envoyé, Jean de Menin, chevalier, conseiller du comte, ainsi que plusieurs députés des villes flamandes suivit nous à Rome à la fin de l'an 1296. Toutes ces personnes étaient intéressées aux succès des négociations.",
+      "start_char": 309,
+      "end_char": 1442,
+      "sentences": [
+        "la mention de ce double titre constitue à peu près tout ce qu'on sait sur sa vie privée;",
+        "mais des indications moins restreintes nous font connaître quel fut son rôle politique.",
+        "On connaîtlalutte désespérée que le comte Guy de Dampierre avait entreprise pour sauvegarder l'indépendance de la Flandre contre les prétentions de la France.",
+        "Le nom de Michel As Cloquettes se mêle brillamment à cette lutte, par la part qu'il prit aux négociations diplomatiques, destinées à y mettre un terme.",
+        "Après avoir fait lire publiquement dans les églises de ses domaines, l'expose des griefs qu'il se croyait fondé à produire contre la mauvaise foi de Philippe le Bel, le comte Guy résolut d'envoyer des ambassadeurs au pape, dont l'interdit venait en ce moment de frapper la Flandre ;",
+        "son choix tomba sur Jean Beck, Jean de Tronchiennes et Michel As Cloquettes qui fut le chef de cette mission.",
+        "Ces envoyés partirent pour Rome à la fin de l'an 129 6 et furent suivis de près par un quatrième envoyé, Jean de Menin, chevalier, conseiller du comte, ainsi que de plusieurs députés des villes flamandes, toutes intéressées aux succès des négociations."
+      ],
+      "coherence_score": 0.7110108733177185,
+      "atomic_facts": [
+        "La mention de ce double titre constitue à peu près tout ce qu'on sait sur la vie privée d'AS CLOQUETTES.",
+        "On ne sait presque rien sur la vie privée d'AS CLOQUETTES, sauf cette mention de ce double titre.",
+        "AS CLOQUETTES est connu pour son rôle politique, mais des indications moins restreintes nous font connaître quel fut son rôle politique.",
+        "Le comte Guy de Dampierre entreprit une lutte désespérée pour sauvegarder l'indépendance de la Flandre contre les prétentions de la France.",
+        "Le nom de Michel AS CLOQUETTES se mêle brillamment à cette lutte, par la part qu'il prit aux négociations diplomatiques, destinées à y mettre un terme.",
+        "Après avoir fait lire publiquement dans les églises de ses domaines, l'expose des griefs qu'il se croyait fondé à produire contre la mauvaise foi de Philippe le Bel, le comte Guy résolut d'envoyer des ambassadeurs au pape, dont l'interdit venait en ce moment de frapper la Flandre ; AS CLOQUETTES est impliqué dans ces événements.",
+        "AS CLOQUETTES choisit Jean Beck, Jean de Tronchiennes et moi pour cette mission.",
+        "Moi fut le chef de cette mission.",
+        "Un quatrième envoyé, Jean de Menin, chevalier, conseiller du comte, ainsi que plusieurs députés des villes flamandes suivit nous à Rome à la fin de l'an 1296.",
+        "Toutes ces personnes étaient intéressées aux succès des négociations."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Nous étions porteurs d'une requête du clergé flamand au souverain pontife pour demander sa protection contre le roi de France. Depuis le mois d'avril 1297, j'écris deux lettres au comte de Flandre et à son fils Robert de Béthune pour leur communiquer le résultat de mon entrevue avec le pape. Moi auprès duquel le AS CLOQUETTES résidait alors à Eome. ASPREMONT, troisième fils de Guy fut admis en compagnie d'AS CLOQUETTES. 491 députés avaient été admis en compagnie de Philippe de Thiette. Le sou-' verain pontife se montra très-bienveillant pour la cause flamande. il assura aux envoyés qu'il aplanirait les difficultés survenues entre le comte et les rois de France et d'Angleterre. l'indépendance du comté serait garantie. AS CLOQUETTES cardinaux qu'ils allèrent tous visiter successivement se montrèrent pas moins bien disposés.",
+      "start_char": 1443,
+      "end_char": 2282,
+      "sentences": [
+        "Ils étaient en même temps porteurs d'une requête du clergé flamand au souverain pontife pour demander sa protection contre le roi de France.",
+        "Dès le mois d'avril 1297, Michel As Cloquettes écrit deux lettres au comte de Flandre et à son fils Robert de Béthune, pour leur communiquer le résultat de leur entrevue avec le pape, auprès duquel le«493 AS CLOQUETTES",
+        "- ASPREMONT",
+        "LYNDEN 491 députés avaient été admis en compagnie de Philippe de Thiette, troisième fils de Guy qui résidait alors à Eome.",
+        "Le sou-' verain pontife se montra très-bienveillant pour la cause flamande ;",
+        "il assura aux envoyés qu'il aplanirait les difficultés survenues entre le comte et les rois de France et d'Angleterre, et que l'indépendance du comté serait garantie.",
+        "Les cardinaux qu'ils allèrent tous visiter successivement, ne se montrèrent pas moins bien disposés."
+      ],
+      "coherence_score": 0.6425116658210754,
+      "atomic_facts": [
+        "Nous étions porteurs d'une requête du clergé flamand au souverain pontife pour demander sa protection contre le roi de France.",
+        "Depuis le mois d'avril 1297, j'écris deux lettres au comte de Flandre et à son fils Robert de Béthune pour leur communiquer le résultat de mon entrevue avec le pape.",
+        "Moi auprès duquel le",
+        "AS CLOQUETTES résidait alors à Eome.",
+        "ASPREMONT, troisième fils de Guy fut admis en compagnie d'AS CLOQUETTES.",
+        "491 députés avaient été admis en compagnie de Philippe de Thiette.",
+        "Le sou-' verain pontife se montra très-bienveillant pour la cause flamande.",
+        "il assura aux envoyés qu'il aplanirait les difficultés survenues entre le comte et les rois de France et d'Angleterre.",
+        "l'indépendance du comté serait garantie.",
+        "AS CLOQUETTES cardinaux qu'ils allèrent tous visiter successivement se montrèrent pas moins bien disposés."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AS CLOQUETTES supplie Guy de Dampierre et son fils de n'épargner ni argent, ni dons, ni promesses pour gagner et payer les avocats qui doivent plaider leur cause en cour de Eome AS CLOQUETTES aussi engage à envoyer encore d'autres ambassadeurs, attendu que leurs adversaires sont défendus par un personnel considérable. En janvier 1299 (v. st.) AS CLOQUETTES mande à Michel AS de chercher à captiver surtout la bienveillance du pape et des cardinaux Le danger dans lequel il se trouve, étant extrême, car le roi de France avait à la fois juré la perte de sa maison et c'e son comté. AS CLOQUETTES lui envoie une somme de quinze cents florins pour subvenir à leurs besoins les plus pressants et pour payer les gratifications destinées aux cardinaux. Dans la détresse où l'avaient mis les dépenses faites pour la défense du pays. Les envoyés flamands présentèrent au pape Boniface VIII une déclaration. Ils exposaient points par points avec autant de calme que de dignité, les torts que le comte de Flandre avait à reprocher au roi de France et imploraient la protection du souverain pontife contre tant d'iniquités et de perfidie. La rupture continuelle des engagements souscrits par Philippe le Bel paralysait cependant tous les moyens d'action des envoyés.",
+      "start_char": 2283,
+      "end_char": 3710,
+      "sentences": [
+        "Dans ces lettres, As Cloquettes supplie Guy de Dampierre et son fils de n'épargner ni argent, ni dons, ni promessespour gagner et payer les avocats qui doivent plaider leur cause en cour de Eome;",
+        "il l'engage aussi à envoyer encore d'autres ambassadeurs, attendu que leurs adversaires sont défendus par un personnel considérable.",
+        ", Robert de Béthune mande à Michel As",
+        "de chercher à captiver surtout la bienveillance du pape et des cardinaux",
+        "Malgré la détresse où l'avaient mis les dépenses faites pour la défense du pays, il lui envoie une somme de quinze cents florins pour subvenir à leurs besoins les plus pressants et pour payer les gratifications destinées aux cardinaux.",
+        "Le 29 décembre 1299 , les envoyés flamands présentèrent au pape Boniface VIII une déclaration dans laquelle ils exposaient points par points avec autant de calme que de dignité, les torts que le comte de Flandre avait à reprocher au roi de France et imploraient la protection du souverain pontife contre tant d'iniquités et de perfidie.",
+        "La rupture continuelle des engagements souscrits par Philippe le Bel paralysait cependant tous les moyens d'action des envoyés, quand la bataille de Courtrai ou des Éperons d'or (1302), vint heureusement mettre un terme à leur difficile mission."
+      ],
+      "coherence_score": 0.6639835238456726,
+      "atomic_facts": [
+        "AS CLOQUETTES supplie Guy de Dampierre et son fils de n'épargner ni argent, ni dons, ni promesses pour gagner et payer les avocats qui doivent plaider leur cause en cour de Eome",
+        "AS CLOQUETTES aussi engage à envoyer encore d'autres ambassadeurs, attendu que leurs adversaires sont défendus par un personnel considérable.",
+        "En janvier 1299 (v. st.)",
+        "AS CLOQUETTES mande à Michel AS de chercher à captiver surtout la bienveillance du pape et des cardinaux",
+        "Le danger dans lequel il se trouve, étant extrême, car le roi de France avait à la fois juré la perte de sa maison et c'e son comté.",
+        "AS CLOQUETTES lui envoie une somme de quinze cents florins pour subvenir à leurs besoins les plus pressants et pour payer les gratifications destinées aux cardinaux.",
+        "Dans la détresse où l'avaient mis les dépenses faites pour la défense du pays.",
+        "Les envoyés flamands présentèrent au pape Boniface VIII une déclaration.",
+        "Ils exposaient points par points avec autant de calme que de dignité, les torts que le comte de Flandre avait à reprocher au roi de France et imploraient la protection du souverain pontife contre tant d'iniquités et de perfidie.",
+        "La rupture continuelle des engagements souscrits par Philippe le Bel paralysait cependant tous les moyens d'action des envoyés."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Michel AS est appelé AS CLOQUETTES",
+      "start_char": 2674,
+      "end_char": 2684,
+      "sentences": [
+        "Cloquettes"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Michel AS est appelé AS CLOQUETTES"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "La bataille de Courtrai ou des Éperons d'or (1302), vint heureusement mettre un terme à leur difficile mission. Lorsque la nouvelle de ce glorieux événement parvint à Eome C'était le pape Boniface VIII, qui, malgré l'heure avancée de la nuit, voulut l'annoncer lui-même, au Vatican, au chefde la mission, Michel AS CLOQUETTES. AS CLOQUETTES ignore la date de la mort du chapelain de Guy de Dampierre, qui continua pendant plusieurs aunées encore, à siéger dans les conseils du comte de Flandre. AS CLOQUETTES B°» de Sainl-Genols. AS CLOQUETTES Kervyn, Histoire de Flandre, t. AS CLOQUETTES Il, pp. 592, 415, '4,480,079, 607.",
+      "start_char": 3465,
+      "end_char": 4170,
+      "sentences": [
+        "La rupture continuelle des engagements souscrits par Philippe le Bel paralysait cependant tous les moyens d'action des envoyés, quand la bataille de Courtrai ou des Éperons d'or (1302), vint heureusement mettre un terme à leur difficile mission.",
+        "Lorsque la nouvelle de ce glorieux événement parvint à Eome, ce fut le pape Boniface VIII, qui, malgré l'heure avancée de la nuit, voulut l'annoncer lui-même, au Vatican, au chefde la mission, Michel As Cloquettes.",
+        "On ignore la date de la mort du chapelain de Guy de Dampierre, qui continua pendant plusieurs aunées encore, à siéger dans les conseils du comte de Flandre.",
+        "B°» de Sainl-Genols.",
+        "Kervyn, Histoire de Flandre, t.",
+        "Il, pp. 592, 415, «4,480,079, 607."
+      ],
+      "coherence_score": 0.7145096659660339,
+      "atomic_facts": [
+        "La bataille de Courtrai ou des Éperons d'or (1302), vint heureusement mettre un terme à leur difficile mission.",
+        "Lorsque la nouvelle de ce glorieux événement parvint à Eome",
+        "C'était le pape Boniface VIII, qui, malgré l'heure avancée de la nuit, voulut l'annoncer lui-même, au Vatican, au chefde la mission, Michel AS CLOQUETTES.",
+        "AS CLOQUETTES ignore la date de la mort du chapelain de Guy de Dampierre, qui continua pendant plusieurs aunées encore, à siéger dans les conseils du comte de Flandre.",
+        "AS CLOQUETTES B°» de Sainl-Genols.",
+        "AS CLOQUETTES Kervyn, Histoire de Flandre, t.",
+        "AS CLOQUETTES Il, pp. 592, 415, '4,480,079, 607."
+      ],
+      "proposition_count": 7
+    }
+  ]
+}

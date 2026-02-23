@@ -1,0 +1,95 @@
+{
+  "source_file": "AURATA (Jacques).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:53:45.504244",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AURATA (Jacques), humaniste, né à Anvers, vivait au XVIIe siècle. Ce personnage, dont le nom véritable pourrait bien avoirété traduit du flamand en latin (peutêtre s'appelait-il Vergult? ), était maître d'école ou instituteur en Hollande. Il publia, à la Haye, en 1615, un traité de grammaire in-8°, intitulé : De Studio linguis latirUB. B°n de Saint-Gcnois. Foppens, Bibliotheca Belgica, t. I, p. 300. AUSSAY (Pierre D') ou D'AUXY, évêque de Tournai, était bourguignon de naissance , comme Philipped'Arbois à qui il succéda. Docteur en droit et chanoine de Tournai, il fut choisi par le chapitre, en 1378. Sou entrée eut» lieu l'année suivante. On fit grâce, à cette occasion, aux bannis pour un an. Malheureusement, les divisions religieuses du xive siècle, résultant de la coexistence de deux papes,Urbainet Clément, dontl'un résidait à Borne et l'autre à Avignon, diminuaient fort le diocèse de Tournai",
+      "start_char": 0,
+      "end_char": 906,
+      "sentences": [
+        "AURATA (Jacques), humaniste, né à Anvers, vivait au XVIIe siècle.",
+        "Ce personnage, dont le nom véritable pourrait bien avoirété traduit du flamand en latin (peutêtre s'appelait-il Vergult?",
+        "), était maître d'école ou instituteur en Hollande.",
+        "Il publia, à la Haye, en 1615, un traité de grammaire in-8°, intitulé :",
+        "De Studio linguis latirUB.",
+        "B°n de Saint-Gcnois.",
+        "Foppens, Bibliotheca Belgica, t. I, p. 300.",
+        "AUSSAY (Pierre D') ou D'AUXY, évêque de Tournai, était bourguignon de naissance",
+        ", comme Philipped'Arbois à qui il succéda.",
+        "Docteur en droit et chanoine de Tournai, il fut choisi par le chapitre, en 1378.",
+        "Sou entrée eut» lieu l'année suivante.",
+        "On fit grâce, à cette occasion, aux bannis pour un an.",
+        "AUSSAY"
+      ],
+      "coherence_score": 0.6696552634239197,
+      "split_depth": 2
+    },
+    {
+      "text": "18547 AUSSAY - AUSTRICUS 548 L'évêque clémentiste était réduit a Tournai et au Tournaisis, son compétiteur, urbaniste, ayant pour lui tous les Flamands. Ceux-ci d'ailleurs,détestaient dans l'évêque un partisan de leur comte, auquel ils faisaient alors une guerre acharnée. Le prélat en subit sa part de désastres. Le château d'Helchin, sorte de forteresse qui servait en même temps à la villégiature des évêques tournaisiens, fut brûlé par les Gantois pendant le siège d'Audenaerde : il n'en resta que les murailles. Pierre d'Aussay fit de louables démarches pour réconcilier ses ouailles rebelles avec Louis de Maie. Une lettre qu'il écrivit aux Gantois (1383) les engagea à entrer en pourparlers de paix. L'évêque envoya des délégués à Eename, où ils se rencontrèrent avec ceux de l'évêque de Liège et ceux des révoltés. Déjà en 1382, il y avait eu dans la ville épiscopale une réunion entre les députés des deux partis",
+      "start_char": 907,
+      "end_char": 1828,
+      "sentences": [
+        "18547",
+        "AUSSAY",
+        "- AUSTRICUS 548 L'évêque clémentiste était réduit a Tournai et au Tournaisis, son compétiteur, urbaniste, ayant pour lui tous les Flamands.",
+        "Ceux-ci d'ailleurs,détestaient dans l'évêque un partisan de leur comte, auquel ils faisaient alors une guerre acharnée.",
+        "Le prélat en subit sa part de désastres.",
+        "Le château d'Helchin, sorte de forteresse qui servait en même temps à la villégiature des évêques tournaisiens, fut brûlé par les Gantois pendant le siège d'Audenaerde : il n'en resta que les murailles.",
+        "Pierre d'Aussay fit de louables démarches pour réconcilier ses ouailles rebelles avec Louis de Maie.",
+        "Une lettre qu'il écrivit aux Gantois (1383) les engagea à entrer en pourparlers de paix.",
+        "L'évêque envoya des délégués à Eename, où ils se rencontrèrent avec ceux de l'évêque de Liège et ceux des révoltés."
+      ],
+      "coherence_score": 0.6746653318405151,
+      "split_depth": 2
+    },
+    {
+      "text": "Philippe d'Artevelde y parut ; mais on lui fit de si dures conditions, qu'il préféra tenter un suprême effort. La fortune qui lui donna la victoire à Beverhout lui réservait la mort à Eoosebeke. Au retour de cette victoire, Charles Yl se, reposa dans la ville fidèle aux rois de France. En cette circonstance, l'évêque hébergea l'oncle du monarque, le duc de Berry. Plus tard, il eut pour hôtes le duc et la duchesse de Brabant, qui réussirent enfin, mais non sans peine, à mettre d'accord l'orgueilleux duc qui succédait au comté de Flandres et les intraitables bourgeois de Gand (1385). Il avait assisté, l'année précédente, en l'église Saint-Pierre de Lille, avec l'archevêque de Keims, les évêques de Paris, de Cambrai et d'Arras, et cinq abbés, aux funérailles de Louis de Maie. Il paraît que, las des dissensions religieuses qui lui aliénaient la plus grande et la plus riche partie de son diocèse, il s'était retiré à Paris, où les prélats tournaisiens possédaient un hôtel",
+      "start_char": 1829,
+      "end_char": 2809,
+      "sentences": [
+        "Philippe d'Artevelde y parut ;",
+        "mais on lui fit de si dures conditions, qu'il préféra tenter un suprême effort.",
+        "La fortune qui lui donna la victoire à Beverhout lui réservait la mort à Eoosebeke.",
+        "Au retour de cette victoire, Charles Yl se, reposa dans la ville fidèle aux rois de France.",
+        "En cette circonstance, l'évêque hébergea l'oncle du monarque, le duc de Berry.",
+        "Plus tard, il eut pour hôtes le duc et la duchesse de Brabant, qui réussirent enfin, mais non sans peine, à mettre d'accord l'orgueilleux duc qui succédait au comté de Flandres et les intraitables bourgeois de Gand (1385).",
+        "Il avait assisté, l'année précédente, en l'église Saint-Pierre de Lille, avec l'archevêque de Keims, les évêques de Paris, de Cambrai et d'Arras, et cinq abbés, aux funérailles de Louis de Maie."
+      ],
+      "coherence_score": 0.6928107738494873,
+      "split_depth": 2
+    },
+    {
+      "text": "C'est là qu'il mourut en 1387 ; et l'on raconte que, privé de son bien durant sa vie, l'évêque défunt fut encore dépouillé par des serviteurs sacrilèges. F. Hcnnebert. Cousin, Histoire de Tournai. — Froissart. — Calu Ile. Kervyn, Ilisl. de Flandre.",
+      "start_char": 2810,
+      "end_char": 3058,
+      "sentences": [
+        "C'est là qu'il mourut en 1387 ;",
+        "et l'on raconte que, privé de son bien durant sa vie, l'évêque défunt fut encore dépouillé par des serviteurs sacrilèges.",
+        "F. Hcnnebert.",
+        "Cousin, Histoire de Tournai.",
+        "— Froissart.",
+        "— Calu Ile.",
+        "Kervyn, Ilisl.",
+        "de Flandre."
+      ],
+      "coherence_score": 0.7889037132263184,
+      "split_depth": 2
+    }
+  ]
+}

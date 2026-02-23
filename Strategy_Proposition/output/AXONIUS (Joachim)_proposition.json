@@ -1,0 +1,121 @@
+{
+  "source_file": "AXONIUS (Joachim).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:19:53.265113",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "AXONIUS (Joachim) est né à Grave (ancien Brabant), au XVIe siècle. AXONIUS (Joachim) est polygraphe. AXONIUS acheva ses etudes de droit a l'Universite de Louvain. AXONIUS devint precepteur de Philippe, comte de Lalaing. AXONIUS parcourut toute l'Europe avec Philippe, comte de Lalaing. AXONIUS resida assez longtemps en Grèce. AXONIUS partit de la Grèce. Ce dernier voyage d'AXONIUS inspira un ecrit non depourvu d'interet. L'ecrit inspiré par ce dernier voyage d'AXONIUS est intitule : Oratio in sepulcrum Christi. LA traduction latine de l'ecrit inspiré par ce dernier voyage d'AXONIUS est de 569 AXONIUS.",
+      "start_char": 0,
+      "end_char": 529,
+      "sentences": [
+        "AXONIUS (Joachim), polygraphe, né à Grave (ancien Brabant), au XVIe siècle.",
+        "Après avoir achevé ses études de droit à l'Université de Louvain, Axonius, qui était surtout versé dans la connaissance du grec et du latin, devint précepteur de Philippe, comte de Lalaing, et parcourut avec lui toute l'Europe.",
+        "H résida assez longtemps en Grèce et partit de là pour visiter la terre-sainte.",
+        "Ce dernier voyage lui inspira un écrit non dépourvu d'intérêt, intitulé : Oratio in sepulcrum Christi : c'est une traduction latine de569 AX0N1US"
+      ],
+      "coherence_score": 0.6689993739128113,
+      "atomic_facts": [
+        "AXONIUS (Joachim) est né à Grave (ancien Brabant), au XVIe siècle.",
+        "AXONIUS (Joachim) est polygraphe.",
+        "AXONIUS acheva ses etudes de droit a l'Universite de Louvain.",
+        "AXONIUS devint precepteur de Philippe, comte de Lalaing.",
+        "AXONIUS parcourut toute l'Europe avec Philippe, comte de Lalaing.",
+        "AXONIUS resida assez longtemps en Grèce.",
+        "AXONIUS partit de la Grèce.",
+        "Ce dernier voyage d'AXONIUS inspira un ecrit non depourvu d'interet.",
+        "L'ecrit inspiré par ce dernier voyage d'AXONIUS est intitule : Oratio in sepulcrum Christi.",
+        "LA traduction latine de l'ecrit inspiré par ce dernier voyage d'AXONIUS est de 569 AXONIUS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AXPOELE est AXONIUS 570 Maximus Planudes est publié par AXONIUS Elle est publiée à Dillingen, en 1559, in-4° par AXONIUS Il s'exerça aussi à la polémique religieuse et publia un ouvrage intitulé : AXONIUS publie un ouvrage AXONIUS est libre d'arbitre. Les écrits d'AXONIUS prouvent l'universalité de ses connaissances et l'abondance de sa verve poétique. Le baron de Keiffenberg a donné l'énumération dans Michaud, Biographie universelle, t. LVI. AXONIUS devint membre du conseil provincial de Frise. Sa qualité de catholique, très-attaché à la domination espagnole, lui fit bientôt abandonner ces fonctions. AXONIUS passa ensuite au service des archiducs et entra dans le conseil de l'amirauté des Pays-Bas. AXONIUS termina sa vie a Anvers en 1605. L'oeuvre principale de AXONIUS, comme poete, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, decede en 1578.",
+      "start_char": 530,
+      "end_char": 1333,
+      "sentences": [
+        "- AXPOELE",
+        "570 Maximus Planudes ;",
+        "elle parut à Dillingen, en 1559, in-4°.",
+        "Il s'exerça aussi à la polémique religieuse et publia un ouvrage intitulé :",
+        "Be lïbero arbitrio.",
+        "D'autres écrits, dont le baron de Keiffenberg a donné l'énumération dans Michaud, Biographie universelle, t. LVI, prouvent l'universalité de ses connaissances, en même temps que l'abondance de sa verve poétique.",
+        "Il devint membre du conseil provincial de Frise, mais sa qualité de catholique, très-attaché à la domination espagnole, lui fit bientôt abandonner ces fonctions.",
+        "Il passa ensuite au service des archiducs et entra dans le conseil de l'amirauté des Pays-Bas.",
+        "Il finit sa vie à Anvers en 1605.",
+        "Sa principale œuvre, comme poëte, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, décédé en 1578."
+      ],
+      "coherence_score": 0.6364151239395142,
+      "atomic_facts": [
+        "AXPOELE est AXONIUS",
+        "570 Maximus Planudes est publié par AXONIUS",
+        "Elle est publiée à Dillingen, en 1559, in-4° par AXONIUS",
+        "Il s'exerça aussi à la polémique religieuse et publia un ouvrage intitulé : AXONIUS publie un ouvrage",
+        "AXONIUS est libre d'arbitre.",
+        "Les écrits d'AXONIUS prouvent l'universalité de ses connaissances et l'abondance de sa verve poétique. Le baron de Keiffenberg a donné l'énumération dans Michaud, Biographie universelle, t. LVI.",
+        "AXONIUS devint membre du conseil provincial de Frise. Sa qualité de catholique, très-attaché à la domination espagnole, lui fit bientôt abandonner ces fonctions.",
+        "AXONIUS passa ensuite au service des archiducs et entra dans le conseil de l'amirauté des Pays-Bas.",
+        "AXONIUS termina sa vie a Anvers en 1605.",
+        "L'oeuvre principale de AXONIUS, comme poete, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, decede en 1578."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "LA prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de sa versification. La prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de la versification de AXONIUS. Un livre intitulé Pcerlkainp, page 207, mentionne AXONIUS. Un ouvrage biographique intitulé Kobus el Rivecourl, dans le dictionnaire llandwoordenboek, page 69, mentionne AXONIUS.",
+      "start_char": 1202,
+      "end_char": 1564,
+      "sentences": [
+        "Sa principale œuvre, comme poëte, est son panégyrique en l'honneur d'Antoine de Bourgogne, grand amiral de Flandre, décédé en 1578.",
+        "La prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de sa versification.",
+        "-Pcerlkainp, p. 207.",
+        "— Kobus el Rivecourl, biographisch llandwoordenboek, p. 69."
+      ],
+      "coherence_score": 0.5763201713562012,
+      "atomic_facts": [
+        "LA prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de sa versification.",
+        "La prolixité et les allusions mythologiques, de mode à cette époque, forment les côtés caractéristiques de la versification de AXONIUS.",
+        "Un livre intitulé Pcerlkainp, page 207, mentionne AXONIUS.",
+        "Un ouvrage biographique intitulé Kobus el Rivecourl, dans le dictionnaire llandwoordenboek, page 69, mentionne AXONIUS."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "AXONIUS est Genois. AXONIUS est AXPOELE.",
+      "start_char": 1467,
+      "end_char": 1572,
+      "sentences": [
+        "-Genois.",
+        "AXPOELE"
+      ],
+      "coherence_score": 0.9283419847488403,
+      "atomic_facts": [
+        "AXONIUS est Genois.",
+        "AXONIUS est AXPOELE."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AXONIUS a pour nom Iloffman.",
+      "start_char": 1476,
+      "end_char": 1484,
+      "sentences": [
+        "Iloffman"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AXONIUS a pour nom Iloffman."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

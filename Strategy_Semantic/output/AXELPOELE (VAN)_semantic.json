@@ -1,0 +1,39 @@
+{
+  "source_file": "AXELPOELE (VAN).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:55:27.435148",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AXELPOELE (VAN), artistes à Gand, au XIVe et au XVe siècle. Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur. Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre, et il fut élu juré ou sousdoyen de la corporation en 13 41. Vinrent ensuite Daniel van Axpoele, son fils, peintre affranchi en 1375, juré en 1379, doyen en 1381; Guillaume van Axpoele, fils de Daniel, peintre affilié au métier, maître en 1387, choisi doyen en 1399 et en 1418 ; Jacques van Axpoele, son frère, reçu franc peintre en 1399, juré en 1405, doyen en 1415 ; Henri van Axpoele, fils de Jacques, peintre affranchi en 1408, juré en 1414; Guillaume van Axpoele, fils de Henri et sculpteur, franc maître en 1415. Dans les registres écheviuaux est cité l'affranchissement, en 1409, d'un troisième fils de Daniel van Axpoele : lepeintre Jean van Axpoele. C'était sous le doyenné de Pierre van Beerevelde. Il n'y a qu'un seul de ces artistes du nom patronymique de VAN AXPOELE dont on doive s'occuper ici, et c'est Guillaume van Axpoele, le peintre ; les notions biographiques nous font absolument défaut pour les autres. AXPOELE ou",
+      "start_char": 0,
+      "end_char": 1291,
+      "sentences": [
+        "AXELPOELE (VAN), artistes à Gand, au XIVe et au XVe siècle.",
+        "Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur.",
+        "Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre, et il fut élu juré ou sousdoyen de la corporation en 13 41.",
+        "Vinrent ensuite Daniel van Axpoele, son fils, peintre affranchi en 1375, juré en 1379, doyen en 1381;",
+        "Guillaume van Axpoele, fils de Daniel, peintre affilié au métier, maître en 1387, choisi doyen en 1399 et en 1418 ;",
+        "Jacques van Axpoele, son frère, reçu franc peintre en 1399, juré en 1405, doyen en 1415 ;",
+        "Henri van Axpoele, fils de Jacques, peintre affranchi en 1408, juré en 1414;",
+        "Guillaume van Axpoele, fils de Henri et sculpteur, franc maître en 1415.",
+        "Dans les registres écheviuaux est cité l'affranchissement, en 1409, d'un troisième fils de Daniel van Axpoele : lepeintre Jean van Axpoele.",
+        "C'était sous le doyenné de Pierre van Beerevelde.",
+        "Il n'y a qu'un seul de ces artistes du nom patronymique de VAN AXPOELE dont on doive s'occuper ici, et c'est Guillaume van Axpoele, le peintre ;",
+        "les notions biographiques nous font absolument défaut pour les autres.",
+        "AXPOELE",
+        "ou"
+      ],
+      "coherence_score": 0.7334639430046082
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "BAERTS (Lambert).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:01:50.953445",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAERTS, licencié en théo logie, né à Tirlemont, est cha noine et curé de Saint-Jacques, de la même ville, puis pléban de Saint-Rombaut, à Malines (1685), BAERTS est né à Tirlemont, le 5 avril 1651. Il est connu que BAERTS a publié un ouvrage de morale chré tienne intitulé : L'ouvrage de BAERTS est intitulé : Christelycke Onderrichtingen weghens de hennisse van God, etc. BAERTS est né à Anvers, en 1724. BAERTS possède un livre in-12 (5me édit.) Eugènc est le nom de quelqu'un. Cocmans est le nom de quelqu'un.",
+      "start_char": 0,
+      "end_char": 432,
+      "sentences": [
+        "BAERTS (Lambert), licencié en théo logie de l'Université de Louvain, cha noine et curé de Saint-Jacques, de la même ville, puis pléban de Saint-Rombaut, à Malines (1685),",
+        "né à Tirlemont, le 5 avril 1651, et y décédé, le 6 fé vrier 1715.",
+        "Il n'est connu que par la publication d'un ouvrage de morale chré tienne intitulé :",
+        "Christelycke Onderrichtingen weghens de hennisse van God, etc.",
+        "Anvers, 1724, in-12 (5me édit.",
+        "Eugènc",
+        "Cocmans."
+      ],
+      "coherence_score": 0.6548765301704407,
+      "atomic_facts": [
+        "BAERTS, licencié en théo logie, né à Tirlemont, est cha noine et curé de Saint-Jacques, de la même ville, puis pléban de Saint-Rombaut, à Malines (1685),",
+        "BAERTS est né à Tirlemont, le 5 avril 1651.",
+        "Il est connu que BAERTS a publié un ouvrage de morale chré tienne intitulé :",
+        "L'ouvrage de BAERTS est intitulé : Christelycke Onderrichtingen weghens de hennisse van God, etc.",
+        "BAERTS est né à Anvers, en 1724.",
+        "BAERTS possède un livre in-12 (5me édit.)",
+        "Eugènc est le nom de quelqu'un.",
+        "Cocmans est le nom de quelqu'un."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

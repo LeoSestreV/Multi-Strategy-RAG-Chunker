@@ -1,0 +1,55 @@
+{
+  "source_file": "BAERT (Laurent).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T11:03:58.001433",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BAERT (Laurent) , poëte flamand, né à Bruges, mort en 1550. Meyer le cite sous le nom latinisé de Asser, d'après Ed. de Dhene, Testament ofte Uytersten wille. Pendant sa vie, il jouit d'une grande réputation, mais il ne nous est guère connu aujourd'hui que par deux compo sitions religieuses, dites Leysen, insérées dans un recueil de chansons, publié pour la première fois, à Anvers, en 1539, chez P. Cock, et plus tard, en 1576, chez Guill.",
+      "start_char": 0,
+      "end_char": 441,
+      "sentences": [
+        "BAERT (Laurent)",
+        ", poëte flamand, né à Bruges, mort en 1550.",
+        "Meyer le cite sous le nom latinisé de Asser, d'après Ed.",
+        "de Dhene, Testament ofte Uytersten wille.",
+        "Pendant sa vie, il jouit d'une grande réputation, mais il ne nous est guère connu aujourd'hui que par deux compo sitions religieuses, dites Leysen, insérées dans un recueil de chansons, publié pour la première fois, à Anvers, en 1539, chez P. Cock, et plus tard, en 1576, chez Guill."
+      ],
+      "coherence_score": 0.6053075790405273
+    },
+    {
+      "text": "van Parys. La tournure en est agréable et facile. L'une de ces pièces valut à l'auteur le prix dans un concours. F. Snellaert. J. Meyerus, Flandricarum rerum, (ont. X, fol.",
+      "start_char": 442,
+      "end_char": 614,
+      "sentences": [
+        "van Parys.",
+        "La tournure en est agréable et facile.",
+        "L'une de ces pièces valut à l'auteur le prix dans un concours.",
+        "F. Snellaert.",
+        "J. Meyerus, Flandricarum rerum, (ont.",
+        "X, fol."
+      ],
+      "coherence_score": 0.6182406544685364
+    },
+    {
+      "text": "42 v°.— J. van Male, Ontleding ende Verdediging der poezye, p. 39. — Willems, Belgisch Museum, l. II, p. 187.",
+      "start_char": 615,
+      "end_char": 724,
+      "sentences": [
+        "42 v°.—",
+        "J. van Male, Ontleding ende Verdediging der poezye, p. 39.",
+        "— Willems, Belgisch Museum, l. II, p. 187."
+      ],
+      "coherence_score": 0.48590612411499023
+    }
+  ]
+}

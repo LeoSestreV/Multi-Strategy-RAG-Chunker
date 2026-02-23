@@ -1,0 +1,104 @@
+{
+  "source_file": "AMMONIUS (Gaspar).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:32:01.247493",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "AMMONIUS (Gaspar), hébraïsant de la renaissance , vit le jour vers le milieu du XVe siècle, à Hasselt, ville de l'ancien pays des Éburons, appartenant à la prin cipauté de Liége. On semble reconnaî tre, avec Paquot, le nom de Vander Mauden dans le nom latin d'Ammonius. Il passa la plus grande partie de sa vie en Alle magne; c'est là qu'il fit profession dans l'ordre des ermites de Saint-Augustin et qu'il reçut le bonnet de docteur en théo logie. Lan 1488, il devint prieur du couvent de Laugingen ou Lawingen (du ché de Neubourg, dans l'ancieh cercle de Bavière), et en 1500, il fut élu provin cial de la province du Rhin et de la Souabe. Sa mort est placée après l'année 1524.",
+      "start_char": 0,
+      "end_char": 681,
+      "sentences": [
+        "AMMONIUS (Gaspar), hébraïsant de la renaissance",
+        ", vit le jour vers le milieu du XVe siècle, à Hasselt, ville de l'ancien pays des Éburons, appartenant à la prin cipauté de Liége.",
+        "On semble reconnaî tre, avec Paquot, le nom de Vander Mauden dans le nom latin d'Ammonius.",
+        "Il passa la plus grande partie de sa vie en Alle magne;",
+        "c'est là qu'il fit profession dans l'ordre des ermites de Saint-Augustin et qu'il reçut le bonnet de docteur en théo logie.",
+        "Lan 1488, il devint prieur du couvent de Laugingen ou Lawingen (du ché de Neubourg, dans l'ancieh cercle de Bavière), et en 1500, il fut élu provin cial de la province du Rhin et de la Souabe.",
+        "Sa mort est placée après l'année 1524.",
+        "in"
+      ],
+      "coherence_score": 0.6413756608963013,
+      "char_count": 681
+    },
+    {
+      "text": "cial de la province du Rhin et de la Souabe. Sa mort est placée après l'année 1524. La principale célébrité d'Ammo nius consiste dans la part qu'il a prise aux travaux de langue et de grammaire hébraïque qui, dès les premières années du XVIe siècle, ont fondé l'enseignement de cette langue, appliqué surtout à l'exé gèse biblique. Mais on ne saurait rien affirmer sur l'étendue de ses services. On prête à ce religieux augustin des rela tions personnelles avec des controversistes de renom, par exemple, avec Jean Œcolampade et Wolfgang Capiton, à qui 263 AMM0N1US - AMOUR 264 il aurait donné des leçons d'hébreu.",
+      "start_char": 598,
+      "end_char": 1212,
+      "sentences": [
+        "Sa mort est placée après l'année 1524.",
+        "La principale célébrité d'Ammo nius consiste dans la part qu'il a prise aux travaux de langue et de grammaire hébraïque qui, dès les premières années du XVIe siècle, ont fondé l'enseignement de cette langue, appliqué surtout à l'exé gèse biblique.",
+        "Mais on ne saurait rien affirmer sur l'étendue de ses services.",
+        "On prête à ce religieux augustin des rela tions personnelles avec des controversistes de renom, par exemple, avec Jean Œcolampade et Wolfgang Capiton, à qui 263 AMM0N1US",
+        "- AMOUR 264 il aurait donné des leçons d'hébreu.",
+        "in"
+      ],
+      "coherence_score": 0.6233134269714355,
+      "char_count": 614
+    },
+    {
+      "text": "Wolfgang Capiton, à qui 263 AMM0N1US - AMOUR 264 il aurait donné des leçons d'hébreu. On cite sous son nom un traité de grammaire analogue à ces livres élémentaires, composés en grand nombre dans la même période par des juifs convertis ou par des religieux de divers ordres. Le traité d'Ammonius était intitulé : Grammalica liebraica in qidnque lihros distrïbuta. 11 n'est pas imprimé, et il aurait été conservé d'abord dans la bibliothèque de Conrad Pellican, à Zurich . Sébastien Miinster,qui avait connu Ammonius, lui rend témoignage, dans la dédicace de la principale édition de sa grammaire hébraïque (Opus fframmalieum consummatum, etc. Basilese, 1542). Il le donne comme un homme d'une loyauté irréprochable, comme un théologien très-versé dans la langue hébraïque.",
+      "start_char": 1127,
+      "end_char": 1899,
+      "sentences": [
+        "- AMOUR 264 il aurait donné des leçons d'hébreu.",
+        "On cite sous son nom un traité de grammaire analogue à ces livres élémentaires, composés en grand nombre dans la même période par des juifs convertis ou par des religieux de divers ordres.",
+        "Le traité d'Ammonius était intitulé : Grammalica liebraica in qidnque lihros distrïbuta.",
+        "11 n'est pas imprimé, et il aurait été conservé d'abord dans la bibliothèque de Conrad Pellican, à Zurich .",
+        "Sébastien Miinster,qui avait connu Ammonius, lui rend témoignage, dans la dédicace de la principale édition de sa grammaire hébraïque (Opus fframmalieum consummatum, etc.",
+        "Basilese, 1542).",
+        "Il le donne comme un homme d'une loyauté irréprochable, comme un théologien très-versé dans la langue hébraïque.",
+        "in"
+      ],
+      "coherence_score": 0.5715251564979553,
+      "char_count": 772
+    },
+    {
+      "text": "loyauté irréprochable, comme un théologien très-versé dans la langue hébraïque. Il le met au nombre des hébraïsants contemporains qui se sont distingués par des écrits, quoique son travail ne soit pas encore publié. Il se dit lui-même redevable à Ammonius de notions sur la versification des Hébreux. Il semble que les auteurs qui ont cité le livre d'Ammonius comme imprimé, l'auront confondu avec l'un ou l'autre des rudiments hébraïques de Sébastien Münster, sortis des presses de Bâle, à la distance de peu d'années. Le même genre de méprises bibliographiques paraît avoir été assez fréquent à une époque où l'on citait bien des livres sur la foi d'autrui. Félix Néve. Foppens. Bibliolheca belgim,t. I, pp. 526-527. Paquol, Mémoires, édit. in fol 1.1, pp. 434-435 . — P.",
+      "start_char": 1820,
+      "end_char": 2593,
+      "sentences": [
+        "Il le met au nombre des hébraïsants contemporains qui se sont distingués par des écrits, quoique son travail ne soit pas encore publié.",
+        "Il se dit lui-même redevable à Ammonius de notions sur la versification des Hébreux.",
+        "Il semble que les auteurs qui ont cité le livre d'Ammonius comme imprimé, l'auront confondu avec l'un ou l'autre des rudiments hébraïques de Sébastien Münster, sortis des presses de Bâle, à la distance de peu d'années.",
+        "Le même genre de méprises bibliographiques paraît avoir été assez fréquent à une époque où l'on citait bien des livres sur la foi d'autrui.",
+        "Félix Néve.",
+        "Foppens.",
+        "Bibliolheca belgim,t. I, pp. 526-527.",
+        "Paquol, Mémoires, édit.",
+        "in",
+        "fol",
+        "1.1,",
+        "pp. 434-435"
+      ],
+      "coherence_score": 0.6043934226036072,
+      "char_count": 773
+    },
+    {
+      "text": "belgim,t. I, pp. 526-527. Paquol, Mémoires, édit. in fol 1.1, pp. 434-435 . — P. Colomies, îtalia et Hispania orientalis. Eil. Wolf, pp. 219-220.— Ossiiigcr. BiAfiof/iecaau^iuliniana, pp 42-43.",
+      "start_char": 2513,
+      "end_char": 2706,
+      "sentences": [
+        "Paquol, Mémoires, édit.",
+        "in",
+        "fol",
+        "1.1,",
+        "pp. 434-435",
+        ". — P. Colomies, îtalia et Hispania orientalis.",
+        "Eil.",
+        "Wolf, pp. 219-220.— Ossiiigcr.",
+        "BiAfiof/iecaau^iuliniana,",
+        "pp 42-43."
+      ],
+      "coherence_score": 0.527592122554779,
+      "char_count": 193
+    }
+  ]
+}

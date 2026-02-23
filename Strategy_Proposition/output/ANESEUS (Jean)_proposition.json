@@ -1,0 +1,206 @@
+{
+  "source_file": "ANESEUS (Jean).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:51:44.291566",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "ANESEUS (Jean) ou ANSUS est un auteur de diverses prophéties, né à Huysse au XIVe siècle. ANESEUS est dit le serrurier de Suysse, apparemment un pseudonyme. Il existe une édition la plus ancienne de ses prophéties en 1553. M. Ferdinand Vander Haeghen à Gand possède un exemplaire de 1582, intitulé : De Notabel ende waerachlige prophétie van den smet vanHuysse,gheheetenJanAnsus. ANESEUS imprimé en l'an de notre Seigneur MBLXXXII; ANESEUS y est mentionné sur pages 16. Une autre édition est parue à Rotterdam en l'an 1609. Pendant la guerre de succession de l'Espagne, on a extrait la prophétie d'Habacuc qui a été publiée séparément à La Haye en 1701 (1). On y dit que le Fils de l'homme qu'on désigne est Guillaume (I) Aenmerkelycke, selon une prophétie merveilleuse de D' Abacuch, prédit à la ville de Gand en l'an de notre Seigneur 1591. ANESEUS gelrorken binnen. ANESEUS binnen.",
+      "start_char": 0,
+      "end_char": 827,
+      "sentences": [
+        "ANESEUS (Jean)ou ANSUS, auteur de diverses prophéties, né à Huysse au XIVe siècle.",
+        ", dit le serrurier deSuysse, apparemment un pseudonyme, publia trois prophéties, dont la plus ancienne édition serait de 1553.",
+        "M. Ferdinand Vander Haeghen à Gand possède un exemplaire de 1582, intitulé : De Notabel ende waerachlige prophétie van den smet vanHuysse,gheheetenJanAnsus.",
+        "Ghedruckl in'tjaer ons Heeren MBLXXXII;",
+        "in-8°, pp. 16.",
+        "Une autre édition parut à Rotterdam en 1609, et, lors de la guerre de succession de l'Espagne, on en détacha la prophétie d'Habacuc,qui parut séparément à la Haye en 1701 (1) ;",
+        "on y dit que le Fils de l'homme qu'ony désigne, est Guillaume (I) Aenmerkelycke en wonderlyke prophétie van D' Abacuch, pepropheleerl binnen de stad van Gent, in het jacr ons Heeren 1591 :",
+        "gelrorken",
+        "binnen"
+      ],
+      "coherence_score": 0.5663293600082397,
+      "atomic_facts": [
+        "ANESEUS (Jean) ou ANSUS est un auteur de diverses prophéties, né à Huysse au XIVe siècle.",
+        "ANESEUS est dit le serrurier de Suysse, apparemment un pseudonyme.",
+        "Il existe une édition la plus ancienne de ses prophéties en 1553.",
+        "M. Ferdinand Vander Haeghen à Gand possède un exemplaire de 1582, intitulé : De Notabel ende waerachlige prophétie van den smet vanHuysse,gheheetenJanAnsus.",
+        "ANESEUS imprimé en l'an de notre Seigneur MBLXXXII;",
+        "ANESEUS y est mentionné sur pages 16.",
+        "Une autre édition est parue à Rotterdam en l'an 1609. Pendant la guerre de succession de l'Espagne, on a extrait la prophétie d'Habacuc qui a été publiée séparément à La Haye en 1701 (1).",
+        "On y dit que le Fils de l'homme qu'on désigne est Guillaume (I) Aenmerkelycke, selon une prophétie merveilleuse de D' Abacuch, prédit à la ville de Gand en l'an de notre Seigneur 1591.",
+        "ANESEUS gelrorken binnen.",
+        "ANESEUS binnen."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANESEUS publia trois prophéties. ANESEUS edition contient, comme les anciennes éditions, trois prophéties. La première prophétie porte la date de 1391 Cette première prophétie a surtout rapport à la Flandre et aux luttes intestines des villes et des feudataires de Gand et de Bruges ANESEUS est reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front. La prophétie d'Habacuc est en termes plus vagues et plus généraux. Le roi d'Angleterre triomphe sur la France Une grande bataille est livrée au nord-ouest de la Flandre entre le roi des oiseaux, le roi des fleurs et le Fils de l'homme. La description de cette bataille se termine par la fin du roi des fleurs. Le comte de Flandre commence le combat et attaque les métiers de Gand",
+      "start_char": 83,
+      "end_char": 1939,
+      "sentences": [
+        "Aneseus",
+        "elle contient, comme les anciennes éditions, trois prophéties.",
+        "La première porte la date de 1391;",
+        "elle a surtout rapport à la Flandre et aux luttes intestines des villes et des feudataires de Gand et de Bruges;",
+        "la seconde, datée du 12 mai 1376, est en termes plus vagues et plus généraux, et ressemble beaucoup à la troisième : la prophétie d'Habacuc.",
+        "La première prédit le triomphe du roi d'Angleterre sur la France et finit par la description d'une grande bataille livrée au nord-ouest de la Flandre, entre le roi des oiseaux, le roi des fleurs et le Fils de l'homme.",
+        "Le comte de Flandre, suivi de ses feudataires, commence le combat et attaque les métiers de Gand, mais le Fils de Vhomme intervient et soutient les gens des communes, qui parviennent à vaincre le comte et les soldats du roi des fleurs."
+      ],
+      "coherence_score": 0.6757332682609558,
+      "atomic_facts": [
+        "ANESEUS publia trois prophéties.",
+        "ANESEUS edition contient, comme les anciennes éditions, trois prophéties.",
+        "La première prophétie porte la date de 1391",
+        "Cette première prophétie a surtout rapport à la Flandre et aux luttes intestines des villes et des feudataires de Gand et de Bruges",
+        "ANESEUS est reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front.",
+        "La prophétie d'Habacuc est en termes plus vagues et plus généraux.",
+        "Le roi d'Angleterre triomphe sur la France",
+        "Une grande bataille est livrée au nord-ouest de la Flandre entre le roi des oiseaux, le roi des fleurs et le Fils de l'homme.",
+        "La description de cette bataille se termine par la fin du roi des fleurs.",
+        "Le comte de Flandre commence le combat et attaque les métiers de Gand"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans un format in-8°, pages 16.",
+      "start_char": 414,
+      "end_char": 428,
+      "sentences": [
+        "in-8°, pp. 16."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Dans un format in-8°, pages 16."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ANESEUS zynde hel. ANESEUS zelve. Le graveur Qui vaincra l'Antéchrist et établira un vaste empire sur des bases solides et invincibles ANESEUS ANESEUS edition est la plus répandue, imprimée à Gand (2) vers la fin du siècle dernier Le Fils de Vhomme intervient pour soutenir les gens des communes. Les gens des communes parviennent à vaincre le comte et les soldats du roi des fleurs. Le Fils de l'homme est reconnu comme seigneur par toute la Flandre Deux couronnes lui ceignent le front ANESEUS est dans le sens des partisans du Lion, ou des Klauwaerts, opposés au parti des feudataires, qui relevaient directement du comte de Flandre , homme lige du roi de France, et nommés pour cette cause les gens du Lis, Leliaerts.",
+      "start_char": 795,
+      "end_char": 2308,
+      "sentences": [
+        "zynde hel",
+        "zelve",
+        "'s Gravca",
+        ", qui vaincra l'Antéchrist et établira un vaste empire sur des bases solides et invincibles",
+        "Mais l'édition la plus répandue est celle imprimée à Gand (2) vers la fin du siècle dernier ;",
+        "Le comte de Flandre, suivi de ses feudataires, commence le combat et attaque les métiers de Gand, mais le Fils de Vhomme intervient et soutient les gens des communes, qui parviennent à vaincre le comte et les soldats du roi des fleurs.",
+        "Alors le Fils de l'homme est reconnu comme seigneur par toute la Flandre, et deux couronnes lui ceignent le front.",
+        "Cette prophétie est tout à fait dans le sens des partisans du Lion, ou des Klauwaerts, opposés au parti des feudataires, qui relevaient directement du comte de Flandre , homme lige du roi de France, et nommés pour cette cause les gens du Lis, Leliaerts."
+      ],
+      "coherence_score": 0.6147206425666809,
+      "atomic_facts": [
+        "ANESEUS zynde hel.",
+        "ANESEUS zelve.",
+        "Qui vaincra l'Antéchrist et établira un vaste empire sur des bases solides et invincibles ANESEUS",
+        "ANESEUS edition est la plus répandue, imprimée à Gand (2) vers la fin du siècle dernier",
+        "Le Fils de Vhomme intervient pour soutenir les gens des communes.",
+        "Les gens des communes parviennent à vaincre le comte et les soldats du roi des fleurs.",
+        "Le Fils de l'homme est reconnu comme seigneur par toute la Flandre",
+        "Deux couronnes lui ceignent le front",
+        "ANESEUS est dans le sens des partisans du Lion, ou des Klauwaerts, opposés au parti des feudataires, qui relevaient directement du comte de Flandre , homme lige du roi de France, et nommés pour cette cause les gens du Lis, Leliaerts."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "ANESEUS est à 's Gravenhage ni/ La Prophétie d'ANESEUS ANESEUS est imprimé à Gand dans l'année i'j'iô. Le parti du Lion était sans contredit le parti national et s'appuyait sur l'Angleterre pour sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France. La seconde prophétie est datée du 22 mai 1376 Le même esprit y règne : relever la Flandre du lien féodal, qui la tenait asservie à la France, par le secours du roi d'Angleterre, qu'on nommait toujours le Fils de Vhomme, terme pris dans les prophéties de Daniel, où il désigne le Sauveur de la Chaldée. ANESEUS est à peu près la même que liage,by de wciluwcvnn 11. Le livre Gacl, 170l,in-4°,pp.i. Ce est un notable prophétie du smet van Huysse, mitsgadcrs die van Abacuch, propheteé à Gand en l'an 1576 et 1591. Il y a une",
+      "start_char": 828,
+      "end_char": 3026,
+      "sentences": [
+        "'s Gravenhage ni/( het",
+        "Prophétie",
+        "Dr Abacuch, gedruckt toi Gent in 'tjaer i'j'iô.",
+        "Le parti du Lion était sans contredit le parti national et s'appuyait sur l'Angleterre pour sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France.",
+        "La seconde prophétie est datée du 22 mai 1376 ;",
+        "le même esprit y règne : relever la Flandre du lien féodal, qui la tenait asservie à la France, par le secours du roi d'Angleterre, qu'on nommait toujours le Fils de Vhomme, terme pris dans les prophéties de Daniel, où il désigne le Sauveur de la Chaldée.",
+        "Cette prophétie est à peu près la même que liage,by de wciluwcvnn 11.",
+        "Gacl, 170l,in-4°,pp.i.",
+        "De notabel prophétie van den smet van Huysse, mitsgadcrs die van Abacuch, gepropheleerl binnen Ghendt in dejarcn 1576 en 1591.",
+        "i\\'aer eene"
+      ],
+      "coherence_score": 0.5935784578323364,
+      "atomic_facts": [
+        "ANESEUS est à 's Gravenhage ni/",
+        "La Prophétie d'ANESEUS",
+        "ANESEUS est imprimé à Gand dans l'année i'j'iô.",
+        "Le parti du Lion était sans contredit le parti national et s'appuyait sur l'Angleterre pour sauvegarder l'indépendance des Pays-Bas contre l'a- gression incessante de la France.",
+        "La seconde prophétie est datée du 22 mai 1376",
+        "Le même esprit y règne : relever la Flandre du lien féodal, qui la tenait asservie à la France, par le secours du roi d'Angleterre, qu'on nommait toujours le Fils de Vhomme, terme pris dans les prophéties de Daniel, où il désigne le Sauveur de la Chaldée.",
+        "ANESEUS est à peu près la même que liage,by de wciluwcvnn 11.",
+        "Le livre Gacl, 170l,in-4°,pp.i.",
+        "Ce est un notable prophétie du smet van Huysse, mitsgadcrs die van Abacuch, propheteé à Gand en l'an 1576 et 1591."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Le livre du voornoemden s'appelle Boeck van den Ce livre est le voornoemden ANESEUS est imprimé à Paris en 1882. K.-J. Tservrancx, imprime ANESEUS. Le travail d'ANESEUS est petit format. ANESEUS est sur la page 20.395. Le texte original du xive siècle de la Prophétie d'Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp a été publié par M. Serrure dans le VaderlandschMuseum(i) sur ANESEUS. Le texte original du xive siècle de la Prophétie d'Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp a été publié par M. Serrure dans le VaderlandschMuseum(i) sur ANGENOT. ANESEUS est mentionné à la page 427, III. Le roi des oiseaux et l'empereur d'Allemagne sont honorés, car leur Fils de l'homme reconnaît leur suprématie.",
+      "start_char": 861,
+      "end_char": 3473,
+      "sentences": [
+        "Boeck van den",
+        "voornoemden",
+        "copie gedruckt m'tjaer ons Heeren 1882.",
+        "K.-J. Tservrancx,",
+        "in-8\",",
+        "pp. 20.395",
+        "ANESEUS",
+        "ANGENOT",
+        "III, p. 427)",
+        "mais la conclusion est à l'honneur du roi des oiseaux, de l'empereur d'Allemagne, dont le Fils de l'homme même reconnaît la suprématie."
+      ],
+      "coherence_score": 0.581224262714386,
+      "atomic_facts": [
+        "Le livre du voornoemden s'appelle Boeck van den",
+        "Ce livre est le voornoemden",
+        "ANESEUS est imprimé à Paris en 1882.",
+        "K.-J. Tservrancx, imprime ANESEUS.",
+        "Le travail d'ANESEUS est petit format.",
+        "ANESEUS est sur la page 20.395.",
+        "Le texte original du xive siècle de la Prophétie d'Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp a été publié par M. Serrure dans le VaderlandschMuseum(i) sur ANESEUS.",
+        "Le texte original du xive siècle de la Prophétie d'Ilabacuc, connue aussi sous la denomination de Prophétie de Merlin et de Bulscamp a été publié par M. Serrure dans le VaderlandschMuseum(i) sur ANGENOT.",
+        "ANESEUS est mentionné à la page 427, III.",
+        "Le roi des oiseaux et l'empereur d'Allemagne sont honorés, car leur Fils de l'homme reconnaît leur suprématie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANESEUS est à Gand. ANESEUS est Blommaert.",
+      "start_char": 3067,
+      "end_char": 3713,
+      "sentences": [
+        "Tot Gentby",
+        "Blommaert."
+      ],
+      "coherence_score": 0.950355052947998,
+      "atomic_facts": [
+        "ANESEUS est à Gand.",
+        "ANESEUS est Blommaert."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "Cette dernière prédiction est du genre des prophéties gibelines, qui annonçaient l'extension de l'empire germanique sur toute l'Europe, la conversion et la soumission des Turcs et l'établissement d'un empire universel.",
+      "start_char": 3474,
+      "end_char": 3698,
+      "sentences": [
+        "Cette dernière prédiction est dans le genre des prophéties gibelines, qui annonçaient l'extension de l'empire germanique sur toute l'Europe , la conversion et la soumission des Turcs et l'établissement d'un empire universel."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Cette dernière prédiction est du genre des prophéties gibelines, qui annonçaient l'extension de l'empire germanique sur toute l'Europe, la conversion et la soumission des Turcs et l'établissement d'un empire universel."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

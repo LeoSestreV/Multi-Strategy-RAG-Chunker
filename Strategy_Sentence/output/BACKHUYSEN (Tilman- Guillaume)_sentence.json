@@ -1,0 +1,236 @@
+{
+  "source_file": "BACKHUYSEN (Tilman- Guillaume).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:01:12.525054",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 13,
+  "chunks": [
+    {
+      "text": "BACKHUYSEN (Tilman- Guillaume), connu sous le nom de Backhusius, écri vain polémiste, né à Ostende le 16 juin 1687 , et mort à Bruges le 27 avril 1779. Il appartenait, par son père et par sa mère Barbe Bauwens, à une des familles les plus honorables de sa ville natale. Destiné à la carrière des belleslettres, il fut envoyé, jeune encore, à Boulogne-sur-Mer, pour y faire ses hu manités et acquérir, en même temps, la connaissance et l'usage de la langue fran çaise. Il se rendit.ensuite à l'Université de Louvain, et y suivit les leçons de la faculté des Arts, au collége du Porc, avec l'intention de s'appliquer ensuite à l'étude du droit. Mais se croyant appelé à la vie religieuse, il quitta l'Université avant d'avoir achevé son cours de philo sophie, et entra, comme novice, à l'ab baye d'Orval (Luxembourg), où l'on sui vait la règle sévère de l'ordre de Citeaux. Les austérités continuelles qui s'y prati quaient ébranlèrent en peu de temps la santé du jeune novice, et l'obligèrent à renoncer à la vocation religieuse. Il quitta Orval après un séjour d'une an née, et voulut d'abord entrer dans la congrégation de l'Oratoire, puis re tourna à Louvain, où il étudia la théolo gie , au collége de Sainte-Pulchérie ou de Hollande. Après quelque temps, Backhusius abandonna de nouveau les études, et se retira à l'abbaye cister cienne de Beaupré, en Lorraine, sans ce pendant y prendre l'habit religieux.",
+      "start_char": 0,
+      "end_char": 1410,
+      "sentences": [
+        "BACKHUYSEN (Tilman- Guillaume), connu sous le nom de Backhusius, écri vain polémiste, né à Ostende le 16 juin 1687 , et mort à Bruges le 27 avril 1779.",
+        "Il appartenait, par son père et par sa mère Barbe Bauwens, à une des familles les plus honorables de sa ville natale.",
+        "Destiné à la carrière des belleslettres, il fut envoyé, jeune encore, à Boulogne-sur-Mer, pour y faire ses hu manités et acquérir, en même temps, la connaissance et l'usage de la langue fran çaise.",
+        "Il se rendit.ensuite à l'Université de Louvain, et y suivit les leçons de la faculté des Arts, au collége du Porc, avec l'intention de s'appliquer ensuite à l'étude du droit.",
+        "Mais se croyant appelé à la vie religieuse, il quitta l'Université avant d'avoir achevé son cours de philo sophie, et entra, comme novice, à l'ab baye d'Orval (Luxembourg), où l'on sui vait la règle sévère de l'ordre de Citeaux.",
+        "Les austérités continuelles qui s'y prati quaient ébranlèrent en peu de temps la santé du jeune novice, et l'obligèrent à renoncer à la vocation religieuse.",
+        "Il quitta Orval après un séjour d'une an née, et voulut d'abord entrer dans la congrégation de l'Oratoire, puis re tourna à Louvain, où il étudia la théolo gie , au collége de Sainte-Pulchérie ou de Hollande.",
+        "Après quelque temps, Backhusius abandonna de nouveau les études, et se retira à l'abbaye cister cienne de Beaupré, en Lorraine, sans ce pendant y prendre l'habit religieux."
+      ],
+      "coherence_score": 0.7399600744247437,
+      "sentence_count": 8
+    },
+    {
+      "text": "Pendant qu'il résidait à Beaupré, il fut reçu à la cour de Nancy. Son sé jour n'y fut pas long. Il revint de nou veau à Louvain, vers l'année 1710; puis un voyage en Hollande le mit en rap port avec le père Quesnel, qui se trou vait à Amsterdam pour se soustraire aux poursuites dirigées contre sa per sonne. Une étroite amitié s'établit entre eux, et Backhusius prit rang parmi le clergé schismatique de l'Église d'Utrecht. Passionné et d'un caractère ardent , il devint bientôt un des partisans les plus fougueux de la faction quesneljiste.",
+      "start_char": 1411,
+      "end_char": 1952,
+      "sentences": [
+        "Pendant qu'il résidait à Beaupré, il fut reçu à la cour de Nancy.",
+        "Son sé jour n'y fut pas long.",
+        "Il revint de nou veau à Louvain, vers l'année 1710;",
+        "puis un voyage en Hollande le mit en rap port avec le père Quesnel, qui se trou vait à Amsterdam pour se soustraire aux poursuites dirigées contre sa per sonne.",
+        "Une étroite amitié s'établit entre eux, et Backhusius prit rang parmi le clergé schismatique de l'Église d'Utrecht.",
+        "Passionné",
+        "et d'un caractère ardent",
+        ", il devint bientôt un des partisans les plus fougueux de la faction quesneljiste."
+      ],
+      "coherence_score": 0.6566237211227417,
+      "sentence_count": 8
+    },
+    {
+      "text": "Aussi tout fut-il mis en œuvre pour le faire entrer, le plus tôt possible, dans les ordres sacrés. En 1719, il se trouvait au nombre de ceux qui furent ordonnés prêtres, en France, par l'évêque I de Senez, en vertu de lettres dimisso-605 BACKHUYSEN 606 riales délivrées par les prétendus vicaires généraux d'Utrecht. De retour en Hol lande, il fut d'abord nommé chapelain ou vicaire au Helder, petit village situé à l'extrémité nord de la Hollande, vis-à- vis de l'île de Texel. Dix-neuf mois après, il passa, en la même qualité, à l'île de Nordstrand , dépendance du Danemark, et qui, pendant environ un demi-siècle, avait servi de lieu de refuge aux jansénistes les plus exaltés. Il y exerça les fonctions de vicaire jusqu'en l'année 1723, lorsqu'il fut nommé curé à Vianen, en Gueldre. Ce fut vers cette époque qu'il commença à avoir des dou tes sur la légitimité du chapitre et de la hiérarchie ecclésiastique de la prétendue Église d'Utrecht. Un débat sur cette question, qui eut lieu entre quelques adeptes,et auquel Backhusius assista chez Erkelius, au béguinage de Delft, éveilla en lui le désir d'examiner de quel côté se trouvaient la vérité et le droit. Il ne tarda pas, grâce à la droiture de son ca ractère, à reconnaître qu'il s'était four voyé en s'attachant au parti janséniste ;",
+      "start_char": 1953,
+      "end_char": 3248,
+      "sentences": [
+        "Aussi tout fut-il mis en œuvre pour le faire entrer, le plus tôt possible, dans les ordres sacrés.",
+        "En 1719, il se trouvait au nombre de ceux qui furent ordonnés prêtres, en France, par l'évêque I de Senez, en vertu de lettres dimisso-605 BACKHUYSEN 606 riales délivrées par les prétendus vicaires généraux d'Utrecht.",
+        "De retour en Hol lande, il fut d'abord nommé chapelain ou vicaire au Helder, petit village situé à l'extrémité nord de la Hollande, vis-à- vis de l'île de Texel.",
+        "Dix-neuf mois après, il passa, en la même qualité, à l'île de Nordstrand , dépendance du Danemark, et qui, pendant environ un demi-siècle, avait servi de lieu de refuge aux jansénistes les plus exaltés.",
+        "Il y exerça les fonctions de vicaire jusqu'en l'année 1723, lorsqu'il fut nommé curé à Vianen, en Gueldre.",
+        "Ce fut vers cette époque qu'il commença à avoir des dou tes sur la légitimité du chapitre et de la hiérarchie ecclésiastique de la prétendue Église d'Utrecht.",
+        "Un débat sur cette question, qui eut lieu entre quelques adeptes,et auquel Backhusius assista chez Erkelius, au béguinage de Delft, éveilla en lui le désir d'examiner de quel côté se trouvaient la vérité et le droit.",
+        "Il ne tarda pas, grâce à la droiture de son ca ractère, à reconnaître qu'il s'était four voyé en s'attachant au parti janséniste ;"
+      ],
+      "coherence_score": 0.7119957804679871,
+      "sentence_count": 8
+    },
+    {
+      "text": "et, dès l'année 1725, il abandonna le schisme pour rentrer dans le giron de l'Église catholique. Cette conversion inattendue déconcerta vivement ses an ciens amis, et remplit leurs cœurs de dé pit et de haine. Ils lancèrent aussitôt contre lui de nombreux pamphlets, dans lesquels ils le dénigraient de toutes les manières, mais surtout en lui reprochant sa trahison et son inconstance. Backhu sius riposta vigoureusement à toutes ces attaques, et fit paraître, presque immé diatement , pour sa défense, trois ou vrages. L'année même de son abjuration (1725), il publia, sous le titre de : Ple naria Sedis Apostolica: in Missionem Batavam asserla jurisdictie, un écrit ayant pour but de prouver que le chapitre d'Utrecht n'avait aucune existence légale ou canonique. L'année suivante parut la Responsio Apologetica, mémoire dans le quel il justifie péremptoirement la con duite qu'il a tenue, et expose les motifs qui ont déterminé son retour à l'Église.",
+      "start_char": 3249,
+      "end_char": 4203,
+      "sentences": [
+        "et, dès l'année 1725, il abandonna le schisme pour rentrer dans le giron de l'Église catholique.",
+        "Cette conversion inattendue déconcerta vivement ses an ciens amis, et remplit leurs cœurs de dé pit et de haine.",
+        "Ils lancèrent aussitôt contre lui de nombreux pamphlets, dans lesquels ils le dénigraient de toutes les manières, mais surtout en lui reprochant sa trahison et son inconstance.",
+        "Backhu sius riposta",
+        "vigoureusement à toutes ces attaques, et fit paraître, presque immé diatement",
+        ", pour sa défense, trois ou vrages.",
+        "L'année même de son abjuration (1725), il publia, sous le titre de : Ple naria Sedis Apostolica: in Missionem Batavam asserla jurisdictie, un écrit ayant pour but de prouver que le chapitre d'Utrecht n'avait aucune existence légale ou canonique.",
+        "L'année suivante parut la Responsio Apologetica, mémoire dans le quel il justifie péremptoirement la con duite qu'il a tenue, et expose les motifs qui ont déterminé son retour à l'Église."
+      ],
+      "coherence_score": 0.6039217710494995,
+      "sentence_count": 8
+    },
+    {
+      "text": "Le troisième écrit apologétique de Back husius , portant le titre de : Bewysschrift, et imprimé à Utrecht, en trois volumes, de 1726 à 1732, traite le même sujet que le premier, mais d'une manière beaucoup plus étendue. Après sa conversion , Backhusius se fixa d'abord à Malines, où il trouva deux protecteurs : le cardinal Thomas-Phi lippe, et son secrétaire Hoynck van Papendrecht, qui lui firent un accueil des plus bienveillants. Pendant les premières an nées de son séjour en Belgique, Backhu sius fut chargé par ses bienfaiteurs de plusieurs missions relatives aux affaires des jansénistes de Hollande. Personne mieux que lui n'était en état de fournir sur ces affaires des renseignements exacts ; il connaissait parfaitement les intrigues de ses anciens amis, et, par cette raison, parvenait facilement à dé couvrir leurs nouveaux projets. Attaché, plus tard, en qualité de chapelain, à la maison du comte Frédéric de Harrach, premier ministre de Marie-Élisabeth, gouvernante des Pays-Bas autrichiens, il résida pendant quelques années à Bruxel les, jusqu'en 1739, époque où il fut nommé, par le souverain pontife Clé ment XII, chanoine à la cathédrale de St-Donat à Bruges. Il mourut dans cette ville, à l'âge de quatre-vingt-douze ans.",
+      "start_char": 4204,
+      "end_char": 5448,
+      "sentences": [
+        "Le troisième écrit apologétique de Back husius , portant le titre de : Bewysschrift, et imprimé à Utrecht, en trois volumes, de 1726 à 1732, traite le même sujet que le premier, mais d'une manière beaucoup plus étendue.",
+        "Après sa conversion , Backhusius se fixa d'abord à Malines, où il trouva deux protecteurs : le cardinal Thomas-Phi lippe, et son secrétaire Hoynck van Papendrecht, qui lui firent un accueil des plus bienveillants.",
+        "Pendant les premières an nées de son séjour en Belgique,",
+        "Backhu sius fut chargé par ses bienfaiteurs de plusieurs missions relatives aux affaires des jansénistes de Hollande.",
+        "Personne mieux que lui n'était en état de fournir sur ces affaires des renseignements exacts ;",
+        "il connaissait parfaitement les intrigues de ses anciens amis, et, par cette raison, parvenait facilement à dé couvrir leurs nouveaux projets.",
+        "Attaché, plus tard, en qualité de chapelain, à la maison du comte Frédéric de Harrach, premier ministre de Marie-Élisabeth, gouvernante des Pays-Bas autrichiens, il résida pendant quelques années à Bruxel les, jusqu'en 1739, époque où il fut nommé, par le souverain pontife Clé ment XII, chanoine à la cathédrale de St-Donat à Bruges.",
+        "Il mourut dans cette ville, à l'âge de quatre-vingt-douze ans."
+      ],
+      "coherence_score": 0.7160735726356506,
+      "sentence_count": 8
+    },
+    {
+      "text": "Tous les ouvrages qu'il a publiés trai tent de l'histoire du jansénisme en Hol lande, au commencement du xviiie siè cle. En voici les titres : lo Plenaria Sedie Apostolica in Missionem Batavam asserta jurisdictie ac pratensi Trajectensis capituli inanitas. Sans lieu d'impression, ni nom d'im primeur, MDCCXXV; vol. in-16 de 237 pp. —",
+      "start_char": 5449,
+      "end_char": 5783,
+      "sentences": [
+        "Tous les ouvrages qu'il a publiés trai tent de l'histoire du jansénisme en Hol lande, au commencement du xviiie siè cle.",
+        "En voici les titres : lo Plenaria Sedie Apostolica in Missionem Batavam",
+        "asserta jurisdictie",
+        "ac pratensi",
+        "Trajectensis capituli inanitas.",
+        "Sans lieu d'impression, ni nom d'im primeur, MDCCXXV;",
+        "vol.",
+        "in-16 de 237 pp. —"
+      ],
+      "coherence_score": 0.534481406211853,
+      "sentence_count": 8
+    },
+    {
+      "text": "2o Besponsio apologetica Tilmanni W. Backhusii, e schismate Janseniano in pacem catholicam reversi , adversus turbulentes secessionis sua criminaiores. Amstelodami, J. van Septeren, 1726; vol. in-16 de 119 pp.",
+      "start_char": 5784,
+      "end_char": 5992,
+      "sentences": [
+        "2o Besponsio apologetica",
+        "Tilmanni W. Backhusii, e schismate Janseniano",
+        "in pacem catholicam reversi",
+        ", adversus turbulentes",
+        "secessionis sua criminaiores.",
+        "Amstelodami, J. van Septeren, 1726;",
+        "vol.",
+        "in-16 de 119 pp."
+      ],
+      "coherence_score": 0.5191577076911926,
+      "sentence_count": 8
+    },
+    {
+      "text": "Dans cet ouvrage, divisé en trois parties, l'auteur fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk Regtsgebied over de Hollantsche Zendinge altyd gehad en wet tig geoeffent heeft. Mitsgaders de Nietig heid en meenigvuldige Buitenspoorigheden van het onlangs verzonne Utregtsche Ka-607 BACKHUYSEN — BACKX 608 pittel in drie deelen verdeelt",
+      "start_char": 5993,
+      "end_char": 6431,
+      "sentences": [
+        "Dans cet ouvrage, divisé en trois parties, l'auteur fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk",
+        "Regtsgebied over de Hollantsche Zendinge",
+        "altyd gehad",
+        "en wet tig geoeffent heeft.",
+        "Mitsgaders de Nietig heid en meenigvuldige Buitenspoorigheden van het onlangs",
+        "verzonne Utregtsche Ka-607 BACKHUYSEN —",
+        "BACKX",
+        "608 pittel in drie deelen verdeelt"
+      ],
+      "coherence_score": 0.5182315111160278,
+      "sentence_count": 8
+    },
+    {
+      "text": "Tot Utregt, by Harmanus Beszeling, 1726-1732; 3 vol. in-16 : vol. I (1726) de xvi- 133 pp., vol. II, de 254 pp., vol. Ill, de IV -VIII-226 pp.",
+      "start_char": 6433,
+      "end_char": 6574,
+      "sentences": [
+        "Tot Utregt, by Harmanus Beszeling, 1726-1732;",
+        "3 vol.",
+        "in-16 : vol.",
+        "I (1726) de xvi- 133 pp., vol.",
+        "II, de 254 pp., vol.",
+        "Ill, de IV",
+        "-VIII-226",
+        "pp."
+      ],
+      "coherence_score": 0.6079002618789673,
+      "sentence_count": 8
+    },
+    {
+      "text": "Des exemplaires de cet ouvrage portant le même millésime et le nom du même imprimeur au titre, appartiennent cependant parfois à des éditions différentes. A la fin de la troi sième partie, l'auteur en promet une qua trième, qui n'a pas été publiée. 4° De Zegero Bernardo Van Espen, in Academia Lovaniensi J. U. Doctore, et SS Canonum Professore, qui, ad evertendam potestatem ecclesiasticam natus, pessimis suis consiliis scriptisque perniciosissimis, Paschasio Quenello ac Erkelio collaborantibus, florentissimam Missionen Batavicam per turbami ac diro Schismate dilaceravit, et Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, Belgium Austriacum (eterna cum laude moderante, a legitime judice damnas Lovanio in Hollandiam profugus, Amersfordiœ inter Schismaticos, quos qua voce qua scriptis",
+      "start_char": 6575,
+      "end_char": 7411,
+      "sentences": [
+        "Des exemplaires de cet ouvrage portant le même millésime et le nom du même imprimeur au titre, appartiennent cependant parfois à des éditions différentes.",
+        "A la fin de la troi sième partie, l'auteur en promet une qua trième, qui n'a pas été publiée.",
+        "4°",
+        "De Zegero Bernardo Van Espen, in Academia Lovaniensi J. U. Doctore, et SS",
+        "Canonum Professore, qui, ad evertendam potestatem ecclesiasticam natus, pessimis suis consiliis scriptisque perniciosissimis, Paschasio Quenello ac Erkelio collaborantibus, florentissimam",
+        "Missionen Batavicam per turbami",
+        "ac diro Schismate dilaceravit, et Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, Belgium Austriacum (eterna cum laude moderante, a legitime judice damnas",
+        "Lovanio in Hollandiam profugus, Amersfordiœ inter Schismaticos, quos qua voce qua scriptis"
+      ],
+      "coherence_score": 0.5316861271858215,
+      "sentence_count": 8
+    },
+    {
+      "text": "Censuras Ecclesiasticas spernere docuerat, anno 1728, Schismati immortuus est. Authore W.(ilhelmo) B.(ackhusio) S. (aeræ) E. (omanæ) C.(atholicœ), E.(cclesise), P.(presbytero) et E. (celesiæ)",
+      "start_char": 7412,
+      "end_char": 7603,
+      "sentences": [
+        "Censuras",
+        "Ecclesiasticas spernere",
+        "docuerat,",
+        "anno 1728, Schismati immortuus",
+        "est.",
+        "Authore W.(ilhelmo) B.(ackhusio)",
+        "S. (aeræ) E. (omanæ)",
+        "C.(atholicœ), E.(cclesise), P.(presbytero) et E. (celesiæ)"
+      ],
+      "coherence_score": 0.5333799719810486,
+      "sentence_count": 8
+    },
+    {
+      "text": "C. (athedralis), B.(rugensis) ) C. (anonico); voi. in-8°de 92 pp., sans date, nom d'imprimeur ni lieu d'impression. Ce petit volume, d'une rareté excessive, a été composé et publié par Backhusius vers l'année 1770. En parlant, dans une note, de l'évèque intrus d'Utrecht, Pierre-Jean Meindaerts, il le dit modo defunctus. Or ce prélat est mort en 1768. En 1827, cet ouvrage fut réédité à Malines par les soins de Mgr de Ram, sous le titre de : Acta Zegeri Bernardi Van Espen, in Universitate Lovaniensi J. U. doctoris et SS.",
+      "start_char": 7604,
+      "end_char": 8133,
+      "sentences": [
+        "C. (athedralis), B.(rugensis)",
+        ") C. (anonico);",
+        "voi.",
+        "in-8°de 92 pp., sans date, nom d'imprimeur ni lieu d'impression.",
+        "Ce petit volume, d'une rareté excessive, a été composé et publié par Backhusius vers l'année 1770.",
+        "En parlant, dans une note, de l'évèque intrus d'Utrecht, Pierre-Jean Meindaerts, il le dit modo defunctus.",
+        "Or ce prélat est mort en 1768.",
+        "En 1827, cet ouvrage fut réédité à Malines par les soins de Mgr de Ram, sous le titre de : Acta Zegeri Bernardi Van Espen, in Universitate Lovaniensi J. U. doctoris et SS."
+      ],
+      "coherence_score": 0.5723127722740173,
+      "sentence_count": 8
+    },
+    {
+      "text": "Ca non. olim professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam, etc. Mechliniæ, P.-J. Hanicq, 1827. Deux éditions en furent faites en une seule année. Mgr Van Vree, évêque de Haerlem, lorsqu'il était encore vicaire à Amersfoort, publia une traduction hollandaise de l'opuscule de Backhusius. E. H. i. Reusens.",
+      "start_char": 8134,
+      "end_char": 8481,
+      "sentences": [
+        "Ca non.",
+        "olim professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam, etc.",
+        "Mechliniæ, P.-J. Hanicq, 1827.",
+        "Deux éditions en furent faites en une seule année.",
+        "Mgr Van Vree, évêque de Haerlem, lorsqu'il était encore vicaire à Amersfoort, publia une traduction hollandaise de l'opuscule de Backhusius.",
+        "E. H. i.",
+        "Reusens."
+      ],
+      "coherence_score": 0.6022272706031799,
+      "sentence_count": 7
+    }
+  ]
+}

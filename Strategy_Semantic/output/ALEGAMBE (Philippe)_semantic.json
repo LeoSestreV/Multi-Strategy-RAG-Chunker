@@ -1,0 +1,139 @@
+{
+  "source_file": "ALEGAMBE (Philippe).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:26:04.739617",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "ALEGAMBE (Philippe), bibliographe, écrivain ecclésiastique, né à Bruxelles le 22 janvier 1592, mort à Rome le 6 septembre 1652. Issu d'une ancienne famille tournaisienne, Philippe Alegambe, après avoir achevé ses études à Bruxelles, passa fort jeune en Espagne et fut attaché au duc d'Ossuna, qu'il accompagna en Italie lorsqu'il fut nommé vice-roi de Sicile. Il entra dans l'ordre des Jésuites à Palerme, en 1633, et alla, plus tard, étudier la théologie à l'université de Grœtz en Styrie ; il y devint docteur dans cette science, qu'il fut bientôt chargé d'enseigner en même temps que la philosophie. Nous le trouvons ensuite comme précepteur du prince d'Eggenberg avec lequel il parcourut toute l'Europe. Celui-ci ayant été nommé ambassadeur de Ferdinand II auprès du saint-siége, il le suivit à Rome, y passa ses dernières années et mourut secrétaire du .général des jésuites. Le père Alegambe s'occupa, pendant son séjour dans la ville éternelle, de rédiger la bibliographie des écrivains de la Compagnie de Jésus que le père Ribadeneira avait commencée en 1608. Il la publia, en 1643, sous le titre de : Bibliotheca scriptorum societalis Jesu post excusum anno MBCVIIIcatalogum R. P. Pétri Rihadeneirœ, societatis ejusdem theoloffi, nunc hoc novo apparalu librorum ad annum reparatœ salutis MBGXLII",
+      "start_char": 0,
+      "end_char": 1304,
+      "sentences": [
+        "ALEGAMBE (Philippe), bibliographe, écrivain ecclésiastique, né à Bruxelles le 22 janvier 1592, mort à Rome le 6 septembre 1652.",
+        "Issu d'une ancienne famille tournaisienne, Philippe Alegambe, après avoir achevé ses études à Bruxelles, passa fort jeune en Espagne et fut attaché au duc d'Ossuna, qu'il accompagna en Italie lorsqu'il fut nommé vice-roi de Sicile.",
+        "Il entra dans l'ordre des Jésuites à Palerme, en 1633, et alla, plus tard, étudier la théologie à l'université de Grœtz en Styrie ;",
+        "il y devint docteur dans cette science, qu'il fut bientôt chargé d'enseigner en même temps que la philosophie.",
+        "Nous le trouvons ensuite comme précepteur du prince d'Eggenberg avec lequel il parcourut toute l'Europe.",
+        "Celui-ci ayant été nommé ambassadeur de Ferdinand II auprès du saint-siége, il le suivit à Rome, y passa ses dernières années et mourut secrétaire du .général des jésuites.",
+        "Le père Alegambe s'occupa, pendant son séjour dans la ville éternelle, de rédiger la bibliographie des écrivains de la Compagnie de Jésus que le père Ribadeneira avait commencée en 1608.",
+        "Il la publia, en 1643, sous le titre de : Bibliotheca scriptorum societalis Jesu",
+        "post excusum anno MBCVIIIcatalogum R. P. Pétri Rihadeneirœ, societatis ejusdem theoloffi, nunc hoc novo apparalu librorum ad annum reparatœ salutis",
+        "MBGXLII"
+      ],
+      "coherence_score": 0.6462618112564087
+    },
+    {
+      "text": "editorum concitmata, et illustrium virorum elogiis adornata a Philippo Alegambe, Bruxellensi, ex eadem societate Jesu. Accedit Catalogua religiosorum societatis Jesu qui lutctenvs pro catholica fide et pietate in variis mundi plagis interempti sunt",
+      "start_char": 1305,
+      "end_char": 1553,
+      "sentences": [
+        "editorum concitmata, et illustrium virorum elogiis adornata",
+        "a Philippo Alegambe, Bruxellensi, ex eadem societate Jesu.",
+        "Accedit",
+        "Catalogua religiosorum societatis Jesu qui lutctenvs pro catholica fide et pietate in variis mundi",
+        "plagis interempti sunt"
+      ],
+      "coherence_score": 0.5874139070510864
+    },
+    {
+      "text": "Antverpiœ, J. Meursius, 1643; in fol , 586 pages. On voit par ce titre étendu que le père207 ALEGAMBE — ALEN",
+      "start_char": 1555,
+      "end_char": 1663,
+      "sentences": [
+        "Antverpiœ, J. Meursius, 1643;",
+        "in",
+        "fol",
+        ", 586 pages.",
+        "On voit par ce titre étendu que le père207 ALEGAMBE —",
+        "ALEN"
+      ],
+      "coherence_score": 0.459148645401001
+    },
+    {
+      "text": "208 Alegainbe ne se contenta pas de reproduire l'œuvre du père Ribadeneira ; il la com pléta depuis l'année 1608, époque de son apparition jusqu'à l'année 1642; il y ajouta en outre des notices biographi ques sur les hommes les plus remarquables de la compagnie et termina l'ouvrage par une liste des jésuites martyrisés pour la défense de la foi. Sa préface nous fait connaître que, dans cette nouvelle édition, il compléta les in dications bibliographiques de chaque ou vrage, en ce qui concerne le format, Je lieu et la date de l'impression. Il y ajouta l'éloge des écrivains décédés depuisl60S, ainsi qu'un grand nombre de noms d'au teurs nouveaux, accueillant dans ce vaste repertoire ceux même qui n'avaient publié que des choses insignifiantes, afin d'é chapper, dit-il lui-même, au reproche de paraître incomplet. Du reste, il déclare s'être fait une loi de prendre partout Kibadeneira pour guide. Le père N. Southwell en publia une troisième édition considérablement aug mentée, à Eome, en 1675;",
+      "start_char": 1664,
+      "end_char": 2668,
+      "sentences": [
+        "208",
+        "Alegainbe ne se contenta pas de reproduire l'œuvre du père Ribadeneira ;",
+        "il la com pléta depuis l'année 1608, époque de son apparition jusqu'à l'année 1642;",
+        "il y ajouta en outre des notices biographi ques sur les hommes les plus remarquables de la compagnie et termina l'ouvrage par une liste des jésuites martyrisés pour la défense de la foi.",
+        "Sa préface nous fait connaître que, dans cette nouvelle édition, il compléta les in dications bibliographiques de chaque ou vrage, en ce qui concerne le format, Je lieu et la date de l'impression.",
+        "Il y ajouta l'éloge des écrivains décédés depuisl60S, ainsi qu'un grand nombre de noms d'au teurs nouveaux, accueillant dans ce vaste repertoire",
+        "ceux même qui n'avaient publié que des choses insignifiantes, afin d'é chapper, dit-il lui-même, au reproche de paraître incomplet.",
+        "Du reste, il déclare s'être fait une loi de prendre partout Kibadeneira pour guide.",
+        "Le père N. Southwell en publia une troisième édition considérablement aug mentée, à Eome, en 1675;"
+      ],
+      "coherence_score": 0.6361877918243408
+    },
+    {
+      "text": "in fol On sait que les frères De Backer, de la Compagnie de Jésus, ont repris cette œuvre difficile en 1853, pour la conduire jusqu'à ce jour : déjà sept volumes in-8° en ont paru. Alegambe est encore auteur des ou vrages suivants : 1o De Vita et Moribus P. Johannis Car dini Lusitani.",
+      "start_char": 2669,
+      "end_char": 2955,
+      "sentences": [
+        "in",
+        "fol",
+        "On sait que les frères De Backer, de la Compagnie de Jésus, ont repris cette œuvre difficile en 1853, pour la conduire jusqu'à ce jour : déjà sept volumes in-8° en ont paru.",
+        "Alegambe est encore auteur des ou vrages suivants :",
+        "1o De Vita et Moribus P. Johannis",
+        "Car dini",
+        "Lusitani."
+      ],
+      "coherence_score": 0.530735194683075
+    },
+    {
+      "text": "Romæ, 1645, 185 pages. Réimprimé à Anvers en 1646, à Munich en 1646, et à Rome en 1649. 2o Mortes illustres et gesta eorum de Societate Jesu, etc. Roma?",
+      "start_char": 2956,
+      "end_char": 3108,
+      "sentences": [
+        "Romæ, 1645, 185 pages.",
+        "Réimprimé à Anvers en 1646, à Munich en 1646, et à Rome en 1649.",
+        "2o",
+        "Mortes illustres et gesta eorum de Societate Jesu, etc.",
+        "Roma?"
+      ],
+      "coherence_score": 0.5093695521354675
+    },
+    {
+      "text": ", 1657; in fol. , 716 pages. 3o Heroes et Victimæ charitatis Societatis Jesu, etc. Romse, 1658;in-4°, 568 pages.",
+      "start_char": 3108,
+      "end_char": 3219,
+      "sentences": [
+        ", 1657;",
+        "in fol.",
+        ", 716 pages.",
+        "3o Heroes et Victimæ charitatis",
+        "Societatis Jesu,",
+        "etc.",
+        "Romse, 1658;in-4°, 568 pages."
+      ],
+      "coherence_score": 0.44754457473754883
+    },
+    {
+      "text": "Bon de Saint-Genois. De Backer, Bibliothèque des écrivains de ta Compagnie de Jésus, I. I, p. 10. Foppens. Bibtiolheca Ialina, I. II, p. 1022.— Paquot, Mém. till. , in-8°, I. IX. Nicéron, I. XXXIV p. 184.",
+      "start_char": 3220,
+      "end_char": 3428,
+      "sentences": [
+        "Bon de Saint-Genois.",
+        "De Backer, Bibliothèque des écrivains de ta Compagnie de Jésus, I. I, p. 10.",
+        "Foppens.",
+        "Bibtiolheca Ialina, I. II, p. 1022.— Paquot, Mém.",
+        "till.",
+        ", in-8°, I. IX.",
+        "Nicéron, I.",
+        "XXXIV",
+        "p. 184."
+      ],
+      "coherence_score": 0.6423565149307251
+    }
+  ]
+}

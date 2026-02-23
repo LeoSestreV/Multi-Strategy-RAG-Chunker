@@ -1,0 +1,562 @@
+{
+  "source_file": "ANDRE╠ü (Vale╠Çre).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:34:38.181563",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 34,
+  "chunks": [
+    {
+      "text": "ANDRÉ (Valère), savant historien et jurisconsulte, professeur à l'Université de Louvain, né à Desschel, bourg de la Campine, ancien Brabant, le 27 novem bre 1588, mort à Louvain, le 29 mars 1655. Écrivain latin , il traduisit luimême son prénom et son nom de famille Walter Driessens (2) et s'appela toujours VALERIUS ANDREAS, ajoutant quelque fois l'épithète de Desselius, du nom de son lieu natal. Sa première éducation s'acheva à Anvers, où il eut pour maître le père André Schott, un des plus célè bres d'entre nos érudits, et pour amis Aubert Le Mire ou Mirseus, et François Schott. Avant d'aller faire son cours de philosophie à Douai, il avait déjà con tracté le goût des savantes recherches, et s'était rendu apte à des travaux littéraires fort variés.",
+      "start_char": 0,
+      "end_char": 760,
+      "sentences": [
+        "ANDRÉ (Valère), savant historien et jurisconsulte, professeur à l'Université de Louvain, né à Desschel, bourg de la Campine, ancien Brabant, le 27 novem bre 1588, mort à Louvain, le 29 mars 1655.",
+        "Écrivain latin",
+        ", il traduisit luimême son prénom et son nom de famille Walter Driessens (2) et s'appela toujours VALERIUS ANDREAS, ajoutant quelque fois l'épithète de Desselius, du nom de son lieu natal.",
+        "Sa première éducation s'acheva à Anvers, où il eut pour maître le père André Schott, un des plus célè bres d'entre nos érudits, et pour amis Aubert Le Mire ou Mirseus, et François Schott.",
+        "Avant d'aller faire son cours de philosophie à Douai, il avait déjà con tracté le goût des savantes recherches, et s'était rendu apte à des travaux littéraires fort variés.",
+        "in"
+      ],
+      "coherence_score": 0.5987006425857544,
+      "char_count": 760
+    },
+    {
+      "text": "savantes recherches, et s'était rendu apte à des travaux littéraires fort variés. Il allait les reprendre à An vers sous les auspices de ses protecteurs, quand il fut appelé à l'Université de Lou vain. Joignant la connaissance de l'hé breu à celle de3 langues classiques, il fut (1) Aujourd'hui Saint-Amand, en France, à trois lieues de Tournai. (2) D'après les règles admises pour la Biogra phie nationale, c'est à ce mot que devrait se trou-nommé, en 1611, professeur de langue hébraïque au collége des Trois-Langues, qui venait d'être rouvert et restauré. La carrière publique de Valere André commença à l'âge de vingt trois-ans: elle fut partagée entre différentes études et mar quée par des fonctions diverses qui le re tinrent à Louvain, constamment'attaché au service de l'Alma Mater.",
+      "start_char": 679,
+      "end_char": 1470,
+      "sentences": [
+        "Il allait les reprendre à An vers sous les auspices de ses protecteurs, quand il fut appelé à l'Université de Lou vain.",
+        "Joignant la connaissance de l'hé breu à celle de3 langues classiques, il fut (1) Aujourd'hui Saint-Amand, en France, à trois lieues de Tournai. (2) D'après les règles admises pour la Biogra phie nationale, c'est à ce mot que devrait se trou-nommé, en 1611, professeur de langue hébraïque au collége des Trois-Langues, qui venait d'être rouvert et restauré.",
+        "La carrière publique de Valere André commença à l'âge de vingt trois-ans: elle fut partagée entre différentes études et mar quée par des fonctions diverses qui le re tinrent à Louvain, constamment'attaché au service de l'Alma Mater.",
+        "in"
+      ],
+      "coherence_score": 0.5980064272880554,
+      "char_count": 791
+    },
+    {
+      "text": "diverses qui le re tinrent à Louvain, constamment'attaché au service de l'Alma Mater. Il conserva la chaire d'hébreu jusqu'à sa mort; mais il ne voua pas une application exclusive à la langue sacrée, qui n'avait alors qu'une faible part dans le mouvement des controverses théologiques. Suivant l'exemple d'un grand nombre, il fré quenta assidûment les cours de la Faculté de droit pour prétendre au grade de doc teur, qu'il obtint le 22 novembre 1621, et qui lui valut, en 1628, une chaire fort briguée, celle des Institutes (Regius Institutionum imperialium professor). Une troisième fonction lui fut assignée en 1636, celle de directeur de la bibliothè que publique de l'Université (Bibliothecæ præfectus).",
+      "start_char": 1385,
+      "end_char": 2093,
+      "sentences": [
+        "Il conserva la chaire d'hébreu jusqu'à sa mort;",
+        "mais il ne voua pas une application exclusive à la langue sacrée, qui n'avait alors qu'une faible part dans le mouvement des controverses théologiques.",
+        "Suivant l'exemple d'un grand nombre, il fré quenta assidûment les cours de la Faculté de droit pour prétendre au grade de doc teur, qu'il obtint le 22 novembre 1621, et qui lui valut, en 1628, une chaire fort briguée, celle des Institutes (Regius Institutionum imperialium professor).",
+        "Une troisième fonction lui fut assignée en 1636, celle de directeur de la bibliothè que publique de l'Université (Bibliothecæ præfectus).",
+        "in"
+      ],
+      "coherence_score": 0.6010452508926392,
+      "char_count": 708
+    },
+    {
+      "text": "directeur de la bibliothè que publique de l'Université (Bibliothecæ præfectus). Qu'on ajoute à ces fonctions la charge de dictator, qu'il remplit de 1642-1643, et celle de recteur, qui lui fut conférée deux fois (1644 et 1649), on conviendra qu'il avait les meilleurs titres pour devenir le premier historien de l'Université de Louvain, en même temps que le promoteur des recherches d'histoire et de biographie nationales. Valére André était entouré d'estime et de respect pour ses talents, et aussi pour la bonté inaltérable de son caractère, quand il mourut, âgé de soixant-sept ans, après avoir été pendant quarantetrois années membre de l'Université.",
+      "start_char": 2014,
+      "end_char": 2668,
+      "sentences": [
+        "Qu'on ajoute à ces fonctions la charge de dictator, qu'il remplit de 1642-1643, et celle de recteur, qui lui fut conférée deux fois (1644 et 1649), on conviendra qu'il avait les meilleurs titres pour devenir le premier historien de l'Université de Louvain, en même temps que le promoteur des recherches d'histoire et de biographie nationales.",
+        "Valére André était entouré d'estime et de respect pour ses talents, et aussi pour la bonté inaltérable de son caractère, quand il mourut, âgé de soixant-sept ans, après avoir été pendant quarantetrois années membre de l'Université.",
+        "in"
+      ],
+      "coherence_score": 0.5548731088638306,
+      "char_count": 654
+    },
+    {
+      "text": "soixant-sept ans, après avoir été pendant quarantetrois années membre de l'Université. Un an après sa mort, lors des funérailles solennelles célébrées en l'église de Saint- Pierre, Bernard Heimbach, professeur au collége des Trois-Langues, prononça, en latin, son oraison funèbre (Justa Va leriana seu Laudatio funebris, etc. Lov. , 1656; in-4°). Valére André avait épousé, en 1621, Catherine Baeckx, de Malines, nièce du jurisconsulte Adrien Baeckx, qui avait, ver l'article de ce savant, mais le nom d'André Valere, qu'il a pris lui-même, étant devenu popu laire et consacré, nous n'avons mis qu'un renvoi a Driessens. 283 ANDRÉ 284 en qualité de président, réorganisé le collège de Busleiden.",
+      "start_char": 2582,
+      "end_char": 3277,
+      "sentences": [
+        "Un an après sa mort, lors des funérailles solennelles célébrées en l'église de Saint- Pierre, Bernard Heimbach, professeur au collége des Trois-Langues, prononça, en latin, son oraison funèbre (Justa Va leriana seu Laudatio funebris, etc.",
+        "Lov.",
+        ", 1656; in-4°).",
+        "Valére André avait épousé, en 1621, Catherine Baeckx, de Malines, nièce du jurisconsulte Adrien Baeckx, qui avait, ver l'article de ce savant, mais le nom d'André Valere, qu'il a pris lui-même, étant devenu popu laire et consacré, nous n'avons mis qu'un renvoi a Driessens.",
+        "283 ANDRÉ 284 en qualité de président, réorganisé le collège de Busleiden.",
+        "in-",
+        "in",
+        "in-4°)."
+      ],
+      "coherence_score": 0.5953114628791809,
+      "char_count": 695
+    },
+    {
+      "text": "Driessens. 283 ANDRÉ 284 en qualité de président, réorganisé le collège de Busleiden. Elle mourut à Louvain, en 1640 , lui laissant deux fil les, l'une du nom de Barbe, que Valère An dré maria à G.-F. Vanden Bosche ; l'au tre, Adrienne, qu'il maria à Matthieu de Coenen. D'après Foppens, c'est chez les fils de celui-ci, faisant partie du magis trat de Louvain, que s'étaient conservés quelques manuscrits de notre auteur, dans la première moitié du XVIIIee siècle. Pour apprécier les services rendus par Valere André à la science et aux lettres, comme à l'enseignement en général, il est préférable de distinguer plusieurs ca tégories dans ses écrits.",
+      "start_char": 3192,
+      "end_char": 3844,
+      "sentences": [
+        "283 ANDRÉ 284 en qualité de président, réorganisé le collège de Busleiden.",
+        "Elle mourut à Louvain, en 1640 , lui laissant deux fil les, l'une du nom de Barbe, que Valère An dré maria à G.-F. Vanden Bosche ;",
+        "l'au tre, Adrienne, qu'il maria à Matthieu de Coenen.",
+        "D'après Foppens, c'est chez les fils de celui-ci, faisant partie du magis trat de Louvain, que s'étaient conservés quelques manuscrits de notre auteur, dans la première moitié du XVIIIee siècle.",
+        "Pour apprécier les services rendus par Valere André à la science et aux lettres, comme à l'enseignement en général, il est préférable de distinguer plusieurs ca tégories dans ses écrits.",
+        "in"
+      ],
+      "coherence_score": 0.6532513499259949,
+      "char_count": 652
+    },
+    {
+      "text": "général, il est préférable de distinguer plusieurs ca tégories dans ses écrits. On examinerait, en premier lieu, en dehors de ses élucuations philologiques, ses publications, qui se rapportent à l'histoire littéraire de notre pays, et dont plusieurs ont conservé jusqu'à nos jours la valeur de documents indispensables à consulter ; on ferait, en second lieu, la revue des recherches qu'il a consacrées incessamment à la science du droit et aux livres qui en représen taient les derniers progrès.",
+      "start_char": 3765,
+      "end_char": 4261,
+      "sentences": [
+        "On examinerait, en premier lieu, en dehors de ses élucuations philologiques, ses publications, qui se rapportent à l'histoire littéraire de notre pays, et dont plusieurs ont conservé jusqu'à nos jours la valeur de documents indispensables à consulter ;",
+        "on ferait, en second lieu, la revue des recherches qu'il a consacrées incessamment à la science du droit et aux livres qui en représen taient les derniers progrès.",
+        "in"
+      ],
+      "coherence_score": 0.5673933029174805,
+      "char_count": 496
+    },
+    {
+      "text": "à la science du droit et aux livres qui en représen taient les derniers progrès. Le premier essai de Valère André fut un répertoire bibliographique des auteurs espagnols qui ont écrit en latin, composé avec les conseils d'André Schott, avant les deux publications de ce savant sur l'histoire et la littérature de l'Espagne : Catalogus clarorum Hispaniæ Scriptorum qui latine disciplinas omnes, etc., illus trando, etiam trans Pyrenæos evulgati sunt. Opera et studio Valerti Andrea Taxandri (Moguntiæ, 1607; in-4o Plus tard, il fit paraître, à Anvers, un recueil de courtes notices sur des savants de toute nation, accompagnées de portraits gravés sur bois dans des médaillons : Imagines doctoruin virorum e variis gentibus, elogiis brevibus. (Antverp.",
+      "start_char": 4181,
+      "end_char": 4932,
+      "sentences": [
+        "Le premier essai de Valère André fut un répertoire bibliographique des auteurs espagnols qui ont écrit en latin, composé avec les conseils d'André Schott, avant les deux publications de ce savant sur l'histoire et la littérature de l'Espagne : Catalogus clarorum Hispaniæ Scriptorum qui latine disciplinas omnes, etc., illus trando, etiam trans Pyrenæos evulgati sunt.",
+        "Opera et studio",
+        "Valerti",
+        "Andrea Taxandri (Moguntiæ, 1607;",
+        "in-4o",
+        "Plus tard, il fit paraître, à Anvers, un recueil de courtes notices sur des savants de toute nation, accompagnées de portraits gravés sur bois dans des médaillons : Imagines doctoruin virorum e variis gentibus, elogiis brevibus. (Antverp.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.5589188933372498,
+      "char_count": 751
+    },
+    {
+      "text": "médaillons : Imagines doctoruin virorum e variis gentibus, elogiis brevibus. (Antverp. , apud Davidem Martimun, 1611, petit in-8°, sans pagination). C'est un véritable spécimen de biogra phie, dédié à Miræus, qui avait déjà pu blié deux éditions de ses Elogia. L'au teur, jugeant sans doute ce travail et le précédent minces et fort incomplets, n'en a pas tenu compte dans ses publica tions postérieures. Jeune encore, Valère André avait prêté son concours aux édi teurs de livres et de textes classiques. Quand la maison Plantin imprima, en 1608, les poésies d'Horace, annotées par Lsevinus Torrentius (Vander Beken. Voir ce nom) , il inséra dans le même volume le commentaire posthume de P.",
+      "start_char": 4846,
+      "end_char": 5538,
+      "sentences": [
+        ", apud Davidem Martimun, 1611, petit in-8°, sans pagination).",
+        "C'est un véritable spécimen de biogra phie, dédié à Miræus, qui avait déjà pu blié deux éditions de ses Elogia.",
+        "L'au teur, jugeant sans doute ce travail et le précédent minces et fort incomplets, n'en a pas tenu compte dans ses publica tions postérieures.",
+        "Jeune encore, Valère André avait prêté son concours aux édi teurs de livres et de textes classiques.",
+        "Quand la maison Plantin imprima, en 1608, les poésies d'Horace, annotées par Lsevinus Torrentius (Vander Beken.",
+        "Voir ce nom)",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.6445965766906738,
+      "char_count": 692
+    },
+    {
+      "text": "Beken. Voir ce nom) , il inséra dans le même volume le commentaire posthume de P. Nannius sur l'art poétique, d'après les cahiers dictés par ce latiniste estimé, et il le compléta en quelques endroits. Il donna ses soins à une édition du traité d'orthographe d'Aide Manuce, imprimé à Douai, en y ajoutant des remarques personnelles et en le faisant suivre d'une étude sur la ponctuation (Ortographiæ ratio. , etc. Duaci, typis Belleri, 1610, pp. 186; in-12 Plus tard encore il re vint à ses goûts d'humaniste, en fournis sant des notes étendues à une édition de l'Ibis d'Ovide (Antverp. , 1618, typis Nutii; in-fol.",
+      "start_char": 5457,
+      "end_char": 6072,
+      "sentences": [
+        "Voir ce nom)",
+        ", il inséra dans le même volume le commentaire posthume de P. Nannius sur l'art poétique, d'après les cahiers dictés par ce latiniste estimé, et il le compléta en quelques endroits.",
+        "Il donna ses soins à une édition du traité d'orthographe d'Aide Manuce, imprimé à Douai, en y ajoutant des remarques personnelles et en le faisant suivre d'une étude sur la ponctuation (Ortographiæ ratio.",
+        ", etc. Duaci, typis Belleri, 1610, pp. 186;",
+        "in-12",
+        "Plus tard encore il re vint à ses goûts d'humaniste, en fournis sant des notes étendues à une édition de l'Ibis d'Ovide (Antverp.",
+        ", 1618, typis Nutii;",
+        "in-fol.",
+        "in-",
+        "fol",
+        "in",
+        "fol"
+      ],
+      "coherence_score": 0.5108075141906738,
+      "char_count": 615
+    },
+    {
+      "text": "étendues à une édition de l'Ibis d'Ovide (Antverp. , 1618, typis Nutii; in-fol. Les recherches d'érudi tion que Valère André poursuivit le plus activement eurent pour objet principal l'histoire des lettres et des sciences dans les provinces belgiques et dans celles des contrées voisines longtemps soumises à la même domination : il en étendit toujours le cercle à mesure qu'il eut sous la main un plus grand nombre de livres et de manuscrits. Il s'appliqua d'abord à l'his toire du collége de Busleiden, qui l'avait promu à l'une de ses chaires ; c'est là l'objet du travail qu'il publia à la suite du discours qu'il avait prononcé en 1612, à l'ouverture de son cours d'hébreu { Col tegli Trilinguis Buslidiani exordia ac pro gressus, etc., etc. Lovanii, 1614, p. 71; petit in-4°).",
+      "start_char": 5993,
+      "end_char": 6775,
+      "sentences": [
+        ", 1618, typis Nutii;",
+        "in-fol.",
+        "Les recherches d'érudi tion",
+        "que Valère André poursuivit le plus activement eurent pour objet principal l'histoire des lettres et des sciences dans les provinces belgiques et dans celles des contrées voisines longtemps soumises à la même domination : il en étendit toujours le cercle à mesure qu'il eut sous la main un plus grand nombre de livres et de",
+        "manuscrits.",
+        "Il s'appliqua d'abord à l'his toire du collége de Busleiden, qui l'avait promu à l'une de ses chaires ;",
+        "c'est là l'objet du travail qu'il publia à la suite du discours qu'il avait prononcé en 1612, à l'ouverture de son cours d'hébreu {",
+        "Col tegli",
+        "Trilinguis Buslidiani exordia ac pro gressus, etc., etc.",
+        "Lovanii, 1614, p. 71;",
+        "petit in-4°).",
+        "in-",
+        "fol",
+        "in",
+        "fol",
+        "in-4°)."
+      ],
+      "coherence_score": 0.5036332607269287,
+      "char_count": 782
+    },
+    {
+      "text": "Buslidiani exordia ac pro gressus, etc., etc. Lovanii, 1614, p. 71; petit in-4°). Les annales de cette école spéciale de philologie, écrites par Valère André, ont servi de base à notre Mé moire historique et littéraire sur le collége des Trois-Langues à Louvain (tome XXVIIle des Mémoires couronnés par l'Académie royale de Belgique, collec tion in-4o. Bruxelles, 1856). Bien des années après, Valère André recueillit le fruit de ses longues investiga tions qui devaient absorber encore le reste de sa vie, en livrant au public la première rédaction deses deux ouvrages principaux: la biographie des savants et des écrivains célèbres de la Belgique et l'histoire de l'Université de Louvain.",
+      "start_char": 6694,
+      "end_char": 7384,
+      "sentences": [
+        "in-4o",
+        "Lovanii, 1614, p. 71;",
+        "petit in-4°).",
+        "Les annales de cette école spéciale de philologie, écrites par Valère André, ont servi de base à notre Mé moire historique et littéraire sur le collége des Trois-Langues à Louvain (tome XXVIIle des Mémoires couronnés par l'Académie royale de Belgique, collec tion in-4o.",
+        "Bruxelles, 1856).",
+        "Bien des années après, Valère André recueillit le fruit de ses longues investiga tions qui devaient absorber encore le reste de sa vie, en livrant au public la première rédaction deses deux ouvrages principaux: la biographie des savants et des écrivains célèbres de la Belgique et l'histoire de l'Université de Louvain.",
+        "in-",
+        "in",
+        "in-4°)."
+      ],
+      "coherence_score": 0.5434905290603638,
+      "char_count": 690
+    },
+    {
+      "text": "des écrivains célèbres de la Belgique et l'histoire de l'Université de Louvain. Il publia, en premier lieu, sa Bibliotheca belgica, qu'il avait préparée de longue main : c'était 285 ANDRÉ 286 une série déjà considérable de biographies par ordre alphabétique, précédée d'un dictionnaire géographique du Belgium (Bibliotheca belgica in qua Belgica seu Germania inferioris provincia urbesque, viri item in Belgio vita scriptisque diari et librorum nomenclatura. Lovanii, apud Henricum Hastenium, 1623, p. 790; in-8°).",
+      "start_char": 7305,
+      "end_char": 7819,
+      "sentences": [
+        "Il publia, en premier lieu, sa Bibliotheca belgica, qu'il avait préparée de longue main : c'était 285 ANDRÉ 286 une série déjà considérable de biographies par ordre alphabétique, précédée d'un dictionnaire géographique du Belgium (Bibliotheca belgica in qua Belgica seu Germania inferioris provincia urbesque, viri item in Belgio vita scriptisque diari et librorum nomenclatura.",
+        "Lovanii, apud Henricum Hastenium, 1623, p. 790;",
+        "in-8°).",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.6077202558517456,
+      "char_count": 514
+    },
+    {
+      "text": "et librorum nomenclatura. Lovanii, apud Henricum Hastenium, 1623, p. 790; in-8°). Dans le dessein de perfectionner son œuvre, il continua ses recherches, et s'il fut empêché, par les devoirs du pro fessorat, de visiter les villes et les biblio thèques, comme l'ont fait, dans la même période, Miræus et Sanderus, il entretint au moins des correspondances avec des savants du pays et de l'étranger pour mettre à profit des sources placées loin de lui. Ainsi, se disposa-t-il à donner, vingt ans après, la seconde édition du même ouvrage, plus étendue de la moi tié que la première (Editio altera, duplo auctior. Lovanii, Zeghers, 1643'; 900 pp. in-4°, sans les préliminaires).",
+      "start_char": 7738,
+      "end_char": 8413,
+      "sentences": [
+        "Lovanii, apud Henricum Hastenium, 1623, p. 790;",
+        "in-8°).",
+        "Dans le dessein de perfectionner son œuvre, il continua ses recherches, et s'il fut empêché, par les devoirs du pro fessorat, de visiter les villes et les biblio thèques, comme l'ont fait, dans la même période, Miræus et Sanderus, il entretint au moins des correspondances avec des savants du pays et de l'étranger pour mettre à profit des sources placées loin de lui.",
+        "Ainsi, se disposa-t-il à donner, vingt ans après, la seconde édition du même ouvrage, plus étendue de la moi tié que la première (Editio altera, duplo auctior.",
+        "Lovanii, Zeghers, 1643';",
+        "900 pp. in-4°, sans les préliminaires).",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.5581400990486145,
+      "char_count": 675
+    },
+    {
+      "text": "duplo auctior. Lovanii, Zeghers, 1643'; 900 pp. in-4°, sans les préliminaires). Ce recueil, qui est peut-être le plus beau titre littéraire de Valere André, a fourni le plan et les matériaux de la Bibliotheca Belgica que J.-B. Foppens publia, en 1739, en deux volumes in-4°; on le juge digne d'être encore consulté, même après l'extension que le docte polygraphe lui a donnée à l'aide de documents nou veaux et avec le secours des livres de deux contemporains de l'auteur, Mirseus et Sweertius. À propos de ce dernier, on doit tenir Valère André comme ayant été accusé injustement, sinon de plagiat, du moins d'indélicatesse, par un ancien ami, dans les AtJtena Belgicæ, 1628. Deux lettres de l'époque, récem ment publiées, éclaircissent les faits en faveur du premier.",
+      "start_char": 8334,
+      "end_char": 9103,
+      "sentences": [
+        "Lovanii, Zeghers, 1643';",
+        "900 pp. in-4°, sans les préliminaires).",
+        "Ce recueil, qui est peut-être le plus beau titre littéraire de Valere André, a fourni le plan et les matériaux de la Bibliotheca Belgica que J.-B. Foppens publia, en 1739, en deux volumes in-4°;",
+        "on le juge digne d'être encore consulté, même après l'extension que le docte polygraphe lui a donnée à l'aide de documents nou veaux et avec le secours des livres de deux contemporains de l'auteur, Mirseus et Sweertius.",
+        "À propos de ce dernier, on doit tenir Valère André comme ayant été accusé injustement, sinon de plagiat, du moins d'indélicatesse, par un ancien ami, dans les AtJtena Belgicæ, 1628.",
+        "Deux lettres de l'époque, récem ment publiées, éclaircissent les faits en faveur du premier.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.6515561938285828,
+      "char_count": 769
+    },
+    {
+      "text": "de l'époque, récem ment publiées, éclaircissent les faits en faveur du premier. Son travail personnel atteste partout un discernement infini ment supérieur, et se distingue par un emploi intelligent des documents qu'il s'était procurés et des conseils qu'il avait reçus. La grande biographie que l'on doit au professeur de Louvain n'est pas exempte de défauts et d'inexactitudes; mais elle tire son importance du nom bre et de la richesse des notices qui la composent.",
+      "start_char": 9024,
+      "end_char": 9492,
+      "sentences": [
+        "Son travail personnel atteste partout un discernement infini ment supérieur, et se distingue par un emploi intelligent des documents qu'il s'était procurés et des conseils qu'il avait reçus.",
+        "La grande biographie que l'on doit au professeur de Louvain n'est pas exempte de défauts et d'inexactitudes;",
+        "mais elle tire son importance du nom bre et de la richesse des notices qui la composent.",
+        "in"
+      ],
+      "coherence_score": 0.5727508068084717,
+      "char_count": 468
+    },
+    {
+      "text": "elle tire son importance du nom bre et de la richesse des notices qui la composent. Sans entrer dans les détails, on serait fondé à la critiquer principale ment sur deux points :1a citation inexacte d'une foule d'ouvrages, surtout par rap port à la langue dans laquelle ils ont été écrits, et l'absence de jugements qui éclairent le lecteur sur le mérite relatif des écrivains les plus distingués dans cha que genre. En même temps qu'il payait un large tribut aux lettres nationales, Valère André concentrait ses efforts sur l'his toire même de la grande école à la quelle il appartenait.",
+      "start_char": 9409,
+      "end_char": 9997,
+      "sentences": [
+        "Sans entrer dans les détails, on serait fondé à la critiquer principale ment sur deux points :1a citation inexacte d'une foule d'ouvrages, surtout par rap port à la langue dans laquelle ils ont été écrits, et l'absence de jugements qui éclairent le lecteur sur le mérite relatif des écrivains les plus distingués dans cha que genre.",
+        "En même temps qu'il payait un large tribut aux lettres nationales, Valère André concentrait ses efforts sur l'his toire même de la grande école à la quelle il appartenait.",
+        "in"
+      ],
+      "coherence_score": 0.49266737699508667,
+      "char_count": 588
+    },
+    {
+      "text": "ses efforts sur l'his toire même de la grande école à la quelle il appartenait. Plusieurs de ses publications en font foi : ce sont d'abord les annales deux fois séculaires de Y Aima Mater de Louvain, qu'il mit au jour, en 1635, sous le titre de Fasti Academici studii generalis Lovaniensis (in quibus origo et instilutio Academiæ; item series Rectorum, Cancellariorum, Conservatorum, in quolibet Facultate Fundatorum et Benefaclcrum ejusdem Unversitatis. Lo vanii, apud Joannem Oliverium et Corn. Coenesteyn, 1635 ; 230 pp. in-4o). Il regarda ce nouveau travail comme un ap pendice, comme un couronnement du précédent.",
+      "start_char": 9918,
+      "end_char": 10537,
+      "sentences": [
+        "in-4o",
+        "Plusieurs de ses publications en font foi : ce sont d'abord les annales deux fois séculaires de Y Aima Mater de Louvain, qu'il mit au jour, en 1635, sous le titre de Fasti Academici studii generalis Lovaniensis (in quibus origo et instilutio Academiæ;",
+        "item series Rectorum, Cancellariorum, Conservatorum, in quolibet Facultate Fundatorum et Benefaclcrum ejusdem Unversitatis.",
+        "Lo vanii, apud Joannem",
+        "Oliverium et Corn.",
+        "Coenesteyn, 1635 ;",
+        "230 pp. in-4o).",
+        "Il regarda ce nouveau travail comme un ap pendice, comme un couronnement du précédent.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.5227169990539551,
+      "char_count": 619
+    },
+    {
+      "text": "regarda ce nouveau travail comme un ap pendice, comme un couronnement du précédent. Il se crut autorisé à le produire sans porter préjudice à l'Academia Lova niensis de son collègue Nicolas Vcrnulseus, parce qu'il était parvenu à une ap préciation plus profonde du mérite des hommes qui avaient illustré toutes les Facultés et contribué à la gloire du pays tout entier. Il n'avait eu sous les yeux qu'un texte incomplet des Annales ma nuscrites de Louvain et de son université par Jean Molanus.",
+      "start_char": 10454,
+      "end_char": 10948,
+      "sentences": [
+        "Il se crut autorisé à le produire sans porter préjudice à l'Academia Lova niensis de son collègue Nicolas Vcrnulseus, parce qu'il était parvenu à une ap préciation plus profonde du mérite des hommes qui avaient illustré toutes les Facultés et contribué à la gloire du pays tout entier.",
+        "Il n'avait eu sous les yeux qu'un texte incomplet des Annales ma nuscrites de Louvain et de son université par Jean Molanus.",
+        "in"
+      ],
+      "coherence_score": 0.5652250051498413,
+      "char_count": 494
+    },
+    {
+      "text": "incomplet des Annales ma nuscrites de Louvain et de son université par Jean Molanus. Maintenant que l'on possède les quatorze livres de ces Annales, publiées en 1862 par les soins de Mgr de Ram, sous les auspices de la Commission royale d'histoire, il est permis de juger mieux qu'auparavant de l'étendue et de l'originalité des recherches consacrées par Valère André à l'histoire de l'institution universitaire. Ce corps savant lui demanda bientôt après un autre genre de services qui s'ac cordait parfaitement avec ses habitudes laborieuses.",
+      "start_char": 10864,
+      "end_char": 11407,
+      "sentences": [
+        "Maintenant que l'on possède les quatorze livres de ces Annales, publiées en 1862 par les soins de Mgr de Ram, sous les auspices de la Commission royale d'histoire, il est permis de juger mieux qu'auparavant de l'étendue et de l'originalité des recherches consacrées par Valère André à l'histoire de l'institution universitaire.",
+        "Ce corps savant lui demanda bientôt après un autre genre de services qui s'ac cordait parfaitement avec ses habitudes laborieuses.",
+        "in"
+      ],
+      "coherence_score": 0.5002454519271851,
+      "char_count": 543
+    },
+    {
+      "text": "genre de services qui s'ac cordait parfaitement avec ses habitudes laborieuses. 11 fut placé à la tête de la bibliothèque publique qui avait été éta blie aux Halles, en 1636, et il pro nonça à ce sujet, le 1er octobre de cette année, lor3 de l'ouverture des cours, une harangue insérée plus tard dans les Auspicia Bibliotheca publicæ Lovaniensis, à la 287 ANDRÉ 288 suite de la déclamation d'Erycius Puteanus sur les livres en général. (Lovanii, typis Everardi de Witte, 1639; in-4°.",
+      "start_char": 11328,
+      "end_char": 11811,
+      "sentences": [
+        "11 fut placé à la tête de la bibliothèque publique qui avait été éta blie aux Halles, en 1636, et il pro nonça à ce sujet, le 1er octobre de cette année, lor3 de l'ouverture des cours, une harangue insérée plus tard dans les Auspicia Bibliotheca publicæ",
+        "Lovaniensis, à la 287 ANDRÉ 288",
+        "suite de la déclamation d'Erycius Puteanus sur les livres en général.",
+        "(Lovanii, typis Everardi de Witte, 1639;",
+        "in-4°.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.5962200164794922,
+      "char_count": 483
+    },
+    {
+      "text": "Puteanus sur les livres en général. (Lovanii, typis Everardi de Witte, 1639; in-4°. ) Dans l'Oratio auspicalis, il a très-bien rendu compte de l'existence antérieure de bibliothèques particulières qui avaient suffi aux besoins de l'enseignement, et il démontra également la nécessité d'une col lection centrale qui fut placée désormais au siége principal de l'Université et qui concourut au progrès de toutes les scien ces. On peut voir les circonstances de l'é rection de cette bibliothèque dans l'His toire des bibliothèques publiques de la Belgique, par P. Namur (t. II, Bruxelles, 1841, pp. 1-17). L'érudition de Valère André s'accrut encore à la faveur de la charge de bibliothécaire.",
+      "start_char": 11728,
+      "end_char": 12417,
+      "sentences": [
+        "(Lovanii, typis Everardi de Witte, 1639;",
+        "in-4°.",
+        ") Dans l'Oratio auspicalis, il a très-bien rendu compte de l'existence antérieure de bibliothèques particulières qui avaient suffi aux besoins de l'enseignement, et il démontra également la nécessité d'une col lection centrale qui fut placée désormais au siége principal de l'Université et qui concourut au progrès de toutes les scien ces.",
+        "On peut voir les circonstances de l'é rection de cette bibliothèque dans l'His toire des bibliothèques publiques de la Belgique, par P. Namur (t. II, Bruxelles, 1841, pp. 1-17).",
+        "L'érudition de Valère André s'accrut encore à la faveur de la charge de bibliothécaire.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.6031942963600159,
+      "char_count": 689
+    },
+    {
+      "text": "L'érudition de Valère André s'accrut encore à la faveur de la charge de bibliothécaire. Après avoir résidé plus de quarante ans au milieu des établissements dont se composait l'ancienne Université et après avoir compulsé leurs archives, il tit paraître la seconde édition des Fasti Academici (origo, institutie, etc., resque aliquot memorabiles ejusdem Universitatis. Editio iterata accuratior et altera parte auctior. Lovanii, apud Hieronymum Nempsæum, 1650; 408 pp. in-4°). Cette édition, fort augmentée sur tous points, et accrue d'une seconde partie qui forme un tableau des événements mémorables des deux premiers siècles de l'Université, fit connaître Louvain dans l'Europe sa vante.",
+      "start_char": 12330,
+      "end_char": 13019,
+      "sentences": [
+        "L'érudition de Valère André s'accrut encore à la faveur de la charge de bibliothécaire.",
+        "Après avoir résidé plus de quarante ans au milieu des établissements dont se composait l'ancienne Université et après avoir compulsé leurs archives, il tit paraître la seconde édition des Fasti Academici (origo, institutie, etc., resque aliquot memorabiles ejusdem Universitatis.",
+        "Editio iterata accuratior et altera parte auctior.",
+        "Lovanii, apud Hieronymum Nempsæum, 1650;",
+        "408 pp. in-4°).",
+        "Cette édition, fort augmentée sur tous points, et accrue d'une seconde partie qui forme un tableau des événements mémorables des deux premiers siècles de l'Université, fit connaître Louvain dans l'Europe sa vante.",
+        "in-",
+        "in",
+        "in-4°)."
+      ],
+      "coherence_score": 0.577206015586853,
+      "char_count": 689
+    },
+    {
+      "text": "premiers siècles de l'Université, fit connaître Louvain dans l'Europe sa vante. Quoique les Fasti fussent tombés, en 1662, sous les décrets de Y Index, il ne s'en fit plus d'autre édition dans la ville universitaire. Seulement, vers la fin du XVIIIe siècle, Paquot, voulant en repren dre la publication sous le même titre, recueillit patiemment d'abondants maté riaux, incomplets cependant, dont le ma nuscrit forme deux volumes in-folio con servés à la Bibliothèque royale de Bruxel les (nos 17567 et 17568).",
+      "start_char": 12940,
+      "end_char": 13449,
+      "sentences": [
+        "Quoique les Fasti fussent tombés, en 1662, sous les décrets de Y Index, il ne s'en fit plus d'autre édition dans la ville universitaire.",
+        "Seulement, vers la fin du XVIIIe siècle, Paquot, voulant en repren dre la publication sous le même titre, recueillit patiemment d'abondants maté riaux, incomplets cependant, dont le ma nuscrit forme deux volumes in-folio con servés à la Bibliothèque royale de Bruxel les (nos 17567 et 17568).",
+        "in-",
+        "fol",
+        "in",
+        "fol"
+      ],
+      "coherence_score": 0.4975467622280121,
+      "char_count": 509
+    },
+    {
+      "text": "in-folio con servés à la Bibliothèque royale de Bruxel les (nos 17567 et 17568). Il reste au savant bibliothécaire du XVIIe siècle l'honneur d'avoir tracé le plan du livre qui sera écrit un jour sur cette Université de Louvain laquelle, pendant quatre cents ans environ, a existé non sans gloire parmi ces corps enseignants, qu'on dirait au tant de petites républiques conservant leur autonomie dans toutes les monar chies de la vieille Europe. Le même écrivain a encore su trouver des loisirs pour des travaux d'un autre genre. Une seconde série de vo lumes publiés par Valère André se rat tache à ses études sur les branches prin cipales de la science du droit.",
+      "start_char": 13369,
+      "end_char": 14032,
+      "sentences": [
+        "Il reste au savant bibliothécaire du XVIIe siècle l'honneur d'avoir tracé le plan du livre qui sera écrit un jour sur cette Université de Louvain laquelle, pendant quatre cents ans environ, a existé non sans gloire parmi ces corps enseignants, qu'on dirait au tant de petites républiques conservant leur autonomie dans toutes les monar chies de la vieille Europe.",
+        "Le même écrivain a encore su trouver des loisirs pour des travaux d'un autre genre.",
+        "Une seconde série de vo lumes publiés par Valère André se rat tache à ses études sur les branches prin cipales de la science du droit.",
+        "in-",
+        "fol",
+        "in",
+        "fol"
+      ],
+      "coherence_score": 0.5427932143211365,
+      "char_count": 663
+    },
+    {
+      "text": "se rat tache à ses études sur les branches prin cipales de la science du droit. Il avait joint un panégyrique de saint Ives ou Ivon, patron des jurisconsultes et des gens de robe, à sa dissertation De Toga et Sago (Colonia?, 1618, in-8°; Lovanii, 1655, in-8°). Devenu professeur de droit, il s'appliqua beaucoup, en dehors de ses leçons d'Institutes, à faire valoir, par des commentaires et des notes, les ou vrages, antérieurs à son siècle ou con temporains, d'une valeur généralement reconnue et à les mettre en rapport avec d'autres écrits également estimés. Comme l'a dit M. J. Britz, dans son Mémoire sur l'ancien droit belgique (t. XX des Mémoires couronnés par l'Académie royale de Belgique, in-4°, 1846, part. I, p.",
+      "start_char": 13953,
+      "end_char": 14676,
+      "sentences": [
+        "in-8°).",
+        "Il avait joint un panégyrique de saint Ives ou Ivon, patron des jurisconsultes et des gens de robe, à sa dissertation De Toga et Sago (Colonia?, 1618, in-8°;",
+        "Lovanii, 1655, in-8°).",
+        "Devenu professeur de droit, il s'appliqua beaucoup, en dehors de ses leçons d'Institutes, à faire valoir, par des commentaires et des notes, les ou vrages, antérieurs à son siècle ou con temporains, d'une valeur généralement reconnue et à les mettre en rapport avec d'autres écrits également estimés.",
+        "Comme l'a dit M. J. Britz, dans son Mémoire sur l'ancien droit belgique (t. XX des Mémoires couronnés par l'Académie royale de Belgique, in-4°, 1846, part.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.5846993923187256,
+      "char_count": 723
+    },
+    {
+      "text": "des Mémoires couronnés par l'Académie royale de Belgique, in-4°, 1846, part. I, p. 179) : « Valère André a bien mérité » de la science et de nos anciens juris- » consultes en publiant une foule de » leurs ouvrages, la plupart inédits... « Bien des fois il augmenta ces ouvrages et les enrichit de notes extrêmement « intéressantes. On peut lire dans les notices du mémoire susdit, relatives à plusieurs jurisconsultes de renom, les titres latins des livres fort nombreux im primés ou réimprimés par les soins de notre polygraphe. Mais il suffira ici de jeter un coup d'oeil sur ces publications volumineuses,partagées à dessein en trois catégories.",
+      "start_char": 14594,
+      "end_char": 15242,
+      "sentences": [
+        "I, p. 179) : « Valère André a bien mérité » de la science et de nos anciens juris- » consultes en publiant une foule de » leurs ouvrages, la plupart inédits... « Bien des fois il augmenta ces ouvrages et les enrichit de notes extrêmement « intéressantes.",
+        "On peut lire dans les notices du mémoire susdit, relatives à plusieurs jurisconsultes de renom, les titres latins des livres fort nombreux im primés ou réimprimés par les soins de notre polygraphe.",
+        "Mais il suffira ici de jeter un coup d'oeil sur ces publications volumineuses,partagées à dessein en trois catégories.",
+        "in-",
+        "in"
+      ],
+      "coherence_score": 0.688463568687439,
+      "char_count": 648
+    },
+    {
+      "text": "d'oeil sur ces publications volumineuses,partagées à dessein en trois catégories. Ce seraient d'abord, parmi les traités de droit civil : les commentaires et traités de Jean Tack ou Ramus, élève de Mudée, avec l'Apologie de la juris prudence (Louvain, 1652); les Réponses et consultations de Henri Kinschot, avo cat au conseil de Brabant (Louvain, 1633 ; in- fol le célèbre Traité sur les testaments par Pierre Goudelin, d'Ath (Louvain, 1653); les Leçons de Henri Zoesius sur les Pandectes (ibid. 1645), et les Quatre Livres des commentaires du même sur le droit civil, avec des addi tions de l'éditeur sur le droit coutumier des provinces belgiques et des contrées voisines (ibid. , 1653).",
+      "start_char": 15161,
+      "end_char": 15851,
+      "sentences": [
+        "Ce seraient d'abord, parmi les traités de droit civil : les commentaires et traités de Jean Tack ou Ramus, élève de Mudée, avec l'Apologie de la juris prudence (Louvain, 1652);",
+        "les Réponses et consultations de Henri Kinschot, avo cat au conseil de Brabant (Louvain, 1633 ;",
+        "in-",
+        "fol",
+        "le célèbre Traité sur les testaments par Pierre Goudelin, d'Ath (Louvain, 1653);",
+        "les Leçons de Henri Zoesius sur les Pandectes (ibid.",
+        "1645), et les Quatre Livres des commentaires du même sur le droit civil, avec des addi tions de l'éditeur sur le droit coutumier des provinces belgiques et des contrées voisines (ibid.",
+        ", 1653).",
+        "in",
+        "fol"
+      ],
+      "coherence_score": 0.5481902956962585,
+      "char_count": 690
+    },
+    {
+      "text": "droit coutumier des provinces belgiques et des contrées voisines (ibid. , 1653). Viendraient en se cond lieu, les écrits de droit canonique, publiés et revus par Valère André ; l'ou-289 ANDRÉ — ANDRIES 290 «•âge posthume de Henri Zoesius, consistant en un commentaire sur les Décrétâtes de Grégoire IX, mais précédé d'un aperçu sur les principes et la méthode de cette brandie de la science du droit (Louvain, 1647; in fol , ainsi que le traité de Jean Vendeville sur les principes et l'économie des livres de droit canonique (ibid. , 1655; in-8<>).",
+      "start_char": 15771,
+      "end_char": 16320,
+      "sentences": [
+        "in-",
+        "fol",
+        ", 1653).",
+        "Viendraient en se cond lieu, les écrits de droit canonique, publiés et revus par Valère André ;",
+        "l'ou-289 ANDRÉ —",
+        "ANDRIES 290 «•âge posthume de Henri Zoesius, consistant en un commentaire sur les Décrétâtes de Grégoire IX, mais précédé d'un aperçu sur les principes et la méthode de cette brandie de la science du droit (Louvain, 1647;",
+        "in",
+        "fol",
+        ", ainsi que le traité de Jean Vendeville sur les principes et l'économie des livres de droit canonique (ibid.",
+        ", 1655;",
+        "in-8<>)."
+      ],
+      "coherence_score": 0.478140264749527,
+      "char_count": 549
+    },
+    {
+      "text": "les principes et l'économie des livres de droit canonique (ibid. , 1655; in-8<>). On ferait mention, en troisième lieu, des livres concernant le droit féodal, portant le nom de nos meilleurs jurisconsultes : le Jusfeudorum de Guillaume Haneton, réimprimé par Val ère André, avec les annotations de Matthieu Wesenîbeek et de Paul Christynen ou Christinaeus (Louvain, 1647), ainsi que les dissertations de P. Goudelin, De Jure feudorum et pacis, avec les leçons de Zoesius sur cette même partie du droit (Louvain, 1641; in-4°).",
+      "start_char": 16239,
+      "end_char": 16764,
+      "sentences": [
+        "in-",
+        "in",
+        ", 1655;",
+        "in-8<>).",
+        "On ferait mention, en troisième lieu, des livres concernant le droit féodal, portant le nom de nos meilleurs jurisconsultes : le Jusfeudorum de Guillaume Haneton, réimprimé par Val ère André, avec les annotations de Matthieu Wesenîbeek et de Paul Christynen ou Christinaeus (Louvain, 1647), ainsi que les dissertations de P. Goudelin, De Jure feudorum et pacis, avec les leçons de Zoesius sur cette même partie du droit (Louvain, 1641;",
+        "in-4°)."
+      ],
+      "coherence_score": 0.5425697565078735,
+      "char_count": 525
+    },
+    {
+      "text": "avec les leçons de Zoesius sur cette même partie du droit (Louvain, 1641; in-4°). Valère André lui-même avait résumé ses études de droit canonique sous le titre de : Synopsis jtcris canonici per erotemata digesti et enucleati : espèce de manuel qui fut imprimé plusieurs fois à Louvain et qui eut, dans la suite, en Allemagne, différentes éditions avecles notes et observations d'Adam Struvius. Yalère André avait donné de prime abord à sesétudesl'universalité qui devait lui assurer les bénéfices de plusieurs fonctions. Le cumul des charges a certainement nui à l'activité et aux services d'un grand nombre de nos savants d'autrefois; mais on nesaurait en faire un grief à notre écrivain : car, il fut laborieux, infatigable, dévoué à la science et aux lettres jusqu'à la fin de sa carrière.",
+      "start_char": 16683,
+      "end_char": 17476,
+      "sentences": [
+        "in-",
+        "in",
+        "in-4°).",
+        "Valère André lui-même avait résumé ses études de droit canonique sous le titre de : Synopsis jtcris canonici",
+        "per erotemata digesti et enucleati : espèce de manuel qui fut imprimé plusieurs fois à Louvain et qui eut, dans la suite, en Allemagne, différentes éditions avecles notes et observations d'Adam Struvius.",
+        "Yalère André avait donné de prime abord à sesétudesl'universalité qui devait lui assurer les bénéfices de plusieurs fonctions.",
+        "Le cumul des charges a certainement nui à l'activité et aux services d'un grand nombre de nos savants d'autrefois;",
+        "mais on nesaurait en faire un grief à notre écrivain : car, il fut laborieux, infatigable, dévoué à la science et aux lettres jusqu'à la fin de sa carrière."
+      ],
+      "coherence_score": 0.645622193813324,
+      "char_count": 793
+    },
+    {
+      "text": "laborieux, infatigable, dévoué à la science et aux lettres jusqu'à la fin de sa carrière. 11 a mis à profit d'immenses lectures, d'incessantes recherches, et aussi des relations suivies avec des hommes instruits et célèbres, soit en Belgique,soit dans lespaysvoisins, parmi lesquels on citerait Erycius Puteanus, Just. Ryckius et Marc Boxhorn, professeur à Leyde ; on en a des preuves dans les recueils d'épîtres latines qui comprennent leur correspondance scientifique. L'estime que les étrangers ont montrée à Valère André ne fut pas moins grande que ne l'était l'affection de ses compatriotes. On disait de lui qu'à une époque qui touchait de près à une période de décadence littéraire, il a rendu té- IIIOCR. NAT. T. i.moignage à l'ancienne renommée de nos écoles en fait d'érudition.",
+      "start_char": 17387,
+      "end_char": 18175,
+      "sentences": [
+        "in",
+        "11 a mis à profit d'immenses lectures, d'incessantes recherches, et aussi des relations suivies avec des hommes instruits et célèbres, soit en Belgique,soit dans lespaysvoisins, parmi lesquels on citerait Erycius Puteanus, Just.",
+        "Ryckius et Marc Boxhorn, professeur à Leyde ;",
+        "on en a des preuves dans les recueils d'épîtres latines qui comprennent leur correspondance scientifique.",
+        "L'estime que les étrangers ont montrée à Valère André ne fut pas moins grande que ne l'était l'affection de ses compatriotes.",
+        "On disait de lui qu'à une époque qui touchait de près à une période de décadence littéraire, il a rendu té- IIIOCR.",
+        "NAT.",
+        "T. i.moignage à l'ancienne renommée de nos écoles en fait d'érudition."
+      ],
+      "coherence_score": 0.6350647807121277,
+      "char_count": 788
+    },
+    {
+      "text": "IIIOCR. NAT. T. i.moignage à l'ancienne renommée de nos écoles en fait d'érudition. Ajoutons qu'il a exposé, sous une forme claire, le fruit de ses veilles sur toute espèce de matières. Dans ses écrits, la langue latine est correcte, élégante sans recherche, savante sans obscurité. 11 a su se garder des défauts qui déparent le style des latinistes admirés de son temps, la roideur et la concision forcée, l'emphase et l'afféterie. C'est faire de lui un bel éloge que de lui attribuer la convenance etla mesure dans l'expression,au degré où nos littérateurs du xviie siècle ont su bien rarement les conserver. Félix Nivc. Les ouvrages de Valère André, cités dans la pi'éscnle notice. Foppens, Bihliolheca belgica. Les registres manuscrits provenant d'anciens collège» de Louvain.",
+      "start_char": 18092,
+      "end_char": 18872,
+      "sentences": [
+        "in",
+        "NAT.",
+        "T. i.moignage à l'ancienne renommée de nos écoles en fait d'érudition.",
+        "Ajoutons qu'il a exposé, sous une forme claire, le fruit de ses veilles sur toute espèce de matières.",
+        "Dans ses écrits, la langue latine est correcte, élégante sans recherche, savante sans obscurité.",
+        "11 a su se garder des défauts qui déparent le style des latinistes admirés de son temps, la roideur et la concision forcée, l'emphase et l'afféterie.",
+        "C'est faire de lui un bel éloge que de lui attribuer la convenance etla mesure dans l'expression,au degré où nos littérateurs du xviie siècle ont su bien rarement les conserver.",
+        "Félix Nivc.",
+        "Les ouvrages de Valère André, cités dans la pi'éscnle notice.",
+        "Foppens, Bihliolheca belgica.",
+        "Les registres manuscrits provenant d'anciens collège» de Louvain."
+      ],
+      "coherence_score": 0.6244896650314331,
+      "char_count": 780
+    },
+    {
+      "text": "Bihliolheca belgica. Les registres manuscrits provenant d'anciens collège» de Louvain. Noliee biographique par M. Félix Ncve, dans \\'Annuaire de l'Université de Louvain, mince 1816. Fasli academici, .Ils de l'uquol (Hiul. roy. de Brux.",
+      "start_char": 18786,
+      "end_char": 19021,
+      "sentences": [
+        "in",
+        "Les registres manuscrits provenant d'anciens collège» de Louvain.",
+        "Noliee biographique par M. Félix Ncve, dans \\'Annuaire de l'Université de Louvain, mince 1816.",
+        "Fasli academici, .Ils",
+        "de l'uquol (Hiul.",
+        "roy.",
+        "de Brux."
+      ],
+      "coherence_score": 0.5199849605560303,
+      "char_count": 235
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "source_file": "BAES (Martin).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:04:54.239484",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "BAES (Martin), latinisé BASSIUS, dessinateur et graveur au burin, de l'école d'Anvers, vivait aux XVIe et XVIIe siècles. Il est mentionné par Strutt, Bryon, Hei necken et Nagler, dans leurs nomencla tures de graveurs, comme ayant travaillé pour les imprimeurs ou les libraires-édi-635 BAES 636 teurs, et, en dernier lieu, avec plus de dé veloppement, par Charles Le Blanc, dans son Manuel de l'amateur d'estampes. Marti η Baes gravait dans le genre de Jérôme Wiericx et de Jean Valdor, qui, en 1602, exécuta une partie des planches du Triomphe de Louis le Juste. Le burin de Baes est net, mais cette netteté n'est pas exempte de sécheresse. Les titres de la plupart de ses portraits et de beaucoup d'autres de ses gravures sont en latin; la si gnature en est le monogramme M. B. ƒ.",
+      "start_char": 0,
+      "end_char": 781,
+      "sentences": [
+        "BAES (Martin), latinisé BASSIUS, dessinateur et graveur au burin, de l'école d'Anvers, vivait aux XVIe et XVIIe siècles.",
+        "Il est mentionné par Strutt, Bryon, Hei necken et Nagler, dans leurs nomencla tures de graveurs, comme ayant travaillé pour les imprimeurs ou les libraires-édi-635 BAES 636 teurs, et, en dernier lieu, avec plus de dé veloppement, par Charles Le Blanc, dans son Manuel de l'amateur d'estampes.",
+        "Marti η Baes gravait dans le genre de Jérôme Wiericx et de Jean Valdor, qui, en 1602, exécuta une partie des planches du Triomphe de Louis le Juste.",
+        "Le burin de Baes est net, mais cette netteté n'est pas exempte de sécheresse.",
+        "Les titres de la plupart de ses portraits et de beaucoup d'autres de ses gravures sont en latin;",
+        "la si gnature en est le monogramme M. B. ƒ.",
+        "BAS"
+      ],
+      "coherence_score": 0.6173999905586243,
+      "char_count": 781
+    },
+    {
+      "text": "d'autres de ses gravures sont en latin; la si gnature en est le monogramme M. B. ƒ. ou le nom abrégé M. BASS, et MART. BASS./. (Martinus Bassius fecit). Quelquefois il signe MAKT. BAES et M. BAES OU même MAKT BAST. Heinecken cite le por trait de Felippo Bosquieri, signé : MAKTIN BASSÉ fecit. Dans ses Archives des Arts, insérées dans le Messager des sciences historiques et des arts de Belgique, année 1859, M. Alex. Pinchart constate que Martin Baes fut employé par des éditeurs de Saint-Omer, en 1614; de Tournai, en 1617; d'Arras, en 1623; de Douai, en 1618-1623. Voici les ouvrages qu'il a ornés de frontispices, de portraits et de gravures historiées ou épisodiques: 1° The life and death of Mr Edmund Geninges, in-4°, imprimé à Douai, chez Ch. Bogaert, en 1614.",
+      "start_char": 698,
+      "end_char": 1466,
+      "sentences": [
+        "la si gnature en est le monogramme M. B. ƒ.",
+        "ou le nom abrégé M. BASS, et MART.",
+        "BASS./. (Martinus Bassius fecit).",
+        "Quelquefois il signe MAKT.",
+        "BAES et M. BAES",
+        "OU même MAKT",
+        "BAST.",
+        "Heinecken cite le por trait de Felippo Bosquieri, signé : MAKTIN BASSÉ fecit.",
+        "Dans ses Archives des Arts, insérées dans le Messager des sciences historiques et des arts de Belgique, année 1859, M. Alex.",
+        "Pinchart constate que Martin Baes fut employé par des éditeurs de Saint-Omer, en 1614; de Tournai, en 1617; d'Arras, en 1623; de Douai, en 1618-1623.",
+        "Voici les ouvrages qu'il a ornés de frontispices, de portraits et de gravures historiées ou épisodiques: 1°",
+        "The life and death of Mr Edmund Geninges, in-4°, imprimé à Douai, chez Ch.",
+        "Bogaert, en 1614.",
+        "BAS"
+      ],
+      "coherence_score": 0.6470708250999451,
+      "char_count": 768
+    },
+    {
+      "text": "death of Mr Edmund Geninges, in-4°, imprimé à Douai, chez Ch. Bogaert, en 1614. Ce volume porte en tête le portrait d'Edmond Geninges, jésuite martyrisé à Londres, en 1591. Cette planche, tirée séparément, est la pièce la plus rare de l'œuvre du graveur. Elle est signée : MART. BAS Il y a, en outre, dans l'ouvrage, un titre gravé et onze planches reproduisant des épisodes de la vie et de la mort du martyr anglais. 2° La Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, in-8o, imprimé chez Ch. Martin, à Tournai, en 1617. Ce petit livre, en vers fran çais, a un frontispice et une planche re présentant Sainte Madelaine portée au Ciel par deux anges; il est d'une grande rareté aujourd'hui. 3o Sancti Belgii ordinis Prædicatorum, chez Balth.",
+      "start_char": 1387,
+      "end_char": 2153,
+      "sentences": [
+        "Bogaert, en 1614.",
+        "Ce volume porte en tête le portrait d'Edmond Geninges, jésuite martyrisé à Londres, en 1591.",
+        "Cette planche, tirée séparément, est la pièce la plus rare de l'œuvre du graveur.",
+        "Elle est signée : MART.",
+        "BAS",
+        "Il y a, en outre, dans l'ouvrage, un titre gravé et onze planches reproduisant des épisodes de la vie et de la mort du martyr anglais.",
+        "2°",
+        "La Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, in-8o, imprimé chez Ch.",
+        "Martin, à Tournai, en 1617.",
+        "Ce petit livre, en vers fran çais, a un frontispice et une planche re présentant Sainte Madelaine portée au Ciel par deux anges;",
+        "il est d'une grande rareté aujourd'hui.",
+        "3o Sancti",
+        "Belgii ordinis Prædicatorum, chez Balth."
+      ],
+      "coherence_score": 0.5505332350730896,
+      "char_count": 766
+    },
+    {
+      "text": "d'une grande rareté aujourd'hui. 3o Sancti Belgii ordinis Prædicatorum, chez Balth. Bellère, à Douai, en 1618, in-8°, orné d'un titre gravé, sur lequel figurent saint Thomas d'Aquin et le bienheureux Albert le Grand. L'ouvrage est illustré de dix-sept portraits de saints, en quinze planches, marquées du monogramme ou du nom de l'artiste. Ces planches ont été rééditées en 1629, pal le même imprimeur douaisicn, avec un texte français : Actions mémorables des PP. Dominicains qui ont fleuri aux Pays- Bas.— 4o Histoire de Tournay, chez Marc Wyon, à Douai, en 1619 et 1620; deux volumes in-8°, ornés de vingt-cinq plan ches de personnages reproduits en pied. 5o Histoire de la vie, de la mort et des miracles de sainte Aldegonde, chez Guill.",
+      "start_char": 2070,
+      "end_char": 2811,
+      "sentences": [
+        "3o Sancti",
+        "Belgii ordinis Prædicatorum, chez Balth.",
+        "Bellère, à Douai, en 1618, in-8°, orné d'un titre gravé, sur lequel figurent saint Thomas d'Aquin et le bienheureux Albert le Grand.",
+        "L'ouvrage est illustré de dix-sept portraits de saints, en quinze planches, marquées du monogramme ou du nom de l'artiste.",
+        "Ces planches ont été rééditées en 1629, pal le même imprimeur douaisicn, avec un texte français :",
+        "Actions mémorables des PP.",
+        "Dominicains qui ont fleuri aux Pays- Bas.—",
+        "4o",
+        "Histoire de Tournay,",
+        "chez Marc Wyon, à Douai, en 1619 et 1620;",
+        "deux volumes in-8°, ornés de vingt-cinq plan ches de personnages reproduits en pied.",
+        "5o Histoire de la vie, de la mort et des miracles de sainte Aldegonde, chez Guill.",
+        "Actions mémorables des PP."
+      ],
+      "coherence_score": 0.5631467700004578,
+      "char_count": 741
+    },
+    {
+      "text": "Histoire de la vie, de la mort et des miracles de sainte Aldegonde, chez Guill. de la Rivière, à Arras, en 1623 ; in-8°, avec frontispice où sont représen tés Walbert et Bertille. — 6o Vita Theodorici a Monasterio, guardiani Lovaniensis e sinu latibrarum eruta, par Arn. Raissius, chez Pierre Auroy, en 1631, à Douai, in-4o. Le frontispice offre le portrait de Thierri de Munster, mort à Louvain en 1515. — 7° Recherche des antiquitez et noblesse de Flandres, conte nant l'histoire généalogique des comtes, etc. , par Philippe de l'Espinoy, imprimée chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio.",
+      "start_char": 2732,
+      "end_char": 3362,
+      "sentences": [
+        "4o",
+        "de la Rivière, à Arras, en 1623 ;",
+        "in-8°, avec frontispice où sont représen tés Walbert et Bertille.",
+        "— 6o Vita Theodorici a Monasterio, guardiani Lovaniensis e sinu latibrarum eruta, par Arn.",
+        "Raissius, chez Pierre Auroy, en 1631, à Douai, in-4o.",
+        "Le frontispice offre le portrait de Thierri de Munster, mort à Louvain en 1515.",
+        "— 7°",
+        "Recherche des antiquitez et noblesse de Flandres, conte nant l'histoire généalogique des comtes,",
+        "etc.",
+        ", par Philippe de l'Espinoy, imprimée chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio.",
+        "-folio"
+      ],
+      "coherence_score": 0.4848860800266266,
+      "char_count": 630
+    },
+    {
+      "text": "chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio. Ce volume renferme cinq grandes planches : 1° le frontispice du livre I, représentant la Flandre, personnifiée sous la figure d'une vigoureuse jeune femme, placée dans un portique et accostée de deux guer riers cuirassés, brandissant leur glaive.",
+      "start_char": 3282,
+      "end_char": 3609,
+      "sentences": [
+        "Ce volume renferme cinq grandes planches : 1° le frontispice du livre I, représentant la Flandre, personnifiée sous la figure d'une vigoureuse jeune femme, placée dans un portique et accostée de deux guer riers cuirassés, brandissant leur glaive.",
+        "-folio"
+      ],
+      "coherence_score": 0.5366981029510498,
+      "char_count": 327
+    },
+    {
+      "text": "dans un portique et accostée de deux guer riers cuirassés, brandissant leur glaive. Elle tient de la main droite son écu blasonné au lion de sable en champ d'or; 2° en face de la dédicace, les Armoiries de l'Infante d'Espagne Isabelle-Claire- Eugénie, sous un dais, accostées de deux anges avec leurs pennons armoriés; 3° le premier comte de Flandre, Baudouin Bras de Fer, assis sur son trône, au mi lieu des hauts dignitaires ecclésiastiques, civils et militaires de sa comté, planche double, in -folio en travers; 4° et 5o le frontispice du livre II, un portique moins historié que celui du livre I, et au re vers la Pucelle de Gand dans son enceinte palissadée et avec ses attributs tradition nels.",
+      "start_char": 3526,
+      "end_char": 4227,
+      "sentences": [
+        "2°",
+        "Elle tient de la main droite son écu blasonné au lion de sable en champ d'or;",
+        "2° en face de la dédicace, les Armoiries de l'Infante d'Espagne Isabelle-Claire- Eugénie, sous un dais, accostées de deux anges avec leurs pennons armoriés;",
+        "3° le premier comte de Flandre, Baudouin Bras de Fer, assis sur son trône, au mi lieu des hauts dignitaires ecclésiastiques, civils et militaires de sa comté, planche double, in",
+        "-folio",
+        "en travers;",
+        "4° et 5o le frontispice du livre II, un portique moins historié que celui du livre I, et au re vers la Pucelle de Gand dans son enceinte palissadée et avec ses attributs tradition nels."
+      ],
+      "coherence_score": 0.5269662141799927,
+      "char_count": 701
+    },
+    {
+      "text": "Pucelle de Gand dans son enceinte palissadée et avec ses attributs tradition nels. Les nos 1, 2 et 4 ne sont pas si gnés, mais ils sont évidemment de la même main que les n08 3 et 5, qui portent la signature : MART. BAES/. Ces grandes planches ont moins de mérite que les pe tites gravures éditées antérieurement. La collection de gravures de la Biblio-fi37 RATLLF.HAÏ1S — RAILLENROTIRT 638 thèque royale de Bruxelles possède quatre des publications enrichies de planches par Martin Baes : The Life andDeathMr Edm. Oeninges; Sancti Belgii ordinis Prœdicatorum; Actions mémorables des PP. Dominicains; Histoire de la vie, de la mort et des miracles de sainte Aldegonde, et de plus, un grand médaillon flanqué d'écussons et signé: MART. BAES scnlp.",
+      "start_char": 4145,
+      "end_char": 4891,
+      "sentences": [
+        "Actions mémorables des PP.",
+        "Les nos 1, 2 et 4 ne sont pas si gnés, mais ils sont évidemment de la même main que les n08 3 et 5, qui portent la signature : MART.",
+        "BAES/.",
+        "Ces grandes planches ont moins de mérite que les pe tites gravures éditées antérieurement.",
+        "La collection de gravures de la Biblio-fi37 RATLLF.HAÏ1S — RAILLENROTIRT 638 thèque royale de Bruxelles possède quatre des publications enrichies de planches par Martin Baes : The Life andDeathMr Edm. Oeninges;",
+        "Sancti Belgii ordinis Prœdicatorum;",
+        "Actions mémorables des PP.",
+        "Dominicains;",
+        "Histoire de la vie, de la mort et des miracles de sainte Aldegonde, et de plus, un grand médaillon flanqué d'écussons et signé: MART.",
+        "BAES scnlp."
+      ],
+      "coherence_score": 0.5899075269699097,
+      "char_count": 746
+    },
+    {
+      "text": "Aldegonde, et de plus, un grand médaillon flanqué d'écussons et signé: MART. BAES scnlp. a° 1610; un titre-frontispice d'un ouvrage intitulé : La Sacrée Vierge Marie au pied de la croix, imprimé à Arras, sans date, par Guillaume de la Rivière; deux pièces à médaillons, avec les monogrammes de Jésus et de Marie, ainsi que leurs noms en chinois, gravures signées M. BASS. une vignette provenant d'un livre ascétique inconnu : Un Cœur avec la Sainte- Trinité au milieu, signé : M. BAES, /.",
+      "start_char": 4803,
+      "end_char": 5291,
+      "sentences": [
+        "BAS",
+        "BAES scnlp.",
+        "a° 1610;",
+        "un titre-frontispice d'un ouvrage intitulé : La Sacrée Vierge Marie au pied de la croix, imprimé à Arras, sans date, par Guillaume de la Rivière;",
+        "deux pièces à médaillons, avec les monogrammes de Jésus et de Marie, ainsi que leurs noms en chinois, gravures signées M. BASS."
+      ],
+      "coherence_score": 0.518233597278595,
+      "char_count": 488
+    },
+    {
+      "text": "ascétique inconnu : Un Cœur avec la Sainte- Trinité au milieu, signé : M. BAES, /. Charles Le Blanc mentionne encore les gravures suivantes : L'Adoration du saint nom de Jésus, avec l'inscription : Omne genujlectur ; Saint Piwre et saint Paul, frontispice gravé en 1622; les Armoiries d'un cardinal, avec cette devise : Aperitnatura Deusque; et enfin les portraits de saint François-Xavier, de Ouïllanme Ustius (deux différents) et de Ira Paolo Sarpi. Ce dernier est attribué par Strutt et Heinecken à un graveur signant N. BA.ES, ce qui n'est autre que la signature fautive, défigurée ou ignorée, quant au nom propre, de Martin BAES. Edra. De Bussclicr.",
+      "start_char": 5209,
+      "end_char": 5863,
+      "sentences": [
+        "Omne genujlectur ;",
+        "Saint Piwre et saint Paul, frontispice gravé en 1622;",
+        "les Armoiries d'un cardinal, avec cette devise : Aperitnatura Deusque;",
+        "et enfin les portraits de saint François-Xavier, de Ouïllanme Ustius (deux différents) et de Ira Paolo Sarpi.",
+        "Ce dernier est attribué par Strutt et Heinecken à un graveur signant N. BA.ES, ce qui n'est autre que la signature fautive, défigurée ou ignorée, quant au nom propre, de Martin BAES.",
+        "Edra.",
+        "De Bussclicr."
+      ],
+      "coherence_score": 0.6994861960411072,
+      "char_count": 654
+    }
+  ]
+}

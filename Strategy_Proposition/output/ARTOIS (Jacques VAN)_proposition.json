@@ -1,0 +1,181 @@
+{
+  "source_file": "ARTOIS (Jacques VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:35:09.719016",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "ARTOIS (Jacques VAN) est paysagiste. ARTOIS (Jacques VAN) est né à Bruxelles en 1613. ARTOIS (Jacques VAN) est mort vers 1665. On ignore qui fut maître d'ARTOIS (Jacques VAN). Descamps soupçonne que ARTOIS (Jacques VAN) fut élève de Wildens. Descamps soupçonne que ARTOIS (Jacques VAN) étudia auprès de Wildens. D'autres biographes prétendent que ARTOIS (Jacques VAN) doit tout à lui-même. D'autres biographes prétendent que ARTOIS (Jacques VAN) s'est formé seul. D'autres biographes prétendent que ARTOIS (Jacques VAN) s'est formé en étudiant la nature. Brussels Museum poses, among others, a landscape from ARTOIS. Figures are painted by Craeyer and animals by Zeghers.",
+      "start_char": 0,
+      "end_char": 771,
+      "sentences": [
+        "ARTOIS (Jacques VAN), paysagiste, né à Bruxelles en 1613 et mort vers 1665.",
+        "On ignore qui fut son maître.",
+        "Descamps soupçonne qu'il fut élève de Wildens;",
+        "d'autres biographes prétendent qu'il doit tout à lui-même et qu'il se forma surtout par l'étude de la nature.",
+        "Le Musée de Bruxelles pos • sède,entre autres.de lui un paysage dont les figures sont peintes par Craeyer et les animaux par Zeghers."
+      ],
+      "coherence_score": 0.6694620251655579,
+      "atomic_facts": [
+        "ARTOIS (Jacques VAN) est paysagiste.",
+        "ARTOIS (Jacques VAN) est né à Bruxelles en 1613.",
+        "ARTOIS (Jacques VAN) est mort vers 1665.",
+        "On ignore qui fut maître d'ARTOIS (Jacques VAN).",
+        "Descamps soupçonne que ARTOIS (Jacques VAN) fut élève de Wildens.",
+        "Descamps soupçonne que ARTOIS (Jacques VAN) étudia auprès de Wildens.",
+        "D'autres biographes prétendent que ARTOIS (Jacques VAN) doit tout à lui-même.",
+        "D'autres biographes prétendent que ARTOIS (Jacques VAN) s'est formé seul.",
+        "D'autres biographes prétendent que ARTOIS (Jacques VAN) s'est formé en étudiant la nature.",
+        "Brussels Museum poses, among others, a landscape from ARTOIS. Figures are painted by Craeyer and animals by Zeghers."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARTOIS life has few details known;",
+      "start_char": 263,
+      "end_char": 328,
+      "sentences": [
+        "On a peu de renseignements sur la vie de cet artiste remarquable;"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ARTOIS life has few details known;"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ARTOIS knows only that he paints with great ease and that he maintains friendships with Van Dyck, Craeyer, Zeghers, Van Herp and especially with Teniers, whom ARTOIS is intimate friend with. These artists enjoy painting or retouching figures and animals of some of ARTOIS landscapes. ARTOIS traitait surtout les ciels et les lointains avec un art inimitable Son feuille révèle le faire d'un artiste consommé. ARTOIS avait l'habitude d'orner le devant de ses tableaux avec plantes, ronces, jonc et mousse; Tous ces accessoires, sans nuire à l'ensemble et à l'harmonie de ses paysages, ajoutent à la richesse des détails. ARTOIS ne paraît pas avoir visité les pays étrangers; pour se perfectionner dans son art: les sites qu'il a reproduits semblent prouver que le cercle de ses études ne s'étendait pas au delà de la forêt de Soignes, située à peu de distance de Bruxelles. ARTOIS est moins varie que Aran Uden. ARTOIS toiles sont fortement coloriées à la manière du Titien.",
+      "start_char": 329,
+      "end_char": 1687,
+      "sentences": [
+        "on sait seulement qu'il peignait avec une grande facilité et qu'il entretenait des relations d'amitié avec Van Dyck, Craeyer, Zeghers, Van Herp et surtout avec Teniers, dont il était l'ami intime.",
+        "Ces artistes se plaisaient à peindre ou à retoucher les figures et les animaux de quelques-uns de ses paysages.",
+        "il traitait surtout les ciels et les lointains avec un art inimitable, et son feuille révèle le faire d'un artiste consommé.",
+        "Van Artois avait l'habitude d'orner le devant de ses tableaux de plantes, de ronces, de jonc et de mousse;1 tous ces accessoires, sans nuire à l'ensemble et à l'harmonie de ses paysages, ajoutent à la richesse des détails.",
+        "Van Artois ne paraît pas avoir visité les pays étrangers, afin de se perfectionner dans son art: les sites qu'il a reproduits semblent",
+        "prouver que le cercle de ses études ne s'étendait pas au delà de la forêt de Soignes, située à peu de distance de Bruxelles;",
+        "Ses toiles, fortement coloriées à la manière du Titien, sont de-489 ARTOIS —"
+      ],
+      "coherence_score": 0.7024568915367126,
+      "atomic_facts": [
+        "ARTOIS knows only that he paints with great ease and that he maintains friendships with Van Dyck, Craeyer, Zeghers, Van Herp and especially with Teniers, whom ARTOIS is intimate friend with.",
+        "These artists enjoy painting or retouching figures and animals of some of ARTOIS landscapes.",
+        "ARTOIS traitait surtout les ciels et les lointains avec un art inimitable",
+        "Son feuille révèle le faire d'un artiste consommé.",
+        "ARTOIS avait l'habitude d'orner le devant de ses tableaux avec plantes, ronces, jonc et mousse;",
+        "Tous ces accessoires, sans nuire à l'ensemble et à l'harmonie de ses paysages, ajoutent à la richesse des détails.",
+        "ARTOIS ne paraît pas avoir visité les pays étrangers;",
+        "pour se perfectionner dans son art: les sites qu'il a reproduits semblent prouver que le cercle de ses études ne s'étendait pas au delà de la forêt de Soignes, située à peu de distance de Bruxelles.",
+        "ARTOIS est moins varie que Aran Uden.",
+        "ARTOIS toiles sont fortement coloriées à la manière du Titien."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARTOIS fut un des meilleurs paysagistes de son temps. Quoi qu'il en soit ARTOIS pinceau est moelleux ARTOIS touche aussi facile que vigoureuse. Tous les ouvrages d'ARTOIS sont d'une grande manière. Il traitait tous ses ouvrages ... ARTOT 490 est venu par le temps noirâtres. Il glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier. -> ARTOIS glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier. Van est ARTOIS, dont la réputation s'était étendue au loin. ARTOIS est représenté dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens.",
+      "start_char": 772,
+      "end_char": 2441,
+      "sentences": [
+        "Quoi qu'il en soit, Van Artois fut un des meilleurs paysagistes de son temps;",
+        "son pinceau est moelleux et sa touche aussi facile que vigoureuse.",
+        "Tous ses ouvrages sont d'une grande manière ;",
+        "ARTOT 490 venues par le temps noirâtres.",
+        "Ce défaut provient de ce qu'il glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier.",
+        "Van Artois, dont la réputation s'était étendue au loin, et dont les productions",
+        "On trouve son portrait dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens."
+      ],
+      "coherence_score": 0.6372108459472656,
+      "atomic_facts": [
+        "ARTOIS fut un des meilleurs paysagistes de son temps.",
+        "Quoi qu'il en soit",
+        "ARTOIS pinceau est moelleux",
+        "ARTOIS touche aussi facile que vigoureuse.",
+        "Tous les ouvrages d'ARTOIS sont d'une grande manière.",
+        "Il traitait tous ses ouvrages ...",
+        "ARTOT 490 est venu par le temps noirâtres.",
+        "Il glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier. -> ARTOIS glaçait souvent jus qu'à trois ou quatre reprises différentes les endroits qu'il voulait colorier.",
+        "Van est ARTOIS, dont la réputation s'était étendue au loin.",
+        "ARTOIS est représenté dans le Gulden Cabinet, de De Bie, gravé par P. de Jode, d'après Jean Meyssens."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARTOIS est à -489. ARTOT 490 est ARTOIS. P.-C. est... Vander Meersch est... Descamps est... ARTOIS est dans Vies des Peintres, ARTOIS, p. 215. Vies des Peintres contient ARTOIS. — Siret est concerné par ARTOIS. Siret est lié à ARTOIS.",
+      "start_char": 1611,
+      "end_char": 2516,
+      "sentences": [
+        "Ses toiles, fortement coloriées à la manière du Titien, sont de-489 ARTOIS —",
+        "ARTOT 490 venues par le temps noirâtres.",
+        "P.-C.",
+        "Vander Meersch.",
+        "Descamps",
+        ", Vies des Peintres,",
+        "Il, p. 215.",
+        "— Siret."
+      ],
+      "coherence_score": 0.7096037864685059,
+      "atomic_facts": [
+        "ARTOIS est à -489.",
+        "ARTOT 490 est ARTOIS.",
+        "P.-C. est...",
+        "Vander Meersch est...",
+        "Descamps est...",
+        "ARTOIS est dans Vies des Peintres,",
+        "ARTOIS, p. 215.",
+        "Vies des Peintres contient ARTOIS.",
+        "— Siret est concerné par ARTOIS.",
+        "Siret est lié à ARTOIS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Van productions sont ARTOIS productions.",
+      "start_char": 1859,
+      "end_char": 1938,
+      "sentences": [
+        "Van Artois, dont la réputation s'était étendue au loin, et dont les productions"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Van productions sont ARTOIS productions."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Dictionnaire historique des Peintres, 2e éd. contient ARTOIS.",
+      "start_char": 2517,
+      "end_char": 2561,
+      "sentences": [
+        "Dictionnaire historique des Peintres, 2e éd."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Dictionnaire historique des Peintres, 2e éd. contient ARTOIS."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ARTOIS est mentionné dans Immerzeel, Levens en Werken der holländische en vlaamsrhe Kunstschilders, première partie, page 15.",
+      "start_char": 2833,
+      "end_char": 2924,
+      "sentences": [
+        "— Immerzeel, Levens en Werken der holländische en vlaamsrhe Kunstschilders, 1e deel, bl 15."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ARTOIS est mentionné dans Immerzeel, Levens en Werken der holländische en vlaamsrhe Kunstschilders, première partie, page 15."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

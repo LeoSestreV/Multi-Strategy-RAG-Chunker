@@ -1,0 +1,145 @@
+{
+  "source_file": "AUDENAERDE (Daniel VAN).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:53:24.300999",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "AUDENAERDE (Daniel VAN), écrivain ecclésiastique, né à Hamme, près de Termonde, en 1615, mort à Anvers en 1678.Il entra fort jeune dans l'ordre des Carmes déchaussés et y prit le surnpm de Daniel à Firgine Maria, sous lequel il est plus particulièrement connu. Il se signala par ses vertus, sa science et un dévouement charitable à toute épreuve, dont il devint victime dans une maladie contagieuse qui sévissait à Anvers en 1G78. Il a laissé un grand nombre d'é- crits la plupart en flamand : la Bibliotheca carmelitana, t. I, pp. 376-579, en énumère quinze traitant de sujets ascétiques ou de la vie de personnages religieux distingués. Les auteurs ecclésiastiques les plusrecommandables louent ses qualités eminentes et son savoir. B°« JcSaint -Genuis. AUDENAERDE OU THOMAS A VIRGINE, prédicateur et écrivain ecclésiastique, né à Audenaerde, mort à Geldre, le 22 février 1668. Il entra très-jeune dans l'ordre des Carmes déchaussés, où il se distingua surtout par un talent remarquable de prédication. On lui doit deux ouvrages ascétiques intitulés : lo Concordia Evangelica Christi.",
+      "start_char": 0,
+      "end_char": 1085,
+      "sentences": [
+        "AUDENAERDE (Daniel VAN), écrivain ecclésiastique, né à Hamme, près de Termonde, en 1615, mort à Anvers en 1678.Il entra fort jeune dans l'ordre des Carmes déchaussés et y prit le surnpm de Daniel à Firgine Maria, sous lequel il est plus particulièrement connu.",
+        "Il se signala par ses vertus, sa science et un dévouement charitable à toute épreuve, dont il devint victime dans une maladie contagieuse qui sévissait à Anvers en 1G78.",
+        "Il a laissé un grand nombre d'é- crits la plupart en flamand : la Bibliotheca carmelitana, t. I, pp. 376-579, en énumère quinze traitant de sujets ascétiques ou de la vie de personnages religieux distingués.",
+        "Les auteurs ecclésiastiques les plusrecommandables louent ses qualités eminentes et son savoir.",
+        "B°«",
+        "JcSaint",
+        "-Genuis.",
+        "AUDENAERDE OU THOMAS A VIRGINE, prédicateur et écrivain ecclésiastique, né à Audenaerde, mort à Geldre, le 22 février 1668.",
+        "Il entra très-jeune dans l'ordre des Carmes déchaussés, où il se distingua surtout par un talent remarquable de prédication.",
+        "On lui doit deux ouvrages ascétiques intitulés : lo Concordia Evangelica Christi."
+      ],
+      "coherence_score": 0.677404522895813
+    },
+    {
+      "text": "Antvcrpiœ, 1673; in-4o 2° Typus Gratiarum B.-V. Mariœ. Coloniœ -Agrippinœ, 1687; in-8<>. H« \" de Saint-Génois.",
+      "start_char": 1086,
+      "end_char": 1195,
+      "sentences": [
+        "Antvcrpiœ, 1673;",
+        "in-4o",
+        "2°",
+        "Typus Gratiarum B.-V. Mariœ.",
+        "Coloniœ",
+        "-Agrippinœ, 1687;",
+        "in-8<>. H«",
+        "\" de Saint-Génois."
+      ],
+      "coherence_score": 0.5394087433815002
+    },
+    {
+      "text": "liibliolheca Carmelilana, Il, p. 832. AUDOMARE, évêque de Tournay en 812. Voir VANDELMAIRE. AUDOMARUS A SANCTO BERTIO, écrivain ecclésiastique, né à Ostende au XVIIe siècle. Voir DE SMET. * AUFFAY (Jean D') OU DAUFFAY, né à Béthune, fut maître des requêtes au grand conseil de la duchesse Marie de Bourgogne. Ce conseil, fixé à Malines par Charles le Téméraire (1473), avait été rendu ambulant par sa fille. A dater de 1477, il devait se réunir dans la ville où siégeait la duchesse.",
+      "start_char": 1196,
+      "end_char": 1682,
+      "sentences": [
+        "liibliolheca",
+        "Carmelilana,",
+        "Il, p. 832.",
+        "AUDOMARE, évêque de Tournay en 812.",
+        "Voir VANDELMAIRE.",
+        "AUDOMARUS A SANCTO BERTIO, écrivain ecclésiastique, né à Ostende au XVIIe siècle.",
+        "Voir DE SMET.",
+        "* AUFFAY (Jean D') OU DAUFFAY, né à Béthune, fut maître des requêtes au grand conseil de la duchesse Marie de Bourgogne.",
+        "Ce conseil, fixé à Malines par Charles le Téméraire (1473), avait été rendu ambulant par sa fille.",
+        "A dater de 1477, il devait se réunir dans la ville où siégeait la duchesse."
+      ],
+      "coherence_score": 0.6794615983963013
+    },
+    {
+      "text": "Le Jean Oft'uys qui figure parmi les huit commissaires choisis par le gouvernement ducalpour juger, conjointement avec les autorités de la commune de Gand, messires d'Hugonet, d'Himbercourt (voir ces noms) et le protonotaire de Clugny, paraît n'être autre que Jean d'Auffay. La précieuse cédule du 28 mars 1476, qui contient ce nom, ne lui donne point la qualité de monseigneur et ne le range point au nombre des chevaliers. Un pareil choix indique que d'Auffay n'était pas mal en cour, et qu'il n'inspirait cependant aucune défiance aux partisans des privilèges populaires et de la nationalité flamande. Aux importantes négociations dont il fut chargé dans la suite, on voit qu'il sut mériter par sa science juridique et son fidèle dévouement la confiance dont l'a- vaient honoré ses maîtres. L'histoire le mentionne parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI, vet qui entamèrent aussitôt des négociations laborieuses en vue d'une paix définitive. C'est sans doute à cette époque que Jean d'Auffay composa le mémoire assezvolumineuxqui nous est resté de lui, pour soutenir les droits de Marie de Bourgogne et de son époux Maximilien » aux duchez de Bourgongne , « comtez d'Artois, Bourgongne, Boulo- « gne, Gruisnes, villes et chatellenies de u Lille, Douay et Orchies avec lesappar- « tenances, etc. » Jean d'Auffay avait été spécialement choisi pour écrire cette justification. Louis XI jugea le plaidoyer digne d'une réplique, et il en chargea sou procureur général, Jean de Saint- Romain. Le manuscrit original de Jean d'Auffay repose à la Bibliothèque impériale de Paris. On y voit, dans une miniature allégorique, Marie de Bourgogne défendant sa cause devant son implacable adversaire. La réponse se trouve à Lille : elle n'a point été publiée, tandis que l'écrit justificatif de Jean d'Auffay figure dans le Codex juris gentium diplomaticns, édité par Leibnitz en 1693; mais l'illustre éditeur enlève l'œuvre à son véritable auteur pour l'attribuer au chancelier de Bourgogne. Il prend aussi avec le texte certaineslibertésquenesepennettraitplus la critique allemande contemporaine, si545",
+      "start_char": 1683,
+      "end_char": 3849,
+      "sentences": [
+        "Le Jean Oft'uys qui figure parmi les huit commissaires choisis par le gouvernement ducalpour juger, conjointement avec les autorités de la commune de Gand, messires d'Hugonet, d'Himbercourt (voir ces noms) et le protonotaire de Clugny, paraît n'être autre que Jean d'Auffay.",
+        "La précieuse cédule du 28 mars 1476, qui contient ce nom, ne lui donne point la qualité de monseigneur et ne le range point au nombre des chevaliers.",
+        "Un pareil choix indique que d'Auffay n'était pas mal en cour, et qu'il n'inspirait cependant aucune défiance aux partisans des privilèges populaires et de la nationalité flamande.",
+        "Aux importantes négociations dont il fut chargé dans la suite, on voit qu'il sut mériter par sa science juridique et son fidèle dévouement la confiance dont l'a- vaient honoré ses maîtres.",
+        "L'histoire le mentionne parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI, vet qui entamèrent aussitôt des négociations laborieuses en vue d'une paix définitive.",
+        "C'est sans doute à cette époque que Jean d'Auffay composa le mémoire assezvolumineuxqui nous est resté de lui, pour soutenir les droits de Marie de Bourgogne et de son époux Maximilien » aux duchez de Bourgongne , « comtez d'Artois, Bourgongne, Boulo- « gne, Gruisnes, villes et chatellenies de u Lille, Douay et Orchies avec lesappar- « tenances, etc. » Jean d'Auffay avait été spécialement choisi pour écrire cette justification.",
+        "Louis XI jugea le plaidoyer digne d'une réplique, et il en chargea sou procureur général, Jean de Saint- Romain.",
+        "Le manuscrit original de Jean d'Auffay repose à la Bibliothèque impériale de Paris.",
+        "On y voit, dans une miniature allégorique, Marie de Bourgogne défendant sa cause devant son implacable adversaire.",
+        "La réponse se trouve à Lille : elle n'a point été publiée, tandis que l'écrit justificatif de Jean d'Auffay figure dans le Codex juris gentium diplomaticns, édité par Leibnitz en 1693; mais l'illustre éditeur enlève l'œuvre à son véritable auteur pour l'attribuer au chancelier de Bourgogne.",
+        "Il prend aussi avec le texte certaineslibertésquenesepennettraitplus la critique allemande contemporaine, si545"
+      ],
+      "coherence_score": 0.6865807771682739
+    },
+    {
+      "text": "AUFFAY — AUSSAY 546 scrupuleuse en son exactitude. Les manuscrits du mémoire de d'Auffay sont fort nombreux. On en trouve un à la Haye, un à Lille, un à Amiens, deux à Arras, dont l'un est une copie de l'époque ; un à Florence, dans lequel l'auteur est appelé seigneur de Lambres ; un enfin à Gand, lequel paraît correct, quoique d'une écriture assez récente(xvnie siècle). En voici le début : » Pour obéir à ceulx » qui sur moy ont autorité et puissance « décommander, j'ai en mon rude, inepte » et mal aorné (Leibnitz imprime : or- « donné) langaige maternel mémorié et » recueillit par escrit ce qu'en diverses » journées, assemblées, parlemenset com- » raunications des gens et ambassadeurs » du roy de France, etc. » II proteste, plus loin, desabonne foi et de sa véracité en termes qui dénotent une nature franche et honnête, pleine de simplicité et de modestie. » J'expose, dit-il, « ce que j'enai trouvé au vray, sans y avoir « adjouté, posé ou escript chose gisant « en fait que ne l'aye trouvée par ensei- « gnement si authentique que je m'en tiens » bien pour apaisé; et requiers que se je » dis rien ou reprens aucuns points trop • aigrement (au jugement des gens du » roy) ou trop laschement (au jugement • du Conseil de mesdits sr et dame), qu'il » me soit pardonné Car, nageant entre « deux, j'ai labouré et se je n'y ai sceu » parvenir, c'est mon ignorance, etc. » II fait lui-même ensuite l'analyse de son travail, divisé en deux parties principales. » En la première, dit-il, je dédui- » ray le droit universel possessoire à ma « très-redoubtée dame (lors damoiselle) « escheu par le trespas de feu monsgr » le duc Charles, son père, que Dieu ab- » soille. En la seconde partie, qui sera la » plus grande et contiendra autant de » parcelles (paroles, imprime Leibnitz) » que de pays dont poeult estre question, » je monstreray particulièrement le droit » que madite dame en seigneurie et pro- « priétéa en chascun desdits pays, villes, « terres et sgries : respondant aux ob- » jections que font au contraire les gens « du Roy. » On voit que d'Auffay fut l'un des champions de notre nationalité, au milieu des IUOGR. HAT. — T. I.grands périls que lui faisait courir, au XVe siècle, l'ambition du roi de France.",
+      "start_char": 3850,
+      "end_char": 6079,
+      "sentences": [
+        "AUFFAY —",
+        "AUSSAY",
+        "546 scrupuleuse en son exactitude.",
+        "Les manuscrits du mémoire de d'Auffay sont fort nombreux.",
+        "On en trouve un à la Haye, un à Lille, un à Amiens, deux à Arras, dont l'un est une copie de l'époque ;",
+        "un à Florence, dans lequel l'auteur est appelé seigneur de Lambres ;",
+        "un enfin à Gand, lequel paraît correct, quoique d'une écriture assez récente(xvnie siècle).",
+        "En voici le début : » Pour obéir à ceulx » qui sur moy ont autorité et puissance « décommander, j'ai en mon rude, inepte » et mal aorné (Leibnitz imprime : or- « donné) langaige maternel mémorié et » recueillit par escrit ce qu'en diverses » journées, assemblées, parlemenset com- » raunications des gens et ambassadeurs » du roy de France, etc. » II proteste, plus loin, desabonne foi et de sa véracité en termes qui dénotent une nature franche et honnête, pleine de simplicité et de modestie.",
+        "» J'expose, dit-il, « ce que j'enai trouvé au vray, sans y avoir « adjouté, posé ou escript chose gisant « en fait que ne l'aye trouvée par ensei- « gnement si authentique que je m'en tiens » bien pour apaisé;",
+        "et requiers que se je » dis rien ou reprens aucuns points trop • aigrement (au jugement des gens du » roy) ou trop laschement (au jugement • du Conseil de mesdits sr et dame), qu'il » me soit pardonné",
+        "Car, nageant entre « deux, j'ai labouré et se je n'y ai sceu » parvenir, c'est mon ignorance, etc. » II fait lui-même ensuite l'analyse de son travail, divisé en deux parties principales. » En la première, dit-il, je dédui- » ray le droit universel possessoire à ma « très-redoubtée dame (lors damoiselle) « escheu par le trespas de feu monsgr » le duc Charles, son père, que Dieu ab- » soille.",
+        "En la seconde partie, qui sera la » plus grande et contiendra autant de » parcelles (paroles, imprime Leibnitz) » que de pays dont poeult estre question, » je monstreray particulièrement le droit » que madite dame en seigneurie et pro- « priétéa en chascun desdits pays, villes, « terres et sgries : respondant aux ob- » jections que font au contraire les gens « du Roy. »",
+        "On voit que d'Auffay fut l'un des champions de notre nationalité, au milieu des IUOGR. HAT.",
+        "— T. I.grands périls que lui faisait courir, au XVe siècle, l'ambition du roi de France."
+      ],
+      "coherence_score": 0.7052714228630066
+    },
+    {
+      "text": "A ce titre, il ne saurait être indifférent aux Belges du xixe siècle, F. uenneben. J. de Saint-Génois, Procès contre Hugonet et Himbercourt ( Bulletins de VAcadémie de Belgique, année 1859) Kervyn, Histoire de Flandre. Bulletins de la Commission royale d'histoire, t. VII, p. 9. Catalugue des manuscrits de la Bibliothèque de Tournai. — Manuscrits de la Bibliothèque de Gand (n\" 37 du catalogue). Leibnitz, Codex diplomaticus, 2° partie. AUFROI, évêque d'Utrecht, décédé en 1008. Voir ANSFRIDE. AUGUSTIN, cinquième évêque de Tournai, vivait au VIe siècle. Saint Médard avait réuni sous sa crosse les deux diocèses de Noyon et de Tournai. A sa mort, vers 563, Augustin fut élu par le chapitre de Noyon, au préjudice de celui de Tournai, et il fixa sa résidence à Noyon. De là des mécontentements, qui ne cessèrent que lorsque les Tournaisiens eurent obtenu qu'on leur rendît leur évêque particulier.",
+      "start_char": 6080,
+      "end_char": 6986,
+      "sentences": [
+        "A ce titre, il ne saurait être indifférent aux Belges du xixe siècle, F. uenneben.",
+        "J. de Saint-Génois, Procès contre Hugonet et Himbercourt (",
+        "Bulletins de VAcadémie de Belgique, année 1859)",
+        "Kervyn, Histoire de Flandre.",
+        "Bulletins de la Commission royale d'histoire, t. VII, p. 9.",
+        "Catalugue des manuscrits de la Bibliothèque de Tournai.",
+        "— Manuscrits de la Bibliothèque de Gand (n\" 37 du catalogue).",
+        "Leibnitz, Codex diplomaticus, 2° partie.",
+        "AUFROI, évêque d'Utrecht, décédé en 1008.",
+        "Voir ANSFRIDE.",
+        "AUGUSTIN, cinquième évêque de Tournai, vivait au VIe siècle.",
+        "Saint Médard avait réuni sous sa crosse les deux diocèses de Noyon et de Tournai.",
+        "A sa mort, vers 563, Augustin fut élu par le chapitre de Noyon, au préjudice de celui de Tournai, et il fixa sa résidence à Noyon.",
+        "De là des mécontentements, qui ne cessèrent que lorsque les Tournaisiens eurent obtenu qu'on leur rendît leur évêque particulier."
+      ],
+      "coherence_score": 0.6868782639503479
+    },
+    {
+      "text": "Ils attendirent six siècles. F. nennebert. AUGUSTIN. DE SAINT-GOMAR, poëte flamand, né à Termonde en 1656, mort en 1703. Voir VERMEIREN.",
+      "start_char": 6987,
+      "end_char": 7123,
+      "sentences": [
+        "Ils attendirent six siècles.",
+        "F. nennebert.",
+        "AUGUSTIN.",
+        "DE SAINT-GOMAR, poëte flamand, né à Termonde en 1656, mort en 1703.",
+        "Voir VERMEIREN."
+      ],
+      "coherence_score": 0.524773359298706
+    }
+  ]
+}

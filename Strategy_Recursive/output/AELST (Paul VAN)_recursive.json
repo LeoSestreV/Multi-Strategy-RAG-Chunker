@@ -1,0 +1,38 @@
+{
+  "source_file": "AELST (Paul VAN).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:23:16.247225",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AELST (Paul VAN), peintre, qui florissait dans le XVIe siècle , était fils naturel de Pierre Coucke, dont il fut l'élève. Il peignait les fleurs et la nature morte, genres dans lesquels il déploya un grand fini. Il est également connu par ses excellentes copies des tableaux de Mabuse ou Jean de Maubeuge. On trouve de ses œuvres dans les musées de Londres et de Florence. Ad. Siret.",
+      "start_char": 0,
+      "end_char": 383,
+      "sentences": [
+        "AELST (Paul VAN), peintre, qui florissait dans le XVIe siècle",
+        ", était fils naturel de Pierre Coucke, dont il fut l'élève.",
+        "Il peignait les fleurs et la nature morte, genres dans lesquels il déploya un grand fini.",
+        "Il est également connu par ses excellentes copies des tableaux de Mabuse ou Jean de Maubeuge.",
+        "On trouve de ses œuvres dans les musées de Londres et de Florence.",
+        "Ad.",
+        "Siret."
+      ],
+      "coherence_score": 0.7756681442260742,
+      "split_depth": 0
+    }
+  ]
+}

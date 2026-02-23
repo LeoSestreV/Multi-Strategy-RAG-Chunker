@@ -1,0 +1,36 @@
+{
+  "source_file": "ANSIAUX (Nicolas-Antoine-Joseph).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:40:19.854630",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ANSIAUX (Nicolas-Antoine Joseph , médecin, né à Ciney, en 1745, mort à Liége, en avril 1825. Après avoir pris le grade de docteur en médecine à l'université de Louvain, il s'établit dans sa ville natale; mais sa réputation l'attira à Liège, où jl fut nommé médecin du prince-évêque, en 1784. Il y fut longtemps médecin en chef des hospices civils et président du premier comité de la vaccine établi dans le pays; il fut aussi président de la Société libre des sciences physiques et médicales de Liège. Il a publié un travail intitulé: De l'Influence des doctrines médicales dans la pratique (Esprit des journaux, 1785, t. X et t. XI), et une traduction en vers français des Aphorismes d'Hippocrate (ibid. , 1791). Sa réputation l'avait fait nommer membre de plusieurs sociétés savantes. G. Dewalque.",
+      "start_char": 0,
+      "end_char": 799,
+      "sentences": [
+        "ANSIAUX (Nicolas-Antoine",
+        "Joseph",
+        ", médecin, né à Ciney, en 1745, mort à Liége, en avril 1825.",
+        "Après avoir pris le grade de docteur en médecine à l'université de Louvain, il s'établit dans sa ville natale;",
+        "mais sa réputation l'attira à Liège, où jl fut nommé médecin du prince-évêque, en 1784.",
+        "Il y fut longtemps médecin en chef des hospices civils et président du premier comité de la vaccine établi dans le pays;",
+        "il fut aussi président de la Société libre des sciences physiques et médicales de Liège.",
+        "Il a publié un travail intitulé:",
+        "De l'Influence des doctrines médicales dans la pratique (Esprit des journaux, 1785, t. X et t. XI), et une traduction en vers français des Aphorismes d'Hippocrate (ibid.",
+        ", 1791).",
+        "Sa réputation l'avait fait nommer membre de plusieurs sociétés savantes.",
+        "G. Dewalque."
+      ],
+      "coherence_score": 0.6332827806472778,
+      "char_count": 799
+    }
+  ]
+}

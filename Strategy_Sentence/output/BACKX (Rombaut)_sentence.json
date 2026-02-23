@@ -1,0 +1,114 @@
+{
+  "source_file": "BACKX (Rombaut).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:01:35.930370",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703. Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère. Il se fit surtout remarquer par sesprédications, qui, quoique plus brillantes que savantes ou profondes, lui valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle. A la fin de sa vie (1696), il fut com promis dans les troubles religieux qui agitèrent les Pays-Bas sous le gouver nement de l'électeur Maximilien-Emmanuel de Bavière, et accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano. Backx présenta au conseil privé une requête justifica tive, qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites. Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans. Backx avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie; ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant :",
+      "start_char": 0,
+      "end_char": 1276,
+      "sentences": [
+        "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703.",
+        "Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère.",
+        "Il se fit surtout remarquer par sesprédications, qui, quoique plus brillantes que savantes ou profondes, lui valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle.",
+        "A la fin de sa vie (1696), il fut com promis dans les troubles religieux qui agitèrent les Pays-Bas sous le gouver nement de l'électeur Maximilien-Emmanuel de Bavière, et accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano.",
+        "Backx présenta au conseil privé une requête justifica tive, qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites.",
+        "Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans.",
+        "Backx avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie;",
+        "ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant :"
+      ],
+      "coherence_score": 0.6947246193885803,
+      "sentence_count": 8
+    },
+    {
+      "text": "1o Sermoonen op de Sondaeghen van het geheel jaer. 1709 (2me édition) , 1 vol. in-12. 2° Sermoonen op de Tiden Gebo den 1711 ; 3 vol.",
+      "start_char": 1277,
+      "end_char": 1412,
+      "sentences": [
+        "1o Sermoonen op de Sondaeghen van het geheel jaer.",
+        "1709 (2me édition)",
+        ", 1 vol.",
+        "in-12.",
+        "2°",
+        "Sermoonen op de Tiden Gebo den",
+        "1711 ;",
+        "3 vol."
+      ],
+      "coherence_score": 0.4200703501701355,
+      "sentence_count": 8
+    },
+    {
+      "text": "in-12. 3° Ver volg der Sermoonen op de Sondaeglien van lœt jaer 1712 ; 3 vol. in-12. 4°",
+      "start_char": 1413,
+      "end_char": 1505,
+      "sentences": [
+        "in-12.",
+        "3°",
+        "Ver",
+        "volg der Sermoonen op de Sondaeglien van lœt jaer",
+        "1712 ;",
+        "3 vol.",
+        "in-12.",
+        "4°"
+      ],
+      "coherence_score": 0.409170538187027,
+      "sentence_count": 8
+    },
+    {
+      "text": "Ser moonen over de bekeeringh van den Sondaer. 1713; 4 vol. in-12. 5° Meditatien op het lyden van Onsen Salighmaeker J. C. 1716; 1 vol.",
+      "start_char": 1506,
+      "end_char": 1643,
+      "sentences": [
+        "Ser moonen over de bekeeringh van den Sondaer.",
+        "1713;",
+        "4 vol.",
+        "in-12.",
+        "5°",
+        "Meditatien",
+        "op het lyden van Onsen Salighmaeker J. C. 1716;",
+        "1 vol."
+      ],
+      "coherence_score": 0.42102786898612976,
+      "sentence_count": 8
+    },
+    {
+      "text": "in-12, en deux par ties. 6° Sermoonen op de Feesidaegen, oft Heylighdaghen van het jaer 1726 ; 2 vol. in-12. Ces sermons sont encore estimés au jourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits.",
+      "start_char": 1644,
+      "end_char": 1883,
+      "sentences": [
+        "in-12, en deux par ties.",
+        "6°",
+        "Sermoonen op de Feesidaegen, oft",
+        "Heylighdaghen van het jaer",
+        "1726 ;",
+        "2 vol.",
+        "in-12.",
+        "Ces sermons sont encore estimés au jourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits."
+      ],
+      "coherence_score": 0.42589884996414185,
+      "sentence_count": 8
+    },
+    {
+      "text": "Eugène Coemans. Paquot, Mémoires, in-18, t. VIII, p. 53i. Sweertius, Neerologium, p. 75. 609 BACQUERE — BAD1US 610",
+      "start_char": 1886,
+      "end_char": 2002,
+      "sentences": [
+        "Eugène Coemans.",
+        "Paquot, Mémoires, in-18, t. VIII, p. 53i.",
+        "Sweertius, Neerologium, p. 75.",
+        "609 BACQUERE — BAD1US 610"
+      ],
+      "coherence_score": 0.6133989691734314,
+      "sentence_count": 4
+    }
+  ]
+}

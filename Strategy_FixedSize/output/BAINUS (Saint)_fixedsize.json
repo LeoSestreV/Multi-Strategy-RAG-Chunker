@@ -1,0 +1,56 @@
+{
+  "source_file": "BAINUS (Saint).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:06:31.237225",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAINUS (Saint), évêque de Thérouanne, puis abbé de Fontenelle, mort vers 729. La naissance et les premières années de saint Bain nous sont entièrement inconnues. Il était moine à l'abbaye de Fontenelle, quand il fut appelé, vers 685, à succéder à Draucius ou Drancion, évêque de Thérouanne. Après avoir gouverné son église pendant environ douze ans, il se démit de son siège, vers 697, et retourna à sa solitude de Pontenelle, où il fut élu abbé quelques années après; mais il renonça également bientôt à ces fonctions, autrefois importantes, et mourut simple moine. Il était honoré à Eontenelle le 22 juin. Le nom de ce saint se retrouve encore dans ceux de deux villages de son ancien diocèse, Baingahem et Bainghem, qui signifient tous deux demeure de Baimis.",
+      "start_char": 0,
+      "end_char": 762,
+      "sentences": [
+        "BAINUS (Saint), évêque de Thérouanne, puis abbé de Fontenelle, mort vers 729.",
+        "La naissance et les premières années de saint Bain nous sont entièrement inconnues.",
+        "Il était moine à l'abbaye de Fontenelle, quand il fut appelé, vers 685, à succéder à Draucius ou Drancion, évêque de Thérouanne.",
+        "Après avoir gouverné son église pendant environ douze ans, il se démit de son siège, vers 697, et retourna à sa solitude de Pontenelle, où il fut élu abbé quelques années après;",
+        "mais il renonça également bientôt à ces fonctions, autrefois importantes, et mourut simple moine.",
+        "Il était honoré à Eontenelle le 22 juin.",
+        "Le nom de ce saint se retrouve encore dans ceux de deux villages de son ancien diocèse, Baingahem et Bainghem, qui signifient tous deux demeure de Baimis."
+      ],
+      "coherence_score": 0.6948383450508118,
+      "char_count": 762
+    },
+    {
+      "text": "ancien diocèse, Baingahem et Bainghem, qui signifient tous deux demeure de Baimis. Toute la chronologie de saint Bain est très-incertaine et il est bien plus facile, comme le fait remarquer le savant Mabillon, de s'y perdre que d'en Suivre le fil interrompu. Eugene Coemnns. ActaSS. , t. IV, Junii, pp. 26-29. — Mabillon, Ann. Bcnedicl. Il, pas>sim. Id. Ada SS. ordin. S. Bcnedicl. , t. III. pp. 447-M9. — Mulbrancq, De âlorinis, t. I, lib. IV, passim.",
+      "start_char": 680,
+      "end_char": 1132,
+      "sentences": [
+        "Toute la chronologie de saint Bain est très-incertaine",
+        "et il est bien plus facile, comme le fait remarquer le savant Mabillon, de s'y perdre que d'en Suivre le fil interrompu.",
+        "Eugene Coemnns.",
+        "ActaSS.",
+        ", t. IV, Junii, pp. 26-29.",
+        "— Mabillon, Ann.",
+        "Bcnedicl.",
+        "Il, pas>sim.",
+        "Id.",
+        "Ada SS.",
+        "ordin.",
+        "S. Bcnedicl.",
+        ", t. III.",
+        "pp. 447-M9.",
+        "— Mulbrancq, De âlorinis, t. I, lib.",
+        "IV, passim."
+      ],
+      "coherence_score": 0.6630637645721436,
+      "char_count": 452
+    }
+  ]
+}

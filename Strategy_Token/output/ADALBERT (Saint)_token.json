@@ -1,0 +1,17 @@
+{
+  "source_file": "ADALBERT (Saint).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-18T13:12:30.766773",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 0,
+  "chunks": []
+}

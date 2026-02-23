@@ -1,0 +1,75 @@
+{
+  "source_file": "ANGELET (Charles-Franc╠ºois).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:35:36.799886",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "ANGELET (Charles-François), pianiste et compositeur de musique, dont le nom s'écrit aussi Engelet, naquit à Gand, le 18 novembre 1797, de Robert Angelet, organiste de l'église paroissiale de Notre- Dame-Saint-Pierre , et d'Angeline van Wichelen, sa femme. Sonpère lui enseigna les cléments de l'art musical et lui fit réaliser des progrès si rapides qu'à l'âge de sept ans, dit M. Fétis, dans \\a. Biographie Universelle des Musiciens, le jeune Angelet put se faire entendre sur le piano dans un grand concert. Après un concours, il fut, à dix-sept ans, nommé organiste de l'église de l'important bourg de Wetteren, près de Gand. Mais Angelet ne conserva pas longtemps cette position, nourrissant le désir de continuer ses études au Conservatoire de Paris.",
+      "start_char": 0,
+      "end_char": 755,
+      "sentences": [
+        "ANGELET (Charles-François), pianiste et compositeur de musique, dont le nom s'écrit aussi Engelet, naquit à Gand, le 18 novembre 1797, de Robert Angelet, organiste de l'église paroissiale de Notre- Dame-Saint-Pierre , et d'Angeline van Wichelen, sa femme.",
+        "Sonpère lui enseigna les cléments de l'art musical et lui fit réaliser des progrès si rapides qu'à l'âge de sept ans, dit M. Fétis, dans \\a.",
+        "Biographie",
+        "Universelle des Musiciens,",
+        "le jeune Angelet put se faire entendre sur le piano dans un grand concert.",
+        "Après un concours, il fut, à dix-sept ans, nommé organiste de l'église de l'important bourg de Wetteren, près de Gand.",
+        "Mais Angelet ne conserva pas longtemps cette position, nourrissant le désir de continuer ses études au Conservatoire de Paris."
+      ],
+      "coherence_score": 0.6585487723350525,
+      "char_count": 755
+    },
+    {
+      "text": "position, nourrissant le désir de continuer ses études au Conservatoire de Paris. Il s'y présenta, fut accepté, entra dans la classe de Zimmerman, obtint, en 1822, au concours un premier prix de piano et fut nommé répétiteur pour le même instrument. L'harmonie et l'accompagnement lui furent enseignés par Dourlen, et il acheva ses études en suivant avec succès un cours de composition donné par M. François Fétis. Bientôt après, Angelet quitta Paris, alla se fixer à Bruxelles pour y donner des leçons de piano et reçut, en 1829, le titre de Pianiste de la cour du roi des Pays-Bas. Il souffrait déjà à cette époque d'une maladie de poitrine que les fatigues du professorat augmentèrent encore.",
+      "start_char": 674,
+      "end_char": 1369,
+      "sentences": [
+        "Il s'y présenta, fut accepté, entra dans la classe de Zimmerman, obtint, en 1822, au concours un premier prix de piano et fut nommé répétiteur pour le même instrument.",
+        "L'harmonie et l'accompagnement lui furent enseignés par Dourlen, et il acheva ses études en suivant avec succès un cours de composition donné par M. François Fétis.",
+        "Bientôt après, Angelet quitta Paris, alla se fixer à Bruxelles pour y donner des leçons de piano et reçut, en 1829, le titre de Pianiste de la cour du roi des Pays-Bas.",
+        "Il souffrait déjà à cette époque d'une maladie de poitrine que les fatigues du professorat augmentèrent encore."
+      ],
+      "coherence_score": 0.6677106022834778,
+      "char_count": 695
+    },
+    {
+      "text": "époque d'une maladie de poitrine que les fatigues du professorat augmentèrent encore. Ce mal cruel l'enleva, le 20 décembre 1832, dans sa ville natale, où il s'était retiré quelque temps auparavant. Outre plusieurs compositions restées inédites, Angelet a publié, à Paris et à Bruxelles, vingt et un morceaux divers, dont treize pour piano seul, un pour piano à quatre mains, deux pour piano et violon, un grand trio pour piano, violon et violoncelle, trois morceaux de chant et une symphonie à grand orchestre, couronnée à Gand en 1820, dans le concours ouvert par la Société royale des beaux-arts. Angelet, dit M. Fétis, avait del'o- » riginalité dans les idées, écrivait avec » élégance et pureté. Cher. L. de Burbure. ANGELIS (Guill.",
+      "start_char": 1284,
+      "end_char": 2021,
+      "sentences": [
+        "Ce mal cruel l'enleva, le 20 décembre 1832, dans sa ville natale, où il s'était retiré quelque temps auparavant.",
+        "Outre plusieurs compositions restées inédites, Angelet a publié, à Paris et à Bruxelles, vingt et un morceaux divers, dont treize pour piano seul, un pour piano à quatre mains, deux pour piano et violon, un grand trio pour piano, violon et violoncelle, trois morceaux de chant et une symphonie à grand orchestre, couronnée à Gand en 1820, dans le concours ouvert par la Société royale des beaux-arts.",
+        "Angelet, dit M. Fétis, avait del'o- » riginalité dans les idées, écrivait avec » élégance et pureté.",
+        "Cher.",
+        "L. de Burbure.",
+        "ANGELIS (Guill."
+      ],
+      "coherence_score": 0.66241455078125,
+      "char_count": 737
+    },
+    {
+      "text": "idées, écrivait avec » élégance et pureté. Cher. L. de Burbure. ANGELIS (Guill. AB), professeur, évêque de Ruremonde, né à Bois-le-Duc (ancien Brabant), en 1583, mort en 1649. Voir EXGELEN (Guill. VAN).",
+      "start_char": 1942,
+      "end_char": 2144,
+      "sentences": [
+        "Cher.",
+        "L. de Burbure.",
+        "ANGELIS (Guill.",
+        "AB), professeur, évêque de Ruremonde, né à Bois-le-Duc (ancien Brabant), en 1583, mort en 1649.",
+        "Voir",
+        "EXGELEN (Guill.",
+        "VAN)."
+      ],
+      "coherence_score": 0.7341923713684082,
+      "char_count": 202
+    }
+  ]
+}

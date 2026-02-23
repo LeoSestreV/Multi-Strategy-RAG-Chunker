@@ -1,0 +1,75 @@
+{
+  "source_file": "AKEN (Nicolas VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:02:34.006760",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AKEN (Nicolas VAN) est cité. AKEN est à Gent, 1850.",
+      "start_char": 0,
+      "end_char": 488,
+      "sentences": [
+        "AKEN (Nicolas VAN).",
+        "Gent, 1850."
+      ],
+      "coherence_score": 0.5623980760574341,
+      "atomic_facts": [
+        "AKEN (Nicolas VAN) est cité.",
+        "AKEN est à Gent, 1850."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AKEN (Nicolas VAN) est dans une biographie. Une biographie des poètes néerlandais, par A.-J. Vander Aa (Nieuw biographisch woordenboek van nederlandsche dichters) est citée. Cette biographie cite AKEN comme l'auteur. AKEN est l'auteur du second li-151. AKEN possède le Renard flimand à la main du Renard ; Willems a démontré que AKEN n'est que le copiste du manuscrit du Renard provenant de la bibliothèque de William Heber, et actuellement déposé à la Bibliothèque royale à Bruxelles. Voyez les pages 353- ; Voyez les pages 371 de la seconde édition du Reinaert de Vos. Fin de rh. AKEN n'est pas à Paris.",
+      "start_char": 0,
+      "end_char": 503,
+      "sentences": [
+        "AKEN (Nicolas VAN).",
+        "Il est cité dans une biographie des poëtes néerlandais, par A.-J. Vander Aa (Nieuw biographisch",
+        "Woordenboek van nederlandsche dichters), comme l'auteur du second li-151",
+        "- ALAERS 152 vre du Renard flimand ;",
+        "mais Willems a démontré qu'il n'élait que le copiste du manuscrit du Renard provenant de la bibliothèque de William Heber , et actuellement déposé à la Bibliothèque royale à Bruxelles.",
+        "(Voyez pp. 353-",
+        "371 de la seconde édition du Reinaert deVos.",
+        ") rh.",
+        "niommoen."
+      ],
+      "coherence_score": 0.5229952335357666,
+      "atomic_facts": [
+        "AKEN (Nicolas VAN) est dans une biographie.",
+        "Une biographie des poètes néerlandais, par A.-J. Vander Aa (Nieuw biographisch woordenboek van nederlandsche dichters) est citée.",
+        "Cette biographie cite AKEN comme l'auteur.",
+        "AKEN est l'auteur du second li-151.",
+        "AKEN possède le Renard flimand à la main du Renard ;",
+        "Willems a démontré que AKEN n'est que le copiste du manuscrit du Renard provenant de la bibliothèque de William Heber, et actuellement déposé à la Bibliothèque royale à Bruxelles.",
+        "Voyez les pages 353- ;",
+        "Voyez les pages 371 de la seconde édition du Reinaert de Vos.",
+        "AKEN n'est pas à Paris."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Le second li-151 est attribué à AKEN.",
+      "start_char": 116,
+      "end_char": 188,
+      "sentences": [
+        "Woordenboek van nederlandsche dichters), comme l'auteur du second li-151"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Le second li-151 est attribué à AKEN."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

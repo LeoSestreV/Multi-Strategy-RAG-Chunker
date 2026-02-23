@@ -1,0 +1,62 @@
+{
+  "source_file": "BACKEREEL (Guillaume).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:40:30.681872",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BACKEREEL (Guillaume) est peintre de paysage. BACKEREEL (Guillaume) est né à An vers en 1570. BACKEREEL (Guillaume) est mort à Rome en 1600. Cet artiste fait un pèlerinage d'Italie. Cet artiste est comme son frère pendant ce pèlerinage. BACKEREEL (Guillaume) ne revient plus sa patrie. Sandrart cite BACKEREEL parmi les autres Backereel. BACKEREEL déployait un faste qui aurait perdu, si BACKEREEL's frère n'était venu à son secours. BACKEREEL's frère vint à son secours. Le Musée d'Anvers possède de BACKEREEL un Saint Félix.",
+      "start_char": 0,
+      "end_char": 386,
+      "sentences": [
+        "BACKEREEL (Guillaume), peintre de paysage, frère du précédent, né à An vers en 1570, mort à Rome en 1600.",
+        "Cet artiste fit sou pèlerinage d'Italie, comme son frère;",
+        "mais ne revit plus sa patrie.",
+        "Sandrart le cite parmi les autres Backereel.",
+        "On raconte que le faste qu'il dé ployait, l'aurait perdu, si son frère n'était venu à son secours.",
+        "Le Musée d'Anvers possède de lui un Saint Félix;"
+      ],
+      "coherence_score": 0.6713742613792419,
+      "atomic_facts": [
+        "BACKEREEL (Guillaume) est peintre de paysage.",
+        "BACKEREEL (Guillaume) est né à An vers en 1570.",
+        "BACKEREEL (Guillaume) est mort à Rome en 1600.",
+        "Cet artiste fait un pèlerinage d'Italie.",
+        "Cet artiste est comme son frère pendant ce pèlerinage.",
+        "BACKEREEL (Guillaume) ne revient plus sa patrie.",
+        "Sandrart cite BACKEREEL parmi les autres Backereel.",
+        "BACKEREEL déployait un faste qui aurait perdu, si BACKEREEL's frère n'était venu à son secours.",
+        "BACKEREEL's frère vint à son secours.",
+        "Le Musée d'Anvers possède de BACKEREEL un Saint Félix."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Celui de Bruxelles possède de même saint, ainsi qu'un Saint Antoine de Padoue portant l'enfant Jésus. Celui de Bruxelles possède un Vision du même saint. Celui de Bruxelles possède un Saint Antoine de Padoue. BACKEREEL est Siret.",
+      "start_char": 387,
+      "end_char": 503,
+      "sentences": [
+        "celui de Bruxelles, une Vision du même saint, ainsi qu'un Saint Antoine de Padoue portant l'enfant Jésus.",
+        "Siret."
+      ],
+      "coherence_score": 0.6084616780281067,
+      "atomic_facts": [
+        "Celui de Bruxelles possède de même saint, ainsi qu'un Saint Antoine de Padoue portant l'enfant Jésus.",
+        "Celui de Bruxelles possède un Vision du même saint.",
+        "Celui de Bruxelles possède un Saint Antoine de Padoue.",
+        "BACKEREEL est Siret."
+      ],
+      "proposition_count": 4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source_file": "ARTEVELDT (Andre╠ü VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:33:51.184263",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ARTEVELDT est peintre à Anvers en 1570. On peut voir ARTEVELDT.",
+      "start_char": 0,
+      "end_char": 53,
+      "sentences": [
+        "ARTEVELDT (André VAN), peintre à Anvers en 1570.",
+        "Voir"
+      ],
+      "coherence_score": 0.5409015417098999,
+      "atomic_facts": [
+        "ARTEVELDT est peintre à Anvers en 1570.",
+        "On peut voir ARTEVELDT."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

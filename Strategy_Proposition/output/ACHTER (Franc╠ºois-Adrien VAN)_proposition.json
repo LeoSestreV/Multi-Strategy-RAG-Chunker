@@ -1,0 +1,68 @@
+{
+  "source_file": "ACHTER (Franc╠ºois-Adrien VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:13:43.071580",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ACHTER (François-Adrien VAN) est écri vain calviniste. ACHTER (François-Adrien VAN) est né à Gand vers 1730. ACHTER (François-Adrien VAN) est mort en 1789. APRES ACHTER a fait de bonnes études. ACHTER a entré dans l'ordre de Saint-Au gustin à Gand, où il avait été élevé. ACHTER y fut professeur de rhétorique. ACHTER était connu comme un des meilleurs prédicateurs de la ville. ACHTER fut entraîné par une passion funeste, il quitta subitement le couvent et alla s'établir en Hollande. ACHTER embrassa la religion réformée à Schiedam, et ce fut à cette occasion qu'il publia, en faveur du calvinisme, un ouvrage in-4° de 162 pages, intitulé : Geloofsbelijdenis van Francisais Adrianus van Achter, augustynermonik en prediker te Gent, opentyk gedaen in la grande église ACHTER s'établit à Schiedam le 21 août 1754",
+      "start_char": 0,
+      "end_char": 702,
+      "sentences": [
+        "ACHTER (François-Adrien VAN)",
+        "mais, entraîné par une passion funeste, il quitta subitement le couvent et alla s'établir en Hollande.",
+        "A Schiedam, il embrassa la religion réformée, et ce fut à cette occasion qu'il publia, en faveur du calvinisme, un ouvrage in-4° de 162 pages, intitulé : Geloofsbelijdenis van Francisais Adrianus van Achter, augustynermonik en prediker te Gent, opentlyk gedaen in de groote kerk",
+        "te Schiedam, den 21 augustus 1754"
+      ],
+      "coherence_score": 0.5734802484512329,
+      "atomic_facts": [
+        "ACHTER (François-Adrien VAN) est écri vain calviniste.",
+        "ACHTER (François-Adrien VAN) est né à Gand vers 1730.",
+        "ACHTER (François-Adrien VAN) est mort en 1789.",
+        "APRES ACHTER a fait de bonnes études.",
+        "ACHTER a entré dans l'ordre de Saint-Au gustin à Gand, où il avait été élevé.",
+        "ACHTER y fut professeur de rhétorique.",
+        "ACHTER était connu comme un des meilleurs prédicateurs de la ville.",
+        "ACHTER fut entraîné par une passion funeste, il quitta subitement le couvent et alla s'établir en Hollande.",
+        "ACHTER embrassa la religion réformée à Schiedam, et ce fut à cette occasion qu'il publia, en faveur du calvinisme, un ouvrage in-4° de 162 pages, intitulé : Geloofsbelijdenis van Francisais Adrianus van Achter, augustynermonik en prediker te Gent, opentyk gedaen in la grande église",
+        "ACHTER s'établit à Schiedam le 21 août 1754"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ACHTER publia Rotterdam en 1755. ACHTER de Saint-Michel, à Gand, publia, à Anvers, en 1757, une réfutation de cet écrit sous le titre de : Dwalende rare buyten de arke van Noë, afgebeeld en personne de Fr. ACHTER est de Roomspriesier et religieus geworden litmaet der gezegde Gereformeerde Gemeente ACHTER Schie dam. Le livre est publié à Antwerpen, par la veuve de Petrus Jouret, en 1757, en in-4°, sur la page 672. ACHTER mourut à Weesp, petite ville près d'Amsterdam, où il remplit longtemps les fonctions de directeur du Gymnase. ACHTER est Pn. ACHTER est Blommaert.",
+      "start_char": 704,
+      "end_char": 1197,
+      "sentences": [
+        "Rotterdam, 1755.",
+        "Le curé de Saint-Michel, à Gand, publia, à Anvers, en 1757, une réfutation de cet écrit sous le titre de : Dwalende rare buyten de arke van Noë, afgebeeld in den persoon van Fr.",
+        "tot Schie dam.",
+        "Antwerpen, by de weduwe van Petrus Jouret, 1757, in-4°, p. 672.",
+        "Achter mourut à Weesp, petite ville près d'Amsterdam, où il remplit longtemps les fonctions de directeur du Gymnase.",
+        "Pn."
+      ],
+      "coherence_score": 0.5441964268684387,
+      "atomic_facts": [
+        "ACHTER publia Rotterdam en 1755.",
+        "ACHTER de Saint-Michel, à Gand, publia, à Anvers, en 1757, une réfutation de cet écrit sous le titre de : Dwalende rare buyten de arke van Noë, afgebeeld en personne de Fr.",
+        "ACHTER est de Roomspriesier et religieus geworden litmaet der gezegde Gereformeerde Gemeente",
+        "ACHTER Schie dam.",
+        "Le livre est publié à Antwerpen, par la veuve de Petrus Jouret, en 1757, en in-4°, sur la page 672.",
+        "ACHTER mourut à Weesp, petite ville près d'Amsterdam, où il remplit longtemps les fonctions de directeur du Gymnase.",
+        "ACHTER est Pn.",
+        "ACHTER est Blommaert."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "source_file": "BACKX (Rombaut).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:01:36.638485",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703. Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère. Il se fit surtout remarquer par sesprédications, qui, quoique plus brillantes que savantes ou profondes, lui valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle.",
+      "start_char": 0,
+      "end_char": 556,
+      "sentences": [
+        "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703.",
+        "Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère.",
+        "Il se fit surtout remarquer par sesprédications, qui, quoique plus brillantes que savantes ou profondes, lui valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle."
+      ],
+      "coherence_score": 0.713803231716156,
+      "char_count": 556
+    },
+    {
+      "text": "valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle. A la fin de sa vie (1696), il fut com promis dans les troubles religieux qui agitèrent les Pays-Bas sous le gouver nement de l'électeur Maximilien-Emmanuel de Bavière, et accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano. Backx présenta au conseil privé une requête justifica tive, qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites. Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans.",
+      "start_char": 475,
+      "end_char": 1063,
+      "sentences": [
+        "A la fin de sa vie (1696), il fut com promis dans les troubles religieux qui agitèrent les Pays-Bas sous le gouver nement de l'électeur Maximilien-Emmanuel de Bavière, et accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano.",
+        "Backx présenta au conseil privé une requête justifica tive, qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites.",
+        "Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans."
+      ],
+      "coherence_score": 0.6914156079292297,
+      "char_count": 588
+    },
+    {
+      "text": "Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans. Backx avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie; ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant : 1o Sermoonen op de Sondaeghen van het geheel jaer. 1709 (2me édition) , 1 vol. in-12. 2° Sermoonen op de Tiden Gebo den 1711 ; 3 vol. in-12. 3° Ver volg der Sermoonen op de Sondaeglien van lœt jaer 1712 ; 3 vol. in-12. 4° Ser moonen over de bekeeringh van den Sondaer. 1713; 4 vol. in-12. 5° Meditatien op het lyden van Onsen Salighmaeker J. C. 1716; 1 vol. in-12, en deux par ties. 6° Sermoonen op de Feesidaegen, oft Heylighdaghen van het jaer 1726 ; 2 vol. in-12.",
+      "start_char": 984,
+      "end_char": 1743,
+      "sentences": [
+        "Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans.",
+        "Backx avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie;",
+        "ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant :",
+        "1o Sermoonen op de Sondaeghen van het geheel jaer.",
+        "1709 (2me édition)",
+        ", 1 vol.",
+        "in-12.",
+        "2°",
+        "Sermoonen op de Tiden Gebo den",
+        "1711 ;",
+        "3 vol.",
+        "in-12.",
+        "3°",
+        "Ver",
+        "volg der Sermoonen op de Sondaeglien van lœt jaer",
+        "1712 ;",
+        "3 vol.",
+        "in-12.",
+        "4°",
+        "Ser moonen over de bekeeringh van den Sondaer.",
+        "1713;",
+        "4 vol.",
+        "in-12.",
+        "5°",
+        "Meditatien",
+        "op het lyden van Onsen Salighmaeker J. C. 1716;",
+        "1 vol.",
+        "in-12, en deux par ties.",
+        "6°",
+        "Sermoonen op de Feesidaegen, oft",
+        "Heylighdaghen van het jaer",
+        "1726 ;",
+        "2 vol.",
+        "in-12."
+      ],
+      "coherence_score": 0.4364556670188904,
+      "char_count": 759
+    },
+    {
+      "text": "Sermoonen op de Feesidaegen, oft Heylighdaghen van het jaer 1726 ; 2 vol. in-12. Ces sermons sont encore estimés au jourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits. Eugène Coemans. Paquot, Mémoires, in-18, t. VIII, p. 53i. Sweertius, Neerologium, p. 75. 609 BACQUERE — BAD1US 610",
+      "start_char": 1663,
+      "end_char": 1986,
+      "sentences": [
+        "in-12.",
+        "in-12.",
+        "in-12.",
+        "in-12.",
+        "Sermoonen op de Feesidaegen, oft",
+        "Heylighdaghen van het jaer",
+        "1726 ;",
+        "2 vol.",
+        "in-12.",
+        "Ces sermons sont encore estimés au jourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits.",
+        "Eugène Coemans.",
+        "Paquot, Mémoires, in-18, t. VIII, p. 53i.",
+        "Sweertius, Neerologium, p. 75.",
+        "609 BACQUERE — BAD1US 610"
+      ],
+      "coherence_score": 0.6155532598495483,
+      "char_count": 323
+    }
+  ]
+}

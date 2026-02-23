@@ -1,0 +1,1295 @@
+{
+  "source_file": "AYNSCOM (Franc╠ºois-Xavier).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:37:52.706381",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 47,
+  "chunks": [
+    {
+      "text": "AYNSCOM (François-Xavier) naquit à Anvers en 1624. AYNSCOM publia l'ouvrage dans lequel il entreprit de défendre, ainsi que l'avait déjà fait le père Sarapa, la proposition er ronée du fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle en l'an 1656. AYNSCOM publia un recueil de ma thématiques dans lequel il renfermait plusieurs vérités nouvelles. Si AYNSCOM n'avait eu qu'à faire valoir le nombre et l'importance de vérités nou velles que renfermait ce recueil de ma thématiques, d'un des savants les plus ingénieux de cette époque, sa tâche eût été facile. AYNSCOM prétendait soutenir une proposition er ronée dont plusieurs géomètres démon traient la fausseté. Ce qui aujourd'hui, grâce à la marche des sciences, se trouve pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés. Il est juste de recon naître que cela s'applique à la proposition er ronée du fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle. AYNSCOM admirateurs talent Grégoire de Saint-Vincent nombreux furent. ceux qui croyaient qu'il s'était trompé sur la question de la qua drature du cercle attaques d'au tant plus vives furent. AYNSCOM en trepit, en 1656, répondre aux plus habiles fut. neuf ans après la publication du grand ouvrage de Grégoire de Saint-577 AYNSCOM furent.",
+      "start_char": 0,
+      "end_char": 1403,
+      "sentences": [
+        "AYNSCOM (François-Xavier), d'ori gine anglaise, naquit à Anvers en 1624, et mourut dans la même ville, âgé de trente-six ans seulement.",
+        "Ce fut en 1656 qu'il publia l'ouvrage dans lequel il entreprit de défendre, ainsi que l'avait déjà fait le père Sarapa, le fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle.",
+        "Sa tâche eût été facile, s'il n'avait eu qu'à faire valoir le nombre et l'importance de vérités nou velles que renfermait ce recueil de ma thématiques, d'un des savants les plus ingénieux de cette époque ;",
+        "mais il prétendait soutenir une proposition er ronée dont plusieurs géomètres démon traient la fausseté.",
+        "Il est juste de recon naître, d'ailleurs, que ce qui aujourd'hui, grâce à la marche des sciences, se trouve pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés.",
+        "Les admirateurs du talent de Grégoire de Saint-Vincent étaient nombreux ;",
+        "mais les attaques de ceux qui croyaient qu'il s'était trompé sur la question de la qua drature du cercle n'en furent que d'au tant plus vives.",
+        "Le père Aynscom en treprit, en 1656, de répondre aux plus habiles.",
+        "Neuf ans après la publication du grand ouvrage de Grégoire de Saint-577 AYNSCOM"
+      ],
+      "coherence_score": 0.7062937021255493,
+      "atomic_facts": [
+        "AYNSCOM (François-Xavier) naquit à Anvers en 1624.",
+        "AYNSCOM publia l'ouvrage dans lequel il entreprit de défendre, ainsi que l'avait déjà fait le père Sarapa, la proposition er ronée du fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle en l'an 1656.",
+        "AYNSCOM publia un recueil de ma thématiques dans lequel il renfermait plusieurs vérités nouvelles.",
+        "Si AYNSCOM n'avait eu qu'à faire valoir le nombre et l'importance de vérités nou velles que renfermait ce recueil de ma thématiques, d'un des savants les plus ingénieux de cette époque, sa tâche eût été facile.",
+        "AYNSCOM prétendait soutenir une proposition er ronée dont plusieurs géomètres démon traient la fausseté.",
+        "Ce qui aujourd'hui, grâce à la marche des sciences, se trouve pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés. Il est juste de recon naître que cela s'applique à la proposition er ronée du fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle.",
+        "AYNSCOM admirateurs talent Grégoire de Saint-Vincent nombreux furent.",
+        "ceux qui croyaient qu'il s'était trompé sur la question de la qua drature du cercle attaques d'au tant plus vives furent.",
+        "AYNSCOM en trepit, en 1656, répondre aux plus habiles fut.",
+        "neuf ans après la publication du grand ouvrage de Grégoire de Saint-577 AYNSCOM furent."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM mourut dans la même ville, âgé de trente-six ans seulement. AYNSCOM commença de bonne heure la carrière scientifique. AYNSCOM avait dès l'âge de quatorze ans travaillé dans l'ordre des Jésuites. AYNSCOM devint ensuite professeur de belles-lettres et de sciences mathématiques. AYNSCOM AYTONA. AYNSCOM essaya de combattre les objections qu'ils opposaient à ses arguments. AYNSCOM plein de confiance, il ne songea nullement à écarter les difficultés : AYNSCOM dit-il, soîidius reliquis, versatisunt clariss. AYNSCOM est Dominus Christianus Hugenius , eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun AYNSCOM est Leotaudus S. I.",
+      "start_char": 0,
+      "end_char": 1752,
+      "sentences": [
+        "AYNSCOM (François-Xavier), d'ori gine anglaise, naquit à Anvers en 1624, et mourut dans la même ville, âgé de trente-six ans seulement.",
+        "Il avait com mencé de bonne heure la carrière scien tifique ;",
+        "dès l'âge de quatorze ans il en tra dans l'ordre des Jésuites.",
+        "- AYTONA",
+        ", il essaya de combattre les objections qu'ils opposaient à ses arguments.",
+        "Plein de confiance, il ne songea nullement à écarter les difficultés :",
+        "Quâ in re, dit-il, soîidius reliquis, versatisunt clariss.",
+        "Dominus Christianus Hugenius , eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun",
+        "Leotaudus S. I."
+      ],
+      "coherence_score": 0.6261577606201172,
+      "atomic_facts": [
+        "AYNSCOM mourut dans la même ville, âgé de trente-six ans seulement.",
+        "AYNSCOM commença de bonne heure la carrière scientifique.",
+        "AYNSCOM avait dès l'âge de quatorze ans travaillé dans l'ordre des Jésuites.",
+        "AYNSCOM devint ensuite professeur de belles-lettres et de sciences mathématiques.",
+        "AYNSCOM AYTONA.",
+        "AYNSCOM essaya de combattre les objections qu'ils opposaient à ses arguments.",
+        "AYNSCOM plein de confiance, il ne songea nullement à écarter les difficultés :",
+        "AYNSCOM dit-il, soîidius reliquis, versatisunt clariss.",
+        "AYNSCOM est Dominus Christianus Hugenius , eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun",
+        "AYNSCOM est Leotaudus S. I."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "578 Vincent. AYNSCOM p. 26. (2 Ambroise Spinola. (5) Lettres au roi et au comte-duc des G avril et 24 juillet 1650. AYNSCOM écrivit au comte-duc du 24 juillet 1630. AYNSCOM rent d'instructions à ses généraux ni à ses gouverneurs : si quelquefois il le fit, ce fut dans des cas tout à fait particuliers et pour des entreprises qu'il avait préparées de longue main (1). AYNSCOM firet dans certains cas, il donna des instructions à ses généraux ou à ses gouverneurs (1). AYNSCOM garda le généralat de l'armée navale de Flandre en quittant les Pays-Bas (3). Le roi commit AYNSCOM pour le suppléer dans ce poste pendant son absence au mois de mars 1630 (2) À la mort de l'illustre guerrier, survenue quelques mois après, le roi conféra à AYNSCOM la charge qui était devenue vacante (3).",
+      "start_char": 1413,
+      "end_char": 10908,
+      "sentences": [
+        "578 Vincent",
+        "p. 26.",
+        "Enfin il fit sentir au comte-duc les conséquences fâcheuses qui pouvaient résulter des restrictions auxquelles étaient soumis les pouvoirs des généraux et des ministres du roi à Bruxelles, obligés d'attendre des ordres de Madrid, qui n'arrivaient qu'après six semaines ou deux mois, dans des affaires dont le succès dépendait d'une résolution prompte : » Les Romains, comme vous » le savez, lui écrivit-il, jamais ne donnèaronsejan que nos hechen y les ofrercen assistencia: para elto : y puedo asegurar a V. E. que nu conozco ά ninguno de quien no me parezea que se pueda hazer tanta confianza como de qualquicra de nosotros (Lettre du 5 décembre 1629.) (2 Ambroise Spinola. (5) Lettres au roi et au comte-duc des G avril et 24 juillet 1650.",
+        "Lettre au comte-duc du 24 juillet 1630.",
+        "581 ΑΥΤΟΝΑ 582 » rent d'instructions à leurs généraux ni à « leurs gouverneurs : si quelquefois ils le » firent, ce fut dans des cas tout à fait par li ticuliers et pour des entreprises qu'ils » avaient préparées de longue main (1).",
+        "» En quittant les Pays-Bas, Spinola avait gardé le généralat de l'armée navale de Flandre.",
+        "Au mois de mars 1630, le roi commit le marquis d'Aytona pour le suppléer dans ce poste pendant son ab sence (2), et, à la mort de l'illustre guer rier , survenue quelques mois après, il lui conféra la charge devenue va cante (3)."
+      ],
+      "coherence_score": 0.6303666234016418,
+      "atomic_facts": [
+        "578 Vincent.",
+        "AYNSCOM p. 26.",
+        "(2 Ambroise Spinola.",
+        "(5) Lettres au roi et au comte-duc des G avril et 24 juillet 1650.",
+        "AYNSCOM écrivit au comte-duc du 24 juillet 1630.",
+        "AYNSCOM rent d'instructions à ses généraux ni à ses gouverneurs : si quelquefois il le fit, ce fut dans des cas tout à fait particuliers et pour des entreprises qu'il avait préparées de longue main (1).",
+        "AYNSCOM firet dans certains cas, il donna des instructions à ses généraux ou à ses gouverneurs (1).",
+        "AYNSCOM garda le généralat de l'armée navale de Flandre en quittant les Pays-Bas (3).",
+        "Le roi commit AYNSCOM pour le suppléer dans ce poste pendant son absence au mois de mars 1630 (2)",
+        "À la mort de l'illustre guerrier, survenue quelques mois après, le roi conféra à AYNSCOM la charge qui était devenue vacante (3)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM est geometra egregius : qui licet spe sua fahi, et scopum quem spectabant unie? AYNSCOM est minime attigere ut segnentes edocebunt libri ea certè in re geometrica versati sunt methodo quœ geometras dicet. Quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté. AYNSCOM, quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté. AYNSCOM exposa clairement toutes les difficultés de cette importante question. AYNSCOM fit cela avec tous les égards que méritait le talent éminent du géomètre brugeois. Nostrâ sanè œtate, paucisque abhinc annis vir Clariss. D. Gregorius à Sancto Vincentio demanda avec insistance et une nouvelle méthode qu'il agressa, et il croyait avoir démontré la même se propemodum AYNSCOM démonstrations absolvkse AYNSCOM a émis de grandes quantités de livres, après avoir écrit déjà mes théorèmes AYNSCOM travaille plus soigneusement sur (ceux-ci), si ce qu'il entendait pouvait être obtenu, au moins avec la gravité de moi",
+      "start_char": 1753,
+      "end_char": 2922,
+      "sentences": [
+        "Geometra egregius : qui licet spe sua fahi, et scopum quem spectabant unie?",
+        ", minime attigere, ut segnentes edocebunt libri, eâ certè in re geometricâ versati sunt methodo, quœ geometras dicet (1).",
+        "Quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté.",
+        "Le savant hollandais avait exposé clairement toutes les difficultés de cette importante question : il l'avait fait avec tous les égards que méritait le talent éminent du géomètre brugeois :",
+        "Nostrâ sanè œtate, paucisque abhinc annis vir Clariss.",
+        "D. Gregorius à Sancto Vincentio, de quo mild deinceps dicendum restât, exqnisitâ prorsus novâque metligdo utramque quadraiuram aggressus est, et credidit eâdem se propemodum",
+        "démonstrations absolvkse",
+        "At ego cum amplissima quœ de liisce volumina emisit, perscriptis jam",
+        "tlieorematis meis, diligentius evolverem (cei"
+      ],
+      "coherence_score": 0.5970747470855713,
+      "atomic_facts": [
+        "AYNSCOM est geometra egregius : qui licet spe sua fahi, et scopum quem spectabant unie?",
+        "AYNSCOM est minime attigere ut segnentes edocebunt libri ea certè in re geometrica versati sunt methodo quœ geometras dicet.",
+        "Quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté.",
+        "AYNSCOM, quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté.",
+        "AYNSCOM exposa clairement toutes les difficultés de cette importante question. AYNSCOM fit cela avec tous les égards que méritait le talent éminent du géomètre brugeois.",
+        "Nostrâ sanè œtate, paucisque abhinc annis vir Clariss.",
+        "D. Gregorius à Sancto Vincentio demanda avec insistance et une nouvelle méthode qu'il agressa, et il croyait avoir démontré la même se propemodum",
+        "AYNSCOM démonstrations absolvkse",
+        "AYNSCOM a émis de grandes quantités de livres, après avoir écrit déjà mes théorèmes",
+        "AYNSCOM travaille plus soigneusement sur (ceux-ci), si ce qu'il entendait pouvait être obtenu, au moins avec la gravité de moi"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM commence dans les quatre-vingt-sept premières pages de son ouvrage les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter. AYNSCOM commence par l'autenr et établit dans les quatre-vingt-sept premières pages de son ouvrage les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter. AYNSCOM commence par l'autenr et établit les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter dans les quatre-vingt-sept premières pages de son ouvrage. AYNSCOM commence par le père Mersenne et démontre fort bien que ses objections ne sont pas valables et qu'il s'est trompé dans son argumentation. AYNSCOM commence par le père Mersenne et démontre fort bien que les objections de celui-ci ne sont pas valables et qu'il s'est trompé dans son argumentation. si quelqu'un travaille plus soigneusement sur (ceux-ci) si ce qu'il entendait pouvait être obtenu, au moins avec la gravité de moi AYNSCOM comprehendit finaliter, magis subtilitate quam successu rem arduam fuisse, ratione quoque repertum est. AYNSCOM clarissime demonstravit",
+      "start_char": 1828,
+      "end_char": 3127,
+      "sentences": [
+        ", minime attigere, ut segnentes edocebunt libri, eâ certè in re geometricâ versati sunt methodo, quœ geometras dicet (1).",
+        "L'autenr commence par établir, dans les quatre-vingt-sept premières pages de son ouvrage, les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter.",
+        "Il commence par le père Mersenne, et démontre fort bien que ses objections ne sont pas valables et qu'il s'est trompé dans son argumentation.",
+        "tus",
+        ", si quod intenderat obtineret, saltem gravitatis me",
+        "centra exldbiturum), intellexi tandem, majori svbtilitate quam successu rem arduam tevtatam fuisse, ratione quoque repertâ",
+        "clarissimè ostendi"
+      ],
+      "coherence_score": 0.5657065510749817,
+      "atomic_facts": [
+        "AYNSCOM commence dans les quatre-vingt-sept premières pages de son ouvrage les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter.",
+        "AYNSCOM commence par l'autenr et établit dans les quatre-vingt-sept premières pages de son ouvrage les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter.",
+        "AYNSCOM commence par l'autenr et établit les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter dans les quatre-vingt-sept premières pages de son ouvrage.",
+        "AYNSCOM commence par le père Mersenne et démontre fort bien que ses objections ne sont pas valables et qu'il s'est trompé dans son argumentation.",
+        "AYNSCOM commence par le père Mersenne et démontre fort bien que les objections de celui-ci ne sont pas valables et qu'il s'est trompé dans son argumentation.",
+        "si quelqu'un",
+        "travaille plus soigneusement sur (ceux-ci)",
+        "si ce qu'il entendait pouvait être obtenu, au moins avec la gravité de moi",
+        "AYNSCOM comprehendit finaliter, magis subtilitate quam successu rem arduam fuisse, ratione quoque repertum est.",
+        "AYNSCOM clarissime demonstravit"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM posséda confiance. Je » puis assurer d'ailleurs Votre Excellence » que je n'en connais aucun dans lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1) AYNSCOM eussent été écoutés, les Belges n'auraient pas supporté im patiemment la domination espagnole. Le gouvernement n'aurait pas eu, quel que temps après, à déjouer une conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse. AYNSCOM donna à la cour de Madrid un au tre conseil non moins judicieux : c'était de renvoyer aux Pays-Bas le marquis de los Balbases. Ce départ avait été le signal des revers des armes espagno les. ou, au moins, d'y confier le com mandement des troupes à quelque géné ral de renom, entre les mains duquel fût concentrée toute l'autorité militaire : car la division de cette autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients. AYNSCOM fit sentir au comte-duc les conséquences fâcheuses qui pouvaient résulter des restrictions auxquelles étaient soumis les pouvoirs des généraux et des ministres du roi à Bruxelles. obligés d'attendre des ordres de Madrid, qui n'arrivaient qu'après six semaines ou deux mois, dans des affaires dont le succès dépendait d'une résolution prompte : » Les Romains, comme vous » le savez, lui écrivit-il, jamais ne donnèaronsejan que nos hechen y les ofrercen assistencia: para elto : y puedo asegurar a V. E. que nu conozco ά ninguno de quien no me parezea que se pouvait hazer tanta confianza como de qualquicra de nosotros (Lettre du 5 décembre 1629.) Cette marque de sa confiance, le roi ajouta une grâce spéciale : dans une cédule signée de sa main, il promit à AYNSCOM d'honorer sa maison de la grandesse le même jour qu'il l'accorderait à d'autres (4).",
+      "start_char": 3128,
+      "end_char": 11110,
+      "sentences": [
+        "posse confido.",
+        "Je » puis assurer d'ailleurs Votre Excellence » que je n'en connais aucun dans lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1).",
+        "Si ces sages avis eussent été écoutés, les Belges n'auraient pas supporté aussi im patiemment la domination espagnole, et le gouvernement n'aurait pas eu, quel que temps après, à déjouer une conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse.",
+        "Ay tona donna à la cour de Madrid un au tre conseil non moins judicieux : c'était de renvoyer aux Pays-Bas le marquis de los Balbases (2) dont le départ avait été le signal des revers des armes espagno les (3), ou, au moins, d'y confier le com mandement des troupes à quelque géné ral de renom, entre les mains duquel fût concentrée toute l'autorité militaire : car la division de cette autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients (4).",
+        "Enfin il fit sentir au comte-duc les conséquences fâcheuses qui pouvaient résulter des restrictions auxquelles étaient soumis les pouvoirs des généraux et des ministres du roi à Bruxelles, obligés d'attendre des ordres de Madrid, qui n'arrivaient qu'après six semaines ou deux mois, dans des affaires dont le succès dépendait d'une résolution prompte : » Les Romains, comme vous » le savez, lui écrivit-il, jamais ne donnèaronsejan que nos hechen y les ofrercen assistencia: para elto : y puedo asegurar a V. E. que nu conozco ά ninguno de quien no me parezea que se pueda hazer tanta confianza como de qualquicra de nosotros (Lettre du 5 décembre 1629.) (2 Ambroise Spinola. (5) Lettres au roi et au comte-duc des G avril et 24 juillet 1650.",
+        "A cette marque de sa confiance il ajouta une grâce spéciale : dans une cédule signée de sa main, il promit à Aytona d'honorer sa maison de la grandesse le même jour qu'il l'accorderait à d'au tres (4)."
+      ],
+      "coherence_score": 0.6979778409004211,
+      "atomic_facts": [
+        "AYNSCOM posséda confiance.",
+        "Je » puis assurer d'ailleurs Votre Excellence » que je n'en connais aucun dans lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1)",
+        "AYNSCOM eussent été écoutés, les Belges n'auraient pas supporté im patiemment la domination espagnole.",
+        "Le gouvernement n'aurait pas eu, quel que temps après, à déjouer une conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse.",
+        "AYNSCOM donna à la cour de Madrid un au tre conseil non moins judicieux : c'était de renvoyer aux Pays-Bas le marquis de los Balbases.",
+        "Ce départ avait été le signal des revers des armes espagno les.",
+        "ou, au moins, d'y confier le com mandement des troupes à quelque géné ral de renom, entre les mains duquel fût concentrée toute l'autorité militaire : car la division de cette autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients.",
+        "AYNSCOM fit sentir au comte-duc les conséquences fâcheuses qui pouvaient résulter des restrictions auxquelles étaient soumis les pouvoirs des généraux et des ministres du roi à Bruxelles.",
+        "obligés d'attendre des ordres de Madrid, qui n'arrivaient qu'après six semaines ou deux mois, dans des affaires dont le succès dépendait d'une résolution prompte : » Les Romains, comme vous » le savez, lui écrivit-il, jamais ne donnèaronsejan que nos hechen y les ofrercen assistencia: para elto : y puedo asegurar a V. E. que nu conozco ά ninguno de quien no me parezea que se pouvait hazer tanta confianza como de qualquicra de nosotros (Lettre du 5 décembre 1629.)",
+        "Cette marque de sa confiance, le roi ajouta une grâce spéciale : dans une cédule signée de sa main, il promit à AYNSCOM d'honorer sa maison de la grandesse le même jour qu'il l'accorderait à d'autres (4)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ces mots, qui se trouvent dans l'introduction du second volume de Huyghens, page 313 de l'édition (1) Franeisci sont AYNSCOMs. AYNSCOM Anno IG.'iG. l'clil in-f • île 182 pnges. AYNSCOM est à Paris le 182ème année de l'ère géométrique AYNSCOM (2 Bcrni) AYNSCOM est de Castilla, en l'an 1700. AYNSCOM est dans AYNSCOM est sur la feuille AYNSCOM est à la position . 176. — AYNSCOM, Aparato para la corniOCR. AYNSCOM est IUT.",
+      "start_char": 3143,
+      "end_char": 3655,
+      "sentences": [
+        "Ces mots, qui se trouvent dans l'introduction du second volume de Huyghens, page 313 de l'édi- (1) Franeisci",
+        "Anno IG.'iG. l'clil in-f • île 182 pnges.",
+        "(2 Bcrni",
+        ", Tilulos de Castilla, 1700 ;",
+        "in",
+        "fol",
+        ", |>. 176. —",
+        "Antonio Itumos, Aparato para la corniOCR.",
+        "IUT."
+      ],
+      "coherence_score": 0.5384930968284607,
+      "atomic_facts": [
+        "Ces mots, qui se trouvent dans l'introduction du second volume de Huyghens, page 313 de l'édition (1) Franeisci sont AYNSCOMs.",
+        "AYNSCOM Anno IG.'iG. l'clil in-f • île 182 pnges.",
+        "AYNSCOM est à Paris le 182ème année de l'ère géométrique",
+        "AYNSCOM (2 Bcrni)",
+        "AYNSCOM est de Castilla, en l'an 1700.",
+        "AYNSCOM est dans",
+        "AYNSCOM est sur la feuille",
+        "AYNSCOM est à la position . 176. —",
+        "AYNSCOM, Aparato para la corniOCR.",
+        "AYNSCOM est IUT."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Xaverii est AYNSCOM. AYNSCOM est Aynscom. AYNSCOM est la date que M. Weiss, dans la DiograpliieMichaud, nssigne sa nuissance Nous ne savons sur quelle autorité. On remarquera, toutefois, dans la suite de cette notice, qu'au mois de juillet 1630, Aytona accusait sculemcntquarantetrois ans, tandis que, si la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés. L'Espagne, engagée par son système potique dans des guerres en Italie, en Allemagne, aux Pays-Bas, aux Indes, qui épuisaient son trésor, ne payait pas ses ambassadeurs à Aytona. AYNSCOM, qui depuis le décès de son père, avait pris le titre de marquis d'Aytona, par lequel nous l'appellerons maintenant, sollicita, à différentes reprises et en des termes pressants, son rappel, ne pouvant supporter davantage les dépenses auxquelles sa position l'obligeait. IL a enfin obtenu au mois de septembre 1629, et il se disposait à partir pour l'Italie, quand un courrier lui apporta l'ordre du roi d'aller remplacer, à Bruxelles, le cardinal de la Cueva, qui le représentait auprès de l'infante Isabelle, et qui s'était attiré l'animadversion générale par sa hauteur et son arrogance. AYNSCOM arriva à Bruxelles le 11 novembre. La charge des ambassadeurs d'Espagne à la cour de l'Infante consistait à éclairer cette princesse de leurs conseils, à informer le roi et ses ministres de la situation des affaires aux Pays-Bas, à exercer une sorte d'autorité sur les Espagnols qui remplissaient dans ces provinces des fonctions civiles ou militaires, à diriger, à surveiller l'emploi de l'argent qui était envoyé de la Péninsule : elle exigeait de l'activité, la connaissance des hommes et des choses, de la prudence, de la fermeté unie à de la modération.",
+      "start_char": 3252,
+      "end_char": 7205,
+      "sentences": [
+        "Xaverii",
+        "Aynscom,",
+        "C'est la date que M. Weiss, dans la DiograpliieMichaud, nssigne ù sa nuissance",
+        ", nous ne savons sur quelle autorité.",
+        "On remarquera,toutefois, dans la suite de cette notice, qu'au mois de juillet 1630, Aytona accusait sculemcntquarantetrois ans, tandis que, si la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés.",
+        "« 49579 ΑΥΤΟΝΑ 580 L'Espagne, engagée par son système potique dans des guerres en Italie, en Al lemagne, aux Pays-Bas, aux Indes, qui épuisaient son trésor, ne payait pas ses ambassadeurs ;",
+        "Moncada, qui, depuis le décès de son père, avait pris le titre de marquis d'Aytona, par lequel nous le dé signerons maintenant, sollicita, à diffé rentes reprises et en des termes pressants, son rappel, ne pouvant supporter davan tage les dépenses auxquelles sa position l'obligeait.",
+        "Il l'avait enfin obtenu au mois de septembre 1629, et il se disposait à partir pour l'Italie, quand un courrier lui apporta l'ordre du roi d'aller remplacer, à Bruxelles, le cardinal de la Cueva, qui le représentait auprès de l'infante Isa belle, et qui s'était attiré l'animadversion générale par sa hauteur et son arrogance.",
+        "Il arriva à Bruxelles le 11 novembre.",
+        "La charge des ambassadeurs d'Espagne à la cour de l'Infante consistait à éclai rer cette princesse de leurs conseils, à informer le roi et ses ministres de la si tuation des affaires aux Pays-Bas, à exercer une sorte d'autorité sur les Es pagnols qui remplissaient dans ces pro vinces des fonctions civiles ou militaires, à diriger, à surveiller l'emploi de l'argent qui était envoyé de la Péninsule : elle exigeait de l'activité, la connaissance des hommes et des choses, de la prudence, de la fermeté unie à de la modération."
+      ],
+      "coherence_score": 0.7067489624023438,
+      "atomic_facts": [
+        "Xaverii est AYNSCOM.",
+        "AYNSCOM est Aynscom.",
+        "AYNSCOM est la date que M. Weiss, dans la DiograpliieMichaud, nssigne sa nuissance",
+        "Nous ne savons sur quelle autorité.",
+        "On remarquera, toutefois, dans la suite de cette notice, qu'au mois de juillet 1630, Aytona accusait sculemcntquarantetrois ans, tandis que, si la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés.",
+        "L'Espagne, engagée par son système potique dans des guerres en Italie, en Allemagne, aux Pays-Bas, aux Indes, qui épuisaient son trésor, ne payait pas ses ambassadeurs à Aytona.",
+        "AYNSCOM, qui depuis le décès de son père, avait pris le titre de marquis d'Aytona, par lequel nous l'appellerons maintenant, sollicita, à différentes reprises et en des termes pressants, son rappel, ne pouvant supporter davantage les dépenses auxquelles sa position l'obligeait.",
+        "IL a enfin obtenu au mois de septembre 1629, et il se disposait à partir pour l'Italie, quand un courrier lui apporta l'ordre du roi d'aller remplacer, à Bruxelles, le cardinal de la Cueva, qui le représentait auprès de l'infante Isabelle, et qui s'était attiré l'animadversion générale par sa hauteur et son arrogance.",
+        "AYNSCOM arriva à Bruxelles le 11 novembre.",
+        "La charge des ambassadeurs d'Espagne à la cour de l'Infante consistait à éclairer cette princesse de leurs conseils, à informer le roi et ses ministres de la situation des affaires aux Pays-Bas, à exercer une sorte d'autorité sur les Espagnols qui remplissaient dans ces provinces des fonctions civiles ou militaires, à diriger, à surveiller l'emploi de l'argent qui était envoyé de la Péninsule : elle exigeait de l'activité, la connaissance des hommes et des choses, de la prudence, de la fermeté unie à de la modération."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM Anlverpiani b soriclale Le comte de Styrum, à la tête de soixante-dix françois. L'an M.DC.XXXIII. est une année. La Gazette de France, ann., est un journal annuel. AYNSCOM mourut à Paris le 13 avril 1655. AYNSCOM écrivit une lettre à Olivarès le 13 avril 1655. Le baron de Balançon put dire que S85 AYNSCOM passa 586 compagnies de cavalerie hollandaise du côté de Buremonde. AYNSCOM entra à Stevensweert, le fortifia, renforça la garnison de Gueldre et occupa le château de Montfort. AYNSCOM capitula à Rhinberg le 3 juin. AYTONA déjoua tous les projets de Frédéric-Henri.",
+      "start_char": 3269,
+      "end_char": 19907,
+      "sentences": [
+        "Anlverpiani b soriclale",
+        "Ayant délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi, il se détermina pour le pre mier : il marcha, le 15 mai, vers la Meuse, qu'ilpassa près de Maeseyck, tandis que le comte de Styrum,à la tête de soixante-dix françois.",
+        "L'an M.DC.XXXIII.",
+        "Gazette de France, ann.",
+        "1655, n° 37.—",
+        "Lellre d'Ay tona au comte-duc d'Olivarès, du 13 avril 1655.",
+        "S85 ΑΥΤΟΝΑ 586 compagnies de cavalerie hollandaise, dis putait ce passage au baron de Balançon du côté de Buremonde.",
+        "Il entra dans Stevensweert, qu'il fortifia, renforça la garnison de Gueldre et occupa le château de Montfort ;",
+        "mais, pendant ce temps, le gouverneur de Rhinberg avait capitulé (3 juin).",
+        "Le reste de la campagne se passa en marches et contre-marches des deux armées: par l'habileté de ses dispo sitions et la promptitude de ses mouve ments, Aytona déjoua tous les projets de Frédéric-Henri, quoique celui-ci eût reçu un renfort de trois à quatre mille"
+      ],
+      "coherence_score": 0.6213974356651306,
+      "atomic_facts": [
+        "AYNSCOM Anlverpiani b soriclale",
+        "Le comte de Styrum, à la tête de soixante-dix françois.",
+        "L'an M.DC.XXXIII. est une année.",
+        "La Gazette de France, ann., est un journal annuel.",
+        "AYNSCOM mourut à Paris le 13 avril 1655.",
+        "AYNSCOM écrivit une lettre à Olivarès le 13 avril 1655.",
+        "Le baron de Balançon put dire que S85 AYNSCOM passa 586 compagnies de cavalerie hollandaise du côté de Buremonde.",
+        "AYNSCOM entra à Stevensweert, le fortifia, renforça la garnison de Gueldre et occupa le château de Montfort.",
+        "AYNSCOM capitula à Rhinberg le 3 juin.",
+        "AYTONA déjoua tous les projets de Frédéric-Henri."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM exposilio ac drdnclio gcumetrira quadralurarum eirculi, R. P Grcgorii a S. Vinrtnlio,eui pramiltilur liber de naturà cl nffectionibu» ralionwn ac que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela AYNSCOM n'arriva pas ce jour du vivant du marquis : la promesse de Philippe IV eut son effet en 1640 seulement. Les armes espagnoles suivirent, en 1632, un nouvel et grave échec : le marquis de Santa Cruz, que, l'année précédente, le roi avait appelé à commander ses troupes dans les Pays- Bas, ne put empêcher le prince d'Orange Frédéric-Henri de prendre Maestricht (22 août) la trahison du comte Henri de Bergh (voir ce nom) lui ouvrit les portes de Ruremonde et de Venlo. La clameur fut universelle contre l'impéritie du général espagnol qui sollicita lui-même sa démission. Phi lippe IV nomma à sa place le marquis d'Aytona en lui conservant son caractère d'ambassadeur (6) AYNSCOM dut fut capitaine général de l'armée navale de Flandre, dans laquelle Los Romanos, señor, corno V. E. save, nunca dicroti instruction à ses generales et governateurs ,· y si alguna vez la dieron, fuė en casos muy premeditados et particuliers (Lettre du 18 janvier 1631.)",
+      "start_char": 3297,
+      "end_char": 12119,
+      "sentences": [
+        ", exposilio ac drdnclio gcumetrira quadralurarum eirculi, R. P Grcgorii a S. Vinrtnlio,eui pramiltilur liber de naturà",
+        "Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens, que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela.",
+        "Ce jour n'arriva pas du vivant du marquis : la promesse de Philippe IV eut son effet en 1640 seulement (5).",
+        "Cependant les armes espagnoles es suyèrent, en 1632, un nouvel et grave échec : le marquis de Santa Cruz, que, l'année précédente, le roi avait appelé à commander ses troupes dans les Pays- Bas, ne put empêcher le prince d'Orange Frédéric-Henri de prendre Maestricht (22 août), après que la trahison du comte Henri de Bergh (voir ce nom) lui eut ouvert les portes de Ruremonde et de Venlo.",
+        "La clameur fut universelle contre l'impéritie du général espagnol, qui sollicita lui-même sa démission.",
+        "Phi lippe IV nomma à sa place le marquis d'Aytona, en lui conservant son caractère d'ambassadeur (6);",
+        "maislemarquis dutrenoncer à la charge de capitaine général de l'armée navale de Flandre, dans laquelle (1) Los Romanos, señor, corno V. E. save, nunca dicroti instruction ά sus generales y governadores ,· y si alguna vez la dieron, fuė en casos muy premeditados y particulares (Lettre du 18 janvier 1631."
+      ],
+      "coherence_score": 0.6845241189002991,
+      "atomic_facts": [
+        "AYNSCOM exposilio ac drdnclio gcumetrira quadralurarum eirculi, R. P Grcgorii a S. Vinrtnlio,eui pramiltilur liber de naturà cl nffectionibu» ralionwn ac",
+        "que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela",
+        "AYNSCOM n'arriva pas ce jour du vivant du marquis : la promesse de Philippe IV eut son effet en 1640 seulement.",
+        "Les armes espagnoles suivirent, en 1632, un nouvel et grave échec : le marquis de Santa Cruz, que, l'année précédente, le roi avait appelé à commander ses troupes dans les Pays- Bas, ne put empêcher le prince d'Orange Frédéric-Henri de prendre Maestricht (22 août)",
+        "la trahison du comte Henri de Bergh (voir ce nom) lui ouvrit les portes de Ruremonde et de Venlo.",
+        "La clameur fut universelle contre l'impéritie du général espagnol",
+        "qui sollicita lui-même sa démission.",
+        "Phi lippe IV nomma à sa place le marquis d'Aytona",
+        "en lui conservant son caractère d'ambassadeur (6)",
+        "AYNSCOM dut fut capitaine général de l'armée navale de Flandre, dans laquelle Los Romanos, señor, corno V. E. save, nunca dicroti instruction à ses generales et governateurs ,· y si alguna vez la dieron, fuė en casos muy premeditados et particuliers (Lettre du 18 janvier 1631.)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM proportionum geomelricarum.",
+      "start_char": 3445,
+      "end_char": 3472,
+      "sentences": [
+        "proportionum geomelricarum."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYNSCOM proportionum geomelricarum."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AYNSCOM Anlvcrpiic, apud Jncokum Jleursium. ET DE SES DEUX COLLÈGUES FUT MOINS TRAGIQUE. AYNSCOM avait recouvré sa liberté. DON JUAN D'AUTRI CHE APRES SI SE SOIT ACCORDE WITH LES ETATS GENERAUX FIT SON ENTRÉE SOLEMNELLE À BRUXELLES. APRES S'ETRE SOIT ACCORDE WITH LES ETATS GENERAux, DON JUAN D'AUTRI CHE FIT SON ENTRÉE SOLEMNELLE À BRUXELLES. LE VIEUX CONSEILLER DE CHAR LE QUINT ET DE PHILIPPE II MONTRAIT D'AILLEURS PEU DE CONFANCE DANS LE VAIN QUEUR DE LÉPANTE. ET PREDISAIT DE NOUX VEOUX ORAGES. Ce vœu fut accompli par les exécuteurs testamentaires d'AYNSCOM. AYNSCOM trouva le repos éternel dans la crypte de la célèbre cathédrale.",
+      "start_char": 3473,
+      "end_char": 40348,
+      "sentences": [
+        "Anlvcrpiic, apud Jncokum Jleursium.",
+        "Le sort de Viglius et de ses deux collègues fut moins tragique.",
+        "Viglius avait recouvré sa liberté lorsque don Juan d'Autri che, après s'être accordé avec les états généraux, fit son entrée solennelle à Bruxelles.",
+        "Le vieux conseiller de Char les",
+        "Quint et de Philippe II montrait d'ailleurs peu de confiance dans le vain queur de Lépante et prédisait de nou veaux orages.",
+        "Ce vœu fut accompli par ses exécuteurs testamen taires.",
+        "Viglius trouva le repos éternel dans la crypte de la célèbre cathédrale."
+      ],
+      "coherence_score": 0.6437328457832336,
+      "atomic_facts": [
+        "AYNSCOM Anlvcrpiic, apud Jncokum Jleursium.",
+        "ET DE SES DEUX COLLÈGUES FUT MOINS TRAGIQUE.",
+        "AYNSCOM avait recouvré sa liberté.",
+        "DON JUAN D'AUTRI CHE APRES SI SE SOIT ACCORDE WITH LES ETATS GENERAUX FIT SON ENTRÉE SOLEMNELLE À BRUXELLES.",
+        "APRES S'ETRE SOIT ACCORDE WITH LES ETATS GENERAux, DON JUAN D'AUTRI CHE FIT SON ENTRÉE SOLEMNELLE À BRUXELLES.",
+        "LE VIEUX CONSEILLER DE CHAR LE",
+        "QUINT ET DE PHILIPPE II MONTRAIT D'AILLEURS PEU DE CONFANCE DANS LE VAIN QUEUR DE LÉPANTE.",
+        "ET PREDISAIT DE NOUX VEOUX ORAGES.",
+        "Ce vœu fut accompli par les exécuteurs testamentaires d'AYNSCOM.",
+        "AYNSCOM trouva le repos éternel dans la crypte de la célèbre cathédrale."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le géomètre hollandais aime Grégoire de Saint-Vincent. Mais il doit combattre une proposition et respecter ses talents. Ces publications prouvent l'estime que le géomètre hollandais avait pour Grégoire de Saint-Vincent. On peut lire avec un vif intérêt les lignes qu'AYNSCOM a consacrées à cette querelle. Cette querelle était à son époque d'une importance réelle pour la science. Aujourd'hui encore, elle n'est pas oubliée par les amis de la géométrie. AYNSCOM est arrière-petit-fils de Juan de Moncada, baron de Serós, grand sénéchal et vice-roi de Catalogne, grand justicier et vice-roi de Sicile, que Charles-Quint créa comte en 1523. AYNSCOM est petit-fils de Francisco de Moncada, vice-roi de Catalogne et du royaume de Navarre, qui fut élevé à la dignité de marquis par Philippe II. AYNSCOM naquit à Valence le 29 décembre. AYNSCOM père don Gaston de Moncada mourut en 1626. don Gaston de Moncada gouverna Sardaigne et Catalogne.",
+      "start_char": 3656,
+      "end_char": 4684,
+      "sentences": [
+        "— T. 1.tion in-4°, qui parut à Leyde en 1724, prouvent, avec ceux qui les suivent, l'estime que le géomètre hollandais avait pour Grégoire de Saint-Vincent, bien qu'il se vît forcé de combattre une de ses propositions et en même temps les égards qu'il avait pour ses talents.",
+        "On ne peut lire qu'avec un vif intérêt les lignes qu'il a consacrées à cette querelle, qui était à son époque d'une importance réelle pour la science, et qui aujourd'hui même n'est pas oubliée par les amis de la géométrie.",
+        "*AYTONA (don Francisco de Moncada, marquis D') était arrière-petit-fils de Juan de Moncada, baron de Serós, grand sénéchal et vice-roi de Catalogne, grand justicier et vice-roi de Sicile, que Charles-Quint créa comte en 1523, et petit-fils de Francisco de Moncada, vice-roi de Catalogne et du royaume de Navarre, qui fut élevé à la dignité de marquis par Philippe II (2).",
+        "Il naquit à Valence le 29 décembre 1586 (3).",
+        "Son père, don Gaston de Moncada, qui mourut en 1626, avait gouverné la Sardaigne et la Catalogne ;"
+      ],
+      "coherence_score": 0.6394676566123962,
+      "atomic_facts": [
+        "Le géomètre hollandais aime Grégoire de Saint-Vincent. Mais il doit combattre une proposition et respecter ses talents.",
+        "Ces publications prouvent l'estime que le géomètre hollandais avait pour Grégoire de Saint-Vincent.",
+        "On peut lire avec un vif intérêt les lignes qu'AYNSCOM a consacrées à cette querelle.",
+        "Cette querelle était à son époque d'une importance réelle pour la science.",
+        "Aujourd'hui encore, elle n'est pas oubliée par les amis de la géométrie.",
+        "AYNSCOM est arrière-petit-fils de Juan de Moncada, baron de Serós, grand sénéchal et vice-roi de Catalogne, grand justicier et vice-roi de Sicile, que Charles-Quint créa comte en 1523.",
+        "AYNSCOM est petit-fils de Francisco de Moncada, vice-roi de Catalogne et du royaume de Navarre, qui fut élevé à la dignité de marquis par Philippe II.",
+        "AYNSCOM naquit à Valence le 29 décembre.",
+        "AYNSCOM père don Gaston de Moncada mourut en 1626.",
+        "don Gaston de Moncada gouverna Sardaigne et Catalogne."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "don Gaston de Moncada représenta Philippe III près saint-siège. AYNSCOM avait don Gaston de Moncada représenté Philippe III près le saint-siége. en 1621 expiration trêve douze ans amené reprise hostilités Pays-Bas, don Francisco de Moncada vint y servir dans l'armée espagnole. don Francisco de Moncada portait alors le titre comte d'Ossona. maison Moncada en grand crédit auprès comte-duc Olivarès, premier ministre et favori Philippe IV. AYNSCOM fut nommé don Francisco en 1624 don Francisco se trouvait alors en Catalogne don Francisco fut nommé ambassadeur près la cour impériale par le roi en remplacement du comte d'Oiiate le comte d'Ossona s'acquit de l'estime de l'empereur Ferdinand II et de ses ministres à Vienne",
+      "start_char": 4685,
+      "end_char": 5342,
+      "sentences": [
+        "il avait aussi représenté Philippe III près le saint-siége.",
+        "Lorsque, en 1621, l'expiration de la trêve de douze ans eut amené la reprise des hostilités dans les Pays-Bas, don Francisco de Moncada, qui portait alors le titre de comte d'Ossona, vint y servir dans l'armée espagnole.",
+        "La maison de Moncada était en grand crédit auprès du comte-duc d'Olivarès, premier ministre et favori de Philippe IV.",
+        "En 1624, le roi nomma don Francisco, qui se trouvait alors en Catalogne",
+        ", son ambassadeur près la cour impériale, en remplacement du comte d'Oiiate.",
+        "A Vienne, le comte d'Ossona s'acquit en peu de temps l'estime de l'empereur Ferdinand II et de ses ministres ;"
+      ],
+      "coherence_score": 0.7187491655349731,
+      "atomic_facts": [
+        "don Gaston de Moncada représenta Philippe III près saint-siège.",
+        "AYNSCOM avait don Gaston de Moncada représenté Philippe III près le saint-siége.",
+        "en 1621 expiration trêve douze ans amené reprise hostilités Pays-Bas, don Francisco de Moncada vint y servir dans l'armée espagnole.",
+        "don Francisco de Moncada portait alors le titre comte d'Ossona.",
+        "maison Moncada en grand crédit auprès comte-duc Olivarès, premier ministre et favori Philippe IV.",
+        "AYNSCOM fut nommé don Francisco en 1624",
+        "don Francisco se trouvait alors en Catalogne",
+        "don Francisco fut nommé ambassadeur près la cour impériale par le roi",
+        "en remplacement du comte d'Oiiate",
+        "le comte d'Ossona s'acquit de l'estime de l'empereur Ferdinand II et de ses ministres à Vienne"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "l'empereur Ferdinand II couronna le comte d'Ossona roi de Bohême au mois de novembre 1627 le comte d'Ossona assista aux fêtes du couronnement AYNSCOM montra que AYNSCOM n'était pas au-dessus de ses forces. AYNSCOM représenta à AYNSCOM-duc d'Olivarès la nécessité de donner aux Belges plus de part dans la conduite des affaires de leur pays qu'ils n'en avaient eu jusque là: Il n'y a—lui écrivit-il—d'autre moyen d'imprimer une bonne direction aux choses du service du Roi, que de confier aux nationaux le salut de leur patrie et de leur religion, et je ne sais comment nous pourrons conserver ces (1) AYNSCOM n'y a—lui écrivit-il—d'autre moyen d'imprimer une bonne direction aux choses du service de Son Majesté, que de confier aux nationaux le salut de leur patrie et de leur religion, et je ne sais comment nous pourrons conserver ces (1) No hay otro medio ni forma para encaminar las cosas del servicio de Su Magd que confiar ά los del pais la publica salud de su patria y de su religion ... AYNSCOM no sě, señor, como podemos mos conservar estas provincias en la devocion de S. M., desconfiando dellos, y no dandoles parte en el govierno y cuando S. M. tubiera un exėrcito grande y muy assistido de Espana juzgára yo por cosa peligrosa el tratar mal y despreciar esta gente, teniendo a Francia, Holanda y Ingalaterra que les provinces en la dévotion de Sa Majesté si nous montrons de la défiance aux » gens du pays et ne les faisons point » participer au gouvernement",
+      "start_char": 5343,
+      "end_char": 8328,
+      "sentences": [
+        "il assista, au mois de novembre 1627, aux fêtes du couronnement de Ferdinand III comme roi de Bohême.",
+        "Aytona montra qu'elle n'était pas au-des sus de ses forces.",
+        "Dès le début de sa mis sion, il représenta au comte-duc d'Olivarès la nécessité de donner aux Belges plus de part dans la conduite des affaires de leur pays qu'ils n'en avaient eu jus que-là: «",
+        "Il n'y a—lui écrivit-il—d'autre » moyen d'imprimer une bonne direction » aux choses du service du Roi, que de » confier aux nationaux le salut de leur » patrie et de leur religion, et je ne sais » comment nous pourrons conserver ces (1)",
+        "No hay otro medio ni forma para encaminar las cosas del servicio de Su Magd que confiar ά los del pais la publica salud de su patria y de su religion ...",
+        "Yo no sė, señor, como podemos mos conservar estas provincias en la devocion de S. M. desconfiando dellos, y no dandoles parte en el govierno ;",
+        "y quando S. M. tubiera un exėrcito grande y muy assistido de Espana juzgára yo por cosa peligrosa el tratar mal y despreciar esta gente, teniendo a Francia, Holanda y Ingalaterra que les » provinces en la dévotion de Sa Majesté, « si nous montrons de la défiance aux » gens du pays et ne les faisons point » participer au gouvernement."
+      ],
+      "coherence_score": 0.7015388607978821,
+      "atomic_facts": [
+        "l'empereur Ferdinand II couronna le comte d'Ossona roi de Bohême au mois de novembre 1627",
+        "le comte d'Ossona assista aux fêtes du couronnement",
+        "AYNSCOM montra que AYNSCOM n'était pas au-dessus de ses forces.",
+        "AYNSCOM représenta à AYNSCOM-duc d'Olivarès la nécessité de donner aux Belges plus de part dans la conduite des affaires de leur pays qu'ils n'en avaient eu jusque là:",
+        "Il n'y a—lui écrivit-il—d'autre moyen d'imprimer une bonne direction aux choses du service du Roi, que de confier aux nationaux le salut de leur patrie et de leur religion, et je ne sais comment nous pourrons conserver ces (1)",
+        "AYNSCOM n'y a—lui écrivit-il—d'autre moyen d'imprimer une bonne direction aux choses du service de Son Majesté, que de confier aux nationaux le salut de leur patrie et de leur religion, et je ne sais comment nous pourrons conserver ces (1)",
+        "No hay otro medio ni forma para encaminar las cosas del servicio de Su Magd que confiar ά los del pais la publica salud de su patria y de su religion ...",
+        "AYNSCOM no sě, señor, como podemos mos conservar estas provincias en la devocion de S. M., desconfiando dellos, y no dandoles parte en el govierno",
+        "y cuando S. M. tubiera un exėrcito grande y muy assistido de Espana juzgára yo por cosa peligrosa el tratar mal y despreciar esta gente, teniendo a Francia, Holanda y Ingalaterra que les provinces en la dévotion de Sa Majesté",
+        "si nous montrons de la défiance aux » gens du pays et ne les faisons point » participer au gouvernement"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM reccion y adieion de Berni, 1777 Il y a une dépêche du 2 novembre 1632 à l'infante Isa belle pour AYNSCOM. AYNSCOM a été envoyé pour prendre soin de cette armée, et plus de quatre cents bâtiments ont été envoyés contre l'ennemi sans en perdre un seul (Lettre d'Aytona au comteduc, du 18 février 1631.) AYNSCOM avait rendu de nombreux services car, en moins d'un an, la flotte hispano-flamande a capturé plus de quatre cents bâtiments aux Hollandais sans en perdre un seul (7). AYNSCOM a montré sa réticence à être employé dans les opérations de la guerre : » AYNSCOM supplie VOTRE EXCELLENCE, mandait-il au comte-duc, de considérer que AYNSCOM ne suis soldat que dans l'âme, par le désir et par quel li ques connaissances théoriques que m'ont fait acquérir mes voyages et mes études; que, pour commencer ce métier, j'ai déjà quarante-trois ans, et que la faute de tout mauvais succès que j'aurais retomberait sur VOTRE EXCELLENCE, parce que tout le monde sait que AYNSCOM suis sa créature et que AYNSCOM dépends d'elle La fortune est variable, et les événements de la guerre sont sujets à des interprétations diverses : alors même que AYNSCOM me conduirait très-bien, si les résultats n'étaient pas brillants, on l'imputerait non pas à moi, mais à VOTRE EXCELLENCE Plus tard, il changea de ma nière de voir : il demanda d'être adjoint au marquis de Santa Cruz, se trouvant mortifié, ainsi l'écrivit-il, d'être occupé « de rapports et d'écritures dans le temps quand d'autres avaient l'épée à la main(9); et ayant été invité par le comte-duc à lui désigner ceux qu'on pourrait placer à la tête de l'armée qui se rassemblait dans le Palatinat, il lui offrit ses services au cas que don Gonzalo de Cordova ou quelque autre général expérimenté n'acceptât pas ce poste (10).",
+      "start_char": 5445,
+      "end_char": 14200,
+      "sentences": [
+        "reccion y adieion de Berni, 1777 ;",
+        "(6) Dépêche du 2 novembre 1632 à l'infante Isa belle. (",
+        "Después que Su Magd me mandó que cuydasse de esta armada, se han tornado mas de quatro cientos bajeles al enemign sin haver perdido ni uno solo della (Lettre d'Aytona au comteduc, du 18 février 1631.",
+        ") il avait rendu de notables services, car, en moins d'un an, la flotte hispano-fla mande avait pris plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+        "Aytona avait d'abord témoigné de la répugnance à être employé dans les opé rations de la guerre : »",
+        "Je supplie Votre » Excellence, mandait-il au comte-duc, de » considérer que je ne suis soldat que » dans l'àme, par le désir et par quel li ques connaissances théoriques que » m'ont fait acquérir mes voyages et mes » études;",
+        "que, pour commencer ce mé- » tier, j'ai déjà quarante-trois ans, et que » la faute de tout mauvais succès que » j'aurais retomberait sur Votre Excel- « lence, parce que tout le monde sait que » je suis sa créature et que je dépends » d'elle La fortune est variable, et les événements de la guerre sont sujets » à des interprétations diverses : alors » même que je me conduirais très-bien, » si les résultats n'étaient pas brillants, » on l'imputerait non pas à moi, mais à » Votre Excellence, qui m'aurait choi- » si (8). » Plus tard, il changea de ma nière de voir : il demanda d'être adjoint au marquis de Santa Cruz, se trouvant mortifié, ainsi l'écrivit-il, » d'être occupé « de rapports et d'écritures dans le temps « qued'autresavaientl'épéeàlamain(9);» et ayant été invité par le comte-duc à lui désigner ceux qu'on pourrait placer à la tête de l'armée qui se rassemblait dans le Palatinat, il lui offrit ses services au cas que don Gonzalo de Cordova ou quelque autre général expérimenté n'acceptât pas ce poste (10)."
+      ],
+      "coherence_score": 0.6975080370903015,
+      "atomic_facts": [
+        "AYNSCOM reccion y adieion de Berni, 1777",
+        "Il y a une dépêche du 2 novembre 1632 à l'infante Isa belle pour AYNSCOM.",
+        "AYNSCOM a été envoyé pour prendre soin de cette armée, et plus de quatre cents bâtiments ont été envoyés contre l'ennemi sans en perdre un seul (Lettre d'Aytona au comteduc, du 18 février 1631.)",
+        "AYNSCOM avait rendu de nombreux services car, en moins d'un an, la flotte hispano-flamande a capturé plus de quatre cents bâtiments aux Hollandais sans en perdre un seul (7).",
+        "AYNSCOM a montré sa réticence à être employé dans les opérations de la guerre : »",
+        "AYNSCOM supplie VOTRE EXCELLENCE, mandait-il au comte-duc, de considérer que AYNSCOM ne suis soldat que dans l'âme, par le désir et par quel li ques connaissances théoriques que m'ont fait acquérir mes voyages et mes études;",
+        "que, pour commencer ce métier, j'ai déjà quarante-trois ans, et que la faute de tout mauvais succès que j'aurais retomberait sur VOTRE EXCELLENCE, parce que tout le monde sait que AYNSCOM suis sa créature et que AYNSCOM dépends d'elle",
+        "La fortune est variable, et les événements de la guerre sont sujets à des interprétations diverses : alors même que AYNSCOM me conduirait très-bien, si les résultats n'étaient pas brillants, on l'imputerait non pas à moi, mais à VOTRE EXCELLENCE",
+        "Plus tard, il changea de ma nière de voir : il demanda d'être adjoint au marquis de Santa Cruz, se trouvant mortifié, ainsi l'écrivit-il, d'être occupé « de rapports et d'écritures dans le temps quand d'autres avaient l'épée à la main(9);",
+        "et ayant été invité par le comte-duc à lui désigner ceux qu'on pourrait placer à la tête de l'armée qui se rassemblait dans le Palatinat, il lui offrit ses services au cas que don Gonzalo de Cordova ou quelque autre général expérimenté n'acceptât pas ce poste (10)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM fol AYNSCOM fut prévu par AYNSCOM. Frédéric- Henri se retira et renvoya les siennes dans leurs quartiers. FRÉDÉRIC-HENRI fut approché par AYNSCOM. AYNSCOM fit, le 8 sep tembre, son entrée dans Breda comme en triomphe. Le 8 sep tembre, AYNSCOM entra dans Breda. les habitants de Breda furent reçus par AYNSCOM avec de grandes démonstrations de joie. Les habitants de Breda furent reçus par AYNSCOM. on grava, sur une pierre qui fut placée dans la principale église, une inscription portant que cette ville, autrefois conquise par la valeur de Spinola, avait été délivrée du siège par l'approche d'AYNSCOM et par la seule terreur de son nom. une pierre fut placée dans la principale église",
+      "start_char": 5483,
+      "end_char": 25197,
+      "sentences": [
+        "fol",
+        "Ainsi qu'il l'a vait prévu, Aytona accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége;",
+        "à leur approche, Frédéric- Henri se retira et renvoya les siennes dans leurs quartiers.",
+        "Aytona fit, le 8 sep tembre, son entrée dans Breda comme en triomphe ;",
+        "il y fut reçu par les habitants avec de grandes démonstrations de joie, et pour perpétuer la mémoire de cet évé nement, on grava, sur une pierre qui fut placée dans la principale église, une in scription portant que cette ville, autre fois conquise par la valeur de Spinola, avait été délivrée du siège par l'appro che d'Aytona et par la seule terreur de de son nom."
+      ],
+      "coherence_score": 0.6443684101104736,
+      "atomic_facts": [
+        "AYNSCOM fol",
+        "AYNSCOM fut prévu par AYNSCOM.",
+        "Frédéric- Henri se retira et renvoya les siennes dans leurs quartiers.",
+        "FRÉDÉRIC-HENRI fut approché par AYNSCOM.",
+        "AYNSCOM fit, le 8 sep tembre, son entrée dans Breda comme en triomphe.",
+        "Le 8 sep tembre, AYNSCOM entra dans Breda.",
+        "les habitants de Breda furent reçus par AYNSCOM avec de grandes démonstrations de joie.",
+        "Les habitants de Breda furent reçus par AYNSCOM.",
+        "on grava, sur une pierre qui fut placée dans la principale église, une inscription portant que cette ville, autrefois conquise par la valeur de Spinola, avait été délivrée du siège par l'approche d'AYNSCOM et par la seule terreur de son nom.",
+        "une pierre fut placée dans la principale église"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirrait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens AYNSCOM ne donna jamais d'instruction à ses généraux et gouverneurs, sinon dans des cas très prévus et particuliers (Lettre du 18 janvier 1631.) l.cltrc d'Aytona au roi, du 7 mars 1630. Lettre de l'infante Isabelle a Philippe IV, du 19 février 1631. Archives du royaume. AYNSCOM ecrivit une lettre au comte-duc le 18 février. Ce qui est écrit est Lcllrcd'. AYNSCOM est Aytona. Le titre de Aytona est nu comte. AYNSCOM est duc, le 19 février 1631.",
+      "start_char": 8329,
+      "end_char": 12360,
+      "sentences": [
+        "Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens, que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela.",
+        "maislemarquis dutrenoncer à la charge de capitaine général de l'armée navale de Flandre, dans laquelle (1) Los Romanos, señor, corno V. E. save, nunca dicroti instruction ά sus generales y governadores ,· y si alguna vez la dieron, fuė en casos muy premeditados y particulares (Lettre du 18 janvier 1631.",
+        ") (2) l.cltrc d'Aytona au roi, du 7 mars 1630. (3)",
+        "Lettre de l'infante Isabelle a Philippe IV, du 19 février 1631.",
+        "Archives du royaume.",
+        "Lettre d'Aytona au comte-duc, du 18 février.",
+        "(4) Lcllrcd'",
+        "Aytona",
+        "nu comte",
+        ", du 19 février 1631. (5)"
+      ],
+      "coherence_score": 0.6291172504425049,
+      "atomic_facts": [
+        "Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirrait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens",
+        "AYNSCOM ne donna jamais d'instruction à ses généraux et gouverneurs, sinon dans des cas très prévus et particuliers (Lettre du 18 janvier 1631.)",
+        "l.cltrc d'Aytona au roi, du 7 mars 1630.",
+        "Lettre de l'infante Isabelle a Philippe IV, du 19 février 1631.",
+        "Archives du royaume.",
+        "AYNSCOM ecrivit une lettre au comte-duc le 18 février.",
+        "Ce qui est écrit est Lcllrcd'.",
+        "AYNSCOM est Aytona.",
+        "Le titre de Aytona est nu comte.",
+        "AYNSCOM est duc, le 19 février 1631."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM est cité par D. Antonio Ramos, pages 26 et 47. AYNSCOM est gouverné très bien, mais les effets ne sont pas très clairs, la culpabilité sera plutôt attribuée à V. E., qui m'a engagé. V. E. a confirmé à moi qu'il ressent beaucoup d'être en Flandre emballé dans des consultations et papiers alors que d'autres exercent l'épée. AYNSCOM est confirmé à V. E. que je sens beaucoup me trouver en Flandres emballé dans des consultations et papiers. D'autres exercent l'épée. Lettre du 15 mai 1631 adressée au comte-duc. AYNSCOM wrote a letter on December 17, 1631. AYNSCOM jugea nécessaire et l'infante Isabelle partagea son opinion de s'assurer de la place de Bouchain. Georges de Carondelet, seigneur d'AYNSCOM, qui y comman dait, entretenait, depuis quelque temps, des intelligences avec les Français, à qui on le soupçonnait de vouloir l'AYNSCOM livrer. il s'était refusé à recevoir une compagnie d'infanterie qu'y avait envoyée la gou vernante.",
+      "start_char": 12361,
+      "end_char": 15843,
+      "sentences": [
+        "D. Antonio Ramos, pp. 26 et 47.",
+        "y aunque me govierne muy bien, corno los effectos no scan muy tucidos, hecharán la culpa, no å mí, sino å V. E.que me cscogió (Lettre du 24 juillet 1G30.",
+        ") (9) Confirso à V. E. que siento mucho hallarme en Flåndes embuello en consultas y papetes en tiempo que otros exėrcitan la espada (",
+        "Lettre du 15 mai 1631 au comte-duc.",
+        "Lettre du 17 décembre 1631.",
+        "Avant d'entrer en campagne, il jugea nécessaire, et l'infante Isabelle partagea son opinion, de s'assurer de la place de Bouchain.",
+        "Georges de Carondelet, seigneur de Noyelles, qui y comman dait, entretenait, depuis quelque temps, des intelligences avec les Français, à qui on le soupçonnait de vouloir la livrer ;",
+        "il s'était refusé à recevoir une compagnie d'infanterie qu'y avait envoyée la gou vernante."
+      ],
+      "coherence_score": 0.6387319564819336,
+      "atomic_facts": [
+        "AYNSCOM est cité par D. Antonio Ramos, pages 26 et 47.",
+        "AYNSCOM est gouverné très bien, mais les effets ne sont pas très clairs, la culpabilité sera plutôt attribuée à V. E., qui m'a engagé.",
+        "V. E. a confirmé à moi qu'il ressent beaucoup d'être en Flandre emballé dans des consultations et papiers alors que d'autres exercent l'épée.",
+        "AYNSCOM est confirmé à V. E. que je sens beaucoup me trouver en Flandres emballé dans des consultations et papiers.",
+        "D'autres exercent l'épée.",
+        "Lettre du 15 mai 1631 adressée au comte-duc.",
+        "AYNSCOM wrote a letter on December 17, 1631.",
+        "AYNSCOM jugea nécessaire et l'infante Isabelle partagea son opinion de s'assurer de la place de Bouchain.",
+        "Georges de Carondelet, seigneur d'AYNSCOM, qui y comman dait, entretenait, depuis quelque temps, des intelligences avec les Français, à qui on le soupçonnait de vouloir l'AYNSCOM livrer.",
+        "il s'était refusé à recevoir une compagnie d'infanterie qu'y avait envoyée la gou vernante."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La nouvelle situation à la- (8) Suplico V. E. considere que AYNSCOM ne soy soldado,sino en el ánimo y deseos y con alguna teorica que mis peregrinaciones y ocupaeiones me han dado, et pour commencer cette profession tengo ya quarenta y tres años et que de qualquiera mal suceso que huviere han de hechar á V. E. la culpa, parce que tous me connaissent por hechura de V.E. et que AYNSCOM dépende de elle Les sucessos de la guerre sont varios AYNSCOM a été mandé par cette princesse à Bruxelles, il a cherché des prétextes pour s'excuser d'y venir. AYNSCOM conduite augmenta les soupçons sur sa fidélité. Aytona fit ses préparatifs avec tout secret et promptitude possible, donna le 5 avril au commissaire général de la cavalerie Pedro de Barañano Aguirre d'occuper les avenues pour Carondelet. AYNSCOM donna au lieutenant de mestre de camp général Jean de Garay marcher vers Bouchain avec un corps d'infanterie, ainsi que d'au tres troupes tirées des garnisons des places voisines. Ces dispositions prises, AYNSCOM quitta Bruxelles. AYNSCOM arriva a Valenciennes, AYNSCOM envia a Carondelet una lettre par la qual lInfante li enjoignait de donar entrada dans la ville a la garnison que le marquis dAytona jugerait a propos de y mettre. Carondelet, voyant bien que toute resistance serait inutile, nen fit pas de difficulté, et deux cents Wallons du régiment de Ribaucourt, que suivi rent cent Espagnols, furent introduits dans la place, ou le marquis entra luimême, mais pour ny passer que quelques heures : le même jour, qui était le 6 avril, (1) Relation véritable et punluellcde ce qui sest passé en la réduction de bouchain en la vraye obéissance de Sa Majesté.",
+      "start_char": 14201,
+      "end_char": 17158,
+      "sentences": [
+        "La nouvelle situation à la- (8) Suplico ά V. E. considere que yo no soy sOldado,sino en el ánimo y deseos y con alguna teorica que mis peregrinaciones y ocupaeiones me han dado, y que para comenzar esta profesion tengo ya quarenta y tres años, y que de qualquiera mal suceso que huviere han de hechar á V. E. la culpa, porque todos me conocen por hechura de V.E. y dependiente suyo",
+        "Los sucessos de la guerra son varios y sujetos ά varias interpretaciones ;",
+        "Mandé par cette princesse à Bruxelles, il avait cherché des prétextes pour s'excuser d'y venir.",
+        "Cette conduite ne pouvait qu'augmenter les soupçons qu'on avait conçus sur sa fidélité.",
+        "Aytona, ayant fait ses préparatifs avec tout le secret et la promptitude possible, or donna, le 5 avril, au commissaire général de la cavalerie, Pedro de Barañano Aguirre, d'occuper les avenues par les quelles Carondelet pouvait recevoir du secours de Prance ;",
+        "il fit en même temps marcher vers Bouchain le lieutenant de mestre de camp général Jean de Garay avec un corps d'infanterie, ainsi que d'au tres troupes tirées des garnisons des pla ces voisines.",
+        "Arrivé à Valenciennes, il envoya à Carondelet une lettre par la quelle l'Infante lui enjoignait de donner entrée dans la ville à la garnison que le marquis d'Aytona jugerait à propos d'y mettre.",
+        "Carondelet, voyant bien que toute résistance serait inutile, n'en fit pas de difficulté, et deux cents Wallons du régiment de Ribaucourt, que suivi rent cent Espagnols, furent introduits dans la place, où le marquis entra luimême, mais pour n'y passer que quelques heures : le même jour, qui était le 6 avril, (1) Relation véritable et punluellcde ce qui s'est passé en la réduction de bouchain en la vraye obéissance de Sa Majesté."
+      ],
+      "coherence_score": 0.6732410788536072,
+      "atomic_facts": [
+        "La nouvelle situation à la- (8) Suplico V. E. considere que AYNSCOM ne soy soldado,sino en el ánimo y deseos y con alguna teorica que mis peregrinaciones y ocupaeiones me han dado, et pour commencer cette profession tengo ya quarenta y tres años",
+        "et que de qualquiera mal suceso que huviere han de hechar á V. E. la culpa, parce que tous me connaissent por hechura de V.E. et que AYNSCOM dépende de elle",
+        "Les sucessos de la guerre sont varios",
+        "AYNSCOM a été mandé par cette princesse à Bruxelles, il a cherché des prétextes pour s'excuser d'y venir.",
+        "AYNSCOM conduite augmenta les soupçons sur sa fidélité.",
+        "Aytona fit ses préparatifs avec tout secret et promptitude possible, donna le 5 avril au commissaire général de la cavalerie Pedro de Barañano Aguirre d'occuper les avenues pour Carondelet.",
+        "AYNSCOM donna au lieutenant de mestre de camp général Jean de Garay marcher vers Bouchain avec un corps d'infanterie, ainsi que d'au tres troupes tirées des garnisons des places voisines.",
+        "Ces dispositions prises, AYNSCOM quitta Bruxelles.",
+        "AYNSCOM arriva a Valenciennes, AYNSCOM envia a Carondelet una lettre par la qual lInfante li enjoignait de donar entrada dans la ville a la garnison que le marquis dAytona jugerait a propos de y mettre.",
+        "Carondelet, voyant bien que toute resistance serait inutile, nen fit pas de difficulté, et deux cents Wallons du régiment de Ribaucourt, que suivi rent cent Espagnols, furent introduits dans la place, ou le marquis entra luimême, mais pour ny passer que quelques heures : le même jour, qui était le 6 avril, (1) Relation véritable et punluellcde ce qui sest passé en la réduction de bouchain en la vraye obéissance de Sa Majesté."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM was called the king's confidence by that name and nothing should have surprised him.",
+      "start_char": 15014,
+      "end_char": 15105,
+      "sentences": [
+        "583 ΑΥΤΟΝΑ 584 quelle l'appelait la confiance du roi n'eut donc rien qui dût le surprendre."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYNSCOM was called the king's confidence by that name and nothing should have surprised him."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AYNSCOM used the winter of 1632 to strengthen the army with recruits made in Burgundy, Ireland, and the Netherlands, to put the artillery in order, to remount the cavalry, to establish stores of war and gunpowder supplies; AYNSCOM gave two payments to all troops who had not received a salary for a long time. Le comte Guillaume de Nassau, lieutenant du prince d'Orange, s'empara du fort. AYNSCOM le fort de Sainte-Anne était aussi tombé au pou voir de ce dernier, mais AYNSCOM comtp de Fon taine le reprit. Les deux armées, espagnole et hollandaise, rentrèrent dans leurs garnisons à l'approche de l'hiver (1). Le 1er décembre 1633 mourut AYNSCOM infante Isabelle (voir ce nom). Philippe IV, dès le mois de mars 1630, avait envoyé au marquis d'Aytona un pli cacheté qu'il ne devait ouvrir que lorsqu'il verrait en danger la vie de la princesse : ce pli renfermait des lettres par lesquelles, en cas de décès de sa tante, le roi commet tait au gouvernement politique des Pays- Bas, avec lui Aytona, le duc d'Arschot, l'archevêque de Malines, don Carlos Co lonia, le marquis de Fuentes et le comte de Feria. AYNSCOM se hâta de convoquer le conseil d'État, pour lui donner communication de la volonté royale. Les nouveaux gouverneurs, à l'exception du duc d'Arschot, qui était en Espagne,entrèrent tout de suite en fonctions ; mais ils n'exercèrent pas longtemps le pouvoir dont ils venaient d'être investis : le 30 décembre, le marquis d'Aytona, qui avait conservé le commandement de l'armée, fut nommé par le roi lieutenant, gouverneur et capitaine général des Pays- Bas et de Bourgogne jusqu'à l'arrivée du cardinal-infant Ferdinand, son frère, à qui, depuis plusieurs années, ce gouvernement était confié (1)",
+      "start_char": 15106,
+      "end_char": 21354,
+      "sentences": [
+        "Tl employa l'hiver de 1632 à renfor cer l'armée par des recrues faites en Bour gogne, en Irlande et dans les Pays-Bas, à mettre en ordre l'artillerie, à remonter la cavalerie, à former des magasins de munitions de guerre et de bouche;",
+        "il fit donner deux payes à toutes les troupes, qui n'avaient pas reçu de solde depuis longtemps.",
+        "En Flan dre, le roi perdit le fort de la Philippine, dont s'empara le comte Guillaume de Nas sau,lieutenant du prince d'Orange;",
+        "le fort de Sainte-Anne était aussi tombé au pou voir de ce dernier, mais le comtp de Fon taine le reprit.",
+        "Les deux armées, espa gnole et hollandaise, rentrèrent dans leurs garnisons à l'approche de l'hiver (1).",
+        "Le 1er décembre 1633 mourut l'in fante Isabelle (voir ce nom).",
+        "Philippe IV, dès le mois de mars 1630, avait envoyé au marquis d'Aytona un pli cacheté qu'il ne devait ouvrir que lorsqu'il verrait en danger la vie de la princesse : ce pli renfermait des lettres par lesquelles, en cas de décès de sa tante, le roi commet tait au gouvernement politique des Pays- Bas, avec lui Aytona, le duc d'Arschot, l'archevêque de Malines, don Carlos Co lonia, le marquis de Fuentes et le comte de Feria.",
+        "Aytona se hâta de convoquer le conseil d'État, pour lui donner com munication de la volonté royale.",
+        "Les nou veaux gouverneurs, à l'exception du duc d'Arschot, qui était en Espagne,entrèrent tout de suite en fonctions ;",
+        "mais ils n'exercèrent pas longtemps le pouvoir dont ils venaient d'être investis : le 30 décembre, le marquis d'Aytona, qui avait conservé le commandement de l'armée, fut nommé par le roi lieutenant, gou verneur et capitaine général des Pays- Bas et de Bourgogne jusqu'à l'arrivée du cardinal-infant Ferdinand, son frère, à qui, depuis plusieurs années, ce gouver- (1)"
+      ],
+      "coherence_score": 0.6937142014503479,
+      "atomic_facts": [
+        "AYNSCOM used the winter of 1632 to strengthen the army with recruits made in Burgundy, Ireland, and the Netherlands, to put the artillery in order, to remount the cavalry, to establish stores of war and gunpowder supplies;",
+        "AYNSCOM gave two payments to all troops who had not received a salary for a long time.",
+        "Le comte Guillaume de Nassau, lieutenant du prince d'Orange, s'empara du fort.",
+        "AYNSCOM le fort de Sainte-Anne était aussi tombé au pou voir de ce dernier, mais AYNSCOM comtp de Fon taine le reprit.",
+        "Les deux armées, espagnole et hollandaise, rentrèrent dans leurs garnisons à l'approche de l'hiver (1).",
+        "Le 1er décembre 1633 mourut AYNSCOM infante Isabelle (voir ce nom).",
+        "Philippe IV, dès le mois de mars 1630, avait envoyé au marquis d'Aytona un pli cacheté qu'il ne devait ouvrir que lorsqu'il verrait en danger la vie de la princesse : ce pli renfermait des lettres par lesquelles, en cas de décès de sa tante, le roi commet tait au gouvernement politique des Pays- Bas, avec lui Aytona, le duc d'Arschot, l'archevêque de Malines, don Carlos Co lonia, le marquis de Fuentes et le comte de Feria.",
+        "AYNSCOM se hâta de convoquer le conseil d'État, pour lui donner communication de la volonté royale.",
+        "Les nouveaux gouverneurs, à l'exception du duc d'Arschot, qui était en Espagne,entrèrent tout de suite en fonctions ;",
+        "mais ils n'exercèrent pas longtemps le pouvoir dont ils venaient d'être investis : le 30 décembre, le marquis d'Aytona, qui avait conservé le commandement de l'armée, fut nommé par le roi lieutenant, gouverneur et capitaine général des Pays- Bas et de Bourgogne jusqu'à l'arrivée du cardinal-infant Ferdinand, son frère, à qui, depuis plusieurs années, ce gouvernement était confié (1)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM fut traduit d'espagnol en il alla coucher a Cambrai. AYNSCOM y etait de deux fois vingt-quatre heures à peine,lors quil découvrit, par des lettres intercep tées, que Carondelet continuait ses praxiques avec la Prance ; AYNSCOM donna l'or dre AYNSCOM sergent-major Apelman, arrêter. du régi ment de Kibaucourt, AYNSCOM donna l'or. AYNSCOM s'étant présenté chez le gouverneur, celui-ci, lorsqu'il eut connaissance de la commission qu'AYNSCOM venait remplir, entrada dans une fureur telle que, saisissant un couteau qui était à sa portée, il l'en blessa mortellement; AYNSCOM tua de la même manière un adjudant. AYNSCOM tua de la même manière un capitaine dont Apelman s'était fait accompagner. et, d'un coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui. Au bruit de cette épouvantable tra gédie, un officier accourut. suivi de quelques soldats.",
+      "start_char": 17159,
+      "end_char": 17967,
+      "sentences": [
+        "Traduit d'espagnol en il alla coucher à Cambrai.",
+        "Il y était de deux fois vingt-quatre heures à peine,lors qu'il découvrit, par des lettres intercep tées, que Carondelet continuait ses pra tiques avec la Prance ;",
+        "alors il donna l'or dre au sergent-major Apelman, du régi ment de Kibaucourt, de l'arrêter.",
+        "Apel man s'étant présenté chez le gouverneur, celui-ci, lorsqu'il eut connaissance de la commission qu'il venait remplir, entra dans une fureur telle que, saisissant un couteau qui était à sa portée, il l'en blessa mortellement;",
+        "il tua de la même manière un adjudant et un capitaine dont Apelman s'était fait accompagner, et, d'un coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui.",
+        "Au bruit de cette épouvantable tra gédie, un officier accourut, suivi de quelques soldats."
+      ],
+      "coherence_score": 0.7167067527770996,
+      "atomic_facts": [
+        "AYNSCOM fut traduit d'espagnol en il alla coucher a Cambrai.",
+        "AYNSCOM y etait de deux fois vingt-quatre heures à peine,lors quil découvrit, par des lettres intercep tées, que Carondelet continuait ses praxiques avec la Prance ;",
+        "AYNSCOM donna l'or dre AYNSCOM sergent-major Apelman, arrêter.",
+        "du régi ment de Kibaucourt, AYNSCOM donna l'or.",
+        "AYNSCOM s'étant présenté chez le gouverneur, celui-ci, lorsqu'il eut connaissance de la commission qu'AYNSCOM venait remplir, entrada dans une fureur telle que, saisissant un couteau qui était à sa portée, il l'en blessa mortellement;",
+        "AYNSCOM tua de la même manière un adjudant.",
+        "AYNSCOM tua de la même manière un capitaine dont Apelman s'était fait accompagner.",
+        "et, d'un coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui.",
+        "Au bruit de cette épouvantable tra gédie, un officier accourut.",
+        "suivi de quelques soldats."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM déchargea sur Carondelet son arme, qui ne fit que lui brûler la casaque. Un de ceux-ci l'assomma d'un coup de crosse de son mousquet. Aytona commit au gouverne ment de Bouchain le vicomte d'Alpen, mestre de camp d'un régiment wallon. AYNSCOM revint à Bruxelles le 10 avril. AYNSCOM a délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi. AYNSCOM s'est déterminé pour le premier. AYNSCOM a marché, le 15 mai, vers la Meuse. AYNSCOM a passé près de Maeseyck. Frédéric-Henri reçut un renfort de trois à quatre mille hommes de cavalerie suédoise. Le roi perdit le fort de la Philippine.",
+      "start_char": 17968,
+      "end_char": 20065,
+      "sentences": [
+        "Un de ceux-ci déchar gea sur Carondelet son arme, qui ne fit que lui brûler la casaque;",
+        "mais un autre l'assomma d'un coup de crosse de son mousquet.",
+        "Aytona commit au gouverne ment de Bouchain le vicomte d'Alpen, mestre de camp d'un régiment wallon ;",
+        "il revint à Bruxelles le 10 avril (1).",
+        "Ayant délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi, il se détermina pour le pre mier : il marcha, le 15 mai, vers la Meuse, qu'ilpassa près de Maeseyck, tandis que le comte de Styrum,à la tête de soixante-dix françois.",
+        "Le reste de la campagne se passa en marches et contre-marches des deux armées: par l'habileté de ses dispo sitions et la promptitude de ses mouve ments, Aytona déjoua tous les projets de Frédéric-Henri, quoique celui-ci eût reçu un renfort de trois à quatre mille",
+        "En Flan dre, le roi perdit le fort de la Philippine, dont s'empara le comte Guillaume de Nas sau,lieutenant du prince d'Orange;"
+      ],
+      "coherence_score": 0.6589249968528748,
+      "atomic_facts": [
+        "AYNSCOM déchargea sur Carondelet son arme, qui ne fit que lui brûler la casaque.",
+        "Un de ceux-ci l'assomma d'un coup de crosse de son mousquet.",
+        "Aytona commit au gouverne ment de Bouchain le vicomte d'Alpen, mestre de camp d'un régiment wallon.",
+        "AYNSCOM revint à Bruxelles le 10 avril.",
+        "AYNSCOM a délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi.",
+        "AYNSCOM s'est déterminé pour le premier.",
+        "AYNSCOM a marché, le 15 mai, vers la Meuse.",
+        "AYNSCOM a passé près de Maeseyck.",
+        "Frédéric-Henri reçut un renfort de trois à quatre mille hommes de cavalerie suédoise.",
+        "Le roi perdit le fort de la Philippine."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ce document contient in-i° de 15 pages.",
+      "start_char": 19223,
+      "end_char": 19242,
+      "sentences": [
+        "ln-i° de 15 pages.—"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Ce document contient in-i° de 15 pages."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Lettres d'Aytona au roi, des 16 juin, 4 août, 23 septembre et 4 novembre 1G33. AYNSCOM notifia sa nomination aux états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634. Les états généraux, qui étaient assemblés à Bruxelles depuis le mois de septembre 1632, lui envoyèrent une députation pour le complimen t. AYNSCOM a dit, dans la notice consa crée à Philippe-Charles d'Arenberg, duc d'Arschot (2), comment la conjuration de la noblesse belge avait été révélée à la cour de Madrid. AYNSCOM a donné l'ordre, dans le même temps qu'il se déterminait à faire arrêter à sa cour le duc d'Arschot, à Aytona de s'assurer des personnes des princes d'Épinoy et de Barbançon et du comte de Hennin (3). AYNSCOM s'est mis incontinent en mesure d'exécuter. AYNSCOM n'y réussit qu'à l'égard du prince de Barbançon (voir ce nom) AYNSCOM les deux autres, avertis à temps, se réfugièrent en France. Deux jours après cet événement, qui avait jeté une grande inquiétude dans les esprits, le 29 avril, il publia un mani feste destiné à les rassurer Il y disait que » AYNSCOM avait toujours tenu et tient ses « sujets des provinces obéissantes, de » quelque qualité ou condition qu'ils fus-» sent, pour très-fidèles, très-obéissants » et très-affectionnés à S. M., et qu'outre ce, S. M. se tenait pour entière-» ment apaisée de ceux qui se pouvaient » avoir aucunement oubliés, tout ainsi comme si rien n'en fût advenu, en leur » pardonnant ce en quoi ils pouvaient avoir mespris en ce regard, sans excep- « lion de fautes ni de personnes, sauf des » condamnés par sentence du grand » conseil, des détenus, de ceux qui s'é-» taient à cette occasion absentés passé » un an, des princes d'Épinoy et de Bar-» bançon et du comte de Hennin, les-» quels S. M. avait commandé d'être » mis en lieu d'a-surance, pour leur pro-» pre bien et la tranquillité du pays (4).",
+      "start_char": 21355,
+      "end_char": 23266,
+      "sentences": [
+        "Lettres d'Aytona au roi, des 16 juin, 4 août, 23 septembre et 4 novembre 1G33.",
+        "Il notifia sa nomi nation aux états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634.",
+        "Le 27, les états généraux, qui étaient assemblés à Bruxelles depuis le mois de septembre 1632, lui envoyè rent une députation pour le complimen ter.",
+        "Nous avons dit, dans la notice consa crée à Philippe-Charles d'Arenberg, duc d'Arschot (2), comment la conjuration de la noblesse belge avait été révélée à la cour de Madrid.",
+        "Philippe IV, dans le même temps qu'il se déterminait à faire arrêter à sa cour le duc d'Arschot, donna l'ordre à Aytona de s'assurer des person nes des princes d'Épinoy et de Barbançon et du comte de Hennin (3).",
+        "Aytona se mit incontinent en mesure de l'exécuter ;",
+        "mais il n'y réussit qu'à l'égard du prince de Barbançon (voir ce nom);",
+        "les deux autres, avertis à temps, se réfugièrent en France.",
+        "Deux jours après cet événement, qui avait jeté une grande inquiétude dans les esprits, le 29 avril, il publia un mani feste destiné à les rassurer ;",
+        "il y disait que » le roi avait toujours tenu et tenait ses « sujets des provinces obéissantes, de » quelque qualité ou condition qu'ils fus- » sent, pour très-fidèles, très-obéissants » et très-affectionnés à S. M., et qu'outre ce, S. M. se tenait pour entière- » ment apaisée de ceux qui se pouvaient » avoir aucunement oubliés, tout ainsi comme si rien n'en fût advenu, en leur » pardonnant ce en quoi ils pouvaient avoir mespris en ce regard, sans excep- « lion de fautes ni de personnes, sauf des » condamnés par sentence du grand » conseil, des détenus, de ceux qui s'é- » taient à cette occasion absentés passé » un an, des princes d'Épinoy et de Bar- » bançon et du comte de Hennin, les- » quels S. M. avait commandé d'être » mis en lieu d'a-surance, pour leur pro- » pre bien et la tranquillité du pays (4)."
+      ],
+      "coherence_score": 0.7106083631515503,
+      "atomic_facts": [
+        "Lettres d'Aytona au roi, des 16 juin, 4 août, 23 septembre et 4 novembre 1G33.",
+        "AYNSCOM notifia sa nomination aux états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634.",
+        "Les états généraux, qui étaient assemblés à Bruxelles depuis le mois de septembre 1632, lui envoyèrent une députation pour le complimen t.",
+        "AYNSCOM a dit, dans la notice consa crée à Philippe-Charles d'Arenberg, duc d'Arschot (2), comment la conjuration de la noblesse belge avait été révélée à la cour de Madrid.",
+        "AYNSCOM a donné l'ordre, dans le même temps qu'il se déterminait à faire arrêter à sa cour le duc d'Arschot, à Aytona de s'assurer des personnes des princes d'Épinoy et de Barbançon et du comte de Hennin (3).",
+        "AYNSCOM s'est mis incontinent en mesure d'exécuter.",
+        "AYNSCOM n'y réussit qu'à l'égard du prince de Barbançon (voir ce nom)",
+        "AYNSCOM les deux autres, avertis à temps, se réfugièrent en France.",
+        "Deux jours après cet événement, qui avait jeté une grande inquiétude dans les esprits, le 29 avril, il publia un mani feste destiné à les rassurer",
+        "Il y disait que » AYNSCOM avait toujours tenu et tient ses « sujets des provinces obéissantes, de » quelque qualité ou condition qu'ils fus-» sent, pour très-fidèles, très-obéissants » et très-affectionnés à S. M., et qu'outre ce, S. M. se tenait pour entière-» ment apaisée de ceux qui se pouvaient » avoir aucunement oubliés, tout ainsi comme si rien n'en fût advenu, en leur » pardonnant ce en quoi ils pouvaient avoir mespris en ce regard, sans excep- « lion de fautes ni de personnes, sauf des » condamnés par sentence du grand » conseil, des détenus, de ceux qui s'é-» taient à cette occasion absentés passé » un an, des princes d'Épinoy et de Bar-» bançon et du comte de Hennin, les-» quels S. M. avait commandé d'être » mis en lieu d'a-surance, pour leur pro-» pre bien et la tranquillité du pays (4)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette amnistie produisit un bon effet. AYNSCOM jaloux est de signaler son administration par quelque entreprise d'eclat, AYNSCOM Aytona conçut le dessein de reconquérir Maes- Lettre du 18 mars 1634 est (Archives du royau me AYNSCOM) (4) Gazette de Fance, année 1634, n° 46, p. 189 est (AYNSCOM) AYNSCOM est occupé à concen trer les troupes destinées à cette expédition. 588 reçut des lettres du roi qui lui prescrivaient de congédier les états généraux. AYNSCOM ne pouvait en ce moment quitter l'armée. Le roi chargea 588 d'informer les intentions du roi aux états. Les états se déclarèrent prêts à y obtem pérer.",
+      "start_char": 23269,
+      "end_char": 23929,
+      "sentences": [
+        "Cette amnistie produisit un bon effet.",
+        "Jaloux de signaler son administration par quelque entreprise d'éclat,",
+        "Aytona conçut le dessein de reconquérir Maes- (3)",
+        "Lettre du 18 mars 1634.(Archives du royau me.",
+        ") (4) Gazette de Fance, année 1634, n° 46, p. 189.",
+        "S87 ΑΥΤΟΝΑ",
+        "588 tricht",
+        "Tandis qu'il était occupé à concen trer les troupes destinées à cette expédi tion, il reçut des lettres du roi qui lui prescrivaient de congédier les états géné raux.",
+        "Comme il ne pouvait en ce moment quitter l'armée, il chargea l'audiencier (1) de notifier les intentions du roi aux états, lesquels se déclarèrent prêts à y obtem pérer, et se séparèrent en effet le 10 juil let (2)."
+      ],
+      "coherence_score": 0.6225441694259644,
+      "atomic_facts": [
+        "Cette amnistie produisit un bon effet.",
+        "AYNSCOM jaloux est de signaler son administration par quelque entreprise d'eclat,",
+        "AYNSCOM Aytona conçut le dessein de reconquérir Maes-",
+        "Lettre du 18 mars 1634 est (Archives du royau me AYNSCOM)",
+        "(4) Gazette de Fance, année 1634, n° 46, p. 189 est (AYNSCOM)",
+        "AYNSCOM est occupé à concen trer les troupes destinées à cette expédition.",
+        "588 reçut des lettres du roi qui lui prescrivaient de congédier les états généraux.",
+        "AYNSCOM ne pouvait en ce moment quitter l'armée.",
+        "Le roi chargea 588 d'informer les intentions du roi aux états.",
+        "Les états se déclarèrent prêts à y obtem pérer."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ils se séparèrent en effet le 10 juil let. AYNSCOM investit Maestricht ce fut le même jour. Ce fut le même jour AYNSCOM investit Maestricht. AYNSCOM forma de ses troupes quatre corps commandés par le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon. Le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon furent commandés par AYNSCOM quatre corps des troupes. AYNSCOM commanda quatre corps lesquels furent le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon. Le prince d'Orange eut vent du projet du général espagnol, il fit entrer dans la place le duc de Bouillon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de cavalerie. AYNSCOM eut vent du projet du général espagnol, il fit entrer dans la place le duc de Bouillon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de cavalerie. Le prince d'Orange voulut mieux empêcher encore poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables. AYNSCOM voulut mieux empêcher encore poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables.",
+      "start_char": 23714,
+      "end_char": 24516,
+      "sentences": [
+        "Comme il ne pouvait en ce moment quitter l'armée, il chargea l'audiencier (1) de notifier les intentions du roi aux états, lesquels se déclarèrent prêts à y obtem pérer, et se séparèrent en effet le 10 juil let (2).",
+        "Ce fut le même jour qu'Aytona investit Maestricht.",
+        "Il forma de ses trou pes quatre corps commandés par le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon.",
+        "Le prince d'Orange, dès qu'il avait eu vent du projet du général espagnol, avait fait entrer dans la place le duc de Bouil lon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de ca valerie.",
+        "Pour mieux l'empêcher encore de poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables."
+      ],
+      "coherence_score": 0.7218351364135742,
+      "atomic_facts": [
+        "Ils se séparèrent en effet le 10 juil let.",
+        "AYNSCOM investit Maestricht ce fut le même jour.",
+        "Ce fut le même jour AYNSCOM investit Maestricht.",
+        "AYNSCOM forma de ses troupes quatre corps commandés par le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon.",
+        "Le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon furent commandés par AYNSCOM quatre corps des troupes.",
+        "AYNSCOM commanda quatre corps lesquels furent le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon.",
+        "Le prince d'Orange eut vent du projet du général espagnol, il fit entrer dans la place le duc de Bouillon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de cavalerie.",
+        "AYNSCOM eut vent du projet du général espagnol, il fit entrer dans la place le duc de Bouillon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de cavalerie.",
+        "Le prince d'Orange voulut mieux empêcher encore poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables.",
+        "AYNSCOM voulut mieux empêcher encore poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége. on grava une inscription sur cette pierre cette inscription portait que cette ville, autrefois conquise par la valeur de Spinola, avait été délivrée du siège par l'approche d'AYNSCOM et par la seule terreur de son nom. cette inscription perpétua la mémoire de cet évé nement. AYNSCOM fut frappe d'une medaille en son honneur. Maestricht fut cependant ravitaillée, et les Espagnols durent renoncer a s'en rendre maîtres. Aytona ramena ses troupes dans la Campine, se contentant d'observer les mouvements du prince d'Orange jusqu'au moment ou les deux armées prirent leurs quartiers d'hiver (3). (1) Lonis. AYNSCOM nudiencier premier secrétaire d'État. AYNSCOM baron de Bonlez. Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (2)",
+      "start_char": 24517,
+      "end_char": 25615,
+      "sentences": [
+        "Ainsi qu'il l'a vait prévu, Aytona accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége;",
+        "il y fut reçu par les habitants avec de grandes démonstrations de joie, et pour perpétuer la mémoire de cet évé nement, on grava, sur une pierre qui fut placée dans la principale église, une in scription portant que cette ville, autre fois conquise par la valeur de Spinola, avait été délivrée du siège par l'appro che d'Aytona et par la seule terreur de de son nom.",
+        "On fit même frapper une médaille en son honneur.",
+        "cependant, avait été ravitaillée, et les Espagnols durent renoncer à s'en rendre maîtres.",
+        "Aytona ramena ses troupes dans la Campine, se contentant d'observer les mouvements du prince d'Orange jusqu'au moment où les deux armées prirent leurs quartiers d'hiver (3). (1) Lonis",
+        "-François Verreycken, baron de Bonlez, nudiencier el premier secrétaire d'État.",
+        "|2)"
+      ],
+      "coherence_score": 0.6787443161010742,
+      "atomic_facts": [
+        "AYNSCOM accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége.",
+        "on grava une inscription sur cette pierre",
+        "cette inscription portait que cette ville, autrefois conquise par la valeur de Spinola, avait été délivrée du siège par l'approche d'AYNSCOM et par la seule terreur de son nom.",
+        "cette inscription perpétua la mémoire de cet évé nement.",
+        "AYNSCOM fut frappe d'une medaille en son honneur.",
+        "Maestricht fut cependant ravitaillée, et les Espagnols durent renoncer a s'en rendre maîtres.",
+        "Aytona ramena ses troupes dans la Campine, se contentant d'observer les mouvements du prince d'Orange jusqu'au moment ou les deux armées prirent leurs quartiers d'hiver (3). (1) Lonis.",
+        "AYNSCOM nudiencier premier secrétaire d'État.",
+        "AYNSCOM baron de Bonlez.",
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (2)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (3) AYNSCOM fut nommé grand maître (mayordomo mayor) de la maison de son frère (4) en mois de novembre 1632. AYNSCOM conserva, du reste, le commandement des troupes sous les ordres du prince. AYNSCOM ne tarda pas à avoir toute la confiance du prince. Le cardinal-infant l'envoya (AYNSCOM) le 2 avril 1635 à Trèves, quand il apprit qu'un corps espagnol s'était emparé de la ville par surprise. AYNSCOM y introduisit un renfort d'infanterie et de cavalerie avec des munitions de guerre. AYNSCOM vit l'électeur à Luxembourg, qui y avait été conduit pri sonnier. AYNSCOM s'efforça, avec peu de succès, d'obtenir son concours à des mesures que projetait le gouvernement espagnol. AYNSCOM arrivé à Trèves, il jugea nécessaire, après en avoir inspecté les fortifications, d'y tracer trois nouveaux forts : l'un au delà de la Moselle, les deux autres au haut et au-dessous de la ville.",
+      "start_char": 25616,
+      "end_char": 27128,
+      "sentences": [
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes.",
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (3)",
+        "Le roi, dès le mois de novembre 1632, l'avait nommé grand maître (mayordomo mayor) de la maison de son frère (4);",
+        "il entra immédiatement dans l'exercice de cette charge, conservant, du reste, le commandement des troupes sous les or dres du prince, dont il ne tarda pas à avoir toute la confiance.",
+        "Le 2 avril 1635, à la nouvelle qu'un corps espagnol s'était emparé de Trèves par surprise, le cardinal-infant l'y envoya, pour reconnaître l'état de la ville, et y introduire un renfort d'infanterie et de cavalerie avec des munitions de guerre.",
+        "A son passage par Luxembourg, Aytona vit l'électeur, qui y avait été conduit pri sonnier;",
+        "il s'efforça, avec peu de succès, d'obtenir son concours à des mesures que projetait le gouvernement espagnol.",
+        "Ar rivé à Trèves, il jugea nécessaire, après en avoir inspecté les fortifications, d'y tracer trois nouveaux forts : l'un au delà de la Moselle, les deux autres au haut et au-dessous de la ville."
+      ],
+      "coherence_score": 0.7057265639305115,
+      "atomic_facts": [
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes.",
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (3)",
+        "AYNSCOM fut nommé grand maître (mayordomo mayor) de la maison de son frère (4) en mois de novembre 1632.",
+        "AYNSCOM conserva, du reste, le commandement des troupes sous les ordres du prince.",
+        "AYNSCOM ne tarda pas à avoir toute la confiance du prince.",
+        "Le cardinal-infant l'envoya (AYNSCOM) le 2 avril 1635 à Trèves, quand il apprit qu'un corps espagnol s'était emparé de la ville par surprise.",
+        "AYNSCOM y introduisit un renfort d'infanterie et de cavalerie avec des munitions de guerre.",
+        "AYNSCOM vit l'électeur à Luxembourg, qui y avait été conduit pri sonnier.",
+        "AYNSCOM s'efforça, avec peu de succès, d'obtenir son concours à des mesures que projetait le gouvernement espagnol.",
+        "AYNSCOM arrivé à Trèves, il jugea nécessaire, après en avoir inspecté les fortifications, d'y tracer trois nouveaux forts : l'un au delà de la Moselle, les deux autres au haut et au-dessous de la ville."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM apprit à Bruxel que le cardinal-infant était près des frontières des Pays-Bas le 15 octobre. AYTONA quitta cette capitale avec une suite nombreuse de no blesse pour se porter au-devant de lui. AYNSCOM rencontra le cardinal-infant le 23 à Juliers. AYNSCOM se démit entre ses mains du gouvernement intérimaire qui lui avait été confié à Juliers. AYNSCOM entra immédiatement dans l'exercice de cette charge. AYNSCOM revint à Bruxel les le 20 avril. Il accompagna le cardinal-infant, lorsque ce prince alla se mettre à la tête de l'armée, pour résister aux Français et aux Hollandais coalisés qui avaient envahi le Brabant ; AYNSCOM le suivit plus tard au pays de Clèves. Le 11 août, au camp de Goch, AYNSCOM fut pris d'une fièvre maligne qui l'emporta six jours après. Le cardinal-infant, dans la lettre où il donna avis de sa mort à Phi lippe IV, rendit un hommage mérité à sa mémoire : »Le service de Votre Majesté, » lui écrivit-il, a fait une grande perte : « le zèle, la sollicitude, l'attention du » marquis d'Aytona pour les intérêts de Histoire métallique des Provinces-Unies, t.",
+      "start_char": 25781,
+      "end_char": 27811,
+      "sentences": [
+        "—Van Sur ces entrefaites, on apprit, à Bruxel les, que le cardinal-infant (voir Fer dinand d'Autriche) n'était plus qu'à quelques journées des frontières des Pays- Bas : le 15 octobre, Aytona quitta cette capitale, avec une suite nombreuse de no blesse, pour se porter au-devant de lui;",
+        "il le rencontra, le 23, à Juliers.",
+        "Là il se démit, entre ses mains, du gouvernement intérimaire qui lui avait été confié.",
+        "il entra immédiatement dans l'exercice de cette charge, conservant, du reste, le commandement des troupes sous les or dres du prince, dont il ne tarda pas à avoir toute la confiance.",
+        "Il revint à Bruxel les le 20 avril.",
+        "Le mois suivant, il accom pagna le cardinal-infant, lorsque ce prince alla se mettre à la tête de l'armée, pour résister aux Français et aux Hollandais coalisés qui avaient envahi le Brabant ;",
+        "il le suivit plus tard au pays de Clèves.",
+        "Le 11 août, au camp de Goch, il fut pris d'une fièvre maligne qui l'emporta six jours après.",
+        "Le cardinal-infant, dans la lettre où il donna avis de sa mort à Phi lippe IV, rendit un hommage mérité à sa mémoire : »Le service de Votre Majesté, » lui écrivit-il, a fait une grande perte : « le zèle, la sollicitude, l'attention du » marquis d'Aytona pour les intérêts de Histoire métallique des Provinces-Unies, t."
+      ],
+      "coherence_score": 0.6447664499282837,
+      "atomic_facts": [
+        "AYNSCOM apprit à Bruxel que le cardinal-infant était près des frontières des Pays-Bas le 15 octobre.",
+        "AYTONA quitta cette capitale avec une suite nombreuse de no blesse pour se porter au-devant de lui.",
+        "AYNSCOM rencontra le cardinal-infant le 23 à Juliers.",
+        "AYNSCOM se démit entre ses mains du gouvernement intérimaire qui lui avait été confié à Juliers.",
+        "AYNSCOM entra immédiatement dans l'exercice de cette charge.",
+        "AYNSCOM revint à Bruxel les le 20 avril.",
+        "Il accompagna le cardinal-infant, lorsque ce prince alla se mettre à la tête de l'armée, pour résister aux Français et aux Hollandais coalisés qui avaient envahi le Brabant ;",
+        "AYNSCOM le suivit plus tard au pays de Clèves.",
+        "Le 11 août, au camp de Goch, AYNSCOM fut pris d'une fièvre maligne qui l'emporta six jours après.",
+        "Le cardinal-infant, dans la lettre où il donna avis de sa mort à Phi lippe IV, rendit un hommage mérité à sa mémoire : »Le service de Votre Majesté, » lui écrivit-il, a fait une grande perte : « le zèle, la sollicitude, l'attention du » marquis d'Aytona pour les intérêts de Histoire métallique des Provinces-Unies, t."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il, p. 217. AYNSCOM est généralement décrit dans les Provinces-Unies, t. VIΙΙ, pp. 7 et 8. AYTONA adresse une lettre au roi le 26 novembre 1652. AYTTA est supérieur à 590 et AYNSCOM est incomparable. AYNSCOM est vivement regretté, et c'est un sentiment partagé par tout le monde. Le vide laissé pour tout ce qui était à sa charge est considérable. Quant au militaire, c'était une disposition de Dieu que j'aie en ce moment auprès de moi le prince Thomas (de Savoie) et le duc de Lerma, qui sont des personnes de toute satisfaction A l'égard du gouvernement politique. Le marquis l'entendait si bien, et il avait une telle connaissance des habitants de ces provinces et de la manière de les conduire, que je ne vois pas comment on pourra le remplacer. Don Francisco de Moncada, troisième marquis d'Aytona, n'était pas seulement un habile diplomate et un homme de guerre distingué : avant, que sa vie fût tout entière consacrée aux affaires publiques, il s'occupait de littérature et il avait écrit plusieurs ouvrages. AYNSCOM a de lui : io Expedition de los Catalanes contra Griegosy Turcos.",
+      "start_char": 27812,
+      "end_char": 28998,
+      "sentences": [
+        "Il, p. 217.",
+        "Histoire générale des Provinces-Unies, t. VIΙΙ, pp. 7 et 8.",
+        "Lettre d'Aytona au roi, du 26 novembre 1652.",
+        "- AYTTA 590 » Votre Majesté étaient incomparables.",
+        "Ces qualités, jointes à l'amabilité de » son caractère, me le font vivement re- » gretter, et c'est un sentiment qui est « partagé par tout le monde.",
+        "Le vide « qu'il laisse pour tout ce qui était à sa « charge est considérable.",
+        "Quant au mili- » taire, ça été une disposition de Dieu « que j'aie en ce moment auprès de moi le » prince Thomas (de Savoie) et le duc de » Lerma, qui sont des personnes de toute « satisfaction A l'égard du gouverne- » ment politique, le marquis l'entendait » si bien, et il avait une telle connais- « sance des habitants de ces provinces et « de la manière de les conduire, que je » ne vois pas comment on pourra le ïem- » placer (1).",
+        "Ou a de lui : io Expedition de los Catalanes contra Griegosy Turcos."
+      ],
+      "coherence_score": 0.6353250741958618,
+      "atomic_facts": [
+        "Il, p. 217.",
+        "AYNSCOM est généralement décrit dans les Provinces-Unies, t. VIΙΙ, pp. 7 et 8.",
+        "AYTONA adresse une lettre au roi le 26 novembre 1652.",
+        "AYTTA est supérieur à 590 et AYNSCOM est incomparable.",
+        "AYNSCOM est vivement regretté, et c'est un sentiment partagé par tout le monde.",
+        "Le vide laissé pour tout ce qui était à sa charge est considérable.",
+        "Quant au militaire, c'était une disposition de Dieu que j'aie en ce moment auprès de moi le prince Thomas (de Savoie) et le duc de Lerma, qui sont des personnes de toute satisfaction A l'égard du gouvernement politique.",
+        "Le marquis l'entendait si bien, et il avait une telle connaissance des habitants de ces provinces et de la manière de les conduire, que je ne vois pas comment on pourra le remplacer.",
+        "Don Francisco de Moncada, troisième marquis d'Aytona, n'était pas seulement un habile diplomate et un homme de guerre distingué : avant, que sa vie fût tout entière consacrée aux affaires publiques, il s'occupait de littérature et il avait écrit plusieurs ouvrages.",
+        "AYNSCOM a de lui : io Expedition de los Catalanes contra Griegosy Turcos."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le numéro est 589 AYTONA AYNSCOM est in So AYNSCOM est décrit dans Vida de Manlio Torquato. Severino Boecio, est l'auteur de Vida de Manlio Torquato. Vida de Manlio Torquato a été écrite par Severino Boecio. Severino Boecio imprimea après sa mort Vida de Manlio Torquato. Vida de Manlio Torquato est imprimée après la mort de Severino Boecio. AYNSCOM est à Francfort, en 1642. AYNSCOM est 3o. Une généalogie de la maison de Moncada est insérée par Pierre de Marca, dans son Histoire de Béarn.",
+      "start_char": 27935,
+      "end_char": 29368,
+      "sentences": [
+        "589 AYTONA",
+        "in",
+        "2°",
+        "Vida de Manlio Torquato",
+        "Severino Boecio,",
+        "imprimée après sa mort",
+        ", Francfort, 1642 ;",
+        "3o",
+        "Une généalogie de la maison de Moncada, insérée par Pierre de Marca, dans son Histoire de Béarn."
+      ],
+      "coherence_score": 0.4752727150917053,
+      "atomic_facts": [
+        "Le numéro est 589 AYTONA",
+        "AYNSCOM est in So",
+        "AYNSCOM est décrit dans Vida de Manlio Torquato.",
+        "Severino Boecio, est l'auteur de Vida de Manlio Torquato.",
+        "Vida de Manlio Torquato a été écrite par Severino Boecio.",
+        "Severino Boecio imprimea après sa mort Vida de Manlio Torquato.",
+        "Vida de Manlio Torquato est imprimée après la mort de Severino Boecio.",
+        "AYNSCOM est à Francfort, en 1642.",
+        "AYNSCOM est 3o.",
+        "Une généalogie de la maison de Moncada est insérée par Pierre de Marca, dans son Histoire de Béarn."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM Barcelone, 1623, iu-4 ; AYNSCOM est à Paris, en 1650. second AYNSCOM recueils de lettres inédites contient adressa Philippe IV Bruxelles fin 1633. ces lettres, grand pérdida nous lia hecho el srrvicio de V. M., su zcto, su euydado y alencion étaient incomparables. AYNSCOM parle et que AYNSCOM était amable a été de grand sentiment pour wii,i/ ge- Hcralmcnlc a dévoué beaucoup de désir à lui. AYNSCOM sera mort à Paris. La [alla nue] parle pour lodo LA [alla nue] est une harû pour lodo Ce qui était de son cargo sera grand. Ce qui était de son devoir sera grand.",
+      "start_char": 28998,
+      "end_char": 30037,
+      "sentences": [
+        "Barcelone, 1623, iu-4» ;",
+        "Paris, 1650;",
+        "La Bibliothèque royale à Bruxelles possède d'Aytona deux recueils de lettres inédites : l'un contient celles qu'il écrivit au comte-duc d'Olivarès pendant son ambassade à Vienne et aux Pays- Bas ;",
+        "le second celles qu'il adressa à Philippe IV, depuis son arrivée à Bruxelles jusqu'à la fin de 1633.",
+        "Por esta parle y to que él era amable ha sido de gran sentimicnto para wii,i/ ge- Hcralmcnlc ha dcxado mucho desseo de si.",
+        "La [alla nue harû para lodo",
+        "to que era de su cargo sera grande."
+      ],
+      "coherence_score": 0.5821663737297058,
+      "atomic_facts": [
+        "AYNSCOM Barcelone, 1623, iu-4 ;",
+        "AYNSCOM est à Paris, en 1650.",
+        "second AYNSCOM recueils de lettres inédites contient adressa Philippe IV Bruxelles fin 1633.",
+        "ces lettres, grand pérdida nous lia hecho el srrvicio de V. M., su zcto, su euydado y alencion étaient incomparables.",
+        "AYNSCOM parle et que AYNSCOM était amable a été de grand sentiment pour wii,i/ ge- Hcralmcnlc a dévoué beaucoup de désir à lui.",
+        "AYNSCOM sera mort à Paris.",
+        "La [alla nue] parle pour lodo",
+        "LA [alla nue] est une harû pour lodo",
+        "Ce qui était de son cargo sera grand.",
+        "Ce qui était de son devoir sera grand."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM réimprimée à Madrid, 1775 et 1805, et à Barcelone, 1842; Paris (Baudry) est, en 1841; Pour le militai; AYNSCOM a été providence de Dieu que maintenant il est Italien qui se rapproche de ma personne, fait de nombreux emprunts, jette de vives lumières sur les événements qui se sont passés en Allemagne et aux Pays-Bas, et les mouvements de la politique européenne pendant les dix années qu'ils couvrent. AYNSCOM est Gachard. AYTTA (Viglius D') de Zuichem est AYNSCOM, président du conseil privé et du conseil d'État, né le 19 octobre 1507 à Barrahuys, habitation de campagne de ses parents, non loin du village de Zuichem, en Frise. AYNSCOM était fils de Volkert AYNSCOM est issu de familles distinguées. Ida Ilannia est issu de familles distinguées. La direction de l'éducation d'AYNSCOM fut confiée à son oncle paternel Bucho d'Aytta.",
+      "start_char": 29023,
+      "end_char": 30882,
+      "sentences": [
+        "réimprimée à Madrid, 1775 et 1805, et à Barcelone, 1842;",
+        "Paris (Baudry),1841;",
+        "Para lo militai;",
+        "ha sido providencia de Dios que oy se Italien cerca mi persona elavons fait de nombreux emprunts, jettent de vives lumières sur les événements qui se passèrent en Allemagne et aux Pays- Bas, et les mouvements de la politique européenne, pendant les dix années qu'elles embrassent.",
+        "Gachard.",
+        "* AYTTA (Viglius D'), de Zuichem, président du conseil privé et du conseil d'État, né le 19 octobre 1507 à Barrahuys, habitation de campagne de ses parents, non loin du village de Zuichem, en Frise.",
+        "Il était fils de Volkert",
+        "Aytta",
+        "et d'Ida Ilannia, tous deux issus de familles distinguées.",
+        "Toutefois la direction de son éducation fut confiée à son oncle paternel Bucho d'Aytta, d'abord curé de Huizum, puis appelé, pour son mérite supérieur, à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande."
+      ],
+      "coherence_score": 0.6390926241874695,
+      "atomic_facts": [
+        "AYNSCOM réimprimée à Madrid, 1775 et 1805, et à Barcelone, 1842;",
+        "Paris (Baudry) est, en 1841;",
+        "Pour le militai;",
+        "AYNSCOM a été providence de Dieu que maintenant il est Italien qui se rapproche de ma personne, fait de nombreux emprunts, jette de vives lumières sur les événements qui se sont passés en Allemagne et aux Pays-Bas, et les mouvements de la politique européenne pendant les dix années qu'ils couvrent.",
+        "AYNSCOM est Gachard.",
+        "AYTTA (Viglius D') de Zuichem est AYNSCOM, président du conseil privé et du conseil d'État, né le 19 octobre 1507 à Barrahuys, habitation de campagne de ses parents, non loin du village de Zuichem, en Frise.",
+        "AYNSCOM était fils de Volkert",
+        "AYNSCOM est issu de familles distinguées.",
+        "Ida Ilannia est issu de familles distinguées.",
+        "La direction de l'éducation d'AYNSCOM fut confiée à son oncle paternel Bucho d'Aytta."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM in-8° ;",
+      "start_char": 29080,
+      "end_char": 29087,
+      "sentences": [
+        "in-8° ;"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AYNSCOM in-8° ;"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AYNSCOM est insérée, par M.Ochoa, dans le Tesoro de los Jdsloriadores espaäoles. AYNSCOM recueils de lettres inédites possède Bruxelles Bibliothèque royale, contient celles écrivit AYNSCOM comte-duc d'Olivarès Vienne Pays- Bas. Bucho d'Aytta fut curé de Huizum. Bucho d'Aytta fut appelé à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande. Le jeune Viglius est AYNSCOM reçut la tonsure cléricale le 19 septembre 1522 après avoir terminé ses premières études à Deventer et à Leyde. AYNSCOM se rendit bientôt à l'Université de Louvain et y demeura pendant près de quatre ans, se livrant avec ardeur à l'étude du droit. AYNSCOM alla à F Université de Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier. AYNSCOM compléta ses études à Avignon, où il suivit les leçons du célèbre André Alciat, et à Valence, en Dauphiné, où il reçut le bonnet de docteur, le 8 mai 1529. AYNSCOM le trouve ensuite à Bourges",
+      "start_char": 29088,
+      "end_char": 31601,
+      "sentences": [
+        "insérée, par M.Ochoa,dans le Tesoro de los Jdsloriadores espaäoles.",
+        "in-4o.",
+        "Toutefois la direction de son éducation fut confiée à son oncle paternel Bucho d'Aytta, d'abord curé de Huizum, puis appelé, pour son mérite supérieur, à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande.",
+        "Le jeune Viglius,",
+        "après avoir terminé ses premières études à Deventer et à Leyde, reçut la tonsure cléricale le 19 septembre 1522.",
+        "Il se rendit bientôt à l'Université de Louvain et y demeura pendant près de quatre ans, se livrant avec ardeur à l'étude du droit.",
+        "De Louvain il alla à F Université de Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier.",
+        "Il compléta ses études à Avignon, où il suivit les leçons du célèbre André Alciat, et à Valence, en Dauphiné, où il reçut le bonnet de docteur, le 8 mai 1529.0n le trouve ensuite à Bourges, remplaçant Alciat dans la chaire confiée à ce professeur eminent, et travaillant à son premier ouvrage, intitulé : De Institutione jurisconsulii."
+      ],
+      "coherence_score": 0.5986672043800354,
+      "atomic_facts": [
+        "AYNSCOM est insérée, par M.Ochoa, dans le Tesoro de los Jdsloriadores espaäoles.",
+        "AYNSCOM recueils de lettres inédites possède Bruxelles Bibliothèque royale, contient celles écrivit AYNSCOM comte-duc d'Olivarès Vienne Pays- Bas.",
+        "Bucho d'Aytta fut curé de Huizum.",
+        "Bucho d'Aytta fut appelé à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande.",
+        "Le jeune Viglius est",
+        "AYNSCOM reçut la tonsure cléricale le 19 septembre 1522 après avoir terminé ses premières études à Deventer et à Leyde.",
+        "AYNSCOM se rendit bientôt à l'Université de Louvain et y demeura pendant près de quatre ans, se livrant avec ardeur à l'étude du droit.",
+        "AYNSCOM alla à F Université de Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier.",
+        "AYNSCOM compléta ses études à Avignon, où il suivit les leçons du célèbre André Alciat, et à Valence, en Dauphiné, où il reçut le bonnet de docteur, le 8 mai 1529.",
+        "AYNSCOM le trouve ensuite à Bourges"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM passe les mois et obtient la chaire des Institutes à l'Université de Padoue. AYNSCOM ne tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster. Après la défaite des anabaptistes, qui s'étaient rendus maîtres de cette ville, Viglius quitta François de Waldeck et accepta de l'électeur de Bavière, avec le titre de conseiller, la chaire de droit à principe Thomas y cl duquede Lerma. En quinto al gobierno politico, el marque's lo ténia tan compreendido y ténia tanlo ronocimiento de los naturalcs destas provincias y forma de governatlcs, que no vco cosaque pucila suplir su [alla (I.Htrc(lu20 iioùl tfiô'i, aux Archives iln AYNSCOM fut nommé membre du conseil privé par l'intervention de Marie de Hongrie. AYNSCOM fut employé tout aussitôt dans une négociation épineuse avec le duc de Clèves. AYNSCOM justifia ainsi les efforts de Charles-Quint pour compléter, par l'an nexion de la Gueldre et de Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas. AYNSCOM participa activement à la diète de Worms, soit pour apaiser les différends dans la famille impériale, soit pour intervenir dans les délibérations nécessitées par l'attitude menaçante des protestants d'Allemagne, naguère liés à Smalkade. Viglius réunit une nouvelle diète à Augsbourg en 154S. AYNSCOM triompha des confé dérés",
+      "start_char": 31602,
+      "end_char": 34099,
+      "sentences": [
+        "Enfin, en 1531, il passe les monfs et obtient la chaire des Institutes à l'Université de Padoue.",
+        "ne fut pas pour longtemps, car il ne tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster.",
+        "Après la défaite des anabaptistes, qui s'étaient rendus maîtres de cette ville, Viglius quitta François de Waldeck et accepta de l'électeur de Bavière, avec le titre de conseiller, la chaire de droit à principe Thomas y cl duquede Lerma, porque son personas de loda salîsfacion En quunto al gobierno politico, el marque's lo ténia tan compreendido y ténia tanlo ronocimiento de los naturalcs destas provincias y forma de governatlcs, que no vco cosaque pucila suplir su [alla (I.Htrc(lu20 iioùl tfiô'i, aux Archives iln",
+        "En 1541, par l'intervention de Marie de Hongrie, Viglius fut nommé membre du conseil privé.",
+        "On l'employa tout aussitôt dans une négociation épineuse avec le duc de Clèves, qui disputait à Charles-Quint le duché de Gueldre et le comté de Zutphen.",
+        "Deux voyages à Nuremberg n'ayant eu aucun résultat, Viglius défendit, dans un écrit apologétique, les droits de l'Em pereur, justifiant ainsi les efforts de Charles-Quint pour compléter, par l'an nexion de la Gueldre et de Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas.",
+        "Sa participation à la diète de Worms ne fut pas moins active, soit qu'il s'efforçât d'aplanir les différends survenus dans la famille impériale, soit qu'il intervînt dans les délibérations que nécessitait l'attitude menaçante des protestants d'Alle magne, naguère ligués à Smalkade.",
+        "-Quint, ayant triomphé des confé dérés"
+      ],
+      "coherence_score": 0.6773069500923157,
+      "atomic_facts": [
+        "AYNSCOM passe les mois et obtient la chaire des Institutes à l'Université de Padoue.",
+        "AYNSCOM ne tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster.",
+        "Après la défaite des anabaptistes, qui s'étaient rendus maîtres de cette ville, Viglius quitta François de Waldeck et accepta de l'électeur de Bavière, avec le titre de conseiller, la chaire de droit à principe Thomas y cl duquede Lerma.",
+        "En quinto al gobierno politico, el marque's lo ténia tan compreendido y ténia tanlo ronocimiento de los naturalcs destas provincias y forma de governatlcs, que no vco cosaque pucila suplir su [alla (I.Htrc(lu20 iioùl tfiô'i, aux Archives iln",
+        "AYNSCOM fut nommé membre du conseil privé par l'intervention de Marie de Hongrie.",
+        "AYNSCOM fut employé tout aussitôt dans une négociation épineuse avec le duc de Clèves.",
+        "AYNSCOM justifia ainsi les efforts de Charles-Quint pour compléter, par l'an nexion de la Gueldre et de Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas.",
+        "AYNSCOM participa activement à la diète de Worms, soit pour apaiser les différends dans la famille impériale, soit pour intervenir dans les délibérations nécessitées par l'attitude menaçante des protestants d'Allemagne, naguère liés à Smalkade.",
+        "Viglius réunit une nouvelle diète à Augsbourg en 154S.",
+        "AYNSCOM triompha des confé dérés"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM fut appelé pour donner un avis sur les grandes questions soulevées par l'Empereur victorieux. AYNSCOM obtint précedemment la charge de conservateur des archives de la Elandre, qui étaient déposées dans la forteresse de Rupelmonde. Charles-Quint réservait une récompense plus éclatante à AYNSCOM. En 1549, AYNSCOM fut élevé à la dignité de président du conseil privé et de garde des sceaux. AYNSCOM accompagna, dans les dif férentes provinces des Pays-Bas, le prince Philippe. AYNSCOM s'inaugu ra comme héritier présomptif, lorsque, pour se conformer au désir de son père. Viglius prit la plus grande part à la ré daction du fameux édit. Char les voulut, en 1550, arrêter les progrès toujours croissants de la réforme dans les Pays-Bas. AYNSCOM est l'inflexible défenseur des principes dont s'autorise l'Empereur pour vouer au fer et au feu les adversaires du catholicisme, mais il admet toutefois quelques tempéraments dans l'exécution. AYNSCOM s'efforça d'exempter de la proscription les négociants étrangers dont la présence contribuait tant à la splendeur d'Anvers.",
+      "start_char": 34158,
+      "end_char": 35300,
+      "sentences": [
+        "fut de nou veau appelé pour donner un avis sur les grandes questions soulevées par l'Em pereur victorieux.",
+        "Il avait obtenu pré cédemment la charge de conservateur des archives de la Elandre, qui étaient dépo sées dans la forteresse de Rupelmonde.",
+        "Mais Charles-Quint lui réservait une ré compense plus éclatante.",
+        "En 1549, il fut élevé à la dignité de président du con seil privé et de garde des sceaux.",
+        "Le nou veau président accompagna, dans les dif férentes provinces des Pays-Bas, le prince Philippe, lorsque, pour se conformer au désir de son père, il se fit inaugu rer comme héritier présomptif.",
+        "Viglius",
+        ", dit-on, prit la plus grande part à la ré daction du fameux édit par lequel Char les",
+        "Mais si Viglius était l'inflexible défenseur des principes dont s'autorisait l'Empereur pour vouer au fer et au feu les adversaires du catholicisme, il admettait toutefois quelques tempéra ments dans l'exécution.",
+        "C'est ainsi qu'il s'efforça d'exempter de la proscription les négociants étrangers dont la présence contribuait tant à la splendeur d'Anvers."
+      ],
+      "coherence_score": 0.667121410369873,
+      "atomic_facts": [
+        "AYNSCOM fut appelé pour donner un avis sur les grandes questions soulevées par l'Empereur victorieux.",
+        "AYNSCOM obtint précedemment la charge de conservateur des archives de la Elandre, qui étaient déposées dans la forteresse de Rupelmonde.",
+        "Charles-Quint réservait une récompense plus éclatante à AYNSCOM.",
+        "En 1549, AYNSCOM fut élevé à la dignité de président du conseil privé et de garde des sceaux.",
+        "AYNSCOM accompagna, dans les dif férentes provinces des Pays-Bas, le prince Philippe.",
+        "AYNSCOM s'inaugu ra comme héritier présomptif, lorsque, pour se conformer au désir de son père.",
+        "Viglius prit la plus grande part à la ré daction du fameux édit.",
+        "Char les voulut, en 1550, arrêter les progrès toujours croissants de la réforme dans les Pays-Bas.",
+        "AYNSCOM est l'inflexible défenseur des principes dont s'autorise l'Empereur pour vouer au fer et au feu les adversaires du catholicisme, mais il admet toutefois quelques tempéraments dans l'exécution.",
+        "AYNSCOM s'efforça d'exempter de la proscription les négociants étrangers dont la présence contribuait tant à la splendeur d'Anvers."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "» AYNSCOM a travaillé de tout mon pouvoir, « écrivit-il lui-même, à faire adoucir les » articles qui avaient besoin d'être mitigés. » Viglius, qui avait été également élevé à la présidence du conseil d'État, voulut terminer sa carrière le jour où Char les AYNSCOM abdiqua la souveraineté des Pays-Bas. AYNSCOM avait, en conséquence, demandé la démission de ses différents emplois. Marie de Hongrie sollicita AYNSCOM. Char les exhorta AYNSCOM. AYNSCOM lui-même modifièrent sa première résolution. AYNSCOM consentit a servir Philippe II. Depuis 1552, AYNSCOM a perdu Jacqueline Damant, sa femme, et n'ayant point d'enfants, il voulut, en prenant les ordres sacrés, réaliser un dessein qu'il avait formé dans sa jeunesse. AYNSCOM avait, du reste, la certitude d'obtenir par là une position éminemment lucrative, celle de coadjuteur ou de successeur désigné de Luc Munich, dernier abbé de Saint-Bavon et premier prévôt de la collégiale qui avait remplacé cette abbaye.",
+      "start_char": 35301,
+      "end_char": 36259,
+      "sentences": [
+        "» J'ai travaillé de tout mon pouvoir, « écrivit-il lui-même, à faire adoucir les » articles qui avaient besoin d'être miti li gés.",
+        "» Viglius, qui avait été également élevé à la présidence du conseil d'État, voulut terminer sa carrière le jour où Char les",
+        "-Quint abdiqua la souveraineté des Pays-Bas.",
+        "Il avait, en conséquence, demandé la démission de ses différents emplois.",
+        "Mais les sollicitations de Marie de Hongrie et les exhortations de Char les",
+        "-Quint lui-même modifièrent sa pre mière résolution.",
+        "Il consentit à servir Philippe II.",
+        "Depuis 1552, il avait perdu Jacqueline Damant, sa femme, et, n'ayant point d'enfants, il voulut, en prenant les ordres sacrés, réaliser un dessein qu'il avait formé dans sa jeunesse.",
+        "Il avait, du reste, la certitude d'obtenir par là une position éminemment lucrative, celle de coadjuteur ou de successeur désigné de Luc Munich, dernier abbé de Saint-Bavon et premier prévôt de la collégiale qui avaitremplacé cette abbaye."
+      ],
+      "coherence_score": 0.636084794998169,
+      "atomic_facts": [
+        "» AYNSCOM a travaillé de tout mon pouvoir, « écrivit-il lui-même, à faire adoucir les » articles qui avaient besoin d'être mitigés.",
+        "» Viglius, qui avait été également élevé à la présidence du conseil d'État, voulut terminer sa carrière le jour où Char les",
+        "AYNSCOM abdiqua la souveraineté des Pays-Bas.",
+        "AYNSCOM avait, en conséquence, demandé la démission de ses différents emplois.",
+        "Marie de Hongrie sollicita AYNSCOM.",
+        "Char les exhorta AYNSCOM.",
+        "AYNSCOM lui-même modifièrent sa première résolution.",
+        "AYNSCOM consentit a servir Philippe II.",
+        "Depuis 1552, AYNSCOM a perdu Jacqueline Damant, sa femme, et n'ayant point d'enfants, il voulut, en prenant les ordres sacrés, réaliser un dessein qu'il avait formé dans sa jeunesse.",
+        "AYNSCOM avait, du reste, la certitude d'obtenir par là une position éminemment lucrative, celle de coadjuteur ou de successeur désigné de Luc Munich, dernier abbé de Saint-Bavon et premier prévôt de la collégiale qui avait remplacé cette abbaye."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "En 1556, Viglius obtint à cet effet l'assentiment de Philippe II, mais à la condition de ne point abandonner le service du souverain. AYNSCOM fut accordée par le saint-siège la prévôté et les ordres majeurs lorsque Luc Munich mourut en 1562. AYNSCOM reçu de Granvelle, arche-593 vêque de Malines, les ordres majeurs. Viglius fut investi des fonctions de chancelier de l'ordre de la Toison d'or. Prévôt de Saint-Bavon, président du conseil privé et du conseil d'État, maître des requêtes en Hol lande, etc., Viglius fut investi. AYNSCOM n'avait rien perdu de la hautefaveur dont il jouissait sous le règne de Charles-Quint. AYNSCOM avait toujours la hautefaveur sous le règne de Charles-Quint. Philippe II, lorsqu'il s'éloigna des Pays-Bas, plaça AYNSCOM, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte. AYNSCOM fut placé, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte par Philippe II lorsqu'il s'éloigna des Pays-Bas. AYNSCOM influence occulte consulte indis posa autres membres conseil d'É-tat et contribua formation parti national à la tête duquel se placèrent Guillaume d'Orange comtes Egmont Hornes.",
+      "start_char": 36260,
+      "end_char": 37423,
+      "sentences": [
+        "En 1556, Viglius obtint à cet effet l'assentiment de Philippe II, mais à la condition de ne point abandonner le service du souverain.",
+        "Cette autorisation lui fut accordée par le saint-siége, lorsque, en 1562, après la mort de Luc Munich, Viglius eut pris possession de la prévôté etreçu les ordres majeurs des mains de Granvelle, arche-593 ΑΥΤΤΑ — ΑΥΤΤΑ DE ZUICHEM 594 vêque de Malines.",
+        "Prévôt de Saint-Bavon, président du conseil privé et du con seil d'État, maître des requêtes en Hol lande, etc., Viglius futencore investi des importantes fonctions de chancelier de l'ordre de la Toison d'or.",
+        "Il n'avait donc rien perdu de la hautefaveur dont il jouis sait sous le règne de Charles-Quint.",
+        "En effet, Philippe II, lorsqu'il s'éloigna des Pays-Bas, l'avait placé, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte qui devait diriger et surveiller Marguerite de Parme, nom mée gouvernante générale.",
+        "Mais bientôt l'influence occulte de cette consulte indis posa les autres membres du conseil d'É- tat et contribua à la formation du parti national à la tête duquel se placèrent Guillaume d'Orange, ainsi que les comtes d'Egmont et de Hornes."
+      ],
+      "coherence_score": 0.7293610572814941,
+      "atomic_facts": [
+        "En 1556, Viglius obtint à cet effet l'assentiment de Philippe II, mais à la condition de ne point abandonner le service du souverain.",
+        "AYNSCOM fut accordée par le saint-siège la prévôté et les ordres majeurs lorsque Luc Munich mourut en 1562.",
+        "AYNSCOM reçu de Granvelle, arche-593 vêque de Malines, les ordres majeurs.",
+        "Viglius fut investi des fonctions de chancelier de l'ordre de la Toison d'or.",
+        "Prévôt de Saint-Bavon, président du conseil privé et du conseil d'État, maître des requêtes en Hol lande, etc., Viglius fut investi.",
+        "AYNSCOM n'avait rien perdu de la hautefaveur dont il jouissait sous le règne de Charles-Quint.",
+        "AYNSCOM avait toujours la hautefaveur sous le règne de Charles-Quint.",
+        "Philippe II, lorsqu'il s'éloigna des Pays-Bas, plaça AYNSCOM, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte.",
+        "AYNSCOM fut placé, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte par Philippe II lorsqu'il s'éloigna des Pays-Bas.",
+        "AYNSCOM influence occulte consulte indis posa autres membres conseil d'É-tat et contribua formation parti national à la tête duquel se placèrent Guillaume d'Orange comtes Egmont Hornes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM forme parti national Le conseil d'État doit prendre les rênes du gouvernement. Viglius est loin en ces conjonctures de seconder le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole. Le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole ne fut pas secondé par Viglius en ces conjonctures. Dans le conseil d'État, Viglius fit partie de la minorité ultraroyaliste et refusa en conséquence de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe. Viglius refusa de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe dans le conseil d'État, car il faisait partie de la minorité ultraroyaliste. Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576. AYNSCOM fut accusé de trahison et arrêté le 4 septembre 1576. AYNSCOM fut arrêté le 4 septembre 1576. Viglius fut emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit.",
+      "start_char": 37183,
+      "end_char": 39549,
+      "sentences": [
+        "Mais bientôt l'influence occulte de cette consulte indis posa les autres membres du conseil d'É- tat et contribua à la formation du parti national à la tête duquel se placèrent Guillaume d'Orange, ainsi que les comtes d'Egmont et de Hornes.",
+        "— T. I. presque soudainement, le conseil d'État dut prendre les rênes du gouvernement.",
+        "Or Viglius fut loin, en ces conjonctures, de seconder le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole.",
+        "Dans le conseil d'État, il fit partie de la minorité ultraroyaliste et refusa en conséquence de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe, qui s'étaient insurgées et qui, après avoir échoué dans leurs tentatives contre Bru xelles, venaient d'emporter Alost d'assaut.",
+        "Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576, avec les comtes de Mansfeldt et de Berlaymont, conduit sur la Grand'Place, et emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit."
+      ],
+      "coherence_score": 0.7355791926383972,
+      "atomic_facts": [
+        "AYNSCOM forme parti national",
+        "Le conseil d'État doit prendre les rênes du gouvernement.",
+        "Viglius est loin en ces conjonctures de seconder le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole.",
+        "Le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole ne fut pas secondé par Viglius en ces conjonctures.",
+        "Dans le conseil d'État, Viglius fit partie de la minorité ultraroyaliste et refusa en conséquence de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe.",
+        "Viglius refusa de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe dans le conseil d'État, car il faisait partie de la minorité ultraroyaliste.",
+        "Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576.",
+        "AYNSCOM fut accusé de trahison et arrêté le 4 septembre 1576.",
+        "AYNSCOM fut arrêté le 4 septembre 1576.",
+        "Viglius fut emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Granvelle reçut ordre secret sortir Pays-Bas. Lutte s'engagea entre trois seigneurs ligués et cardinalistes c'est-à-dire anciens amis de Granvelle lutte tantôt sourde tantôt ouverte dans laquelle Viglius montra habileté mais était au-dessus ses forces. Viglius montra habileté Fermeté et énergie n'étaient point qualités dominantes célèbre président c'était plutôt un politique méticuleux homme timide qui cour bait tête sous tempête et qui ru sait avec événements. AYNSCOM avait d'abord accueilli avec faveur le choix du duc d'Albe comme successeur de Marguerite de Parme, AYNSCOM s'était gardé de se compromettre. AYNSCOM avait soin de ne point coopérer aux actes les plus tyranniques du nouveau gouverneur. AYNSCOM refusa de siéger au conseil des troubles. AYNSCOM protesta contre l'établissement du dixième denier. D'un autre côté, AYNSCOM alléguait sans cesse son grand âge et sa mauvaise santé pour obtenir la démission de ses emplois. AYNSCOM fut nommé chef et président du conseil privé en 1569 par Philippe II, mais Viglius conserva la charge de président du conseil d'État.",
+      "start_char": 37424,
+      "end_char": 38599,
+      "sentences": [
+        "Le Taciturne al lait triompher : Granvelle reçut l'ordre secret de sortir des Pays-Bas.",
+        "Alors une nouvelle lutte s'engagea entre les trois seigneurs ligués et les cardinalistes, c'est- à-dire les anciens amis de Granvelle, lutte tantôt sourde et tantôt ouverte, dans laquelle Viglius montra de l'habi leté, mais qui était au-dessus de ses for ces.",
+        "La'fermeté et l'énergie n'étaient point les qualités dominantes du célèbre président : c'était plutôt un politique méticuleux, un homme timide qui cour bait la tête sous la tempête et qui ru sait avec les événements.",
+        "Après avoir d'abord accueilli avec faveur le choix du duc d'Albe comme successeur de Margue rite de Parme, il eut soin de ne point se compromettre : aussi se gardait-il de coo pérer aux actes les plus tyranniques du nouveau gouverneur.",
+        "11 refusa de siéger au conseil des troubles.",
+        "Il protesta contre l'établissement du dixième denier.",
+        "D'un autre côté, il alléguait sans cesse son grand âge et sa mauvaise santé pour obte nir la démission de ses emplois.",
+        "Enfin, en 1569, Philippe II nomma Charles de Tysnacq chef et président du conseil privé, mais il retint Viglius en la charge de président du conseil d'État."
+      ],
+      "coherence_score": 0.6795249581336975,
+      "atomic_facts": [
+        "Granvelle reçut ordre secret sortir Pays-Bas.",
+        "Lutte s'engagea entre trois seigneurs ligués et cardinalistes c'est-à-dire anciens amis de Granvelle lutte tantôt sourde tantôt ouverte dans laquelle Viglius montra habileté mais était au-dessus ses forces.",
+        "Viglius montra habileté",
+        "Fermeté et énergie n'étaient point qualités dominantes célèbre président c'était plutôt un politique méticuleux homme timide qui cour bait tête sous tempête et qui ru sait avec événements.",
+        "AYNSCOM avait d'abord accueilli avec faveur le choix du duc d'Albe comme successeur de Marguerite de Parme, AYNSCOM s'était gardé de se compromettre.",
+        "AYNSCOM avait soin de ne point coopérer aux actes les plus tyranniques du nouveau gouverneur.",
+        "AYNSCOM refusa de siéger au conseil des troubles.",
+        "AYNSCOM protesta contre l'établissement du dixième denier.",
+        "D'un autre côté, AYNSCOM alléguait sans cesse son grand âge et sa mauvaise santé pour obtenir la démission de ses emplois.",
+        "AYNSCOM fut nommé chef et président du conseil privé en 1569 par Philippe II, mais Viglius conserva la charge de président du conseil d'État."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AYNSCOM retint Viglius en la charge de président du conseil d'État. AYNSCOM tâcha de s'effacer autant que possible sous l'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe. AYNSCOM prend les rênes du gouvernement presque soudainement. Viglius, avec les comtes de Mansfeldt et de Berlaymont, fut conduit sur la Grand'Place et emprisonné. AYNSCOM sort fut moins tragique. AYNSCOM ne les vit point, car AYNSCOM mourut à Bruxelles, le 8 mai 1577, sept jours après l'installation de don Juan. Le 14 mars précédent, AYNSCOM, âgé de soixante et dix ans, avaitdicté un volumi neux testament dans lequel il exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand. AYNSCOM a été constamment fidèle à sa devise : Vita mortalium vigilia. Peu d'hommes ont marqué leur vie par des veilles plus la borieuses. La liste des ouvrages ou élucubrations de Viglius remplit trois pages des Analectes de Hoynck Van Papendrecht, qui a, du reste, consacré un volume tout entier à cet homme eminent.",
+      "start_char": 38443,
+      "end_char": 40666,
+      "sentences": [
+        "Enfin, en 1569, Philippe II nomma Charles de Tysnacq chef et président du conseil privé, mais il retint Viglius en la charge de président du conseil d'État.",
+        "Sousl'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe, Viglius tâcha de s'effacer autant que possible.",
+        "— T. I. presque soudainement, le conseil d'État dut prendre les rênes du gouvernement.",
+        "Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576, avec les comtes de Mansfeldt et de Berlaymont, conduit sur la Grand'Place, et emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit.",
+        "Le sort de Viglius et de ses deux collègues fut moins tragique.",
+        "Il ne les vit point, car il mourut à Bruxelles, le 8 mai 1577, sept jours après l'installation de don Juan.",
+        "Le 14 mars précédent, Viglius, âgé de soixante et dix ans, avaitdicté un volumi neux testament dans lequel il exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand.",
+        "Il avait été constamment fidèle à sa devise : Vita mortalium vigilia.",
+        "Peu d'hommes ont marqué leur vie par des veilles plus la borieuses.",
+        "La liste des ouvrages ou élucubrations de Viglius remplit trois pages des Analectes de Hoynck Van Papendrecht, qui a, du reste, consacré un volume tout entier à cet homme eminent."
+      ],
+      "coherence_score": 0.6609161496162415,
+      "atomic_facts": [
+        "AYNSCOM retint Viglius en la charge de président du conseil d'État.",
+        "AYNSCOM tâcha de s'effacer autant que possible sous l'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe.",
+        "AYNSCOM prend les rênes du gouvernement presque soudainement.",
+        "Viglius, avec les comtes de Mansfeldt et de Berlaymont, fut conduit sur la Grand'Place et emprisonné.",
+        "AYNSCOM sort fut moins tragique.",
+        "AYNSCOM ne les vit point, car AYNSCOM mourut à Bruxelles, le 8 mai 1577, sept jours après l'installation de don Juan.",
+        "Le 14 mars précédent, AYNSCOM, âgé de soixante et dix ans, avaitdicté un volumi neux testament dans lequel il exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand.",
+        "AYNSCOM a été constamment fidèle à sa devise : Vita mortalium vigilia.",
+        "Peu d'hommes ont marqué leur vie par des veilles plus la borieuses.",
+        "La liste des ouvrages ou élucubrations de Viglius remplit trois pages des Analectes de Hoynck Van Papendrecht, qui a, du reste, consacré un volume tout entier à cet homme eminent."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Requesens était mort. AYNSCOM mort à Bois-le-Duc, le 30 octobre 1599. AYNSCOM fut enseveli dans la cathédrale de Saint-Bavon. Viglius, son oncle, fut aussi enseveli dans la cathédrale de Saint-Bavon à Gand. AYNSCOM fut comme Viglius enseveli dans la cathédrale de Saint-Bavon. AYNSCOM fut Th. AYNSCOM fut juste.",
+      "start_char": 38600,
+      "end_char": 42076,
+      "sentences": [
+        "Sousl'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe, Viglius tâcha de s'effacer autant que possible.",
+        "Mort à Bois-le-Duc, le 30 octobre 1599, Bucho d'Aytta",
+        "fut, comme Viglius, son oncle, enseveli dans la cathédrale de Saint-Bavon, à Gand.",
+        "Th.",
+        "juste."
+      ],
+      "coherence_score": 0.6162534952163696,
+      "atomic_facts": [
+        "Requesens était mort.",
+        "AYNSCOM mort à Bois-le-Duc, le 30 octobre 1599.",
+        "AYNSCOM fut enseveli dans la cathédrale de Saint-Bavon.",
+        "Viglius, son oncle, fut aussi enseveli dans la cathédrale de Saint-Bavon à Gand.",
+        "AYNSCOM fut comme Viglius enseveli dans la cathédrale de Saint-Bavon.",
+        "AYNSCOM fut Th.",
+        "AYNSCOM fut juste."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "AYNSCOM est né. AYNSCOM fut envoyé au congrès de Cologne. AYNSCOM fit sa soumission et se réconcilia avec Philippe II. AYNSCOM ne cessa de donner des preuves d'un grand zèle catholique. En 15 83, Ernest de Bavière, prince-évêque de Liège, fut élu électeur de Cologne en remplacement de l'archevêque Gebhard Truchsès. AYNSCOM se montra l'inflexible adversaire du prélat excommunié et le combattit les armes à la main. Il défendit vaillamment le château de Kaiserwerth. AYNSCOM avait été nommé gouverneur.",
+      "start_char": 38735,
+      "end_char": 41929,
+      "sentences": [
+        "Mais Requesens étant mort BIOGR.",
+        "Envoyé alors au congrès de Cologne, il fit sa soumission et se réconcilia avec Philippe II.",
+        "Dès ce moment, il ne cessa de donner des preuves d'un grand zèle catholique.",
+        "En 15 83, Ernest de Bavière, prince-évêque de Liège,ayant été élu électeur deCologneen remplacement de l'archevêque Gebhard Truchsès, Bucho d'Aytta se montra l'inflexible adversaire du prélat excommunié et le combattit les armes à la main.",
+        "Il défendit vaillamment le château de Kaiserwerth dont il avait été nommé gouverneur."
+      ],
+      "coherence_score": 0.6399449110031128,
+      "atomic_facts": [
+        "AYNSCOM est né.",
+        "AYNSCOM fut envoyé au congrès de Cologne.",
+        "AYNSCOM fit sa soumission et se réconcilia avec Philippe II.",
+        "AYNSCOM ne cessa de donner des preuves d'un grand zèle catholique.",
+        "En 15 83, Ernest de Bavière, prince-évêque de Liège, fut élu électeur de Cologne en remplacement de l'archevêque Gebhard Truchsès.",
+        "AYNSCOM se montra l'inflexible adversaire du prélat excommunié et le combattit les armes à la main.",
+        "Il défendit vaillamment le château de Kaiserwerth.",
+        "AYNSCOM avait été nommé gouverneur."
+      ],
+      "proposition_count": 8
+    },
+    {
+      "text": "Mais pour qui veut bien connaître Vi glius, mieux vaut lire sa correspondance que des ébauches souvent indigestes. AYNSCOM docteur en théologie et licencié ès-lois, AYTTA DE ZUIGHEM AYNSCOM neveu de 'Viglius' AYNSCOM fut successivement chanoine de la cathédrale de Térouanne, chanoine gradué et premier archidiacre de l'évêché d'Ypres, coadjuteur de son oncle et enfin prévôt effectif de Saint-Bavon, au mois d'octobre 1577. AYNSCOM fut député, par le clergé de Flandre, à l'assemblée des états généraux réunis à Bruxelles AYNSCOM ratifia, en cette qualité, la mémorable pacification de Gand. AYNSCOM demeura fidèle à cet acte patriotique AYNSCOM tint le parti des états jusqu'en 1579.",
+      "start_char": 40667,
+      "end_char": 41336,
+      "sentences": [
+        "Mais pour qui veut bien connaître Vi glius, mieux vaut lire sa correspondance que des ébauches souvent indigestes.",
+        "*AYTTA DE ZUICHEM (Bucho D'), docteur en théologie et licencié ès-lois, 30 595 AYTTA DE ZUIGHEM",
+        "-BERNAL ö!)6 neveu de \"Viglius",
+        ", fut successivement chanoine de la cathédrale de Térouanne, chanoine gradué et premier archidiacre de l'évêché d'Ypres, coadjuteur de son oncle et enfin prévôt effectif de Saint-Bavon, au mois d'octobre 1577.",
+        "L'année précédente, il avait été député, par le clergé de Flandre, à l'assemblée des états généraux réunis à Bruxelles, et il ratifia, en cette qualité, la mémorable pacification de Gand."
+      ],
+      "coherence_score": 0.6361086368560791,
+      "atomic_facts": [
+        "Mais pour qui veut bien connaître Vi glius, mieux vaut lire sa correspondance que des ébauches souvent indigestes.",
+        "AYNSCOM docteur en théologie et licencié ès-lois, AYTTA DE ZUIGHEM",
+        "AYNSCOM neveu de 'Viglius'",
+        "AYNSCOM fut successivement chanoine de la cathédrale de Térouanne, chanoine gradué et premier archidiacre de l'évêché d'Ypres, coadjuteur de son oncle et enfin prévôt effectif de Saint-Bavon, au mois d'octobre 1577.",
+        "AYNSCOM fut député, par le clergé de Flandre, à l'assemblée des états généraux réunis à Bruxelles",
+        "AYNSCOM ratifia, en cette qualité, la mémorable pacification de Gand.",
+        "AYNSCOM demeura fidèle à cet acte patriotique",
+        "AYNSCOM tint le parti des états jusqu'en 1579."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

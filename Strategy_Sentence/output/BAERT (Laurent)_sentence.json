@@ -1,0 +1,48 @@
+{
+  "source_file": "BAERT (Laurent).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:03:57.674466",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAERT (Laurent) , poëte flamand, né à Bruges, mort en 1550. Meyer le cite sous le nom latinisé de Asser, d'après Ed. de Dhene, Testament ofte Uytersten wille. Pendant sa vie, il jouit d'une grande réputation, mais il ne nous est guère connu aujourd'hui que par deux compo sitions religieuses, dites Leysen, insérées dans un recueil de chansons, publié pour la première fois, à Anvers, en 1539, chez P. Cock, et plus tard, en 1576, chez Guill. van Parys. La tournure en est agréable et facile. L'une de ces pièces valut à l'auteur le prix dans un concours.",
+      "start_char": 0,
+      "end_char": 554,
+      "sentences": [
+        "BAERT (Laurent)",
+        ", poëte flamand, né à Bruges, mort en 1550.",
+        "Meyer le cite sous le nom latinisé de Asser, d'après Ed.",
+        "de Dhene, Testament ofte Uytersten wille.",
+        "Pendant sa vie, il jouit d'une grande réputation, mais il ne nous est guère connu aujourd'hui que par deux compo sitions religieuses, dites Leysen, insérées dans un recueil de chansons, publié pour la première fois, à Anvers, en 1539, chez P. Cock, et plus tard, en 1576, chez Guill.",
+        "van Parys.",
+        "La tournure en est agréable et facile.",
+        "L'une de ces pièces valut à l'auteur le prix dans un concours."
+      ],
+      "coherence_score": 0.5917661786079407,
+      "sentence_count": 8
+    },
+    {
+      "text": "F. Snellaert. J. Meyerus, Flandricarum rerum, (ont. X, fol. 42 v°.— J. van Male, Ontleding ende Verdediging der poezye, p. 39. — Willems, Belgisch Museum, l. II, p. 187.",
+      "start_char": 555,
+      "end_char": 724,
+      "sentences": [
+        "F. Snellaert.",
+        "J. Meyerus, Flandricarum rerum, (ont.",
+        "X, fol.",
+        "42 v°.—",
+        "J. van Male, Ontleding ende Verdediging der poezye, p. 39.",
+        "— Willems, Belgisch Museum, l. II, p. 187."
+      ],
+      "coherence_score": 0.5359585881233215,
+      "sentence_count": 6
+    }
+  ]
+}

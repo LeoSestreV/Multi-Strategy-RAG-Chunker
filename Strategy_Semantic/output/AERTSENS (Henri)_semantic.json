@@ -1,0 +1,38 @@
+{
+  "source_file": "AERTSENS (Henri).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:23:33.612156",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AERTSENS (Henri), peintre, né à Bruxelles au XVIIe siècle. Il se fit inscrire dans la gilde de Saint-Luc d'Anvers, dont 125 AERTSENS - AGRICOLA 126 il faisait partie en 1630. II peignait particulierement des paysages et des cavalcades. Quelques-unes de ses oeuvres ont ete gravees par Londerzeel. Toutefois, les musees de Bruxelles et d'Anvers ne possedent aucune ceuvre de ce maitre dont la vie est peu connue. AipU. Warners. Kagler, Kunsller Lexicon, t. I, p. 24. AFFLIGHEM (Guilllaume D'), poëte, hagiographe, vivait au XIIIe siècle. Voir GuiLLAUME D'AFFLIGHEM. AGATHOCHRONUS (A.), moine de Lobbes, poëte latin, 1594. Voir BON- TEMPS. AGILFRIDE",
+      "start_char": 0,
+      "end_char": 647,
+      "sentences": [
+        "AERTSENS (Henri), peintre, né à Bruxelles au XVIIe siècle.",
+        "Il se fit inscrire dans la gilde de Saint-Luc d'Anvers, dont 125 AERTSENS",
+        "- AGRICOLA 126 il faisait partie en 1630.",
+        "II peignait particulierement des paysages et des cavalcades.",
+        "Quelques-unes de ses oeuvres ont ete gravees par Londerzeel.",
+        "Toutefois, les musees de Bruxelles et d'Anvers ne possedent aucune ceuvre de ce maitre dont la vie est peu connue.",
+        "AipU. Warners.",
+        "Kagler, Kunsller Lexicon, t. I, p. 24.",
+        "AFFLIGHEM (Guilllaume D'), poëte, hagiographe, vivait au XIIIe siècle.",
+        "Voir GuiLLAUME D'AFFLIGHEM.",
+        "AGATHOCHRONUS (A.), moine de Lobbes, poëte latin, 1594.",
+        "Voir BON- TEMPS.",
+        "AGILFRIDE"
+      ],
+      "coherence_score": 0.6818765997886658
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "source_file": "ALDEGONDE (Sainte).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:25:19.867586",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 11,
+  "chunks": [
+    {
+      "text": "ALDEGONDE (Sainte), première abbesse de Maubeuge et sœur de sainte Waudru, naquit, vers l'an 630, au bourg de Coursolre (Curtisorra), dans l'ancien Hainaut et qui fait partie aujourd'hui de l'arrondissement d'Avesnes (France). Son père, Walbert, et sa mère, Bertilie, appartenaient à la première noblesse du pjys. Jeune, riche et vertueuse, Aldegonde fut de bonne heure recherchée en mariage par plusieurs seigneurs des environs ; toutefois décidée à se consacrer à Dieu, elle refusa constamment les plus illustres alliances. Ses parents respectèrent cette volonté; mais après leur mort, elle se vit exposée aux plus grands dangers. Un prince, que les historiens du temps nomment Eudo, prétendait l'épouser. Ne pouvant vaincre la résistance de la sainte, il résolut de s'em- .",
+      "start_char": 0,
+      "end_char": 776,
+      "sentences": [
+        "ALDEGONDE (Sainte), première abbesse de Maubeuge et sœur de sainte Waudru, naquit, vers l'an 630, au bourg de Coursolre (Curtisorra), dans l'ancien Hainaut et qui fait partie aujourd'hui de l'arrondissement d'Avesnes (France).",
+        "Son père, Walbert, et sa mère, Bertilie, appartenaient à la première noblesse du pjys.",
+        "Jeune, riche et vertueuse, Aldegonde fut de bonne heure recherchée en mariage par plusieurs seigneurs des environs ;",
+        "toutefois décidée à se consacrer à Dieu, elle refusa constamment les plus illustres alliances.",
+        "Ses parents respectèrent cette volonté;",
+        "mais après leur mort, elle se vit exposée aux plus grands dangers.",
+        "Un prince, que les historiens du temps nomment Eudo, prétendait l'épouser.",
+        "Ne pouvant vaincre la résistance de la sainte, il résolut de s'em- ."
+      ],
+      "coherence_score": 0.6539999842643738,
+      "char_count": 776
+    },
+    {
+      "text": "l'épouser. Ne pouvant vaincre la résistance de la sainte, il résolut de s'em- . parer de vive force de sa personne. Pour éviter ses poursuites, Aldegonde fut obligée de s'enfuir de son domaine de Coursolre et de se cacher dans le bois de Maubeuge (Malbodiuvi) sur la Sambre. Ce fut là qu'elle apprit l'arrivée de saint Amand et de saint Aubert au monastère deHaumont. Elle s'y rendit aussitôt et reçut d'eux le voile monastique. Elle retourna ensuite au bois de Maubeuge et y bâtit un monastère. Deux de de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition vinrent s'y mettre sous sa direction. Telle fut l'origine du célèbre chapitre de chanoinesses nobles, qui y subsista jusqu'à la révolution française.",
+      "start_char": 697,
+      "end_char": 1458,
+      "sentences": [
+        "Ne pouvant vaincre la résistance de la sainte, il résolut de s'em- .",
+        "parer de vive force de sa personne.",
+        "Pour éviter ses poursuites, Aldegonde fut obligée de s'enfuir de son domaine de Coursolre et de se cacher dans le bois de Maubeuge (Malbodiuvi) sur la Sambre.",
+        "Ce fut là qu'elle apprit l'arrivée de saint Amand et de saint Aubert au monastère deHaumont.",
+        "Elle s'y rendit aussitôt et reçut d'eux le voile monastique.",
+        "Elle retourna ensuite au bois de Maubeuge et y bâtit un monastère.",
+        "Deux de de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition vinrent s'y mettre sous sa direction.",
+        "Telle fut l'origine du célèbre chapitre de chanoinesses nobles, qui y subsista jusqu'à la révolution française."
+      ],
+      "coherence_score": 0.6860522627830505,
+      "char_count": 761
+    },
+    {
+      "text": "chapitre de chanoinesses nobles, qui y subsista jusqu'à la révolution française. Des détails historiques précis nous manquent sur la vie de sainte Aldegonde. Après avoir été de longues années abbesse de Maubeuge, elle y mourut paisiblement au milieu de ses sœurs, vers 685 ou 689. Le corps de sainte Aldegonde fut transporté d'abord à Coursolre, puis placé, dans une châsse magnifique, dans l'é- glise du chapitre de Maubeuge. Cette chasse, précieuse pour l'histoire de l'orfévrerie belge au xvi<> et au xvne siècle périt, à la révolution française, et les reliques de la sainte reposent aujourd'hui dans une nouvelle châsse, à l'église paroissiale de Maubeuge.203 ALDEGONDE — ALDRINGEN 204 Le testameiiL de sainte Aldegonde, tel que Foppens l'a publié dans les Opera diplomatica de Miraeua, t.",
+      "start_char": 1378,
+      "end_char": 2172,
+      "sentences": [
+        "Des détails historiques précis nous manquent sur la vie de sainte Aldegonde.",
+        "Après avoir été de longues années abbesse de Maubeuge, elle y mourut paisiblement au milieu de ses sœurs, vers 685 ou 689.",
+        "Le corps de sainte Aldegonde fut transporté d'abord à Coursolre, puis placé, dans une châsse magnifique, dans l'é- glise du chapitre de Maubeuge.",
+        "Cette chasse, précieuse pour l'histoire de l'orfévrerie belge au xvi<> et au xvne siècle périt, à la révolution française, et les reliques de la sainte reposent aujourd'hui dans une nouvelle châsse, à l'église paroissiale de Maubeuge.203 ALDEGONDE —"
+      ],
+      "coherence_score": 0.7154667973518372,
+      "char_count": 794
+    },
+    {
+      "text": "Aldegonde, tel que Foppens l'a publié dans les Opera diplomatica de Miraeua, t. III, p. 557, est, d'après Le Glay (Revue des OPEKA DI- PLOMATICA de Mirœus, p. 165), un document, sinon entièrement apocryphe, du moins en grande partie interpolé. Il ne reste plus à Coursolre aucun vestige du temps de sainte Aldegonde, sinon un caveau où, d'après la tradition, la sainte se retirait pour prier. Un faubourg de Maubeuge porte encore aujourd'hui son nom, et on y voit une fontaine et une chapelle qui lui sont consacrées. Eugène Coemans. AclaSS. Januarii, t. II. — Mabillon, Ada SS. Ord S. Bened. , l. II.'— Ghesquiere, Acta SS. Belgii,l IV.— Molanus, A'ol. SS. Belgii, p. 19. Le Glay, Cameracum chrittianum, p. 2<6. De Ram, Hagiographie nationale, 1.1.",
+      "start_char": 2093,
+      "end_char": 2842,
+      "sentences": [
+        "Il ne reste plus à Coursolre aucun vestige du temps de sainte Aldegonde, sinon un caveau où, d'après la tradition, la sainte se retirait pour prier.",
+        "Un faubourg de Maubeuge porte encore aujourd'hui son nom, et on y voit une fontaine et une chapelle qui lui sont consacrées.",
+        "Eugène Coemans.",
+        "AclaSS.",
+        "Januarii, t. II.",
+        "— Mabillon, Ada SS.",
+        "Ord S. Bened.",
+        ", l. II.'— Ghesquiere, Acta SS.",
+        "Belgii,l IV.—",
+        "Molanus, A'ol.",
+        "SS.",
+        "Belgii, p. 19.",
+        "Le Glay, Cameracum chrittianum, p. 2<6.",
+        "De Ram, Hagiographie nationale, 1.1."
+      ],
+      "coherence_score": 0.7879959344863892,
+      "char_count": 749
+    },
+    {
+      "text": "19. Le Glay, Cameracum chrittianum, p. 2<6. De Ram, Hagiographie nationale, 1.1. ALDEGONDE (Philippe DE MARNIX, seigneur de SAINTE-). Voir MARNIX DE SAINTE-ALDEGONDE (Ph. ALDENARDO (Arn. DE), jurisconsulte, professeur à Louvain, mort en 1470. Voir WIEMERSCHE (Arn. DE). ALDRINGEN (Jean D'), homme de guerre, né à Luxembourg en 1588, mort à Landshut en 1634. Jean d'Aldringen, baron de Grosz-Ligna, comte de Koschitz, un des généraux de la guerre de trente ans, était fils de Léonard Aldringen et de Marguerite Klaut.",
+      "start_char": 2762,
+      "end_char": 3278,
+      "sentences": [
+        "Le Glay, Cameracum chrittianum, p. 2<6.",
+        "De Ram, Hagiographie nationale, 1.1.",
+        "ALDEGONDE (Philippe DE MARNIX, seigneur de SAINTE-).",
+        "Voir MARNIX DE SAINTE-ALDEGONDE (Ph.",
+        "ALDENARDO (Arn.",
+        "DE), jurisconsulte, professeur à Louvain, mort en 1470.",
+        "Voir WIEMERSCHE (Arn.",
+        "DE).",
+        "ALDRINGEN (Jean D'), homme de guerre, né à Luxembourg en 1588, mort à Landshut en 1634.",
+        "Jean d'Aldringen, baron de Grosz-Ligna, comte de Koschitz, un des généraux de la guerre de trente ans, était fils de Léonard Aldringen et de Marguerite Klaut."
+      ],
+      "coherence_score": 0.6928576827049255,
+      "char_count": 516
+    },
+    {
+      "text": "la guerre de trente ans, était fils de Léonard Aldringen et de Marguerite Klaut. Attaché d'abord à la domesticité de quelques gentilshommes deFranconie,qu'il accompagna eaFrance, puis secrétaire du comte Madrucci, qui commandait un régimentdansleMilanais; adjoint ensuite à la chancellerie de l'évêque de Trente, le jeune Aldringen s'appliqua, dans ces différentes positions, à acquérir la connaissance de plusieurs langues et devint, dit-on, fort habile dans l'art de la calligraphie. Le hasard lui fit embrasser la carrière des armes, où il devait conquérir un rang distingué parmi les plus célèbres généraux de son temps. Il s'enrôla au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant.",
+      "start_char": 3198,
+      "end_char": 3914,
+      "sentences": [
+        "Attaché d'abord à la domesticité de quelques gentilshommes deFranconie,qu'il accompagna eaFrance, puis secrétaire du comte Madrucci, qui commandait un régimentdansleMilanais;",
+        "adjoint ensuite à la chancellerie de l'évêque de Trente, le jeune Aldringen s'appliqua, dans ces différentes positions, à acquérir la connaissance de plusieurs langues et devint, dit-on, fort habile dans l'art de la calligraphie.",
+        "Le hasard lui fit embrasser la carrière des armes, où il devait conquérir un rang distingué parmi les plus célèbres généraux de son temps.",
+        "Il s'enrôla au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant."
+      ],
+      "coherence_score": 0.6652965545654297,
+      "char_count": 716
+    },
+    {
+      "text": "au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant. Il eut bientôt l'occasion de signaler son courage et son sang-froid, ce qui lui valut une compagnie dans le régiment du neveu de l'archevêque de Salzbourg. Il gravit successivement les grades de major, de lieutenant-colonel et decolonel au siège de Heidelberg. En 1626, il combattit, avec les Wallons qu'il commandait, près du pont de Dessau, arrêta Ernest de Mansfeld dans cette position pendant près d'un mois et contribua plus que personne à la brillante victoire qui amena la dispersion des troupes de Mansfelt. En 162S, il prit possession du duché de Mecklembourg, au nom de Wallenstein, dans l'armée duquel il occupait alors l'emploi de commissaire général.",
+      "start_char": 3835,
+      "end_char": 4578,
+      "sentences": [
+        "Il eut bientôt l'occasion de signaler son courage et son sang-froid, ce qui lui valut une compagnie dans le régiment du neveu de l'archevêque de Salzbourg.",
+        "Il gravit successivement les grades de major, de lieutenant-colonel et decolonel au siège de Heidelberg.",
+        "En 1626, il combattit, avec les Wallons qu'il commandait, près du pont de Dessau, arrêta Ernest de Mansfeld dans cette position pendant près d'un mois et contribua plus que personne à la brillante victoire qui amena la dispersion des troupes de Mansfelt.",
+        "En 162S, il prit possession du duché de Mecklembourg, au nom de Wallenstein, dans l'armée duquel il occupait alors l'emploi de commissaire général."
+      ],
+      "coherence_score": 0.6904308199882507,
+      "char_count": 743
+    },
+    {
+      "text": "Wallenstein, dans l'armée duquel il occupait alors l'emploi de commissaire général. Il assista, comme ambassadeur, au congrès de Lübeck et, après la paix avec le Danemark, commanda devant Magdebourg. Aldringen fut envoyé en Lombardie, en 1630, investi du commandement en chef de l'expédition contre Mantoue. Il assista à l'assaut de cette place et obtint, dit-on, pour sa part dans le riche butin que l'armée recueillit, la belle bibliothèque et le trésor du duc. Après la paix de Chirosco, en 1631, il ramena ses troupes d'Italie en Allemagne, mais il ne put rejoindre son compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick.",
+      "start_char": 4495,
+      "end_char": 5158,
+      "sentences": [
+        "Il assista, comme ambassadeur, au congrès de Lübeck et, après la paix avec le Danemark, commanda devant Magdebourg.",
+        "Aldringen fut envoyé en Lombardie, en 1630, investi du commandement en chef de l'expédition contre Mantoue.",
+        "Il assista à l'assaut de cette place et obtint, dit-on, pour sa part dans le riche butin que l'armée recueillit, la belle bibliothèque et le trésor du duc.",
+        "Après la paix de Chirosco, en 1631, il ramena ses troupes d'Italie en Allemagne, mais il ne put rejoindre son compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick."
+      ],
+      "coherence_score": 0.6901609897613525,
+      "char_count": 663
+    },
+    {
+      "text": "compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick. Il fut appelé, vers cette époque, à l'emploi de grand maître de l'artillerie et joignit ses efforts à ceux de Tilly pour disputer à Gustave-Adolphe le passage du Leck; mais une blessure grave qu'il reçut dans ce combat compromit la défense des Impériaux, de sorte que les Suédois franchirent le fleuve. Pendant la même campagne, Aldringen parvint, à travers mille périls,àrejoindre Wallenstein en Bohême; mais bientôt après, les progrès du général Horn, en Bavière, le contraignirent à revenir dans cette contrée (1633), où il reprit Cobourg et Landsberg. L'année suivante, il s'empara encore des villes de Meminingen,Kempten, etc.,etc.",
+      "start_char": 5069,
+      "end_char": 5795,
+      "sentences": [
+        "Il fut appelé, vers cette époque, à l'emploi de grand maître de l'artillerie et joignit ses efforts à ceux de Tilly pour disputer à Gustave-Adolphe le passage du Leck;",
+        "mais une blessure grave qu'il reçut dans ce combat compromit la défense des Impériaux, de sorte que les Suédois franchirent le fleuve.",
+        "Pendant la même campagne, Aldringen parvint, à travers mille périls,àrejoindre Wallenstein en Bohême;",
+        "mais bientôt après, les progrès du général Horn, en Bavière, le contraignirent à revenir dans cette contrée (1633), où il reprit Cobourg et Landsberg."
+      ],
+      "coherence_score": 0.7152774930000305,
+      "char_count": 726
+    },
+    {
+      "text": "L'année suivante, il s'empara encore des villes de Meminingen,Kempten, etc.,etc. ; fit lever le siège de Villingen et celui deConstance, et, après avoir réuni ses forces à celles du duc de Féria, il s'empara de Biberach et des villes forestières. En 1634, il obligea les Suédois à abandonner le haut Palatinat, mais il était arrivé au terme de sa glorieuse carrière. Ayant voulu disputer aux Suédois le passage de l'Isar, près de Landshut, en Bavière, il périt dans la rivière, après avoir été atteint de plusieurs blessure5!. Ses205 ALDR1NGEN ALEGAMBE 206 restes reposent au monastère de Bruhl, près de Ratisbonne.",
+      "start_char": 5715,
+      "end_char": 6330,
+      "sentences": [
+        "L'année suivante, il s'empara encore des villes de Meminingen,Kempten, etc.,etc. ;",
+        "fit lever le siège de Villingen et celui deConstance, et, après avoir réuni ses forces à celles du duc de Féria, il s'empara de Biberach et des villes forestières.",
+        "En 1634, il obligea les Suédois à abandonner le haut Palatinat, mais il était arrivé au terme de sa glorieuse carrière.",
+        "Ayant voulu disputer aux Suédois le passage de l'Isar, près de Landshut, en Bavière, il périt dans la rivière, après avoir été atteint de plusieurs blessure5!. Ses205",
+        "ALDR1NGEN",
+        "ALEGAMBE",
+        "206 restes reposent au monastère de Bruhl, près de Ratisbonne."
+      ],
+      "coherence_score": 0.7010030746459961,
+      "char_count": 615
+    },
+    {
+      "text": "ALDR1NGEN ALEGAMBE 206 restes reposent au monastère de Bruhl, près de Ratisbonne. Deux frères du général Aldringen -occupèrent de hautes positions ecclésiastiques : Paul fut évêque de Tripoli, suffragant de Strasbourg, et devint comte après la mort du général; il mourut en 1644. Marc Aldiïngen (dout la notice suit) fut évêque de Seckau en Styrie; il hérita de son frère Paul du titre de comte et mourut en 1654. General Guillaume Neyen, Biographie Luxembourgeoise.— Moreri, Dictionnaire historique. Schiller. Comic de Yillermont.",
+      "start_char": 6249,
+      "end_char": 6780,
+      "sentences": [
+        "ALDR1NGEN",
+        "ALEGAMBE",
+        "206 restes reposent au monastère de Bruhl, près de Ratisbonne.",
+        "Deux frères du général Aldringen -occupèrent de hautes positions ecclésiastiques : Paul fut évêque de Tripoli, suffragant de Strasbourg, et devint comte après la mort du général;",
+        "il mourut en 1644.",
+        "Marc Aldiïngen (dout la notice suit) fut évêque de Seckau en Styrie;",
+        "il hérita de son frère Paul du titre de comte et mourut en 1654.",
+        "General",
+        "Guillaume Neyen, Biographie Luxembourgeoise.— Moreri, Dictionnaire historique.",
+        "Schiller.",
+        "Comic de Yillermont."
+      ],
+      "coherence_score": 0.6627606153488159,
+      "char_count": 531
+    }
+  ]
+}

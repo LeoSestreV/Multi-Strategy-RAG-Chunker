@@ -1,0 +1,40 @@
+{
+  "source_file": "ANDRIES (Josse).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:34:55.657647",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ANDRIES (Josse), écrivain ecclésiastique, prédicateur, né à Courtrai le 15 avril 1588, mort à Bruxelles le 21 novembre 1658. 11 entra dans l'ordre des Jésuites à Louvain, en 1606, et fit sa profession le 3 mai 1623. Jl fut immédiatement après envoyé à Bruxelles pour y enseigner les humanités. Mais bientôt ses talents et sa piété l'appelèrent au ministère de la chaire, auquel il se consacra entièrement et où il brilla par son zèle durant près de quarante ans. Pendant ses sermons, qui n'étaient point dépourvus d'éloquence, il distribuait à ses auditeurs des prières et des petites compositions ascétiques,imprimées en feuilles et en placards et qui lui donnèrent une grande popularité. Ses autres écrits sont fort nombreux et traitent des sujets de méditation et de piété ; ils sont en latin, en français ou en flamand. La plupart ont été traduits en italien, en espagnol, en allemand et en anglais. Paquot (Mémoires littéraires,in-So,t.XII,pp.286-290) etles frèresDeBacker (Bibliothèque des écrivains delà Compagnie de Jésus, t. I, pp. 18-20, et t. VII, p. 24) en donnent l'énumération détaillée. Peu d'auteurs de cette catégorie ont joui de plus de vogue de , leur temps. Répandues à des milliers d'exemplaires et sans cesse réimprimées au xvue siècle , les compositions de Josse Andries se distinguent par une grande ferveur et une connaissance approfondie des vérités de la religion. Il mourut âgé de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude. Bon JcSainl -Gcnuis.",
+      "start_char": 0,
+      "end_char": 1506,
+      "sentences": [
+        "ANDRIES (Josse), écrivain ecclésiastique, prédicateur, né à Courtrai le 15 avril 1588, mort à Bruxelles le 21 novembre 1658.",
+        "11 entra dans l'ordre des Jésuites à Louvain, en 1606, et fit sa profession le 3 mai 1623.",
+        "Jl fut immédiatement après envoyé à Bruxelles pour y enseigner les humanités.",
+        "Mais bientôt ses talents et sa piété l'appelèrent au ministère de la chaire, auquel il se consacra entièrement et où il brilla par son zèle durant près de quarante ans.",
+        "Pendant ses sermons, qui n'étaient point dépourvus d'éloquence, il distribuait à ses auditeurs des prières et des petites compositions ascétiques,imprimées en feuilles et en placards et qui lui donnèrent une grande popularité.",
+        "Ses autres écrits sont fort nombreux et traitent des sujets de méditation et de piété ;",
+        "ils sont en latin, en français ou en flamand.",
+        "La plupart ont été traduits en italien, en espagnol, en allemand et en anglais.",
+        "Paquot (Mémoires littéraires,in-So,t.XII,pp.286-290) etles frèresDeBacker (Bibliothèque des écrivains delà Compagnie de Jésus, t. I, pp. 18-20, et t. VII, p. 24) en donnent l'énumération détaillée.",
+        "Peu d'auteurs de cette catégorie ont joui de plus de vogue de , leur temps.",
+        "Répandues à des milliers d'exemplaires et sans cesse réimprimées au xvue siècle",
+        ", les compositions de Josse Andries se distinguent par une grande ferveur et une connaissance approfondie des vérités de la religion.",
+        "Il mourut âgé de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude.",
+        "Bon JcSainl",
+        "-Gcnuis."
+      ],
+      "coherence_score": 0.6974908709526062
+    }
+  ]
+}

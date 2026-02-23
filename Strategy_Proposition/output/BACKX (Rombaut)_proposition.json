@@ -1,0 +1,253 @@
+{
+  "source_file": "BACKX (Rombaut).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:46:00.362783",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "BACKX est né à Malines vers 1650. BACKX est devenu, en 1679, curé ou pléban de la cathédrale d'Anvers. BACKX a exercé, pendant vingt-cinq ans, les fonctions du saint ministère à Anvers. BACKX était surtout remarqué par ses prédications. Les prédications de BACKX étaient plus brillantes que savantes ou profondes. La réputation de BACKX était d'un des premiers orateurs sacrés flamands de son siècle. BACKX a été promu à la fin de sa vie (1696) BACKX a été accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano. Les troubles religieux qui agitèrent les Pays-Bas sous le gouvernement de l'électeur Maximilien-Emmanuel de Bavière ont concerné BACKX. BACKX presenta au conseil privé une requête justificative qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites.",
+      "start_char": 0,
+      "end_char": 983,
+      "sentences": [
+        "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703.",
+        "Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère.",
+        "Il se fit surtout remarquer par sesprédications, qui, quoique plus brillantes que savantes ou profondes, lui valurent la réputation d'un des premiers orateurs sacrés fla mands de son siècle.",
+        "A la fin de sa vie (1696), il fut com promis dans les troubles religieux qui agitèrent les Pays-Bas sous le gouver nement de l'électeur Maximilien-Emmanuel de Bavière, et accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano.",
+        "Backx présenta au conseil privé une requête justifica tive, qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites."
+      ],
+      "coherence_score": 0.7136237025260925,
+      "atomic_facts": [
+        "BACKX est né à Malines vers 1650.",
+        "BACKX est devenu, en 1679, curé ou pléban de la cathédrale d'Anvers.",
+        "BACKX a exercé, pendant vingt-cinq ans, les fonctions du saint ministère à Anvers.",
+        "BACKX était surtout remarqué par ses prédications.",
+        "Les prédications de BACKX étaient plus brillantes que savantes ou profondes.",
+        "La réputation de BACKX était d'un des premiers orateurs sacrés flamands de son siècle.",
+        "BACKX a été promu à la fin de sa vie (1696)",
+        "BACKX a été accusé de jansénisme et de révolte contre les ordonnances royales par l'archevêque de Malines, Humbert de Précipiano.",
+        "Les troubles religieux qui agitèrent les Pays-Bas sous le gouvernement de l'électeur Maximilien-Emmanuel de Bavière ont concerné BACKX.",
+        "BACKX presenta au conseil privé une requête justificative qui fut assez bien accueillie pour que l'affaire n'eût point d'autres suites."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKX est mort à Anvers le 3 juin 1703. BACKX a fait des brillantes études à Louvain. BACKX a pris le grade de licencié en théologie à Louvain. BACKX a rempli quelques fonctions peu importantes. BACKX mourut paisiblement, à l'âge de cinquante-trois ans. BACKX avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie; ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant : BACKX sermoonen op de Sondaeghen van het geheel jaer. BACKX in 1709 (2me édition). BACKX, 1 vol.",
+      "start_char": 0,
+      "end_char": 1354,
+      "sentences": [
+        "BACKX (Rombaut), prédicateur, né à Malines vers 1650, mort à Anvers le 3 juin 1703.",
+        "Après avoir fait de brillantes études àLouvain, où il prit le gradede licencié en théologie, et avoir rempli quelques fonc tions peu importantes, Backx devint, en 1679, curé ou pléban de la cathédrale d'Anvers, et y exerça, pendant vingt-cinq ans, les fonctions du saint ministère.",
+        "Quelques années après, il mourut paisi blement, à l'âge de cinquante-trois ans.",
+        "Backx avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie;",
+        "ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant :",
+        "1o Sermoonen op de Sondaeghen van het geheel jaer.",
+        "1709 (2me édition)",
+        ", 1 vol."
+      ],
+      "coherence_score": 0.5970649123191833,
+      "atomic_facts": [
+        "BACKX est mort à Anvers le 3 juin 1703.",
+        "BACKX a fait des brillantes études à Louvain.",
+        "BACKX a pris le grade de licencié en théologie à Louvain.",
+        "BACKX a rempli quelques fonctions peu importantes.",
+        "BACKX mourut paisiblement, à l'âge de cinquante-trois ans.",
+        "BACKX avait eu la prudence de ne pas faire imprimer ses sermons durant sa vie;",
+        "ils furent revus et publiés, après sa mort, par ses amis et parurent en flamand, à Anvers, chez Pierre Jouret, dans l'ordre suivant :",
+        "BACKX sermoonen op de Sondaeghen van het geheel jaer.",
+        "BACKX in 1709 (2me édition).",
+        "BACKX, 1 vol."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKX in-12. BACKX est dans l'année 12. BACKX est à Sondaeglien dans l'année 12. Les Sermoonens suivent BACKX sur la Sondaeglien de l'année jaer. Les Sermoonens suivent BACKX sur la Sondaeglien de l'année lettre. BACKX est né en l'an 1712. BACKX est né en 1712. Le travail de BACKX est divisé en trois volumes. Le travail de BACKX comprend trois volumes. Le format du travail de BACKX est in-12.",
+      "start_char": 1355,
+      "end_char": 1500,
+      "sentences": [
+        "in-12.",
+        "in-12.",
+        "volg der Sermoonen op de Sondaeglien van lœt jaer",
+        "1712 ;",
+        "3 vol.",
+        "in-12."
+      ],
+      "coherence_score": 0.5159593820571899,
+      "atomic_facts": [
+        "BACKX in-12.",
+        "BACKX est dans l'année 12.",
+        "BACKX est à Sondaeglien dans l'année 12.",
+        "Les Sermoonens suivent BACKX sur la Sondaeglien de l'année jaer.",
+        "Les Sermoonens suivent BACKX sur la Sondaeglien de l'année lettre.",
+        "BACKX est né en l'an 1712.",
+        "BACKX est né en 1712.",
+        "Le travail de BACKX est divisé en trois volumes.",
+        "Le travail de BACKX comprend trois volumes.",
+        "Le format du travail de BACKX est in-12."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKX op de Tiden Gebo den BACKX va vers Ver. La taille du travail de BACKX est 4°. La taille du travail de BACKX est de 4°. BACKX mourit sur la conversion du Sondaer. BACKX gouverna sur la conversion du Sondaer. L'année est 1713. L'année de BACKX est 1713. BACKX est à la cinquième position. BACKX est à la position cinq.",
+      "start_char": 1364,
+      "end_char": 1577,
+      "sentences": [
+        "2°",
+        "Ver",
+        "4°",
+        "Ser moonen over de bekeeringh van den Sondaer.",
+        "1713;",
+        "5°"
+      ],
+      "coherence_score": 0.3988689184188843,
+      "atomic_facts": [
+        "BACKX op de Tiden Gebo den",
+        "BACKX va vers Ver.",
+        "La taille du travail de BACKX est 4°.",
+        "La taille du travail de BACKX est de 4°.",
+        "BACKX mourit sur la conversion du Sondaer.",
+        "BACKX gouverna sur la conversion du Sondaer.",
+        "L'année est 1713.",
+        "L'année de BACKX est 1713.",
+        "BACKX est à la cinquième position.",
+        "BACKX est à la position cinq."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Sermoonen est né en 1711 BACKX navigue vers Ver. Le travail de BACKX a un format in-12. Le format est in-12. BACKX a un format in-12. BACKX médite. BACKX fait la méditation. BACKX opère le lyden de Notre Salihmaeker J. C. 1716; BACKX travaille sur l'œuvre du notre Salihmaeker J. C. 1716; BACKX possède un volume.",
+      "start_char": 1367,
+      "end_char": 1643,
+      "sentences": [
+        "Sermoonen op de Tiden Gebo den",
+        "Ver",
+        "in-12.",
+        "in-12.",
+        "Meditatien",
+        "op het lyden van Onsen Salighmaeker J. C. 1716;",
+        "1 vol."
+      ],
+      "coherence_score": 0.563608705997467,
+      "atomic_facts": [
+        "Sermoonen est né en 1711",
+        "BACKX navigue vers Ver.",
+        "Le travail de BACKX a un format in-12.",
+        "Le format est in-12.",
+        "BACKX a un format in-12.",
+        "BACKX médite.",
+        "BACKX fait la méditation.",
+        "BACKX opère le lyden de Notre Salihmaeker J. C. 1716;",
+        "BACKX travaille sur l'œuvre du notre Salihmaeker J. C. 1716;",
+        "BACKX possède un volume."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKX a écrit 3 volumes Il y a 4 volumes. BACKX y a 4 volumes. Ces sermons sont écrits dans 2 volumes. Ces sermons sont encore estimés aujourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits. BACKX est cité dans le Neerologium de Sweertius sur la page 75. BAD1US est lié à 610 et peut être associé à BACQUERE.",
+      "start_char": 1399,
+      "end_char": 2002,
+      "sentences": [
+        "1711 ;",
+        "4 vol.",
+        "2 vol.",
+        "Ces sermons sont encore estimés au jourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits.",
+        "Sweertius, Neerologium, p. 75.",
+        "609 BACQUERE — BAD1US 610"
+      ],
+      "coherence_score": 0.5501243472099304,
+      "atomic_facts": [
+        "BACKX a écrit 3 volumes",
+        "Il y a 4 volumes.",
+        "BACKX y a 4 volumes.",
+        "Ces sermons sont écrits dans 2 volumes.",
+        "Ces sermons sont encore estimés aujourd'hui et se recommandent par un style pur et correct pour l'époque où ils furent écrits.",
+        "BACKX est cité dans le Neerologium de Sweertius sur la page 75.",
+        "BAD1US est lié à 610 et peut être associé à BACQUERE."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "BACKX suit les Sermoonen à la troisième degree. BACKX suit les Sermoonens au troisième degré. BACKX a un livre. BACKX est divisé en douze parties. BACKX est divisé deux fois par six. BACKX est le sixième. Le sixième est BACKX. Sermoonen op de Feesidaegen est souvent Les jours des Feesidaegen sont souvent Sermoonen. Les Heylighdaghen van het jaer sont les jours fériés de l'année.",
+      "start_char": 1422,
+      "end_char": 1733,
+      "sentences": [
+        "3°",
+        "1 vol.",
+        "in-12, en deux par ties.",
+        "6°",
+        "Sermoonen op de Feesidaegen, oft",
+        "Heylighdaghen van het jaer"
+      ],
+      "coherence_score": 0.43219318985939026,
+      "atomic_facts": [
+        "BACKX suit les Sermoonen à la troisième degree.",
+        "BACKX suit les Sermoonens au troisième degré.",
+        "BACKX a un livre.",
+        "BACKX est divisé en douze parties.",
+        "BACKX est divisé deux fois par six.",
+        "BACKX est le sixième.",
+        "Le sixième est BACKX.",
+        "Sermoonen op de Feesidaegen est souvent",
+        "Les jours des Feesidaegen sont souvent Sermoonen.",
+        "Les Heylighdaghen van het jaer sont les jours fériés de l'année."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les jours fériés de l'année sont les Heylighdaghen van het jaer.",
+      "start_char": 1707,
+      "end_char": 1733,
+      "sentences": [
+        "Heylighdaghen van het jaer"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Les jours fériés de l'année sont les Heylighdaghen van het jaer."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BACKX est écrit en 1726. BACKX est Eugène Coemans. Le Mémoires, in-18, t. VIII, p. 53i. mentionne BACKX. Le Neerologium de Sweertius mentionne BACKX sur la page 75. 609 est lié à BACQUERE.",
+      "start_char": 1735,
+      "end_char": 2002,
+      "sentences": [
+        "1726 ;",
+        "Eugène Coemans.",
+        "Paquot, Mémoires, in-18, t. VIII, p. 53i.",
+        "Sweertius, Neerologium, p. 75.",
+        "609 BACQUERE — BAD1US 610"
+      ],
+      "coherence_score": 0.5821864604949951,
+      "atomic_facts": [
+        "BACKX est écrit en 1726.",
+        "BACKX est Eugène Coemans.",
+        "Le Mémoires, in-18, t. VIII, p. 53i. mentionne BACKX.",
+        "Le Neerologium de Sweertius mentionne BACKX sur la page 75.",
+        "609 est lié à BACQUERE."
+      ],
+      "proposition_count": 5
+    },
+    {
+      "text": "Le format de ces sermons est in-12.",
+      "start_char": 1749,
+      "end_char": 1755,
+      "sentences": [
+        "in-12."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Le format de ces sermons est in-12."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

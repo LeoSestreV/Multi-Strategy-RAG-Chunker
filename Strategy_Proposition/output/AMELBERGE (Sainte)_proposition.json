@@ -1,0 +1,71 @@
+{
+  "source_file": "AMELBERGE (Sainte).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:32:44.220921",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AMELBERGE est patronne de Tamise. AMELBERGE était née dans les Ardennes. AMELBERGE possédait des biens considérables non seulement dans les Ardennes mais encore dans les cantons les plus éloignés du pays. Une éducation toute chrétienne fit AMELBERGE estimer ces avantages à leur juste valeur. AMELBERGE était déjà détachée du monde quand saint Willibrord lui conseilla de se mettre sous la direction de sainte Landrade, au couvent de Belysia, plus tard Munster-Bilsen. AMELBERGE s'y affermit dans sa résolution. Un grand seigneur demanda la main d'AMELBERGE. Le grand seigneur essuya un refus. AMELBERGE se retira dans ses domaines lointains, d'abord à Materen, près d'Audenarde et ensuite à Tamise. AMELBERGE mourut riche de vertus dans ce dernier endroit.",
+      "start_char": 0,
+      "end_char": 897,
+      "sentences": [
+        "AMELBERGE (Sainte), patronne de Tamise, était, comme son homonyme, de haute naissance et destinée à posséder des biens considérables, non-seulement dans les Ardennes,où elle était née, mais encore dans les cantons les plus éloignés du pays.",
+        "Une éducation toute chrétienne lui fit estimer ces avantages à leur juste valeur, et, bien jeune encore, elle était déjà détachée du monde, quand saint \"Willibrord lui conseilla de se mettre sous la direction de sainte Landrade, au couvent de Belysia, plus tard Munster-Bilsen.",
+        "Elle s'y affermit dans sa résolution.",
+        "Toutefois un grand seigneur,qu'on croitavoir été Charles Martel, demanda sa main, mais il essuya un refus.",
+        "De là une persécution qui obligea la pieuse vierge à se retirerdans ses domaines lointains, d'abord à Materen, près d'Audenarde et ensuite à Tamise.",
+        "Elle mourut riche de vertus dans ce dernier endroit, qui l'honore comme sa patronne."
+      ],
+      "coherence_score": 0.7108737230300903,
+      "atomic_facts": [
+        "AMELBERGE est patronne de Tamise.",
+        "AMELBERGE était née dans les Ardennes.",
+        "AMELBERGE possédait des biens considérables non seulement dans les Ardennes mais encore dans les cantons les plus éloignés du pays.",
+        "Une éducation toute chrétienne fit AMELBERGE estimer ces avantages à leur juste valeur.",
+        "AMELBERGE était déjà détachée du monde quand saint Willibrord lui conseilla de se mettre sous la direction de sainte Landrade, au couvent de Belysia, plus tard Munster-Bilsen.",
+        "AMELBERGE s'y affermit dans sa résolution.",
+        "Un grand seigneur demanda la main d'AMELBERGE.",
+        "Le grand seigneur essuya un refus.",
+        "AMELBERGE se retira dans ses domaines lointains, d'abord à Materen, près d'Audenarde et ensuite à Tamise.",
+        "AMELBERGE mourut riche de vertus dans ce dernier endroit."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELBERGE est honoree comme sa patronne dans ce dernier endroit. Si l'on en croit la légende, le vaisseau qui porta les reliques de la sainte à l'abbaye du mont Blandin, sous Baudouin Bras de Fer, fut escorté par une multitude d'esturgeons. AMELBERGE etait escortee par une multitude d'esturgeons lorsque son corps fut transporte a l'abbaye du mont Blandin sous Baudouin Bras de Fer. De la vient que ce poisson figure toujours dans la representation de la patronne de Tamise. AMELBERGE est J.-J-. AMELBERGE est De smet. AMELBERGE est Ada SS.,Jul. AMELBERGE est le 10.",
+      "start_char": 813,
+      "end_char": 1201,
+      "sentences": [
+        "Elle mourut riche de vertus dans ce dernier endroit, qui l'honore comme sa patronne.",
+        "Si l'on en croit la légende, le vaisseau qui porta les reliques de la sainte à l'abbaye du mont Blandin, sous Baudouin Bras de Fer, fut escorté par une multitude d'esturgeons.",
+        "De là vient que ce poisson figure toujours dans la représentation de la patronne de Tamise.",
+        "J.-J-",
+        "De smet.",
+        "Ada SS.,Jul.",
+        "die 10."
+      ],
+      "coherence_score": 0.5901877880096436,
+      "atomic_facts": [
+        "AMELBERGE est honoree comme sa patronne dans ce dernier endroit.",
+        "Si l'on en croit la légende, le vaisseau qui porta les reliques de la sainte à l'abbaye du mont Blandin, sous Baudouin Bras de Fer, fut escorté par une multitude d'esturgeons.",
+        "AMELBERGE etait escortee par une multitude d'esturgeons lorsque son corps fut transporte a l'abbaye du mont Blandin sous Baudouin Bras de Fer.",
+        "De la vient que ce poisson figure toujours dans la representation de la patronne de Tamise.",
+        "AMELBERGE est J.-J-.",
+        "AMELBERGE est De smet.",
+        "AMELBERGE est Ada SS.,Jul.",
+        "AMELBERGE est le 10."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

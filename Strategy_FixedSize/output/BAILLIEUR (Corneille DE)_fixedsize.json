@@ -1,0 +1,30 @@
+{
+  "source_file": "BAILLIEUR (Corneille DE).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:05:22.576173",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAILLIEUR (Corneille DE), peintre de bas-reliefs et d'ornements. Il fut doyen de la corporation de Saint-Luc, à Anvers, à des dates fort éloignées l'une de l'autre, en 1643 et en 1685. Il exécuta des bas-reliefs à l'hôtel de ville d'Anvers. Ce peintre est nommé, erronément, par quelques biographes, Corneille de Baillet. Ad. Siret.",
+      "start_char": 0,
+      "end_char": 332,
+      "sentences": [
+        "BAILLIEUR (Corneille DE), peintre de bas-reliefs et d'ornements.",
+        "Il fut doyen de la corporation de Saint-Luc, à Anvers, à des dates fort éloignées l'une de l'autre, en 1643 et en 1685.",
+        "Il exécuta des bas-reliefs à l'hôtel de ville d'Anvers.",
+        "Ce peintre est nommé, erronément, par quelques biographes, Corneille de Baillet.",
+        "Ad.",
+        "Siret."
+      ],
+      "coherence_score": 0.6906654834747314,
+      "char_count": 332
+    }
+  ]
+}

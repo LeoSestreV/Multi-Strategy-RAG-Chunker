@@ -1,0 +1,169 @@
+{
+  "source_file": "ARENBERGH (Franc╠ºois VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:32:21.060034",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "ARENBERGH (François VAN) est poëte flamand et né à Louvain en 1811. ARENBERGH fit de bonnes études et s'est destiné à l'état ecclésiastique. ARENBERGH a occupé successivement les places de professeur et de directeur au collège de Gheel. MAIS, miné par la maladie à laquelle il devait succomber, ARENBERGH s'est retiré dans sa famille à Louvain. ARENBERGH est décédé le 5 octobre 1845. ARENBERGH possédait à fond la langue flamande et composa des pièces de 439 ' ARENBERGH - ARNAL 440 poésie de grand mérite, tant sous le rapport de l'expression que sous celui des idées et du sentiment. LES DERNIERS MORCEAUX DE ARENBERGH SONT LA PLUPART ASCÉTICS ET CONTIENNT DES ASPIRATIONS ÉLEVÉES VERSES DIEU ET LA SAINTE VIERGE. D'AUTRES SUJETS SONT PUISÉS DANS L'HISTOIRE, TEL QUE L'ODE SUR LA DEFAITE DES NORMANDS PRÈS DE LOUVAIN, EN 893. L'ÉLOGE DE L'UNIVERSITÉ ET LA BELLE PIÈCE SUR LA CHUTE DE NAPOLÉON. ARENBERGH laissa quelques bons sermons en manuscrit, M. l'avocat Huygens de Louvain conserve avec soin.",
+      "start_char": 0,
+      "end_char": 979,
+      "sentences": [
+        "ARENBERGH (François VAN)",
+        ", poëte flamand, né à Louvain en 1811, fit de bonnes études et se destina à l'état ecclé siastique.",
+        "Après avoir été sacré prêtre, il occupa successivement les places de pro fesseur et de directeur au collége de Gheel ;",
+        "Il possédait à fond la langue flamande et composa des pièces de 439 ' ARENBERGH - ARNAL 440 poésie de grand mérite, tant sous le rapport de l'expression que sous celui des idées et du sentiment.",
+        "Ses derniers morceaux sont la plupart ascétiques et contiennent des aspirations élevées vers Dieu et la sainte Vierge.",
+        "D'autres sujets sont puisés dans l'histoire, tels que l'ode sur la défaite des Normands près de Louvain, en 893 (1)",
+        ", l'éloge de l'Université (2) et la belle pièce sur la chute deNapoléon(3).",
+        "Il laissa quelques bons sermons en manuscrit, que M. l'avocat Huygens de Louvain conserve avec soin."
+      ],
+      "coherence_score": 0.6447822451591492,
+      "atomic_facts": [
+        "ARENBERGH (François VAN) est poëte flamand et né à Louvain en 1811.",
+        "ARENBERGH fit de bonnes études et s'est destiné à l'état ecclésiastique.",
+        "ARENBERGH a occupé successivement les places de professeur et de directeur au collège de Gheel.",
+        "MAIS, miné par la maladie à laquelle il devait succomber, ARENBERGH s'est retiré dans sa famille à Louvain.",
+        "ARENBERGH est décédé le 5 octobre 1845.",
+        "ARENBERGH possédait à fond la langue flamande et composa des pièces de 439 ' ARENBERGH - ARNAL 440 poésie de grand mérite, tant sous le rapport de l'expression que sous celui des idées et du sentiment.",
+        "LES DERNIERS MORCEAUX DE ARENBERGH SONT LA PLUPART ASCÉTICS ET CONTIENNT DES ASPIRATIONS ÉLEVÉES VERSES DIEU ET LA SAINTE VIERGE.",
+        "D'AUTRES SUJETS SONT PUISÉS DANS L'HISTOIRE, TEL QUE L'ODE SUR LA DEFAITE DES NORMANDS PRÈS DE LOUVAIN, EN 893.",
+        "L'ÉLOGE DE L'UNIVERSITÉ ET LA BELLE PIÈCE SUR LA CHUTE DE NAPOLÉON.",
+        "ARENBERGH laissa quelques bons sermons en manuscrit, M. l'avocat Huygens de Louvain conserve avec soin."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERGH a été sacré prêtre. ARENBERGH Blommaert. ARENBERGH ARGENTEAU MERCY D'. Divers personnages ont porté le nom ARENBERGH. Voir MEECY D'ARGENTEAD. ARENBERGH vivait au XIVe siècle. ARENBERGH était sire d'Argenteau et de Hermalle. ARENBERGH se qualifiait prince deMontglion. ARENBERGH était sénéchal du duché de Limbourg. Les chroniques liégeoises de l'époque racontent les exploits d'ARENBERGH.",
+      "start_char": 24,
+      "end_char": 1734,
+      "sentences": [
+        ", poëte flamand, né à Louvain en 1811, fit de bonnes études et se destina à l'état ecclé siastique.",
+        "Blommaert.",
+        "ARGENTEAU (MERCY D').",
+        "Divers personnages ont porté ce nom.",
+        "Voir MEECY D'ARGENTEAD.",
+        "ARGENTEAU (Renaud D'), sire d'Argenteau et de Hermalle, dit le bon chevalier, vivait au XIVe siècle.",
+        "Il se qualifiait prince deMontglion, sénéchal du duché de Limbourg.",
+        "Les chroniques liégeoises de l'époque sont remplies du récit de ses exploits."
+      ],
+      "coherence_score": 0.6628588438034058,
+      "atomic_facts": [
+        "ARENBERGH a été sacré prêtre.",
+        "ARENBERGH Blommaert.",
+        "ARENBERGH ARGENTEAU MERCY D'.",
+        "Divers personnages ont porté le nom ARENBERGH.",
+        "Voir MEECY D'ARGENTEAD.",
+        "ARENBERGH vivait au XIVe siècle.",
+        "ARENBERGH était sire d'Argenteau et de Hermalle.",
+        "ARENBERGH se qualifiait prince deMontglion.",
+        "ARENBERGH était sénéchal du duché de Limbourg.",
+        "Les chroniques liégeoises de l'époque racontent les exploits d'ARENBERGH."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cet erreur est commis par l'éditeur des poésies de François van ARENBERGH, qui sortirent des presses de Van Linthout etO à Louvain, en 1861, y inséra la légende de sainte Dymphne, patronne de l'église de Gheel. Cette romance historique fut couronnée par la Société littéraire d'Assenede, en 1838, M. F.-J. Blieck l'a créée, et elle parut déjà dans le premier volume de ses Mengelingen, publiés à Courtrai en 1839. En 1328, ARENBERGH était à la tête d'une troupe d'Allemands pour le service d'Adolphe de la Marck, évêque de Liège. ARENBERGH combattait contre les Liégeois. ARENBERGH displayed the value at the battle called Thier de Nierbonne, lez-Hui, which led to the defeat of the Liégeois. The Liégeois, in turn, besieged the sire d'Argenteau in his castle, in 1347, and captured the fortress, despite the vigorous resistance of the defenders and despite the efforts of the duc Jean III de Brabant, who was an ally of the sire d'Argenteau. Goclhnls, Dictionnaire généalogique. The general Guillaume. ARENBERGH vivait au XVIe siècle à ARGENTIL. Charles D', compositeur de musique, vivait au XVIe siècle.",
+      "start_char": 980,
+      "end_char": 2353,
+      "sentences": [
+        "C'est par erreur que l'éditeur des poésies de François van Arenbergb, qui sortirent des presses de Van Linthout etO à Louvain, en 1861, y inséra la légende de sainte Dymphne, patronne de l'église de Gheel.",
+        "Cette romance historique, qui fut couronnée par la Société littéraire d'Assenede, en 1838, est due à M. F.-J. Blieck , et parut déjà dans le premier volume de ses Mengelingen, publiés à Courtrai en 1839.",
+        "En 1328, il se trouva à la tête d'une troupe d'Allemands pour le service d'Adolphe de la Marck, évêque de Liège, contre les Liégeois.",
+        "La valeur qu'il déploya à la bataille dite du Thier de Nierbonne, lez-Hui, amena la défaite des Liégeois.",
+        "Ceux-ci, à leur tour, assiégèrent le sire d'Argenteau dans son château, en 1347, et s'emparèrent de la forteresse, malgré la vigoureuse résistance des défenseurs et malgré les efforts du duc Jean III de Brabant, qui était allié du sire d'Argenteau.",
+        "Le général Guillaume.",
+        "ARGENTIL",
+        "(Charles D'), compositeur de musique , vivait au XVIe siècle."
+      ],
+      "coherence_score": 0.7045192718505859,
+      "atomic_facts": [
+        "Cet erreur est commis par l'éditeur des poésies de François van ARENBERGH, qui sortirent des presses de Van Linthout etO à Louvain, en 1861, y inséra la légende de sainte Dymphne, patronne de l'église de Gheel.",
+        "Cette romance historique fut couronnée par la Société littéraire d'Assenede, en 1838, M. F.-J. Blieck l'a créée, et elle parut déjà dans le premier volume de ses Mengelingen, publiés à Courtrai en 1839.",
+        "En 1328, ARENBERGH était à la tête d'une troupe d'Allemands pour le service d'Adolphe de la Marck, évêque de Liège.",
+        "ARENBERGH combattait contre les Liégeois.",
+        "ARENBERGH displayed the value at the battle called Thier de Nierbonne, lez-Hui, which led to the defeat of the Liégeois.",
+        "The Liégeois, in turn, besieged the sire d'Argenteau in his castle, in 1347, and captured the fortress, despite the vigorous resistance of the defenders and despite the efforts of the duc Jean III de Brabant, who was an ally of the sire d'Argenteau.",
+        "Goclhnls, Dictionnaire généalogique.",
+        "The general Guillaume.",
+        "ARENBERGH vivait au XVIe siècle à ARGENTIL.",
+        "Charles D', compositeur de musique, vivait au XVIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les compositeurs de musique vivent au XVIe siècle. On peut voir page 229 du iliddclaer, I. III; ARENBERGH dans son ouvrage Memorie storicocritiche délia vita et délie opere di Giovanni Pierluigida Palestrina, vol., mourut à Paris. ARENBERGH, dans son ouvrage Memoire storicocritique délia vita et délie opere di Giovanni Pierluigida Palestrina, vol. 32, page 20, range d'Argentil parmi les musiciens flamands. ARENBERGH, page 20, range d'Argentil parmi les musiciens flamands. M. Fétis le croit originaire de la Picardie, où il existe une famille de ce nom. Aucun document n'est venu jusqu'ici trancher la question entre les deux savants musicographes. ARENBERGH et l'abbé Baini ont des opinions différentes sur l'origine d'Argentil. Quelques motets de Charles d'Argentil ont été imprimés dans des recueils publiés en Italie, antérieurement à 1 5 5 0. ARENBERGH a eu quelques motets imprimés en Italie avant l'année 1550.",
+      "start_char": 2354,
+      "end_char": 3164,
+      "sentences": [
+        "Les (I)",
+        "Voir page 229 du iliddclaer, I. III;",
+        "Contrairement à l'assertion de l'abbé Baini, <]ui, dans son ouvrage Memorie storicocritiche délia vita et délie opère di Giovanni Pierluigida Palestrina, vol.",
+        "I, page 20, range d'Argentil parmi les musiciens flamands, M. Fétis le croit originaire de la Picardie, où il existe une famille de ce nom.",
+        "Aucun document n'est venu jusqu'ici trancher la question entre les deux savants musicographes.",
+        "Quelques motets de Charles d'Argentil ont été imprimés dans des recueils publiés en Italie, antérieurement à 1 5 5 0."
+      ],
+      "coherence_score": 0.612189769744873,
+      "atomic_facts": [
+        "Les compositeurs de musique vivent au XVIe siècle.",
+        "On peut voir page 229 du iliddclaer, I. III;",
+        "ARENBERGH dans son ouvrage Memorie storicocritiche délia vita et délie opere di Giovanni Pierluigida Palestrina, vol., mourut à Paris.",
+        "ARENBERGH, dans son ouvrage Memoire storicocritique délia vita et délie opere di Giovanni Pierluigida Palestrina, vol. 32, page 20, range d'Argentil parmi les musiciens flamands.",
+        "ARENBERGH, page 20, range d'Argentil parmi les musiciens flamands.",
+        "M. Fétis le croit originaire de la Picardie, où il existe une famille de ce nom.",
+        "Aucun document n'est venu jusqu'ici trancher la question entre les deux savants musicographes.",
+        "ARENBERGH et l'abbé Baini ont des opinions différentes sur l'origine d'Argentil.",
+        "Quelques motets de Charles d'Argentil ont été imprimés dans des recueils publiés en Italie, antérieurement à 1 5 5 0.",
+        "ARENBERGH a eu quelques motets imprimés en Italie avant l'année 1550."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ARENBERGH existed between the years 18i2 and 1813. ARENBERGH lived during the period from 18i2 to 1813. ARENBERGH lived during the year 18Si. In the year 18Si, ARENBERGH lived. ARENBERGH Cliev. ARENBERGH L. de Burbure.",
+      "start_char": 2399,
+      "end_char": 3186,
+      "sentences": [
+        "18i2- 1813.",
+        "18Si.",
+        "Cliev.",
+        "L. de Burbure."
+      ],
+      "coherence_score": 0.7274348139762878,
+      "atomic_facts": [
+        "ARENBERGH existed between the years 18i2 and 1813.",
+        "ARENBERGH lived during the period from 18i2 to 1813.",
+        "ARENBERGH lived during the year 18Si.",
+        "In the year 18Si, ARENBERGH lived.",
+        "ARENBERGH Cliev.",
+        "ARENBERGH L. de Burbure."
+      ],
+      "proposition_count": 6
+    },
+    {
+      "text": "More biographical details are missing about this musician, who was a singer and composer for the papal chapel in the first half of the 15th century. (Refer to pages 20 of Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;) Additional biographical information is lacking about this musician, who served as a singer and composer for the papal chapel in the first half of the 15th century. (Refer to pages 20 of Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;) Several biographical details are missing about this musician who was a singer and composer for the papal chapel in the first half of the 15th century.",
+      "start_char": 2411,
+      "end_char": 2652,
+      "sentences": [
+        "(2i Voir p. 20 des Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;",
+        "Plusieursdétails biographiques manquent sur ce musicien, qui fut chanteur et compositeur de la chapelle pontificale dans la première moitié du xvie siècle."
+      ],
+      "coherence_score": 0.4716266989707947,
+      "atomic_facts": [
+        "More biographical details are missing about this musician, who was a singer and composer for the papal chapel in the first half of the 15th century. (Refer to pages 20 of Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;)",
+        "Additional biographical information is lacking about this musician, who served as a singer and composer for the papal chapel in the first half of the 15th century. (Refer to pages 20 of Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;)",
+        "Several biographical details are missing about this musician who was a singer and composer for the papal chapel in the first half of the 15th century."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

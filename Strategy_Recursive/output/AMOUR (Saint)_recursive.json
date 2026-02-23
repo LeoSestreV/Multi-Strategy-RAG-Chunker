@@ -1,0 +1,175 @@
+{
+  "source_file": "AMOUR (Saint).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:32:44.697774",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 9,
+  "chunks": [
+    {
+      "text": "AMOUR (Saint), patron de la célèbre et riche abbaye de Munsterbilsen (Limbourg); fondée par sainte Landrade, vers 650. Son existence doit être placée entre le vie el le XIe siècle. Il n'a pas vécu plus tôt, puisque, selon le témoignage unanime de ses biographes, il aimait à visiter la magnifique église de Saint-Servais de Maestricht, érigée par265 AMOUR 266 saint Monulphe au vi0 siècle. Il n'a pas vécu plus tard, puisque nous possédons une charte datée de 1040, par laquelle une femme de condition libre, portant le nom de Regenera, déclare se constituer, avec toute sa descendance, serve volon taire du monastère de Saint-Amour, à Munsterbilsen (Robyns, Diplomata lossensia, p. 2) (1). Dans les Ada Sanctorum Octobres (t.IV, p. 341), le P. Suyskenus, après avoir judicieusement discuté les faits et pesé les témoignages, se pro nonce en faveur du IXe siècle. On n'est pas d'accord non plus sur le rang que saint Amour occupait dans la hiérarchie religieuse",
+      "start_char": 0,
+      "end_char": 961,
+      "sentences": [
+        "AMOUR (Saint), patron de la célèbre et riche abbaye de Munsterbilsen (Limbourg);",
+        "fondée par sainte Landrade, vers 650.",
+        "Son existence doit être placée entre le vie el le XIe siècle.",
+        "Il n'a pas vécu plus tôt, puisque, selon le témoignage unanime de ses biographes, il aimait à visiter la magnifique église de Saint-Servais de Maestricht, érigée par265 AMOUR 266 saint Monulphe au vi0 siècle.",
+        "Il n'a pas vécu plus tard, puisque nous possédons une charte datée de 1040, par laquelle une femme de condition libre, portant le nom de Regenera, déclare se constituer, avec toute sa descendance, serve volon taire du monastère de Saint-Amour, à Munsterbilsen (Robyns, Diplomata lossensia, p. 2) (1).",
+        "Dans les Ada Sanctorum Octobres (t.IV, p. 341), le P. Suyskenus, après avoir judicieusement discuté les faits et pesé les témoignages, se pro nonce en faveur du IXe siècle."
+      ],
+      "coherence_score": 0.6727044582366943,
+      "split_depth": 2
+    },
+    {
+      "text": "Dans les plus anciens marty rologes, il reçoit simplement le titre de confesseur, tandis que, dans les marty rologes postérieurs, il paraît tantôt comme prêtre et tantôt comme diacre. Les événements qui ont marqué sa car rière nous sont très-peu connus. Né en Aquitaine, de parents illustres, il se dis tingua, dès sa jeunesse, par une piété tellement eminente que, malgré toutes les précautions qu'il avait prises pour cacher l'éclat de sa sainteté, il dut quit ter son pays pour se soustraire à des hom mages dont il se croyait indigne. Arrivé à Rome, il pria avec ferveur, afin que Dieu daignât l'éclairer sur le genre de vie qu'il devait embrasser pour se con former aux vues de la Providence. Il re passa ensuite les Alpes et s'arrêta long temps à Maestricht, où il se livra à l'exer cice de toutes les vertus chrétiennes et fréquentait, avec la plus grande assiduité, le jour et la nuit, les offices célébrés à l'église de Saint-Servais",
+      "start_char": 962,
+      "end_char": 1904,
+      "sentences": [
+        "Dans les plus anciens marty rologes, il reçoit simplement le titre de confesseur, tandis que, dans les marty rologes postérieurs, il paraît tantôt comme prêtre et tantôt comme diacre.",
+        "Les événements qui ont marqué sa car rière nous sont très-peu connus.",
+        "Né en Aquitaine, de parents illustres, il se dis tingua, dès sa jeunesse, par une piété tellement eminente que, malgré toutes les précautions qu'il avait prises pour cacher l'éclat de sa sainteté, il dut quit ter son pays pour se soustraire à des hom mages dont il se croyait indigne.",
+        "Arrivé à Rome, il pria avec ferveur, afin que Dieu daignât l'éclairer sur le genre de vie qu'il devait embrasser pour se con former aux vues de la Providence."
+      ],
+      "coherence_score": 0.6600630879402161,
+      "split_depth": 2
+    },
+    {
+      "text": "Ayant appris la langue du pays, il se voua, avec autant de zèle que de succès, à l'évangélisation des habitants encore à moitié sauvages de la Hesbaie et des frontières du Brabant. Il mourut à Mun sterbilsen et fut inhumé au cimetière commun du monastère ; mais, comme sa tombe devint bientôt l'objet de la véné ration publique, Hilda, femme d'O- dulphe ou de Chlodulphe, à qui l'his torien Mantelius donne le titre de comte (1) La même preuve résulte d'un calendrier du XIe siècle, ilo l'abbaye de Slavelot. A la date du 8 octobre, on trouve la mention de Looz, fit exhumer ses ossements et les fit déposer dans un sarcophage richement orné, sous les voûtes du tem ple bâti parsainte Landrade. Cette église fut, en même temps, placée sous sa pro tection, et, jusqu'au moment de la sup pression des maisons religieuses, à la fin du XVIIIe siècle, saint Amour fut honoré et invoqué comme le patron de l'abbaye",
+      "start_char": 1905,
+      "end_char": 2813,
+      "sentences": [
+        "Ayant appris la langue du pays, il se voua, avec autant de zèle que de succès, à l'évangélisation des habitants encore à moitié sauvages de la Hesbaie et des frontières du Brabant.",
+        "Il mourut à Mun sterbilsen et fut inhumé au cimetière commun du monastère ;",
+        "mais, comme sa tombe devint bientôt l'objet de la véné ration publique, Hilda, femme d'O- dulphe ou de Chlodulphe, à qui l'his torien Mantelius donne le titre de comte (1)",
+        "La même preuve résulte d'un calendrier du XIe siècle, ilo l'abbaye de Slavelot.",
+        "A la date du 8 octobre, on trouve la mention de Looz, fit exhumer ses ossements et les fit déposer dans un sarcophage richement orné, sous les voûtes du tem ple bâti parsainte Landrade."
+      ],
+      "coherence_score": 0.7139528393745422,
+      "split_depth": 2
+    },
+    {
+      "text": "L'empressement et la persévérance avec lesquels les habitants du diocèse de Liége honorèrent sa mémoire permettent de supposer qu'il rendit des services emi nente à l'Église et a la civilisation. Les anciens bréviaires de Maestricht, de Tongres et de Liège renfermaient un office spécial en l'honneur de saint Amour, et, pendant près de neuf siècles, de nom breuses troupes de pèlerins vinrent cha que année, le 8 octobre, jour de sa fête, implorer son intercession aux lieux où il avait terminé sa carrière. Une chapelle, érigée en son honneur à Maestricht et desservie par un chapelain, fut démolie, en 1651, parce qu'ellp menaçait ruine. Dans sa Notice historique sur l'ancien chapitre de chanoinesses nobles de Munsterbilsen, M. Wolters rapporte que le comte Chlodulphe fit bâtir, vers 850, une nou velle église, à côté de celle érigée par sain te Landrade",
+      "start_char": 2814,
+      "end_char": 3674,
+      "sentences": [
+        "L'empressement et la persévérance avec lesquels les habitants du diocèse de Liége honorèrent sa mémoire permettent de supposer qu'il rendit des services emi nente à l'Église et a la civilisation.",
+        "Les anciens bréviaires de Maestricht, de Tongres et de Liège renfermaient un office spécial en l'honneur de saint Amour, et, pendant près de neuf siècles, de nom breuses troupes de pèlerins vinrent cha que année, le 8 octobre, jour de sa fête, implorer son intercession aux lieux où il avait terminé sa carrière.",
+        "Une chapelle, érigée en son honneur à Maestricht et desservie par un chapelain, fut démolie, en 1651, parce qu'ellp menaçait ruine."
+      ],
+      "coherence_score": 0.7136799097061157,
+      "split_depth": 2
+    },
+    {
+      "text": "Il ajoute que Chlodulphe dédia ce temple à saint Amour et y fit transporter les reliques de l'illustre con fesseur, qui jusque-là avaient été dépo sées à Maestricht. Ce récit est conforme à une tradition accueillie par quelques ha- . giographes, mais il ne résiste pas à une critique sérieuse. Rien n'atteste la con struction d'une seconde église dans l'en ceinte de l'abbaye, et les ossements du saint, à part quelques parcelles déposées dans la chapelle démolie en 1651', repo sèrent à Munsterbilsen depuis le jour de son décès. M. de Villenfagne, dans ses Mélanges historiques et littéraires, com met la même erreur et, de plus, il a le tort de faire de saint Amour le patron de la ville de Maestricht. J.-J. Thonissen. Acta Sanctorum Oclobris, t. IV. — Marlene et Durand, Amplissima Collectif), etc., t. VI. Fisuivante : S. Amoris, confessoris. Marlène et Durand oui reproduit ce calendrier au t. VI de leur Amplissima Cotlectio 267 AMOUR — ANCHILUS 268 sen, Hisloria Ecclesiœ Lcodiensit",
+      "start_char": 3675,
+      "end_char": 4666,
+      "sentences": [
+        "Il ajoute que Chlodulphe dédia ce temple à saint Amour et y fit transporter les reliques de l'illustre con fesseur, qui jusque-là avaient été dépo sées à Maestricht.",
+        "Ce récit est conforme à une tradition accueillie par quelques ha- .",
+        "giographes, mais il ne résiste pas à une critique sérieuse.",
+        "Rien n'atteste la con struction d'une seconde église dans l'en ceinte de l'abbaye, et les ossements du saint, à part quelques parcelles déposées dans la chapelle démolie en 1651', repo sèrent à Munsterbilsen depuis le jour de son décès.",
+        "M. de Villenfagne, dans ses Mélanges historiques et littéraires, com met la même erreur et, de plus, il a le tort de faire de saint Amour le patron de la ville de Maestricht.",
+        "J.-J. Thonissen.",
+        "Acta Sanctorum Oclobris, t. IV.",
+        "— Marlene et Durand, Amplissima Collectif), etc., t. VI.",
+        "Fisuivante : S. Amoris, confessoris.",
+        "Marlène",
+        "et Durand oui reproduit ce calendrier au t. VI de leur Amplissima Cotlectio",
+        "267 AMOUR —",
+        "ANCHILUS 268 sen, Hisloria"
+      ],
+      "coherence_score": 0.6677629947662354,
+      "split_depth": 2
+    },
+    {
+      "text": "— Molanus, Natales Sanclorum Belgii.—Wolters, Notice liist. sur l'ancien chapitre de chanoinesses nobles de Munslerbihcn. — Villciifa^nc, Mélanges historiques et littéraires. — Jluiitelius, Hisloria Lossensis. AMOUR (Charles D'), né à Liége, vers l'an 1570 , fit profession religieuse dans le tiers ordre de Saint-François, et fut admis au couvent deNeufchâtel, en Normandie. Après y avoir séjourné quelque temps, il alla faire visite à son oncle, qui habitait Aix-la-Chapelle. Cet oncle , qui professait le protestantisme, engagea vivement notre religieux à quitter son couvent et le mit en relation avec un ministre du culte réformé. Charles d'Amour, esprit versatile et emporté, se laissa aisément séduire. Au lieu de retourner au monastère, il se réfugia en Hollande, où il embrassa publiquement la réforme, le 3 octobre 1610. Dans une brochure qu'il publia à cette occasion, il fait connaître les motifs qui l'ont engagé à changer de religion",
+      "start_char": 4667,
+      "end_char": 5614,
+      "sentences": [
+        "— Molanus, Natales Sanclorum Belgii.—Wolters, Notice liist.",
+        "sur l'ancien chapitre de chanoinesses nobles de Munslerbihcn.",
+        "— Villciifa^nc, Mélanges historiques et littéraires.",
+        "— Jluiitelius, Hisloria Lossensis.",
+        "AMOUR (Charles D'), né à Liége, vers l'an 1570",
+        ", fit profession religieuse dans le tiers ordre de Saint-François, et fut admis au couvent deNeufchâtel, en Normandie.",
+        "Après y avoir séjourné quelque temps, il alla faire visite à son oncle, qui habitait Aix-la-Chapelle.",
+        "Cet oncle , qui professait le protestantisme, engagea vivement notre religieux à quitter son couvent et le mit en relation avec un ministre du culte réformé.",
+        "Charles d'Amour, esprit versatile et emporté, se laissa aisément séduire.",
+        "Au lieu de retourner au monastère, il se réfugia en Hollande, où il embrassa publiquement la réforme, le 3 octobre 1610."
+      ],
+      "coherence_score": 0.6475088596343994,
+      "split_depth": 2
+    },
+    {
+      "text": "Cette brochure est une diatribe véhémente contre les prêtres et les religieux et surtout contre leurs pratiques : il la dédia à Jean Polyander, pasteur de l'Église française, à Dordrecht. Elle parut sous le titre suivant : Conversion et abjuration des erreurs de l'Église romaine, publiquement faicte en l'Église françoise de la ville de DordrecM, par Charles à\"Amour, Liégeois. Dordrecht, 1611, in-4° de six feuillets non chiffrés. Elle parut la même année en flamand : Bekeeringhe en de afsweeringe der dwalinge van de EoomscJie Kerke, openbaerlycken gedaen inde Francoysche ghemeynte binnen derstadtDordrecht, door Charles d'Amour, Luyckenaer. Overgliesetuyt de Francoysche sprake in orne nederduytsche taie, door P. JJ/(PieterKogiers? Dordrecht, by Adriaen Jansz. Bot, 1611; in-4°, 8 ff., car.gotll Vomier Hacghen. AMOUR (Pierre D'), prédicateur, né à Liége en 1561",
+      "start_char": 5615,
+      "end_char": 6484,
+      "sentences": [
+        "Cette brochure est une diatribe véhémente contre les prêtres et les religieux et surtout contre leurs pratiques : il la dédia à Jean Polyander, pasteur de l'Église française, à Dordrecht.",
+        "Elle parut sous le titre suivant : Conversion et abjuration des erreurs de l'Église romaine, publiquement faicte en l'Église françoise de la ville de DordrecM, par Charles à\"Amour, Liégeois.",
+        "Dordrecht, 1611,",
+        "in-4° de six feuillets non chiffrés.",
+        "Elle parut la même année en flamand : Bekeeringhe en de afsweeringe der dwalinge van de EoomscJie",
+        "Kerke, openbaerlycken gedaen inde Francoysche ghemeynte binnen derstadtDordrecht, door Charles d'Amour, Luyckenaer.",
+        "Overgliesetuyt de Francoysche sprake in orne nederduytsche taie, door P. JJ/(PieterKogiers?",
+        "Dordrecht, by Adriaen Jansz.",
+        "Bot, 1611;",
+        "in-4°, 8 ff., car.gotll",
+        "Vomier Hacghen."
+      ],
+      "coherence_score": 0.5769460201263428,
+      "split_depth": 2
+    },
+    {
+      "text": "Pierre d'Amour prononça ses vœux dans le couvent des Dominicains de sa ville natale ; il fut créé magister eu théologie, à Louvain, le 22 septembre 1598. Ce religieux passait pour être versé dans presque toutes les langues de l'Europe; il était regardé comme l'une des principales lumières de son ordre. La renommée de son savoir et de ses talents le fit appeler en France, où il prêcha avec grand, succès dans les principales villes du royaume, pendant de longues années. Nommé prieur du couvent d'Orléans, il releva cette maison des ruines où l'avaient réduite les huguenots. En 1610,D'Amour fut élu, à Poitiers, provincial de France, à l'unanimité des voix. En cette même année, il prononça, à Orléans, l'oraison funèbre de Henri IV. Tel était le zèle de ce religieux pour la discipline régulière , que ses fonctions de provincial étant expirées, il fut continué pendant deux ans au delà du terme par le chapitre général assemblé à Eome, en 1612, pour l'élection d'un général de son ordre",
+      "start_char": 6485,
+      "end_char": 7476,
+      "sentences": [
+        "Pierre d'Amour prononça ses vœux dans le couvent des Dominicains de sa ville natale ;",
+        "il fut créé magister eu théologie, à Louvain, le 22 septembre 1598.",
+        "Ce religieux passait pour être versé dans presque toutes les langues de l'Europe;",
+        "il était regardé comme l'une des principales lumières de son ordre.",
+        "La renommée de son savoir et de ses talents le fit appeler en France, où il prêcha avec grand, succès dans les principales villes du royaume, pendant de longues années.",
+        "Nommé prieur du couvent d'Orléans, il releva cette maison des ruines où l'avaient réduite les huguenots.",
+        "En 1610,D'Amour fut élu, à Poitiers, provincial de France, à l'unanimité des voix.",
+        "En cette même année, il prononça, à Orléans, l'oraison funèbre de Henri IV."
+      ],
+      "coherence_score": 0.6734107732772827,
+      "split_depth": 2
+    },
+    {
+      "text": "En 1628, le prince - évêque Ferdinand de Bavière, jeta les yeux sur Pierre d'Amour et lui offrit la dignité de suffragant ou coévêque de Liège ; mais celui-ci, content de son sort, refusa de se charger dû ce fardeau. Pierre d'Amour vint néanmoins finir ses jours à Liège. Il y mourut le 8 janvier 1637, âgé de soixanteseize ans, et fut enterré dans l'église de son ordre, à côté du maître-autel, sous une tombe de marbre, dont l'inscription nous a été conservée par le chanoine Ernst. On a de lui : Oraison funèbre d'Henri le Grand, roi de France et de Navarre, prononcée en Véglise roialle de Saint-Aignan à Orléans, le samedi XII juin AIBCX, par F. Pierre d'Amour, docteur en théologie et élu provincial. Paris, 1610; in-8° de 19 pp. Cette oraison funèbre fut réimprimée, avec d'autres pièces du même genre, à Paris, chez llobert Etienne et Pierre Chevalier. 1611 ; in-8», pp. 361 à 399. U.llelblR. Quélif, Scriplorcs ordinis Prcedicatorum, t. II, p. i96 Ernst, Tableau historique et chronologique des sufj'raganls de Liège, pji. 206 cl 207.",
+      "start_char": 7477,
+      "end_char": 8520,
+      "sentences": [
+        "En 1628, le prince - évêque Ferdinand de Bavière, jeta les yeux sur Pierre d'Amour et lui offrit la dignité de suffragant ou coévêque de Liège ; mais celui-ci, content de son sort, refusa de se charger dû ce fardeau.",
+        "Pierre d'Amour vint néanmoins finir ses jours à Liège.",
+        "Il y mourut le 8 janvier 1637, âgé de soixanteseize ans, et fut enterré dans l'église de son ordre, à côté du maître-autel, sous une tombe de marbre, dont l'inscription nous a été conservée par le chanoine Ernst.",
+        "On a de lui : Oraison funèbre d'Henri le Grand, roi de France et de Navarre, prononcée en Véglise roialle de Saint-Aignan à Orléans, le samedi XII juin AIBCX, par F. Pierre d'Amour, docteur en théologie et élu provincial.",
+        "Paris, 1610;",
+        "in-8° de 19 pp.",
+        "Cette oraison funèbre fut réimprimée, avec d'autres pièces du même genre, à Paris, chez llobert Etienne et Pierre Chevalier.",
+        "1611 ;",
+        "in-8», pp. 361 à 399.",
+        "U.llelblR.",
+        "Ernst, Tableau historique et chronologique des sufj'raganls de Liège, pji.",
+        "206 cl 207."
+      ],
+      "coherence_score": 0.5422344207763672,
+      "split_depth": 2
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "source_file": "AMAND (Maximilien).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:30:43.192922",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 47,
+  "chunks": [
+    {
+      "text": "AMAND (Maximilien), écrivain ecclésiastique, né à Ermeton-sur-Biert, près Dinant, le 29 novembre 1746, mort à Huy, le 25 avril 1835. Issu d'une famille respectable, il se prépara par de fortes études au saint ministère et reçut, en 1775, le grade de licencié en théologie à l'université de Louvain. Nommé, l'année suivante, à la cure d'Hcppignies, il s'y distingua par son zèle et sa chnrité; une épidémie qui vint désoler le pays fit apprécier son dévouement. En 1791, le chapitre de Namur l'élut chanoine gradué; il y fut emprisonné, en 1794, pour refus de serment à la constitution civile du clergé.",
+      "start_char": 0,
+      "end_char": 602,
+      "sentences": [
+        "AMAND (Maximilien), écrivain ecclésiastique, né à Ermeton-sur-Biert, près Dinant, le 29 novembre 1746, mort à Huy, le 25 avril 1835.",
+        "Issu d'une famille respectable, il se prépara par de fortes études au saint ministère et reçut, en 1775, le grade de licencié en théologie à l'université de Louvain.",
+        "Nommé, l'année suivante, à la cure d'Hcppignies, il s'y distingua par son zèle et sa chnrité;",
+        "une épidémie qui vint désoler le pays fit apprécier son dévouement.",
+        "En 1791, le chapitre de Namur l'élut chanoine gradué;",
+        "il y fut emprisonné, en 1794, pour refus de serment à la constitution civile du clergé."
+      ],
+      "coherence_score": 0.6898707151412964,
+      "token_count": 212
+    },
+    {
+      "text": "En 1791, le chapitre de Namur l'élut chanoine gradué; il y fut emprisonné, en 1794, pour refus de serment à la constitution civile du clergé. Deux ans après, il fut nommé examinateur synodal, mais le directoire, irrité de sa fermeté, le condamna à la déportation avec onze autres prêtres du diocèse; il se réfugia en Allemagne, où il resta jusqu'en 1802. Il revint alors habiter Marche-les-Dames, puis alla se fixer à Huy en 1808. Il y continua ses études dans les loisirs de ses fonctions volontaires. On lui doit : Tractalns de cadbus in diescesi Leodietisi et quibusdam aliis Belgii diœcesibusreservatis. Leodii, 1821. Cet ouvrage est resté classique jus m'aux dernières réformes disciplinaires, qui ont considérablement diminué le nombre des cas réservés.",
+      "start_char": 461,
+      "end_char": 1220,
+      "sentences": [
+        "En 1791, le chapitre de Namur l'élut chanoine gradué;",
+        "il y fut emprisonné, en 1794, pour refus de serment à la constitution civile du clergé.",
+        "Deux ans après, il fut nommé examinateur synodal, mais le directoire, irrité de sa fermeté, le condamna à la déportation avec onze autres prêtres du diocèse;",
+        "il se réfugia en Allemagne, où il resta jusqu'en 1802.",
+        "Il revint alors habiter Marche-les-Dames, puis alla se fixer à Huy en 1808.",
+        "Il y continua ses études dans les loisirs de ses fonctions volontaires.",
+        "On lui doit :",
+        "Tractalns de cadbus in diescesi Leodietisi et quibusdam aliis",
+        "Belgii diœcesibusreservatis.",
+        "Leodii, 1821.",
+        "Cet ouvrage est resté classique jus m'aux dernières réformes disciplinaires, qui ont considérablement diminué le nombre des cas réservés."
+      ],
+      "coherence_score": 0.6340559124946594,
+      "token_count": 245
+    },
+    {
+      "text": "Leodii, 1821. Cet ouvrage est resté classique jus m'aux dernières réformes disciplinaires, qui ont considérablement diminué le nombre des cas réservés. Amand jouissait de l'estime générale. Dewalque. Journal lii/t. et lin. , t. II. AMBIORIX, roi des Éburons, fut l'un des chefs de la coalition qui, l'an 54 avant Jésus-Christ, essaya d'affranchir les Belges du joug de la domination romaine. Trois campagnes avaient suffi à Jules César pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245 AMBIORIX 246 Gaule Belgique. Bravant les flots de l'Océan, il avait deux fois planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne.",
+      "start_char": 1069,
+      "end_char": 1772,
+      "sentences": [
+        "Leodii, 1821.",
+        "Cet ouvrage est resté classique jus m'aux dernières réformes disciplinaires, qui ont considérablement diminué le nombre des cas réservés.",
+        "Amand jouissait de l'estime générale.",
+        "Dewalque.",
+        "Journal lii/t. et lin.",
+        ", t. II.",
+        "AMBIORIX, roi des Éburons, fut l'un des chefs de la coalition qui, l'an 54 avant Jésus-Christ, essaya d'affranchir les Belges du joug de la domination romaine.",
+        "Trois campagnes avaient suffi à Jules César pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245",
+        "AMBIORIX 246 Gaule Belgique.",
+        "Bravant les flots de l'Océan, il avait deux fois planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne."
+      ],
+      "coherence_score": 0.5880115628242493,
+      "token_count": 218
+    },
+    {
+      "text": "AMBIORIX 246 Gaule Belgique. Bravant les flots de l'Océan, il avait deux fois planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne. Franchissant audacieusement le Rhin, il avait répandu la ter reur des armes romaines jusque chez les peuples les plus éloignés de la Germanie. De l'une à l'autre mer, depuis le Khin jusqu'aux Pyrénées, ses légions ne ren contraient plus que des sujets et des tri butaires; car aucune importance sérieuse ne pouvait être attachée à l'héroïsme des Ménapiens, qui, retirés derrière leurs forêts et leurs marécages, continuaient seuls à braver les ordres du conquérant des Gaules. Mais toutes ces victoires n'a vaient pas suffi pour enlever aux Belges l'espoir d'une délivrance prochaine.",
+      "start_char": 1625,
+      "end_char": 2357,
+      "sentences": [
+        "AMBIORIX 246 Gaule Belgique.",
+        "Bravant les flots de l'Océan, il avait deux fois planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne.",
+        "Franchissant audacieusement le Rhin, il avait répandu la ter reur des armes romaines jusque chez les peuples les plus éloignés de la Germanie.",
+        "De l'une à l'autre mer, depuis le Khin jusqu'aux Pyrénées, ses légions ne ren contraient plus que des sujets et des tri butaires;",
+        "car aucune importance sérieuse ne pouvait être attachée à l'héroïsme des Ménapiens, qui, retirés derrière leurs forêts et leurs marécages, continuaient seuls à braver les ordres du conquérant des Gaules.",
+        "Mais toutes ces victoires n'a vaient pas suffi pour enlever aux Belges l'espoir d'une délivrance prochaine."
+      ],
+      "coherence_score": 0.6803220510482788,
+      "token_count": 220
+    },
+    {
+      "text": "Mais toutes ces victoires n'a vaient pas suffi pour enlever aux Belges l'espoir d'une délivrance prochaine. Es claves sous le titre pompeux d'alliés de la république romaine, vaincus, mais non domptés, ils fournissaient en frémissant les hommes, les chevaux et les vivres que les envahisseurs ne cessaient de réclamer pour raffermir leur tyrannie ou marcher à de nouvelles conquêtes. Pendant l'été de l'an 54, tandis que César guerroyait pour la seconde fois sur le sol britanni que, un vaste complot fut organisé par les soins d'Indutiomare, l'un des rois des Tréviriens, et d'Ambiorix, l'un des deux rois éburons.",
+      "start_char": 2250,
+      "end_char": 2865,
+      "sentences": [
+        "Mais toutes ces victoires n'a vaient pas suffi pour enlever aux Belges l'espoir d'une délivrance prochaine.",
+        "Es claves sous le titre pompeux d'alliés de la république romaine, vaincus, mais non domptés, ils fournissaient en frémissant les hommes, les chevaux et les vivres que les envahisseurs ne cessaient de réclamer pour raffermir leur tyrannie ou marcher à de nouvelles conquêtes.",
+        "Pendant l'été de l'an 54, tandis que César guerroyait pour la seconde fois sur le sol britanni que, un vaste complot fut organisé par les soins d'Indutiomare, l'un des rois des Tréviriens, et d'Ambiorix, l'un des deux rois éburons."
+      ],
+      "coherence_score": 0.7269849181175232,
+      "token_count": 193
+    },
+    {
+      "text": "Bien n'avait su dompter l'orgueil et abattre le courage de ces fiers enfants de la Gaule Belgique : ni l'extermination des Tencthères et des Usipètes, ni l'horrible défaite des Nerviens, ni l'épouvantable châtiment infligé aux Aduatiques. C'était en vain que le collégue d'Ambiorix, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une éner gie tellement irrésistible qu'il fut luimême forcé de prendre une part active au complot. D'un avis unanime, on con fi) Par unesinpulière coïncidence. Indutiomare avait rencontré chez son collègue Cingelorix les mêmes craintes et les mêmes résistances.",
+      "start_char": 2866,
+      "end_char": 3630,
+      "sentences": [
+        "Bien n'avait su dompter l'orgueil et abattre le courage de ces fiers enfants de la Gaule Belgique : ni l'extermination des Tencthères et des Usipètes, ni l'horrible défaite des Nerviens, ni l'épouvantable châtiment infligé aux Aduatiques.",
+        "C'était en vain que le collégue d'Ambiorix, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une éner gie tellement irrésistible qu'il fut luimême forcé de prendre une part active au complot.",
+        "D'un avis unanime, on con fi)",
+        "Par unesinpulière coïncidence.",
+        "Indutiomare avait rencontré chez son collègue Cingelorix les mêmes craintes et les mêmes résistances."
+      ],
+      "coherence_score": 0.6439535617828369,
+      "token_count": 240
+    },
+    {
+      "text": "Par unesinpulière coïncidence. Indutiomare avait rencontré chez son collègue Cingelorix les mêmes craintes et les mêmes résistances. Seule ment Cingelorix, moins scrupuleux que Calivulcus, avail appelé l'attention de César sur les projets hostiles de son collègue. 2) César lui-même indique positivement la mauvaise récolte pour cause de l'éparpillement de «es troupes (Comm. , I. V, c. 2i ) vint d'exterminer les légions romaines à la première occasion favorable (1). Césavn'ignoraitpasqu'uh sourd mécon tentement existait chez les Belges septen trionaux; il savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug ;",
+      "start_char": 3498,
+      "end_char": 4147,
+      "sentences": [
+        "Par unesinpulière coïncidence.",
+        "Indutiomare avait rencontré chez son collègue Cingelorix les mêmes craintes et les mêmes résistances.",
+        "Seule ment Cingelorix, moins scrupuleux que Calivulcus, avail appelé l'attention de César sur les projets hostiles de son collègue.",
+        "2) César lui-même indique positivement la mauvaise récolte pour cause de l'éparpillement de «es troupes (Comm.",
+        ", I. V, c. 2i ) vint d'exterminer les légions romaines à la première occasion favorable (1).",
+        "Césavn'ignoraitpasqu'uh sourd mécon tentement",
+        "existait chez les Belges septen trionaux;",
+        "il savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug ;"
+      ],
+      "coherence_score": 0.6787133812904358,
+      "token_count": 213
+    },
+    {
+      "text": "existait chez les Belges septen trionaux; il savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug ; mais il était loin de soupçonner l'étendue du mal et l'immi nence du péril : les dispositions qu'il prit à son retour sur le continent l'attestent à l'évidence. La récolte ayant à peu près manqué, par suite d'une sécheresse exces sive, il se vit forcé de disséminer ses quartiers d'hiver sur une étendue consi dérable; mais il eut soin de ne pas lais ser entre les divers camps une dislance de plus de cent mille pas, afin que les uns, en cas d'attaques isolées, pussent promptement accourir au secours des au tres (2). Une légion conduite par Fabius alla camper sur le territoire des Morins; une seconde fut envoyée chez les Essuens ;",
+      "start_char": 4013,
+      "end_char": 4783,
+      "sentences": [
+        "existait chez les Belges septen trionaux;",
+        "il savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug ;",
+        "mais il était loin de soupçonner l'étendue du mal et l'immi nence du péril : les dispositions qu'il prit à son retour sur le continent l'attestent à l'évidence.",
+        "La récolte ayant à peu près manqué, par suite d'une sécheresse exces sive, il se vit forcé de disséminer ses quartiers d'hiver sur une étendue consi dérable;",
+        "mais il eut soin de ne pas lais ser entre les divers camps une dislance de plus de cent mille pas, afin que les uns, en cas d'attaques isolées, pussent promptement accourir au secours des au tres (2).",
+        "Une légion conduite par Fabius alla camper sur le territoire des Morins;",
+        "une seconde fut envoyée chez les Essuens ;"
+      ],
+      "coherence_score": 0.7254282832145691,
+      "token_count": 231
+    },
+    {
+      "text": "Une légion conduite par Fabius alla camper sur le territoire des Morins; une seconde fut envoyée chez les Essuens ; une troisième, sous les ordres de T. Labienus, s'installa chez les Bernois, près des frontières des Tréviriens ; une quatrième, commandée par Q. Cicéron, le frère du grand orateur, s'établit chez les Nerviens, probablement sur l'empla cement aujourd'hui occupé par la ville de Mons. Quinze cohortes, c'est-à-dire une légion et demie, ayant à leur tête T. Sabinus et A. Colla, allèrent séjour ner à Atuatuca, dans la patrie des Ebu rons (3).",
+      "start_char": 4668,
+      "end_char": 5224,
+      "sentences": [
+        "Une légion conduite par Fabius alla camper sur le territoire des Morins;",
+        "une seconde fut envoyée chez les Essuens ;",
+        "une troisième, sous les ordres de T. Labienus, s'installa chez les Bernois, près des frontières des Tréviriens ;",
+        "une quatrième, commandée par Q. Cicéron, le frère du grand orateur, s'établit chez les Nerviens, probablement sur l'empla cement aujourd'hui occupé par la ville de Mons.",
+        "Quinze cohortes, c'est-à-dire une légion et demie, ayant à leur tête T. Sabinus et A. Colla, allèrent séjour ner à Atuatuca, dans la patrie des Ebu rons (3)."
+      ],
+      "coherence_score": 0.7541710734367371,
+      "token_count": 175
+    },
+    {
+      "text": "Enfin, trois légions complètes, placées sous le commandement du ques teur Crassus et des lieutenants M. Plau eus et C. Tribonius, se fixèrent dans le Belgium proprement dit, correspon dant aux contrées de la Picardie, de l'Artois et du Beauvoisis : circonstance qui suffirait seule pour prouver que le général romain ignorait les disposi tions réelles de ses prétendus alliés. Un homme de sa trempe n'aurait pas groupé le tiers de ses forces dans la Belgique méridionale, à plusieurs journées de mar- (5) On sait à combien) de controverses l'em placement de ce camp a donné lieu en Belgique, en France et en Allemagne. Non« nous contenterons de dire ici que les partisans de l'emplacement de Tongres nous semblent très-loin encore d'avoir établi leur thèse sur des arguments irrélulables. 247 AMBIORIX 248 che du principal foyer de la conspiration.",
+      "start_char": 5225,
+      "end_char": 6073,
+      "sentences": [
+        "Enfin, trois légions complètes, placées sous le commandement du ques teur Crassus et des lieutenants M. Plau eus et C. Tribonius, se fixèrent dans le Belgium proprement dit, correspon dant aux contrées de la Picardie, de l'Artois et du Beauvoisis : circonstance qui suffirait seule pour prouver que le général romain ignorait les disposi tions réelles de ses prétendus alliés.",
+        "Un homme de sa trempe n'aurait pas groupé le tiers de ses forces dans la Belgique méridionale, à plusieurs journées de mar- (5)",
+        "On sait à combien) de controverses l'em placement de ce camp a donné lieu en Belgique, en France et en Allemagne.",
+        "Non« nous contenterons de dire ici que les partisans de l'emplacement de Tongres nous semblent très-loin encore d'avoir établi leur thèse sur des arguments irrélulables.",
+        "247 AMBIORIX 248 che du principal foyer de la conspiration."
+      ],
+      "coherence_score": 0.7090580463409424,
+      "token_count": 243
+    },
+    {
+      "text": "247 AMBIORIX 248 che du principal foyer de la conspiration. En attendant que les légions se fus sent installées et retranchées aux en droits désignés, César se retira à Samarobriva (Amiens). Il comptait prendre le chemin de l'Italie, aussitôt qu'on lui au rait transmis l'avis de l'installation défi nitive de ses troupes. Il ne tarda pas a ' recevoir d'étranges nouvelles. Jeune, bouillant, mais sachant dissi muler ses desseins, Ambiorix était venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca. Avec tous les dehors d'une amitié sincère, il avait abondamment pourvu le camp de vivres et de fourrage. Sabinus et Cotta étaient arrivés à leur destination, en se félicitant hautement de l'excellent accueil de la nation éburonne.",
+      "start_char": 6014,
+      "end_char": 6768,
+      "sentences": [
+        "247 AMBIORIX 248 che du principal foyer de la conspiration.",
+        "En attendant que les légions se fus sent installées et retranchées aux en droits désignés, César se retira à Samarobriva (Amiens).",
+        "Il comptait prendre le chemin de l'Italie, aussitôt qu'on lui au rait transmis l'avis de l'installation défi nitive de ses troupes.",
+        "Il ne tarda pas a ' recevoir d'étranges nouvelles.",
+        "Jeune, bouillant,",
+        "mais sachant dissi muler ses desseins, Ambiorix était venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca.",
+        "Avec tous les dehors d'une amitié sincère, il avait abondamment pourvu le camp de vivres et de fourrage.",
+        "Sabinus et Cotta étaient arrivés à leur destination, en se félicitant hautement de l'excellent accueil de la nation éburonne."
+      ],
+      "coherence_score": 0.671958327293396,
+      "token_count": 219
+    },
+    {
+      "text": "Sabinus et Cotta étaient arrivés à leur destination, en se félicitant hautement de l'excellent accueil de la nation éburonne. Cette bienveillance en vers les Romains leur avait paru toute naturelle, parce que César avait rendu à Ambiorix plus d'un service, acceptés par celui-ci avec toutes les apparences d'une reconnaissance inaltérable. Le général romain lui avait renvoyé son fils et son neveu, détenus comme otages chez les Aduatiques, et il avait affranchi les Éburons d'un tribut qu'ils payaient à cette nation rivale. On fut bientôt détrompé. Nous commencerons par rapporter suc cinctement les faits tels qu'ils sont expo sés par César dans ses Commentaires.",
+      "start_char": 6643,
+      "end_char": 7309,
+      "sentences": [
+        "Sabinus et Cotta étaient arrivés à leur destination, en se félicitant hautement de l'excellent accueil de la nation éburonne.",
+        "Cette bienveillance en vers les Romains leur avait paru toute naturelle, parce que César avait rendu à Ambiorix plus d'un service, acceptés par celui-ci avec toutes les apparences d'une reconnaissance inaltérable.",
+        "Le général romain lui avait renvoyé son fils et son neveu, détenus comme otages chez les Aduatiques, et il avait affranchi les Éburons d'un tribut qu'ils payaient à cette nation rivale.",
+        "On fut bientôt détrompé.",
+        "Nous commencerons par rapporter suc cinctement les faits tels qu'ils sont expo sés par César dans ses Commentaires."
+      ],
+      "coherence_score": 0.6356750726699829,
+      "token_count": 181
+    },
+    {
+      "text": "On fut bientôt détrompé. Nous commencerons par rapporter suc cinctement les faits tels qu'ils sont expo sés par César dans ses Commentaires. Les Romains étaient installés à Adua tuca depuis quinze jours, lorsqu'Ambiorix et Cativulcus, à la tête d'une armée réunie en secret, tombèrent brusquement sur les soldats que Sabinus et Cotta avaient envoyés à quelque distance, pour faire des fascines et recueillir du combustible. Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp, où ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre. Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes.",
+      "start_char": 7169,
+      "end_char": 7925,
+      "sentences": [
+        "On fut bientôt détrompé.",
+        "Nous commencerons par rapporter suc cinctement les faits tels qu'ils sont expo sés par César dans ses Commentaires.",
+        "Les Romains étaient installés à Adua tuca depuis quinze jours, lorsqu'Ambiorix et Cativulcus, à la tête d'une armée réunie en secret, tombèrent brusquement sur les soldats que Sabinus et Cotta avaient envoyés à quelque distance, pour faire des fascines et recueillir du combustible.",
+        "Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp, où ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre.",
+        "Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes."
+      ],
+      "coherence_score": 0.6652085781097412,
+      "token_count": 218
+    },
+    {
+      "text": "Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes. En un clin d'œil, le rempart fut garni de soldats qui, luttant de ce poste élevé contre des adversaires mal armés, firent subir à ceux-ci des pertes considé rables. Une sortie vigoureusement exé cutée par des cavaliers espagnols dégagea complétement les abords du camp. Bientôt quelques Éburons reviennent sans armes et demandent qu'on leur envoie des députés pour terminer les différends à l'amiable. Les Komains chargent de cette tâche deux officiers, dont l'un Quintus Junius, Espagnol d'origine, avait déjà rempli près d'Ambiorix plusieurs mis sions de la part de César.",
+      "start_char": 7756,
+      "end_char": 8500,
+      "sentences": [
+        "Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes.",
+        "En un clin d'œil, le rempart fut garni de soldats qui, luttant de ce poste élevé contre des adversaires mal armés, firent subir à ceux-ci des pertes considé rables.",
+        "Une sortie vigoureusement exé cutée par des cavaliers espagnols dégagea complétement les abords du camp.",
+        "Bientôt quelques Éburons reviennent sans armes et demandent qu'on leur envoie des députés pour terminer les différends à l'amiable.",
+        "Les Komains chargent de cette tâche deux officiers, dont l'un Quintus Junius, Espagnol d'origine, avait déjà rempli près d'Ambiorix plusieurs mis sions de la part de César."
+      ],
+      "coherence_score": 0.726391077041626,
+      "token_count": 212
+    },
+    {
+      "text": "Ambiorix s'a vance à leur rencontre, sous les yeux de la garnison pressée sur le rempart, et leur dit : » Je dois beaucoup à César pour les » bienfaits que j'en ai reçus. C'est par » son intervention que j'ai été délivré du « tribut que je payais aux Aduatiques, « mes voisins. Je lui dois également la » liberté de mon fils et du fils de mon » frère, lesquels, envoyés comme otages « aux Aduatiques, avaient été retenus « dans la captivité et dans les fers. Aussi « n'est-ce ni de mon avis, ni par ma vo- « lonté qu'on est venu assiéger le camp « des Romains : la multitude m'y a con- » traint; telle est, eneffet, lanaturedemon « autorité que la multitude n'a pas moins » de pouvoir sur moi que moi sur elle.",
+      "start_char": 8501,
+      "end_char": 9211,
+      "sentences": [
+        "Ambiorix s'a vance à leur rencontre, sous les yeux de la garnison pressée sur le rempart, et leur dit : » Je dois beaucoup à César pour les » bienfaits que j'en ai reçus.",
+        "C'est par » son intervention que j'ai été délivré du « tribut que je payais aux Aduatiques, « mes voisins.",
+        "Je lui dois également la » liberté de mon fils et du fils de mon » frère, lesquels, envoyés comme otages « aux Aduatiques, avaient été retenus « dans la captivité et dans les fers.",
+        "Aussi « n'est-ce ni de mon avis, ni par ma vo- « lonté qu'on est venu assiéger le camp « des Romains : la multitude m'y a con- » traint;",
+        "telle est, eneffet, lanaturedemon « autorité que la multitude n'a pas moins » de pouvoir sur moi que moi sur elle."
+      ],
+      "coherence_score": 0.716209888458252,
+      "token_count": 217
+    },
+    {
+      "text": "telle est, eneffet, lanaturedemon « autorité que la multitude n'a pas moins » de pouvoir sur moi que moi sur elle. » Au reste, mon pays ne s'est porté à cette « guerre que dans l'impuissance de résis- « ter au courant de la conjuration gau- « loise. Ma faiblesse le prouve suffisam- » ment, car je ne suis pas si dénué d'ex- » périence que je me croie capable de » vaincre le peuple romain avec mes seules forces. Il s'agit d'un projet » commun à toute la Gaule. Ce même « jour est fixé pour attaquer à la fois tous » les quartiers de César, afin qu'une lé- « gion ne puisse venir au secours d'une « autre légion. Il était bien difficile à des » Gaulois de refuser leur concours à d'au- » tres Gaulois, surtout dans une entre- » prise où il s'agit de recouvrer la liberté commune.",
+      "start_char": 9097,
+      "end_char": 9877,
+      "sentences": [
+        "telle est, eneffet, lanaturedemon « autorité que la multitude n'a pas moins » de pouvoir sur moi que moi sur elle.",
+        "» Au reste, mon pays ne s'est porté à cette « guerre que dans l'impuissance de résis- « ter au courant de la conjuration gau- « loise.",
+        "Ma faiblesse le prouve suffisam- » ment, car je ne suis pas si dénué d'ex- » périence que je me croie capable de » vaincre le peuple romain avec mes seules forces.",
+        "Il s'agit d'un projet » commun à toute la Gaule.",
+        "Ce même « jour est fixé pour attaquer à la fois tous » les quartiers de César, afin qu'une lé- « gion ne puisse venir au secours d'une « autre légion.",
+        "Il était bien difficile à des » Gaulois de refuser leur concours à d'au- » tres Gaulois, surtout dans une entre- » prise où il s'agit de recouvrer la liberté commune."
+      ],
+      "coherence_score": 0.7294567823410034,
+      "token_count": 232
+    },
+    {
+      "text": "Il était bien difficile à des » Gaulois de refuser leur concours à d'au- » tres Gaulois, surtout dans une entre- » prise où il s'agit de recouvrer la liberté commune. Après avoir rempli mes de li voirs envers ma patrie, j'ai maintenant » à remplir envers César ceux de la re- » connaissance. Je vous avertis, je vous » supplie, au nom de l'hospitalité, de « pourvoir à votre salut, à celui de vos « soldats. De nombreuses troupes de » Germains ont passé le Rhin ; elles ar- « riveront dans deux jours. C'est à vous, » Romains, à décider, si vous ne voulez » pas, avant que les peuples voisins puis-249 AMBIORIX 250 » sent en être informés, retirer les sol- » dats de leurs quartiers pour les joindre « à ceux de Cicéron ou de Labienus, « dont l'un est à la distance d'environ • cinquante mille pas et l'autre un peu moins éloigné.",
+      "start_char": 9711,
+      "end_char": 10541,
+      "sentences": [
+        "Il était bien difficile à des » Gaulois de refuser leur concours à d'au- » tres Gaulois, surtout dans une entre- » prise où il s'agit de recouvrer la liberté commune.",
+        "Après avoir rempli mes de li voirs envers ma patrie, j'ai maintenant » à remplir envers César ceux de la re- » connaissance.",
+        "Je vous avertis, je vous » supplie, au nom de l'hospitalité, de « pourvoir à votre salut, à celui de vos « soldats.",
+        "De nombreuses troupes de » Germains ont passé le Rhin ;",
+        "elles ar- « riveront dans deux jours.",
+        "C'est à vous, » Romains, à décider, si vous ne voulez » pas, avant que les peuples voisins puis-249 AMBIORIX 250 » sent en être informés, retirer les sol- » dats de leurs quartiers pour les joindre « à ceux de Cicéron ou de Labienus, « dont l'un est à la distance d'environ • cinquante mille pas et l'autre un peu moins éloigné."
+      ],
+      "coherence_score": 0.7016905546188354,
+      "token_count": 249
+    },
+    {
+      "text": "Je vous promets, je vous « fais le serment de vous livrer un libre » passage sur mes terres; en le faisant, « je crois tout à la fois servir mon pays, • que votre départ soulagera, et recon- • naître les bienfaits de César (1). Dans un conseil de guerre, convoqué immédiatement après le retour des dé putés, le langage habile d'Ambiorix de vint l'objet d'un débat tellement animé que les soldats eux-mêmes ne tardèrent pas à être mis au courant. Malgré la ré sistance énergique et prolongée de Cotta, qui prétendait qu'on ne devait jamais suivre les avis donnés par un ennemi, l'opinion contraire, soutenue par son collègue Sabinus, finit par prévaloir, et l'on décida d'abandonner le camp pour se rapprocher des quartiers de Cicéron.",
+      "start_char": 10542,
+      "end_char": 11278,
+      "sentences": [
+        "Je vous promets, je vous « fais le serment de vous livrer un libre » passage sur mes terres;",
+        "en le faisant, « je crois tout à la fois servir mon pays, • que votre départ soulagera, et recon- • naître les bienfaits de César (1).",
+        "Dans un conseil de guerre, convoqué immédiatement après le retour des dé putés, le langage habile d'Ambiorix de vint l'objet d'un débat tellement animé que les soldats eux-mêmes ne tardèrent pas à être mis au courant.",
+        "Malgré la ré sistance énergique et prolongée de Cotta, qui prétendait qu'on ne devait jamais suivre les avis donnés par un ennemi, l'opinion contraire, soutenue par son collègue Sabinus, finit par prévaloir, et l'on décida d'abandonner le camp pour se rapprocher des quartiers de Cicéron."
+      ],
+      "coherence_score": 0.743780791759491,
+      "token_count": 223
+    },
+    {
+      "text": "On voulait se joindre aux soldats de ce dernier, afin d'opposer une barrière effi cace aux Germains dont on attendait l'ar rivée et qui, presque toujours, faisaient leurs invasions par troupes innombrables. La grande majorité des chefs et des sol dats ne révoquaient pas en doute la sincé rité de l'avis donné par Ambiorix. On refusait d'admettre que la nation obscure et faible des Éburons (civitatem ignobilem atque humilem Eburonum) eût osé d'ellemême faire la guerre au peuple romain. Ambiorix s'attendait à ce résultat, et, partageant son armée en deux corps, il les embusqua dans les bois, à l'en trée et à la sortie d'une vallée profonde que les Romains devaient traverser. Quand ceux-ci, au lever du soleil, y ar rivèrent sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôtdonné.",
+      "start_char": 11279,
+      "end_char": 12104,
+      "sentences": [
+        "On voulait se joindre aux soldats de ce dernier, afin d'opposer une barrière effi cace aux Germains dont on attendait l'ar rivée et qui, presque toujours, faisaient leurs invasions par troupes innombrables.",
+        "La grande majorité des chefs et des sol dats ne révoquaient pas en doute la sincé rité de l'avis donné par Ambiorix.",
+        "On refusait d'admettre que la nation obscure et faible des Éburons (civitatem ignobilem atque humilem Eburonum) eût osé d'ellemême faire la guerre au peuple romain.",
+        "Ambiorix s'attendait à ce résultat, et, partageant son armée en deux corps, il les embusqua dans les bois, à l'en trée et à la sortie d'une vallée profonde que les Romains devaient traverser.",
+        "Quand ceux-ci, au lever du soleil, y ar rivèrent sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôtdonné."
+      ],
+      "coherence_score": 0.6947175860404968,
+      "token_count": 255
+    },
+    {
+      "text": "Quand ceux-ci, au lever du soleil, y ar rivèrent sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôtdonné. Ce fut en vain que les chefs et les soldats luttèrent hé roïquement pendant huit heures; ils fu rent à la fin mis en déroute, et les Éburons en firent un affreux carnage. Cotta mourut les armes à la main ; Sabinus, qui, à la demande d'Ambiorix, s'était (1 Comment , I. V, c. 27 ; trail, de M. Baudement. avancé pour parlementer, fut entouré , désarmé et froidement massacré. Sept' mille Romains restèrent sur le champ de bataille. Quelques phalanges réussirent à regagner le camp et y luttèrent jusqu'à ce que l'obscurité les contraignît à sus pendre le combat; puis, succombant sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier.",
+      "start_char": 11960,
+      "end_char": 12752,
+      "sentences": [
+        "Quand ceux-ci, au lever du soleil, y ar rivèrent sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôtdonné.",
+        "Ce fut en vain que les chefs et les soldats luttèrent hé roïquement pendant huit heures;",
+        "ils fu rent à la fin mis en déroute, et les Éburons en firent un affreux carnage.",
+        "Cotta mourut les armes à la main ;",
+        "Sabinus, qui, à la demande d'Ambiorix,",
+        "s'était (1 Comment",
+        ", I. V, c. 27 ;",
+        "trail, de M. Baudement.",
+        "avancé pour parlementer, fut entouré , désarmé et froidement massacré.",
+        "Sept' mille Romains restèrent sur le champ de bataille.",
+        "Quelques phalanges réussirent à regagner le camp et y luttèrent jusqu'à ce que l'obscurité les contraignît à sus pendre le combat;",
+        "puis, succombant sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier."
+      ],
+      "coherence_score": 0.6557271480560303,
+      "token_count": 251
+    },
+    {
+      "text": "puis, succombant sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier. Ceux qui, en trèspetit nombre, s'étaient enfuis du champ de bataille, se jetèrent dans les bois, et, après des fatigues et des dangers de toute nature, réussirent à atteindre les quar tiers de Labiénus chez les Rémois. Le roi des Éburons sut profiter de cette victoire avec l'énergie et la promptitude qu'exigeaient les circonstances. Se pla çant à la tête de sa cavalerie, courant jour et nuit, il arrive chez les Atuatiques, rassemble les débris de ce peuple, raconte sa victoire, annonce la venue prochaine de son armée et place le fer aux mains de tous ceux qui sont en état de le por ter. Le lendemain, il apparaît au milieu des Nerviens qui avaient échappé au glaive des Romains, les soulève à leur tour contre les oppresseurs de la patrie commune et fait retentir partout un ap pel aux armes.",
+      "start_char": 12667,
+      "end_char": 13552,
+      "sentences": [
+        "puis, succombant sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier.",
+        "Ceux qui, en trèspetit nombre, s'étaient enfuis du champ de bataille, se jetèrent dans les bois, et, après des fatigues et des dangers de toute nature, réussirent à atteindre les quar tiers de Labiénus chez les Rémois.",
+        "Le roi des Éburons sut profiter de cette victoire avec l'énergie et la promptitude qu'exigeaient les circonstances.",
+        "Se pla çant à la tête de sa cavalerie, courant jour et nuit, il arrive chez les Atuatiques, rassemble les débris de ce peuple, raconte sa victoire, annonce la venue prochaine de son armée et place le fer aux mains de tous ceux qui sont en état de le por ter.",
+        "Le lendemain, il apparaît au milieu des Nerviens qui avaient échappé au glaive des Romains, les soulève à leur tour contre les oppresseurs de la patrie commune et fait retentir partout un ap pel aux armes."
+      ],
+      "coherence_score": 0.6996116638183594,
+      "token_count": 255
+    },
+    {
+      "text": "Les Centrons, les Grudes, les Levaques, suivent cet exemple, et tous se jettent sur le camp de Cicéron , où la nouvelle de la défaite de Sabinus et de Cotta n'était pas encore parvenue. Quelques soldats, surpris hors des retran chements, sont massacrés; mais là s'arrê tent les succès des assaillants. L'assaut qu'ils livrent à l'instant ne réussit pas mieux qu'à Atuatuca. Ils répètent cet assaut pendant plusieurs jours, font des prodiges de valeur, comblent les fossés de leurs cadavres, mettent le feu aux ca banes qui servaient d'abri aux assiégés. Les Romains, égaux par la valeur et supérieurs par la science de la guerre, triomphent de toutes ces attaques et res tent inébranlables au poste que César leur avait assigné. Alors les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse.",
+      "start_char": 13553,
+      "end_char": 14360,
+      "sentences": [
+        "Les Centrons, les Grudes, les Levaques, suivent cet exemple, et tous se jettent sur le camp de Cicéron , où la nouvelle de la défaite de Sabinus et de Cotta n'était pas encore parvenue.",
+        "Quelques soldats, surpris hors des retran chements, sont massacrés;",
+        "mais là s'arrê tent les succès des assaillants.",
+        "L'assaut qu'ils livrent à l'instant ne réussit pas mieux qu'à Atuatuca.",
+        "Ils répètent cet assaut pendant plusieurs jours, font des prodiges de valeur, comblent les fossés de leurs cadavres, mettent le feu aux ca banes qui servaient d'abri aux assiégés.",
+        "Les Romains, égaux par la valeur et supérieurs par la science de la guerre, triomphent de toutes ces attaques et res tent inébranlables au poste que César leur avait assigné.",
+        "Alors les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse."
+      ],
+      "coherence_score": 0.7272836565971375,
+      "token_count": 245
+    },
+    {
+      "text": "Alors les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse. Quelques-uns de leurs chefs, qui avaient entretenu des rapports d'amitié avec Cicéron, lui demandent une entrevue. Ils lui annoncent la défaite de Sabinus et de Cotta, lui tiennent le lan-251 AMBIORIX 252 gage qu'Ambiorix avait tenu au pied des remparts d'Atuatuca, lui montrent le roi des Éburons pour faire foi de leurs pa roles, et finissent par lui dire qu'il est libre de se retirer en pleine sécurité avec ses troupes, leur seul but étant de se dé barrasser des charges q l'entraîne le cam pement des Romains. Plus habile que ses malheureux collègues, Cicéron leur ré pond simplement : « Le peuple romain » n'est pas dans l'habitude d'accepter * des conditions d'un ennemi armé. Dé- » posez les armes;",
+      "start_char": 14282,
+      "end_char": 15068,
+      "sentences": [
+        "Alors les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse.",
+        "Quelques-uns de leurs chefs, qui avaient entretenu des rapports d'amitié avec Cicéron, lui demandent une entrevue.",
+        "Ils lui annoncent la défaite de Sabinus et de Cotta, lui tiennent le lan-251 AMBIORIX 252 gage qu'Ambiorix avait tenu au pied des remparts d'Atuatuca, lui montrent le roi des Éburons pour faire foi de leurs pa roles, et finissent par lui dire qu'il est libre de se retirer en pleine sécurité avec ses troupes, leur seul but étant de se dé barrasser des charges q l'entraîne le cam pement des Romains.",
+        "Plus habile que ses malheureux collègues, Cicéron leur ré pond simplement : «",
+        "Le peuple romain » n'est pas dans l'habitude d'accepter * des conditions d'un ennemi armé.",
+        "Dé- » posez les armes;"
+      ],
+      "coherence_score": 0.7057214975357056,
+      "token_count": 240
+    },
+    {
+      "text": "Le peuple romain » n'est pas dans l'habitude d'accepter * des conditions d'un ennemi armé. Dé- » posez les armes; je serai votre protec- » teur auprès de César ! Celui-ci apprend enfin ce qui se passe. Il part de Samarobriva àia tète de quatre cents cavaliers, prend l'une des légions de Crassus, trouve sur son chemin la lé gion de Fabius, et marche rapidement en avant avec une armée d'environ sept mille hommes. Les Belges, levant le siège, cou vent à sa rencontre au nombre de soixante mille, se laissent entraîner sur un terrain défavorable et sont complètement défaits. Simulant la terreur et réduisant son camp à des proportions aussi exiguës que pos sible. César les avait attirés au pied des retranchements, pleins de mépris pour des ennemis qui, disaient-ils, n'osaient pas se montrer en rase campagne",
+      "start_char": 14955,
+      "end_char": 15768,
+      "sentences": [
+        "Le peuple romain » n'est pas dans l'habitude d'accepter * des conditions d'un ennemi armé.",
+        "Dé- » posez les armes;",
+        "je serai votre protec- » teur auprès de César !",
+        "Celui-ci apprend enfin ce qui se passe.",
+        "Il part de Samarobriva àia tète de quatre cents cavaliers, prend l'une des légions de Crassus, trouve sur son chemin la lé gion de Fabius, et marche rapidement en avant avec une armée d'environ sept mille hommes.",
+        "Les Belges, levant le siège, cou vent à sa rencontre au nombre de soixante mille, se laissent entraîner sur un terrain défavorable et sont complètement défaits.",
+        "Simulant la terreur et réduisant son camp à des proportions aussi exiguës que pos sible.",
+        "César",
+        "les avait attirés au pied des retranchements, pleins de mépris pour des ennemis qui, disaient-ils, n'osaient pas se montrer en rase campagne"
+      ],
+      "coherence_score": 0.672605574131012,
+      "token_count": 243
+    },
+    {
+      "text": "César les avait attirés au pied des retranchements, pleins de mépris pour des ennemis qui, disaient-ils, n'osaient pas se montrer en rase campagne Le même jour, il se rendit au camp de Cicé ron, où, en présence des légionnaires sur vivants, il jura qu'il laisserait croître ses cheveux et sa barbe jusqu'au jour où il aurait tiré une vengeance éclatante de la révolte et de la perfidie des Éburons (1). Il ne tint que trop ce serment terrible ! Passant une partie de l'hiver à Samaro briva, parce que la plupart des peuples de la Gaule lui inspiraient des inquié tudes, il n'attendit pas même le retour du printemps pour commencer la réalisa tion de ses desseins.",
+      "start_char": 15622,
+      "end_char": 16286,
+      "sentences": [
+        "César",
+        "les avait attirés au pied des retranchements, pleins de mépris pour des ennemis qui, disaient-ils, n'osaient pas se montrer en rase campagne",
+        "Le même jour, il se rendit au camp de Cicé ron, où, en présence des légionnaires sur vivants, il jura qu'il laisserait croître ses cheveux et sa barbe jusqu'au jour où il aurait tiré une vengeance éclatante de la révolte et de la perfidie des Éburons (1).",
+        "Il ne tint que trop ce serment terrible !",
+        "Passant une partie de l'hiver à Samaro briva, parce que la plupart des peuples de la Gaule lui inspiraient des inquié tudes, il n'attendit pas même le retour du printemps pour commencer la réalisa tion de ses desseins."
+      ],
+      "coherence_score": 0.6346992254257202,
+      "token_count": 203
+    },
+    {
+      "text": "Il donna à Labienus l'ordre de soumettre fes Tréviriens, dont le roi Indutiomare, ami et instigateur d'Ambiorix, était tombé, victime de son imprudence, au pied des retranchements du camp établi chez les Rémois. Il se jeta lui-même sur les Nerviens, avec tant d'impétuosité qu'ils s'empressèrent d'ac cepter toutes les conditions du vainqueur (I) Celte particularité est rapportée par Sué tone. (Vit. Cœs. , c. 67. ) et de lui fournir de nombreux otages. Il envahit ensuite le pays des Ménapiens, par trois endroits à la fois, parce qu'ils étaient les alliés d'Ambiorix et qu'ils pourraient, en cas de besoin, lui offrir une retraite derrière leurs forêts et leurs marécages;",
+      "start_char": 16287,
+      "end_char": 16960,
+      "sentences": [
+        "Il donna à Labienus l'ordre de soumettre fes Tréviriens, dont le roi Indutiomare, ami et instigateur d'Ambiorix, était tombé, victime de son imprudence, au pied des retranchements du camp établi chez les Rémois.",
+        "Il se jeta lui-même sur les Nerviens, avec tant d'impétuosité qu'ils s'empressèrent d'ac cepter toutes les conditions du vainqueur (I)",
+        "Celte particularité est rapportée par Sué tone.",
+        "(Vit.",
+        "Cœs.",
+        ", c. 67.",
+        ") et de lui fournir de nombreux otages.",
+        "Il envahit ensuite le pays des Ménapiens, par trois endroits à la fois, parce qu'ils étaient les alliés d'Ambiorix et qu'ils pourraient, en cas de besoin, lui offrir une retraite derrière leurs forêts et leurs marécages;"
+      ],
+      "coherence_score": 0.6587802767753601,
+      "token_count": 215
+    },
+    {
+      "text": "il brûla leurs bourgs, enleva leur bétail, fit de nombreux pri sonniers et ne leur accorda la paix que sous la condition expresse qu'ils refuse raient tout asile au roi des Éburons OH à quelqu'un des siens. Il se rendit alors aux bords du Rhin, traversa ce fleuve et envahit une seconde fois la Germanie, pour châtier les peuplades qui avaient envoyé des secours aux Tréviriens, et surtout pour fermer à Ambiorix toute retraite de ce côté (2). Le tour du vail lant chef des Éburons allait venir. Ambiorix, qui avait passé l'hiver à chercher partout des ennemis aux Ro mains , n'avait que très-imparfaitement réussi dans ses démarches. Quelques mouvements assez sérieux avaient eu lien jusque dans la Gaule celtique; mais la présence de César avait aisément dissipé ces troubles et découragé ces résistances.",
+      "start_char": 16961,
+      "end_char": 17768,
+      "sentences": [
+        "il brûla leurs bourgs, enleva leur bétail, fit de nombreux pri sonniers et ne leur accorda la paix que sous la condition expresse qu'ils refuse raient tout asile au roi des Éburons OH à quelqu'un des siens.",
+        "Il se rendit alors aux bords du Rhin, traversa ce fleuve et envahit une seconde fois la Germanie, pour châtier les peuplades qui avaient envoyé des secours aux Tréviriens, et surtout pour fermer à Ambiorix toute retraite de ce côté (2).",
+        "Le tour du vail lant chef des Éburons allait venir.",
+        "Ambiorix, qui avait passé l'hiver à chercher partout des ennemis aux Ro mains , n'avait que très-imparfaitement réussi dans ses démarches.",
+        "Quelques mouvements assez sérieux avaient eu lien jusque dans la Gaule celtique;",
+        "mais la présence de César avait aisément dissipé ces troubles et découragé ces résistances."
+      ],
+      "coherence_score": 0.7363240718841553,
+      "token_count": 235
+    },
+    {
+      "text": "Quelques mouvements assez sérieux avaient eu lien jusque dans la Gaule celtique; mais la présence de César avait aisément dissipé ces troubles et découragé ces résistances. Les Ménapiens, les Tréviriens et les Nerviens étaient vaincus ; les Adualiques étaient à la veille de l'être. Les Suèves qui, seuls de tous les Germains, avaient promis le secours de leurs armes, terri fiés par la brusque invasion de César, s'étaient enfuis en désordre à l'aspect des aigles romaines. Inquiet de l'avenir, dés espéré peut-être, Ambiorix, accompagné de ses amis et de ses compagnons les plus dévoués, s'était retiré dans une maison entourée de bois et d'étangs, où il avait l'habitude de séjourner pendant les cha leurs de l'été.",
+      "start_char": 17596,
+      "end_char": 18314,
+      "sentences": [
+        "Quelques mouvements assez sérieux avaient eu lien jusque dans la Gaule celtique;",
+        "mais la présence de César avait aisément dissipé ces troubles et découragé ces résistances.",
+        "Les Ménapiens, les Tréviriens et les Nerviens étaient vaincus ;",
+        "les Adualiques étaient à la veille de l'être.",
+        "Les Suèves qui, seuls de tous les Germains, avaient promis le secours de leurs armes, terri fiés par la brusque invasion de César, s'étaient enfuis en désordre à l'aspect des aigles romaines.",
+        "Inquiet de l'avenir, dés espéré peut-être, Ambiorix, accompagné de ses amis et de ses compagnons les plus dévoués, s'était retiré dans une maison entourée de bois et d'étangs, où il avait l'habitude de séjourner pendant les cha",
+        "leurs de l'été."
+      ],
+      "coherence_score": 0.724261462688446,
+      "token_count": 214
+    },
+    {
+      "text": "leurs de l'été. Ils y délibéraient sur les mesures à prendre dans l'intérêt de la nation, lorsqu'ils furent brusquement sur pris par la cavalerie de César. Repassant le Rhin, pour se rendre au pays des Éburons, le général romain s'était fait précéder de toute sa cavalerie, sous les ordres de L. Minutius Basilus. Celui-ci se jeta en avant et traversa la forêt des Ardennes avec tant d'impétuo sité qu'il arriva sur le territoire des Ébu- (2) Comm. VI , c. IX. 253 AMBIORIX 254 rons sans que ceux-ci eussent reçu l'avis de son approche (1). Quelques prison niers, frappés de terreur, lui indiquèrent la retraite d Ambiorix, et il s'y rendit aus sitôt avec ses cavaliers les plus habiles. Le roi perdit ses chevaux, ses chars, tout son attirail de guerre;",
+      "start_char": 18299,
+      "end_char": 19056,
+      "sentences": [
+        "leurs de l'été.",
+        "Ils y délibéraient sur les mesures à prendre dans l'intérêt de la nation, lorsqu'ils furent brusquement sur pris par la cavalerie de César.",
+        "Repassant le Rhin, pour se rendre au pays des Éburons, le général romain s'était fait précéder de toute sa cavalerie, sous les ordres de L. Minutius Basilus.",
+        "Celui-ci se jeta en avant et traversa la forêt des Ardennes avec tant d'impétuo",
+        "sité qu'il arriva sur le territoire des Ébu- (2) Comm.",
+        "VI",
+        ", c. IX.",
+        "253",
+        "AMBIORIX 254 rons sans que ceux-ci eussent reçu l'avis de son approche (1).",
+        "Quelques prison niers, frappés de terreur, lui indiquèrent la retraite d Ambiorix, et il s'y rendit aus sitôt avec ses cavaliers les plus habiles.",
+        "Le roi perdit ses chevaux, ses chars, tout son attirail de guerre;"
+      ],
+      "coherence_score": 0.6649379730224609,
+      "token_count": 241
+    },
+    {
+      "text": "Le roi perdit ses chevaux, ses chars, tout son attirail de guerre; mais il échappa lui-même à la rage de ses ennemis; ses compagnons s'étaient dévoués pour le sauver. Postés dans un défilé, tombant les uns après les autres, ils avaient sou tenu pendant quelque temps le choc de la cavalerie romaine, afin de laisser à leur chef le temps de prendre un cheval et de s'enfuir à travers les bois, dont il connaissait tous les passages. Quelques jours plus tard,César luimême se présenta sur la scène pour procé der à l'extermination de cette » race de » brigands (2). Un long cri de désespoir retentit dans toutes les bourgades, lorsqu'Ambiorix, convaincu de l'impossibi lité de toute résistance sérieuse, fit sa voir que chacun avait à pourvoir à son salut personnel. Cativuleus, chargeant son collègue d'imprécations terribles,",
+      "start_char": 18990,
+      "end_char": 19815,
+      "sentences": [
+        "Le roi perdit ses chevaux, ses chars, tout son attirail de guerre;",
+        "mais il échappa lui-même à la rage de ses ennemis;",
+        "ses compagnons s'étaient dévoués pour le sauver.",
+        "Postés dans un défilé, tombant les uns après les autres, ils avaient sou tenu pendant quelque temps le choc de la cavalerie romaine, afin de laisser à leur chef le temps de prendre un cheval et de s'enfuir à travers les bois, dont il connaissait tous les passages.",
+        "Quelques jours plus tard,César luimême se présenta sur la scène pour procé der à l'extermination de cette » race de » brigands (2).",
+        "Un long cri de désespoir retentit dans toutes les bourgades, lorsqu'Ambiorix, convaincu de l'impossibi lité de toute résistance sérieuse, fit sa voir que chacun avait à pourvoir à son salut personnel.",
+        "Cativuleus, chargeant son collègue d'imprécations terribles,"
+      ],
+      "coherence_score": 0.693966805934906,
+      "token_count": 239
+    },
+    {
+      "text": "Cativuleus, chargeant son collègue d'imprécations terribles, parce qu'il voyait en lui la cause de l'extermi nation de son peuple, s'empoisonna avec le suc de l'if (3). Quelques milliers d'in fortunés cherchèrent un refuge dans les marécages situés entre la Meuse et le Wahal; d'autres se sauvèrent jusqu'au rivage de l'Océan et pénétrèrent dans les îles presque désertes de la Zelande; d'au tres encore, cachés dans les bois et dans les marais de leur patrie, espéraient se dérober à la poursuite des Eomains. Cé sar sut déjouer toutes ces tentatives ! Il se fit livrer par les peuplades voisines tous les Éburons qui s'étaient réfugiés sur leur territoire; puis, divisant son armée en trois corps, il leur donna l'or dre de parcourir et de ravager le pays dans toutes les directions.",
+      "start_char": 19755,
+      "end_char": 20540,
+      "sentences": [
+        "Cativuleus, chargeant son collègue d'imprécations terribles,",
+        "parce qu'il voyait en lui la cause de l'extermi nation de son peuple, s'empoisonna avec le suc de l'if (3).",
+        "Quelques milliers d'in fortunés cherchèrent un refuge dans les marécages situés entre la Meuse et le Wahal;",
+        "d'autres se sauvèrent jusqu'au rivage de l'Océan et pénétrèrent dans les îles presque désertes de la Zelande;",
+        "d'au tres encore, cachés dans les bois et dans les marais de leur patrie, espéraient se dérober à la poursuite des Eomains.",
+        "Cé sar sut déjouer toutes ces tentatives !",
+        "Il se fit livrer par les peuplades voisines tous les Éburons qui s'étaient réfugiés sur leur territoire;",
+        "puis, divisant son armée en trois corps, il leur donna l'or dre de parcourir et de ravager le pays dans toutes les directions."
+      ],
+      "coherence_score": 0.7040725350379944,
+      "token_count": 241
+    },
+    {
+      "text": "puis, divisant son armée en trois corps, il leur donna l'or dre de parcourir et de ravager le pays dans toutes les directions. Femmes, en fants, vieillards, tout ce qui tombait sous la main des légionnaires était impi toyablement massacré. Ce n'est pas tout: (1) La forêt des Ardennes s'etendait alors de puis les rives du Rhin et le pays des Tréviriens jusqu'au territoire des Nerviens. (Comm., I. \\ I, c. XXIX.) (2) César n'a pas honte d'employer ces termes.",
+      "start_char": 20414,
+      "end_char": 20874,
+      "sentences": [
+        "puis, divisant son armée en trois corps, il leur donna l'or dre de parcourir et de ravager le pays dans toutes les directions.",
+        "Femmes, en fants, vieillards, tout ce qui tombait sous la main des légionnaires était impi toyablement massacré.",
+        "Ce n'est pas tout: (1) La forêt des Ardennes s'etendait alors de puis les rives du Rhin et le pays des Tréviriens jusqu'au territoire des Nerviens.",
+        "(Comm., I. \\ I, c. XXIX.) (2) César n'a pas honte d'employer ces termes."
+      ],
+      "coherence_score": 0.7117598652839661,
+      "token_count": 146
+    },
+    {
+      "text": "(Comm., I. \\ I, c. XXIX.) (2) César n'a pas honte d'employer ces termes. (Comm.,I. VI, e. XXXIV.) (3) Contrairement il l'assertion de César, Amédée Thierry (Histoire des Gaulois, 2e part., afin d'anéantir »jusque dans sa racine et » dans son nom une nation si criminelle » {ut, pro tali facinore, stirps ac nomen » civitatis tollatur), « César engagea les peuples voisins à venir piller le territoire des Éburons et à s'enrichir de leurs dé pouilles. Des nuées de pillards répondi rent à cet appel. Enflammés par l'espoir du butin, ils se firent les auxiliaires de la vengeance romaine, et l'œuvre d'ex termination fut impitoyablement con sommée.",
+      "start_char": 20802,
+      "end_char": 21448,
+      "sentences": [
+        "(Comm., I. \\ I, c. XXIX.) (2) César n'a pas honte d'employer ces termes.",
+        "(Comm.,I. VI, e. XXXIV.) (3) Contrairement il l'assertion de César, Amédée Thierry (Histoire des Gaulois, 2e part., afin d'anéantir »jusque dans sa racine et » dans son nom une nation si criminelle » {ut, pro tali facinore, stirps ac nomen » civitatis tollatur), « César engagea les peuples voisins à venir piller le territoire des Éburons et à s'enrichir de leurs dé pouilles.",
+        "Des nuées de pillards répondi rent à cet appel.",
+        "Enflammés par l'espoir du butin, ils se firent les auxiliaires de la vengeance romaine, et l'œuvre d'ex termination fut impitoyablement con sommée."
+      ],
+      "coherence_score": 0.6571654081344604,
+      "token_count": 218
+    },
+    {
+      "text": "Enflammés par l'espoir du butin, ils se firent les auxiliaires de la vengeance romaine, et l'œuvre d'ex termination fut impitoyablement con sommée. · Le petit nombre de ceux qui » nous échappèrent, dit Cesar, dut mou- » rir de faim et de misère, après le dé- « part de l'armée (4). Les Éburons qui réussirent à passer le Rhin purent seuls se soustraire à l'exécution de cet arrêt de mort prononcé contre tout un peuple. Il n'est pas nécessaire d'ajouter que les Romains, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'Ambiorix. Poursuivi, traqué sans relâche, il fut plus d'une fois aperçu par leurs cavaliers; mais toujours le dévouement de son peuple, et, plus encore, sa con naissance exacte des lieux, le dérobèrent à leur atteinte.",
+      "start_char": 21301,
+      "end_char": 22104,
+      "sentences": [
+        "Enflammés par l'espoir du butin, ils se firent les auxiliaires de la vengeance romaine, et l'œuvre d'ex termination fut impitoyablement con sommée.",
+        "· Le petit nombre de ceux qui » nous échappèrent, dit Cesar, dut mou- » rir de faim et de misère, après le dé- « part de l'armée (4).",
+        "Les Éburons qui réussirent à passer le Rhin purent seuls se soustraire à l'exécution de cet arrêt de mort prononcé contre tout un peuple.",
+        "Il n'est pas nécessaire d'ajouter que les Romains, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'Ambiorix.",
+        "Poursuivi, traqué sans relâche, il fut plus d'une fois aperçu par leurs cavaliers;",
+        "mais toujours le dévouement de son peuple, et, plus encore, sa con naissance exacte des lieux, le dérobèrent à leur atteinte."
+      ],
+      "coherence_score": 0.7253439426422119,
+      "token_count": 247
+    },
+    {
+      "text": "mais toujours le dévouement de son peuple, et, plus encore, sa con naissance exacte des lieux, le dérobèrent à leur atteinte. Il est probable qu'il réus sit à passer le Rhin et à trouver un asile dans les libres forêts de la Germauie. La dernière fois qu'il se montra à la vue des Romains, il n'avait plus qu'une escorte de quatre cavaliers. Mais la vengeance de César n'était pas encore complètement assouvie ! Deux ans plus tard, le bruit s'étant répandu que quelques centaines d'Éburons étaient revenus dans leur pays, et qu'Ambiorix vivait au milieu d'eux, il se porta de nouveau sur ce territoire déjà si impitoyablement ravagé.",
+      "start_char": 21979,
+      "end_char": 22612,
+      "sentences": [
+        "mais toujours le dévouement de son peuple, et, plus encore, sa con naissance exacte des lieux, le dérobèrent à leur atteinte.",
+        "Il est probable qu'il réus sit à passer le Rhin et à trouver un asile dans les libres forêts de la Germauie.",
+        "La dernière fois qu'il se montra à la vue des Romains, il n'avait plus qu'une escorte de quatre cavaliers.",
+        "Mais la vengeance de César n'était pas encore complètement assouvie !",
+        "Deux ans plus tard, le bruit s'étant répandu que quelques centaines d'Éburons étaient revenus dans leur pays, et qu'Ambiorix vivait au milieu d'eux, il se porta de nouveau sur ce territoire déjà si impitoyablement ravagé."
+      ],
+      "coherence_score": 0.7239372730255127,
+      "token_count": 184
+    },
+    {
+      "text": "Déses- « pérant de réduire en son pouvoir cet » ennemi fugitif et tremblant, « dit le continuateur de ses Commentaires, « il « crut, dans l'intérêt de son honneur, » devoir détruire si bien, dans les États » de ce prince, les citoyens, les édifices, « les bestiaux, que, désormais en hor- c. VII) pielend que l'homme mandit par Cativalens était, non Ambiorix, mais César lui-ninne. elle interprétation est purement arbitraire. Cativalens, ayant toujours été opposé à la guerre avec les Romains pouvait très bien maudire l'homme qui, malgré son axis, avait entraîne son peuple dans une lutte désastreuse. (i) COMM. , I. VI, e. XI.III.",
+      "start_char": 22615,
+      "end_char": 23249,
+      "sentences": [
+        "Déses- « pérant de réduire en son pouvoir cet » ennemi fugitif et tremblant, « dit le continuateur de ses Commentaires, « il « crut, dans l'intérêt de son honneur, » devoir détruire si bien, dans les États » de ce prince, les citoyens, les édifices, « les bestiaux, que, désormais en hor- c. VII) pielend que l'homme mandit par Cativalens était, non Ambiorix, mais César lui-ninne.",
+        "elle interprétation est purement arbitraire.",
+        "Cativalens,",
+        "ayant toujours été opposé à la guerre avec les Romains pouvait très bien maudire l'homme qui, malgré son axis, avait entraîne son peuple dans une lutte désastreuse. (i) COMM.",
+        ", I. VI, e. XI.III."
+      ],
+      "coherence_score": 0.5820877552032471,
+      "token_count": 207
+    },
+    {
+      "text": ", I. VI, e. XI.III. 255 AMBIORIX 256 « reur à ceux qui échapperaient par ha- « sard au massacre, Ambiorix ne pùt » jamais rentrer dans un pays sur lequel » il avait attiré tant de désastres (1). » Tel est, en résumé, le récit des événe ments donné par César dans ses Commen taires. Les autres écrivains de l'antiquité, qui se sont occupés du roi des Éburons et du vainqueur des Gaules, n'y ont ajouté que des détails d'une importance très-se condaire. Dion Cassius raconte qu'Am biorix , après avoir appelé Sabinus, à la ' fin du combat, le perça d'un javelot, en lui disant : » Comment, petits comme « vous êtes, osez-vous concevoir le projet « de commander à des hommes comme » nous? »",
+      "start_char": 23230,
+      "end_char": 23917,
+      "sentences": [
+        ", I. VI, e. XI.III.",
+        "255 AMBIORIX 256 « reur à ceux qui échapperaient par ha- « sard au massacre, Ambiorix ne pùt » jamais rentrer dans un pays sur lequel » il avait attiré tant de désastres (1).",
+        "» Tel est, en résumé, le récit des événe ments donné par César dans ses Commen taires.",
+        "Les autres écrivains de l'antiquité, qui se sont occupés du roi des Éburons et du vainqueur des Gaules, n'y ont ajouté que des détails d'une importance très-se condaire.",
+        "Dion Cassius raconte qu'Am biorix , après avoir appelé Sabinus, à la ' fin du combat, le perça d'un javelot, en lui disant : » Comment, petits comme « vous êtes, osez-vous concevoir le projet « de commander à des hommes comme » nous? »"
+      ],
+      "coherence_score": 0.6813119649887085,
+      "token_count": 220
+    },
+    {
+      "text": "Le même historien rapporte que, par le conseil d'Ambiorix, lesBelges, réunis devant le campement de Cicéron, entourèrent leurs propres camps d'un rem part et d'un fossé, à l'exemple des Romains: circonstance qui, peut-être, a fait dire à César qu'il vit avec grand étonnement les remarquables ouvrages que les bar bares avaient élevés pendant le siège (2). Florus, consacrant un seul chapitre à la guerre des Gaules, se borne à dire qu'Ambiorix, auteur de la défaite de Sa binus et de Cotta qu'il avait attirés dans une ambuscade, s'enfuit au retour de Cé sar et resta toujours caché au delà du Rhin (3). Suétone, plus laconique en core, se contente d'énumérer les pays con quis par son héros (4). Plutarque, passa blement inexact dans sa narration, ne nous fournit aucun fait nouveau (5).",
+      "start_char": 23918,
+      "end_char": 24707,
+      "sentences": [
+        "Le même historien rapporte que, par le conseil d'Ambiorix, lesBelges, réunis devant le campement de Cicéron, entourèrent leurs propres camps d'un rem part et d'un fossé, à l'exemple des Romains: circonstance qui, peut-être, a fait dire à César qu'il vit avec grand étonnement les remarquables ouvrages que les bar bares avaient élevés pendant le siège (2).",
+        "Florus, consacrant un seul chapitre à la guerre des Gaules, se borne à dire qu'Ambiorix, auteur de la défaite de Sa binus et de Cotta qu'il avait attirés dans une ambuscade, s'enfuit au retour de Cé sar et resta toujours caché au delà du Rhin (3).",
+        "Suétone, plus laconique en core, se contente d'énumérer les pays con quis par son héros (4).",
+        "Plutarque, passa blement inexact dans sa narration, ne nous fournit aucun fait nouveau (5)."
+      ],
+      "coherence_score": 0.7100782990455627,
+      "token_count": 239
+    },
+    {
+      "text": "Plutarque, passa blement inexact dans sa narration, ne nous fournit aucun fait nouveau (5). Paul Orose ne nous a transmis qu'un abrégé très-sußcinctdes Commentaires, en y ajou tant, par une erreur manifeste, que la nation tout entière des Éburons s'était réfugiée dans la forêt des Ardennes et qu'elle y fut exterminée par les marau deurs gaulois accourus à l'appel de Cé sar (6). Depuis que la Belgique, ayant recon quis son indépendance, paye un juste tri but d'hommages à ceux qui, dans les siè cles antérieurs, ont versé leur sang pour (1) Ilirtius, Bell, gall. , c. XXIV; trad. de M. Baudement.— Pauli Orosii Hist. , I. VI, c. XI. (2) Dion. Hist. rom. liv. XL, chap. V à X; édit. île Reimar, tome I, p. 229. Cæsar, Comm. , liv. V, chap. LH.",
+      "start_char": 24616,
+      "end_char": 25358,
+      "sentences": [
+        "Plutarque, passa blement inexact dans sa narration, ne nous fournit aucun fait nouveau (5).",
+        "Paul Orose ne nous a transmis qu'un abrégé très-sußcinctdes Commentaires, en y ajou tant, par une erreur manifeste, que la nation tout entière des Éburons s'était réfugiée dans la forêt des Ardennes et qu'elle y fut exterminée par les marau deurs gaulois accourus à l'appel de Cé sar (6).",
+        "Depuis que la Belgique, ayant recon quis son indépendance, paye un juste tri but d'hommages à ceux qui, dans les siè cles antérieurs, ont versé leur sang pour (1) Ilirtius, Bell, gall.",
+        ", c. XXIV;",
+        "trad.",
+        "de M. Baudement.— Pauli Orosii Hist.",
+        ", I. VI, c. XI. (2) Dion.",
+        "Hist.",
+        "rom.",
+        "liv.",
+        "XL, chap.",
+        "V à X;",
+        "édit.",
+        "île",
+        "Reimar, tome I, p. 229.",
+        "Cæsar, Comm.",
+        ", liv.",
+        "V, chap.",
+        "LH."
+      ],
+      "coherence_score": 0.6495301723480225,
+      "token_count": 250
+    },
+    {
+      "text": "Hist. rom. liv. XL, chap. V à X; édit. île Reimar, tome I, p. 229. Cæsar, Comm. , liv. V, chap. LH. la défense du sol natal, plusieurs de nos publicistes ont révoqué en doute plus d'une assertion de César et des autres his toriens romains. Il est permis de nier le meurtre de Sabinus, que Dion Cassius met à charge d'Ambiorix ; car César, qui se connaissait dans l'art de noircir ses en nemis , n'aurait pas manqué de dire que le roi des Éburons assassina de sa propre main l'homme qu'il avait trompé par ses conseils perfides. On peut aussi ne pas accepter sans réserve le parjure que César lui-même fait commettre par Ambiorix, dans la partie finale du discours qu'il adresse, devant les remparts d'Aduatuca, aux envoyés de Sabinus et de Cotta.",
+      "start_char": 25260,
+      "end_char": 26005,
+      "sentences": [
+        "Hist.",
+        "rom.",
+        "liv.",
+        "XL, chap.",
+        "V à X;",
+        "édit.",
+        "île",
+        "Reimar, tome I, p. 229.",
+        "Cæsar, Comm.",
+        ", liv.",
+        "V, chap.",
+        "LH.",
+        "la défense du sol natal, plusieurs de nos publicistes ont révoqué en doute plus d'une assertion de César et des autres his toriens romains.",
+        "Il est permis de nier le meurtre de Sabinus, que Dion Cassius met à charge d'Ambiorix ;",
+        "car César, qui se connaissait dans l'art de noircir ses en nemis",
+        ", n'aurait pas manqué de dire que le roi des Éburons assassina de sa propre main l'homme qu'il avait trompé par ses conseils perfides.",
+        "On peut aussi ne pas accepter sans réserve le parjure que César lui-même fait commettre par Ambiorix, dans la partie finale du discours qu'il adresse, devant les remparts d'Aduatuca, aux envoyés de Sabinus et de Cotta."
+      ],
+      "coherence_score": 0.6541739702224731,
+      "token_count": 232
+    },
+    {
+      "text": "Mais il ne nous semble pas que le fait princi pal, celui d'avoir eu recours à la ruse, pour obtenir le départ de Sabinus et de Cotta, puisse être sérieusement contesté. Aucun danger sérieux ne menace les comman dants des quinze cohortes cantonnées sur le territoire des Éburons. Et cependant la grande majorité du conseil de guerre or donne le départ immédiat, ou pour mieux dire, la retraite vers les quartiers de Ci céron ! Il faut donc bien reconnaître que Sabinus et ceux qui partageaient son avis agissaient sous l'empire d'une crainte imaginaire, et dès lors rien n'est plus simple que d'attribuer au chef des ré voltés le rôle qu'il joue dans les Com mentaires. Le massacre des légionnaires avait eu d'ailleurs un retentissement im mense ;",
+      "start_char": 26006,
+      "end_char": 26752,
+      "sentences": [
+        "Mais il ne nous semble pas que le fait princi pal, celui d'avoir eu recours à la ruse, pour obtenir le départ de Sabinus et de Cotta, puisse être sérieusement contesté.",
+        "Aucun danger sérieux ne menace les comman dants des quinze cohortes cantonnées sur le territoire des Éburons.",
+        "Et cependant la grande majorité du conseil de guerre or donne le départ immédiat, ou pour mieux dire, la retraite vers les quartiers de Ci céron !",
+        "Il faut donc bien reconnaître que Sabinus et ceux qui partageaient son avis agissaient sous l'empire d'une crainte imaginaire, et dès lors rien n'est plus simple que d'attribuer au chef des ré voltés le rôle qu'il joue dans les Com mentaires.",
+        "Le massacre des légionnaires avait eu d'ailleurs un retentissement im mense ;"
+      ],
+      "coherence_score": 0.75588458776474,
+      "token_count": 207
+    },
+    {
+      "text": "Le massacre des légionnaires avait eu d'ailleurs un retentissement im mense ; les soldats en connaissaient la cause aussi bien que les chefs, et César, malgré l'autorité attachée à son nom, eût en vain tenté de donner le change à l'o pinion publique. Il est vrai qu'Ambiorix se montra perfide et implacable ; mais César, ne l'oublions pas , lui avait large ment donné l'exemple de la ruse et de la cruauté. Quel droit ce dernier avait-il de se plaindre de l'attitude prise par son en nemi , lui qui faisait arrêter les ambas sadeurs des Germains et attaquer ceux-ci pendant qu'ils attendaient le résultat des propositions de leurs envoyés (7); qui (ή) Hist, rom. , liv. Ill, chap. XI . (i) Vit. Cces. , c. XXV. (5) Vit. Cces. 6) Hist. , liv. Vl,chap. X. (7) Cæsnr, Comm. IV , c. XIII el XIV. 337",
+      "start_char": 26675,
+      "end_char": 27470,
+      "sentences": [
+        "Le massacre des légionnaires avait eu d'ailleurs un retentissement im mense ;",
+        "les soldats en connaissaient la cause aussi bien que les chefs, et César, malgré l'autorité attachée à son nom, eût en vain tenté de donner le change à l'o pinion publique.",
+        "Il est vrai qu'Ambiorix se montra perfide et implacable ;",
+        "mais César, ne l'oublions pas",
+        ", lui avait large ment donné l'exemple de la ruse et de la cruauté.",
+        "Quel droit ce dernier avait-il de se plaindre de l'attitude prise par son en nemi , lui qui faisait arrêter les ambas sadeurs des Germains et attaquer ceux-ci pendant qu'ils attendaient le résultat des propositions de leurs envoyés (7);",
+        "qui (ή) Hist, rom.",
+        ", liv.",
+        "Ill, chap.",
+        "XI",
+        ". (i) Vit.",
+        "Cces.",
+        ", c. XXV. (5) Vit.",
+        "Cces.",
+        "6) Hist.",
+        ", liv.",
+        "Vl,chap.",
+        "X. (7)",
+        "Cæsnr, Comm.",
+        "IV , c. XIII el XIV.",
+        "337"
+      ],
+      "coherence_score": 0.6676565408706665,
+      "token_count": 257
+    },
+    {
+      "text": "Cces. , c. XXV. (5) Vit. Cces. 6) Hist. , liv. Vl,chap. X. (7) Cæsnr, Comm. IV , c. XIII el XIV. 337 AMBIORIX — AMBROISE DE GAND 258 faisait couper les mains à toute une garnison désarmée (1) qui avait l'habitude d'annoncer son approche par l'incendie de toutes les habitations qu'il rencontrait sur son passage (2) ; qui faisait fermer l'issue des cavernes, afin de laisser mourir de faim une population inoffensive (3) ; qui, plein de mépris pour toutes les croyances et toutes les traditions des Gaulois , se faisait un jeu de dépouiller les temples et même les chapelles particulières (4)? De quel droit enfin les Romains venaient-ils imposer leur joug aux populations heureuses et libres de la Belgique? Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta.",
+      "start_char": 27367,
+      "end_char": 28203,
+      "sentences": [
+        "Cces.",
+        ", c. XXV. (5) Vit.",
+        "Cces.",
+        "6) Hist.",
+        ", liv.",
+        "Vl,chap.",
+        "X. (7)",
+        "Cæsnr, Comm.",
+        "IV , c. XIII el XIV.",
+        "337",
+        "AMBIORIX —",
+        "AMBROISE DE GAND 258 faisait couper les mains à toute une garnison désarmée (1)",
+        "qui avait l'habitude d'annoncer son approche par l'incendie de toutes les habitations qu'il rencontrait sur son passage (2) ; qui faisait fermer l'issue des cavernes, afin de laisser mourir de faim une population inoffensive (3) ;",
+        "qui, plein de mépris pour toutes les croyances et toutes les traditions des Gaulois , se faisait un jeu de dépouiller les temples et même les chapelles particulières (4)?",
+        "De quel droit enfin les Romains venaient-ils imposer leur joug aux populations heureuses et libres de la Belgique?",
+        "Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta."
+      ],
+      "coherence_score": 0.6300095319747925,
+      "token_count": 259
+    },
+    {
+      "text": "Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta. En commençant l'attaque avant le départ de César pour l'Italie, avant même qu'il eût reçu la nouvelle du soulèvement des Tréviriens , il compromit, dès le début, le succès de la grande et noble cause à laquelle il avait voué sa vie (5). Plus tard , en donnant, tête baissée , dans le piège grossier que César lui tendit sur le territoire des Nerviens, il fit preuve d'une imprudence peu commune. Plus tard encore, sachant que César se trouvait sur les rives du Ehin, il se laissa surprendre par la cavalerie romaine, sans avoir pris aucune précaution, soit pour la lutte, soit pour la retraite.",
+      "start_char": 28080,
+      "end_char": 28798,
+      "sentences": [
+        "Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta.",
+        "En commençant l'attaque avant le départ de César pour l'Italie, avant même qu'il eût reçu la nouvelle du soulèvement des Tréviriens , il compromit, dès le début, le succès de la grande et noble cause à laquelle il avait voué sa vie (5).",
+        "Plus tard , en donnant, tête baissée , dans le piège grossier que César lui tendit sur le territoire des Nerviens, il fit preuve d'une imprudence peu commune.",
+        "Plus tard encore, sachant que César se trouvait sur les rives du Ehin, il se laissa surprendre par la cavalerie romaine, sans avoir pris aucune précaution, soit pour la lutte, soit pour la retraite."
+      ],
+      "coherence_score": 0.7320482730865479,
+      "token_count": 213
+    },
+    {
+      "text": "A la vérité, relativement à sa conduite chez les Nerviens, on allègue que, se trouvant sur leur territoire, il était lui-même soumis au commandement supérieur de leurs chefs, et que, dès lors, on ne saurait lui attribuer la responsabilité des erreurs commises. Quelques passages des historiens que nous avons cités autorisent l'admission de cette excuse, et nous y sommes d'autant plus disposé que le roi des Éburons ne nous est connu que par les récits de ses adversaires : redoutable épreuve à laquelle ne résisterait pas la gloire de plus d'un héros des temps modernes. La postérité a oublié les fautes commises par Ambiorix pour ne songer qu'à l'héroïsme de ses (1) Ilirlius, BcU.-gall. , cliop. XXXXLIV. (2) Ibiil. , liv. V, chap. XLVIII. (â) Klorus, llisl.y liv. III, chap. XI (i) Suclonius, Vit.",
+      "start_char": 28799,
+      "end_char": 29600,
+      "sentences": [
+        "A la vérité, relativement à sa conduite chez les Nerviens, on allègue que, se trouvant sur leur territoire, il était lui-même soumis au commandement supérieur de leurs chefs, et que, dès lors, on ne saurait lui attribuer la responsabilité des erreurs commises.",
+        "Quelques passages des historiens que nous avons cités autorisent l'admission de cette excuse, et nous y sommes d'autant plus disposé que le roi des Éburons ne nous est connu que par les récits de ses adversaires : redoutable épreuve à laquelle ne résisterait pas la gloire de plus d'un héros des temps modernes.",
+        "La postérité a oublié les fautes commises par Ambiorix pour ne songer qu'à l'héroïsme de ses (1) Ilirlius, BcU.-gall.",
+        ", cliop.",
+        "XXXXLIV. (2) Ibiil.",
+        ", liv.",
+        "V, chap.",
+        "XLVIII.",
+        "(â) Klorus, llisl.y liv.",
+        "III, chap.",
+        "XI",
+        "(i) Suclonius, Vit."
+      ],
+      "coherence_score": 0.6279273629188538,
+      "token_count": 255
+    },
+    {
+      "text": "XXXXLIV. (2) Ibiil. , liv. V, chap. XLVIII. (â) Klorus, llisl.y liv. III, chap. XI (i) Suclonius, Vit. Cœs. , chap. LIV. ItlOGR. ! UT. — T. I.actes, à la grandeur de ses efforts, à l'é- lévation de son but. Nos poètes ont chanté sa bravoure, nos sculpteurs et nos peintres ont fait revivre les principaux épisodes de sa lutte contre les dominateurs du monde. A l'heure où nous écrivons, le gouvernement, la province de Limbourg et la ville de Tongres prennent les dernières mesures pour lui ériger une statue de bronze. Debout sur un rocher, la hache à la main, le pied posé sur des faisceaux romains, il semblera redire, d'âge en âge, la célèbre maxime des Germano-Belges : » La mort est préférable à « la domination de l'étranger ! « }.-i. Thonlssen.",
+      "start_char": 29498,
+      "end_char": 30248,
+      "sentences": [
+        "XXXXLIV. (2) Ibiil.",
+        ", liv.",
+        "V, chap.",
+        "XLVIII.",
+        "(â) Klorus, llisl.y liv.",
+        "III, chap.",
+        "XI",
+        "(i) Suclonius, Vit.",
+        "Cœs.",
+        ", chap.",
+        "LIV.",
+        "ItlOGR. !",
+        "UT.",
+        "— T. I.actes, à la grandeur de ses efforts, à l'é- lévation de son but.",
+        "Nos poètes ont chanté sa bravoure, nos sculpteurs et nos peintres ont fait revivre les principaux épisodes de sa lutte contre les dominateurs du monde.",
+        "A l'heure où nous écrivons, le gouvernement, la province de Limbourg et la ville de Tongres prennent les dernières mesures pour lui ériger une statue de bronze.",
+        "Debout sur un rocher, la hache à la main, le pied posé sur des faisceaux romains, il semblera redire, d'âge en âge, la célèbre maxime des Germano-Belges : » La mort est préférable à « la domination de l'étranger !",
+        "« }.-i.",
+        "Thonlssen."
+      ],
+      "coherence_score": 0.692558228969574,
+      "token_count": 257
+    },
+    {
+      "text": "« }.-i. Thonlssen. Cœsar, Commcnlarii de Bcllo Gallico , liv. V et VI. Florus , Epilome de Geslis Itomanorum , liv. III , c. XI — Dion Cassius, Hisl.rom. , liv. XI Suelonius, J. Ccesar — Ilirlius. Bellum Gallicum. — Orosius, Hisloriœ, liv. VI , c. X. — Amcdée Thierry , Histoire des Gaulois.",
+      "start_char": 30230,
+      "end_char": 30524,
+      "sentences": [
+        "« }.-i.",
+        "Thonlssen.",
+        "Cœsar, Commcnlarii de Bcllo Gallico , liv.",
+        "V et VI.",
+        "Florus , Epilome de Geslis Itomanorum , liv.",
+        "III",
+        ", c. XI —",
+        "Dion Cassius, Hisl.rom.",
+        ", liv.",
+        "XI",
+        "Suelonius, J. Ccesar —",
+        "Ilirlius.",
+        "Bellum Gallicum.",
+        "— Orosius, Hisloriœ, liv.",
+        "VI",
+        ", c. X. —",
+        "Amcdée",
+        "Thierry , Histoire des Gaulois."
+      ],
+      "coherence_score": 0.7291340827941895,
+      "token_count": 120
+    }
+  ]
+}

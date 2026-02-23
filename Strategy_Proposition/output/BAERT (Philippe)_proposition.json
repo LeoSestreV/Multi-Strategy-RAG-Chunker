@@ -1,0 +1,94 @@
+{
+  "source_file": "BAERT (Philippe).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:01:35.007835",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BAERT (Philippe) est généalogiste et biographe. BAERT naît en Flandre. BAERT vit à la fin du XVIIIe siècle. BAERT, qui écrit mal, comme la plupart des Belges de son époque, a cependant sur l'histoire des arts aux Pays-Bas des connaissances assez étendues. BAERT a des connaissances suffisantes sur les sculpteurs et les architectes de nos provinces. Cela est prouvé par ses écrits. BAERT est bibliothécaire du marquis du Chasteler. BAERT est un amateur distingué de livres au siècle dernier BAERT trouva dans cette position modeste le moyen de se livrer à ses goûts studieux. BAERT s'occupa d'abord d'héraldique et publia le Supplément au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire.",
+      "start_char": 0,
+      "end_char": 671,
+      "sentences": [
+        "BAERT (Philippe), généalogiste et biographe,",
+        "né en Flandre, vivait à la fin du XVIIIe siècle.",
+        "Baert, qui écrivait mal, comme la plupart des Belges de son époque, avait cependant sur l'histoire des arts aux Pays-Bas des connaissances assez étendues, comme le prouventses mé moires sur les sculpteurs et les architectes de nos provinces.",
+        "Bibliothécaire du mar quis du Chasteler, amateur distingué de livres au siècle dernier",
+        ", il trouva dans cette position modeste le moyen de se livrer à ses goûts studieux.",
+        "Il s'occupa d'abord d'héraldique et publia le Supplé ment au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire."
+      ],
+      "coherence_score": 0.6974830627441406,
+      "atomic_facts": [
+        "BAERT (Philippe) est généalogiste et biographe.",
+        "BAERT naît en Flandre.",
+        "BAERT vit à la fin du XVIIIe siècle.",
+        "BAERT, qui écrit mal, comme la plupart des Belges de son époque, a cependant sur l'histoire des arts aux Pays-Bas des connaissances assez étendues.",
+        "BAERT a des connaissances suffisantes sur les sculpteurs et les architectes de nos provinces.",
+        "Cela est prouvé par ses écrits.",
+        "BAERT est bibliothécaire du marquis du Chasteler.",
+        "BAERT est un amateur distingué de livres au siècle dernier",
+        "BAERT trouva dans cette position modeste le moyen de se livrer à ses goûts studieux.",
+        "BAERT s'occupa d'abord d'héraldique et publia le Supplément au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "On a aussi de lui un ouvrage resté manuscrit intitulé : De Comitibus Bruxellensibus On a aussi de lui un lissai historique et critique sur une ancienne ville et forteresse saxonne, nommée Sigisbure, située dans le comté de La March, laquelle fut détruite au XIIIe siècle. BAERT est mort en l'an 1803. Les mémoires que nous venons de parler contiennent la biographie sommaire des Belges qui se sont distingués dans la sculpture et l'architecture. Le baron de Reiffenberg a publié ces mémoires d'après deux manuscrits de la Bibliothèque royale (fonds Van Hulthem). BAERT a imprime l'eloge de François Duquesnoy, sculpteur, et de ses disciples, eloge qui contient l'histoire d'un assez grand nombre de sculpteurs flamands. M. Voisin enumere aux n°s 167, 247, 844, 845, 846, 847, 848, 848, 850 et 851 de la Bibliotheca Hulthemiana, vol. Les differents recueils de recherches historiques et biographiques, composes par BAERT. Ces recueils font aujourd'hui partie de la Bibliothèque royale à Bruxelles. BAERT est Bon de Saint-Genois.",
+      "start_char": 506,
+      "end_char": 1717,
+      "sentences": [
+        "Il s'occupa d'abord d'héraldique et publia le Supplé ment au Nobiliaire des Pays-Bas et de Bourgogne, ainsi que le Vrai supplément aux deux volumes de ce Nobiliaire.",
+        "On a aussi de lui un ouvrage resté manuscrit inti tulé : De Comitibus Bruxellensibus, ainsi qu'un lissai historique et critique sur une ancienne ville et forteresse saxonne, nommée Sigisbure, située dans le comté de La March, laquelle fut détruite au XIIIe siè cle.",
+        "1803;",
+        "in-8o.",
+        "Les · mémoires dont nous venons de parler renferment la biographie som maire des Belges qui se sont distingués dans la sculpture et l'architecture.",
+        "Il a égale ment imprimé son éloge de François Duquesnoy, sculpteur, et de ses disciples, éloge qui contient l'histoire d'un assez grand nombre de sculpteurs flamands.",
+        "M. Voisin énumère, aux n°s 167, 247, 844, 845, 846, 847, 848, 850 et 851, de la Bibliotheca Hulthemiana, vol.",
+        "VI, les différents recueils de recherches his toriques et biographiques, composés par Philippe Baert.",
+        "Bon de Saint-Genois."
+      ],
+      "coherence_score": 0.5729192495346069,
+      "atomic_facts": [
+        "On a aussi de lui un ouvrage resté manuscrit intitulé : De Comitibus Bruxellensibus",
+        "On a aussi de lui un lissai historique et critique sur une ancienne ville et forteresse saxonne, nommée Sigisbure, située dans le comté de La March, laquelle fut détruite au XIIIe siècle.",
+        "BAERT est mort en l'an 1803.",
+        "Les mémoires que nous venons de parler contiennent la biographie sommaire des Belges qui se sont distingués dans la sculpture et l'architecture.",
+        "Le baron de Reiffenberg a publié ces mémoires d'après deux manuscrits de la Bibliothèque royale (fonds Van Hulthem).",
+        "BAERT a imprime l'eloge de François Duquesnoy, sculpteur, et de ses disciples, eloge qui contient l'histoire d'un assez grand nombre de sculpteurs flamands.",
+        "M. Voisin enumere aux n°s 167, 247, 844, 845, 846, 847, 848, 848, 850 et 851 de la Bibliotheca Hulthemiana, vol.",
+        "Les differents recueils de recherches historiques et biographiques, composes par BAERT.",
+        "Ces recueils font aujourd'hui partie de la Bibliothèque royale à Bruxelles.",
+        "BAERT est Bon de Saint-Genois."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Lou vain, 1772 et 1774, in-12. BAERT est dans Recueil des Bulletins de la Commission royale d'histoire, 1re série, t. XIV, pp. 39-101 et pp. 528-574 et t. XV, pp. 119-2-25. BAERT est dans Annuaire de la Bibliothèque royale, année 1848, pp. 241-322. BAERT est dans Nouvelle Biographie universelle, publiée par Didot.",
+      "start_char": 672,
+      "end_char": 2009,
+      "sentences": [
+        "Lou vain, 1772 et 1774, in-12.",
+        "Recueil des Bulletins de la Commission royale d'histoire, 1re série, t. XIV, pp. 39-101, 528-574, et t. XV, pp. 119-2-25.—Annuaire de la Bibliothèque royale, année 1848, pp. 241-322.—Michaud, Biogra-phie universelle, supplém.",
+        ", t. I, p. 57.—",
+        "Nouvelle Biographie universelle, publiée par Didot"
+      ],
+      "coherence_score": 0.5915705561637878,
+      "atomic_facts": [
+        "Lou vain, 1772 et 1774, in-12.",
+        "BAERT est dans Recueil des Bulletins de la Commission royale d'histoire, 1re série, t. XIV, pp. 39-101 et pp. 528-574 et t. XV, pp. 119-2-25.",
+        "BAERT est dans Annuaire de la Bibliothèque royale, année 1848, pp. 241-322.",
+        "BAERT est dans Nouvelle Biographie universelle, publiée par Didot."
+      ],
+      "proposition_count": 4
+    }
+  ]
+}

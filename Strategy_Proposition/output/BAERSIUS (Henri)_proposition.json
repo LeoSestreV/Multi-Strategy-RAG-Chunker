@@ -1,0 +1,49 @@
+{
+  "source_file": "BAERSIUS (Henri).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:58:49.039323",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAERSIUS (Henri) est imprimeur. BAERSIUS (Henri) est ma thématicien. BAERSIUS (Henri) est à Louvain. Le XVIe siècle est à Louvain. Louvain appartient à BAERSIUS (Henri).",
+      "start_char": 0,
+      "end_char": 66,
+      "sentences": [
+        "BAERSIUS (Henri), imprimeur, ma thématicien.",
+        "Louvain, XVIe siècle."
+      ],
+      "coherence_score": 0.6625531315803528,
+      "atomic_facts": [
+        "BAERSIUS (Henri) est imprimeur.",
+        "BAERSIUS (Henri) est ma thématicien.",
+        "BAERSIUS (Henri) est à Louvain.",
+        "Le XVIe siècle est à Louvain.",
+        "Louvain appartient à BAERSIUS (Henri)."
+      ],
+      "proposition_count": 5
+    },
+    {
+      "text": "BAERSIUS (Henri) est théoricien.",
+      "start_char": 0,
+      "end_char": 44,
+      "sentences": [
+        "BAERSIUS (Henri), imprimeur, ma thématicien."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAERSIUS (Henri) est théoricien."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "source_file": "ADRIEN (Martin-Joseph).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:55:16.025311",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "ADRIEN (Martin-Joseph), ou plutôt Andrien, est dit La Neuville, ou Adrien l'aîné. ADRIEN est musicien. ADRIEN est artiste dramatique. ADRIEN meurt en 1822. ADRIEN étudie la musique à la cathédrale de cette ville. Cette ville est Liége. ADRIEN se rend à Paris. Le baron deBreteuil a récemment organisé l'École royale de chant des menus plaisirs du roi. ADRIEN entre à l'Opéra. Les appointements sont de quinze cents francs et trente francs de gratification pour chaque représentation où ADRIEN chanterait.",
+      "start_char": 0,
+      "end_char": 680,
+      "sentences": [
+        "ADRIEN (Martin-Joseph), ou plutôt Andrien",
+        ", dit La Neuville, ou Adrien l'aîné, musicien, artiste dramatique, né à Liége en 1766, mort en 1822.",
+        "Après avoir étudié la musique à la cathédrale de cette ville, il se rendit à Paris et entra à l'École royale de chant des menus plaisirs du roi, récemment organisée par le baron deBreteuil.",
+        "Le 20 juin 1785, il entra à l'Opéra, aux appointements de quinze cents francs et trente francs de gratification pour chaque représentation où il chanterait.",
+        "En 1786, il eut, en partage avec Chéron, au même théâtre, les rôles de première basse, pour les rôles de rois, de grands prêtres, etc.",
+        "Il se distingua, comme acteur, par la chaleur et l'intel"
+      ],
+      "coherence_score": 0.7086535692214966,
+      "atomic_facts": [
+        "ADRIEN (Martin-Joseph), ou plutôt Andrien, est dit La Neuville, ou Adrien l'aîné.",
+        "ADRIEN est musicien.",
+        "ADRIEN est artiste dramatique.",
+        "ADRIEN meurt en 1822.",
+        "ADRIEN étudie la musique à la cathédrale de cette ville.",
+        "Cette ville est Liége.",
+        "ADRIEN se rend à Paris.",
+        "Le baron deBreteuil a récemment organisé l'École royale de chant des menus plaisirs du roi.",
+        "ADRIEN entre à l'Opéra.",
+        "Les appointements sont de quinze cents francs et trente francs de gratification pour chaque représentation où ADRIEN chanterait."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIEN naît à Liége en 1766. ADRIEN est né à Liége, vers 1767. ADRIEN, frère du précédent, chanteur et compositeur, est mort à Paris en 1819. ADRIEN s'est fait connaître à Paris en 1790. ADRIEN a publié quelques recueils de romances. L'indication des recueils de romances est: l° Six romances avec accompagnement pour clavecin, paroles de Régnier. Les romances ont été publiées à Paris, Cochet. ADRIEN est l'auteur des deuxième et troisième recueils d'airs avec accompagnement de clavecin. Les recueils sont accompagnés par un clavecin. Les paroles sont écrites par Florian.",
+      "start_char": 142,
+      "end_char": 2459,
+      "sentences": [
+        "Après avoir étudié la musique à la cathédrale de cette ville, il se rendit à Paris et entra à l'École royale de chant des menus plaisirs du roi, récemment organisée par le baron deBreteuil.",
+        "J. FOUS.",
+        "ADRIEN (...), frère du précédent, chanteur et compositeur, né à Liége, vers 1767, mort à Paris en 1819.",
+        "Arrivé à Paris en 1790, il se fit connaître par la publication de quelques recueils de romances dont voici l'indication:l° Six romances avec accompagnement pour clavecin, paroles de Régnier.",
+        "Paris, Cochet.",
+        "2°",
+        "Deuxième et troisième recueils d'airs avec accompagnement de clavecin",
+        ", paroles de Florian."
+      ],
+      "coherence_score": 0.5405396819114685,
+      "atomic_facts": [
+        "ADRIEN naît à Liége en 1766.",
+        "ADRIEN est né à Liége, vers 1767.",
+        "ADRIEN, frère du précédent, chanteur et compositeur, est mort à Paris en 1819.",
+        "ADRIEN s'est fait connaître à Paris en 1790.",
+        "ADRIEN a publié quelques recueils de romances.",
+        "L'indication des recueils de romances est: l° Six romances avec accompagnement pour clavecin, paroles de Régnier.",
+        "Les romances ont été publiées à Paris, Cochet.",
+        "ADRIEN est l'auteur des deuxième et troisième recueils d'airs avec accompagnement de clavecin.",
+        "Les recueils sont accompagnés par un clavecin.",
+        "Les paroles sont écrites par Florian."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIEN eut, en partage avec Chéron, au même théâtre, les rôles de première basse, pour les rôles de rois, de grands prêtres, etc. ADRIEN se distingua, comme acteur, ADRIEN était chaleur et intelligence de la scène mais sa voix était dure, ingrate, et sa déclamation exagérée en faisait ressortir les défauts. ADRIEN avait une constitution robuste, mais son organe vocal ne put résister à la fatigue du système de sons forcés et de cris qu'il avait adopté ; sa santé en fut ébranlée et, bien que jeune encore, il fut obligé d'abandonner la scène en 1804. L'administration de l'Opéra nomma ADRIEN chef du chant de ce théâtre en considération des services rendus par cet artiste pendant vingt ans. L'expérience ne l'avait pas éclairé sur les vices de son système de chant déclamé ; il enseigna aux autres acteurs les procédés d'émission forcée de la voix qui avaient abrégé sa carrière. Après la mort de Laine (mars 1822), ADRIEN fut appelé à remplir la place de professeur de déclamation lyrique à l'École royale de musique. ADRIEN ne conserva pas longtemps cette position car ADRIEN mourut le 19 novembre de la même année. ADRIEN a composé la musique de Hymne à la Victoire,k l'occasion de l'évacuation du territoire français par les armées ennemies (vendémiaire an in), et de M",
+      "start_char": 489,
+      "end_char": 1750,
+      "sentences": [
+        "En 1786, il eut, en partage avec Chéron, au même théâtre, les rôles de première basse, pour les rôles de rois, de grands prêtres, etc.",
+        "Il se distingua, comme acteur, par la chaleur et l'intel",
+        "-ligence de la scène;",
+        "mais sa voix était dure, ingrate, et sa déclamation exagérée en faisait ressortir les défauts.",
+        "Bien que sa constitution fût robuste, son organe vocal ne put résister à la fatigue du système de sons forcés et de cris qu'il avait adopté : sa santé en fut ébranlée et,quoique jeune encore, il fut obligé d'abandonner la scène en 1804.",
+        "En considération des services rendus par cet artiste pendant vingt ans, l'administration de l'Opéra le nomma chef du chant de ce théâtre.",
+        "L'expérience ne l'avait pas éclairé sur les vices de son système de chant déclamé, car il enseigna aux autres acteurs les procédés d'émission forcée de la voix qui avaient abrégé sa carrière.",
+        "Après la mort de Laine (mars 1822), Adrien fut appelé à remplir la place de professeur de déclamationlyriqueàl'Éeoleroyaledemusique;",
+        "mais il ne conserva pas longtemps cette position, car il mourut le 19 novembre de la même année.",
+        "Adrien a composé la musique de XHymne à la Victoire,k l'occasion de l'évacuation du territoire français par les armées ennemies (vendémiaire an in), et de M"
+      ],
+      "coherence_score": 0.6944533586502075,
+      "atomic_facts": [
+        "ADRIEN eut, en partage avec Chéron, au même théâtre, les rôles de première basse, pour les rôles de rois, de grands prêtres, etc.",
+        "ADRIEN se distingua, comme acteur,",
+        "ADRIEN était chaleur et intelligence de la scène",
+        "mais sa voix était dure, ingrate, et sa déclamation exagérée en faisait ressortir les défauts.",
+        "ADRIEN avait une constitution robuste, mais son organe vocal ne put résister à la fatigue du système de sons forcés et de cris qu'il avait adopté ; sa santé en fut ébranlée et, bien que jeune encore, il fut obligé d'abandonner la scène en 1804.",
+        "L'administration de l'Opéra nomma ADRIEN chef du chant de ce théâtre en considération des services rendus par cet artiste pendant vingt ans.",
+        "L'expérience ne l'avait pas éclairé sur les vices de son système de chant déclamé ; il enseigna aux autres acteurs les procédés d'émission forcée de la voix qui avaient abrégé sa carrière.",
+        "Après la mort de Laine (mars 1822), ADRIEN fut appelé à remplir la place de professeur de déclamation lyrique à l'École royale de musique.",
+        "ADRIEN ne conserva pas longtemps cette position car ADRIEN mourut le 19 novembre de la même année.",
+        "ADRIEN a composé la musique de Hymne à la Victoire,k l'occasion de l'évacuation du territoire français par les armées ennemies (vendémiaire an in), et de M"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIEN a publié Hymne aux Martyrs de la liberté, publié dans le Répertoire des fêtes nationales. ADRIEN était grand admirateur de l'ancienne musique des maîtres belges, français et italiens qui brillèrent dans le xvie et le XVIIe siècle, et employa beaucoup de temps à copier leurs ouvrages pour sa bibliothèque. Ibid. signifie que la citation est répétée à la même page. ADRIEN possède le quatrième recueil idem. Le quatrième recueil idem appartient à ADRIEN. Le quatrième recueil idem est publié à Paris. Paris est le lieu de publication du quatrième recueil idem. Le quatrième recueil idem est édité par Leduc. Leduc est l'éditeur du quatrième recueil idem. Le quatrième recueil idem a quatre pages.",
+      "start_char": 1751,
+      "end_char": 2515,
+      "sentences": [
+        "Hymne aux Martyrs de la liberté, publié dans le Répertoire des fêtes nationales.",
+        "11 était grand admirateur de l'ancienne musique des maîtres belges, français et italiens qui brillèrent dans le xvie et le XVIIe siècle, et employa beaucoup de temps à copier leurs ouvrages pour sa bibliothèque.",
+        "Ibid.",
+        "3° Quatrième recueil idem",
+        "Paris, Leduc, 1796.",
+        "4°"
+      ],
+      "coherence_score": 0.49630531668663025,
+      "atomic_facts": [
+        "ADRIEN a publié Hymne aux Martyrs de la liberté, publié dans le Répertoire des fêtes nationales.",
+        "ADRIEN était grand admirateur de l'ancienne musique des maîtres belges, français et italiens qui brillèrent dans le xvie et le XVIIe siècle, et employa beaucoup de temps à copier leurs ouvrages pour sa bibliothèque.",
+        "Ibid. signifie que la citation est répétée à la même page.",
+        "ADRIEN possède le quatrième recueil idem.",
+        "Le quatrième recueil idem appartient à ADRIEN.",
+        "Le quatrième recueil idem est publié à Paris.",
+        "Paris est le lieu de publication du quatrième recueil idem.",
+        "Le quatrième recueil idem est édité par Leduc.",
+        "Leduc est l'éditeur du quatrième recueil idem.",
+        "Le quatrième recueil idem a quatre pages."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Quatre est le nombre de pages du quatrième recueil idem. ADRIEN possède un cinquième recueil ufern. ADRIEN est cité dans Ibid. Une Lnvocalion à l'Etre Suprême, musique d'ADRIEN est trouvée dans le Recueil de Chansons et de Romances civiques, publié à Paris en 1796. ADRIEN était chef des chœurs au Théâtre Feydeau en 1794. MAIS ADRIEN ne garda pas longtemps cette place. ADRIEN est un trois-89 AELBROECK 90ème ADRIEN, nommé Ferdinand et frère des précédents, fut professeur de chant à Paris au commencement de ce siècle, et y composa quelques pièces détachées pour le chant. F.-J. Feiis. ÆGIDIANUS(André), poëte., est né à Gand en 1586, mort en 1606.",
+      "start_char": 2513,
+      "end_char": 3071,
+      "sentences": [
+        "4°",
+        "Cinquième recueil ufern",
+        "Ibid.",
+        ", 1802^ On trouve aussi une Lnvocalion à l'Etre Suprême, musique d'Adrien, dans le Recueil de Chansons et de Romances civiques, publié à Paris, enl796.",
+        "Adrien fut chef des chœurs au Théâtre Feydeau, en 1794;",
+        "mais il ne garda pas longtemps cette place.",
+        "Un troi-89 ADRIEN —",
+        "AELBROECK 90 sième Adrien, nommé Ferdinand et frère des précédents, fut professeur de chant à Paris, au commencement de ce siècle, et y composa quelques pièces détachées pour le chant.",
+        "F.-J. Feiis.",
+        "ÆGIDIANUS(André), poëte.néàGand, en 1586, mort en 1606."
+      ],
+      "coherence_score": 0.5573970079421997,
+      "atomic_facts": [
+        "Quatre est le nombre de pages du quatrième recueil idem.",
+        "ADRIEN possède un cinquième recueil ufern.",
+        "ADRIEN est cité dans Ibid.",
+        "Une Lnvocalion à l'Etre Suprême, musique d'ADRIEN est trouvée dans le Recueil de Chansons et de Romances civiques, publié à Paris en 1796.",
+        "ADRIEN était chef des chœurs au Théâtre Feydeau en 1794.",
+        "MAIS ADRIEN ne garda pas longtemps cette place.",
+        "ADRIEN est un trois-89",
+        "AELBROECK 90ème ADRIEN, nommé Ferdinand et frère des précédents, fut professeur de chant à Paris au commencement de ce siècle, et y composa quelques pièces détachées pour le chant.",
+        "F.-J. Feiis.",
+        "ÆGIDIANUS(André), poëte., est né à Gand en 1586, mort en 1606."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIEN voit.",
+      "start_char": 3072,
+      "end_char": 3076,
+      "sentences": [
+        "Voir"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADRIEN voit."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "source_file": "ALDEGONDE (Sainte).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:09:24.276915",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "ALDEGONDE naquit vers l'an 630 au bourg de Coursolre. ALDEGONDE fait partie aujourd'hui de l'arrondissement d'Avesnes. ALDEGONDE's père, Walbert, appartient à la première noblesse du pjys. ALDEGONDE's mère, Bertilie, appartient à la première noblesse du pjys. ALDEGONDE est jeune. ALDEGONDE est riche. ALDEGONDE est vertueuse. ALDEGONDE est recherchée en mariage par plusieurs seigneurs des environs. ALDEGONDE est décidée à se consacrer à Dieu. ALDEGONDE refuse constamment les plus illustres alliances.",
+      "start_char": 0,
+      "end_char": 525,
+      "sentences": [
+        "ALDEGONDE (Sainte), première abbesse de Maubeuge et sœur de sainte Waudru, naquit, vers l'an 630, au bourg de Coursolre (Curtisorra), dans l'ancien Hainaut et qui fait partie aujourd'hui de l'arrondissement d'Avesnes (France).",
+        "Son père, Walbert, et sa mère, Bertilie, appartenaient à la première noblesse du pjys.",
+        "Jeune, riche et vertueuse, Aldegonde fut de bonne heure recherchée en mariage par plusieurs seigneurs des environs ;",
+        "toutefois décidée à se consacrer à Dieu, elle refusa constamment les plus illustres alliances."
+      ],
+      "coherence_score": 0.7124426960945129,
+      "atomic_facts": [
+        "ALDEGONDE naquit vers l'an 630 au bourg de Coursolre.",
+        "ALDEGONDE fait partie aujourd'hui de l'arrondissement d'Avesnes.",
+        "ALDEGONDE's père, Walbert, appartient à la première noblesse du pjys.",
+        "ALDEGONDE's mère, Bertilie, appartient à la première noblesse du pjys.",
+        "ALDEGONDE est jeune.",
+        "ALDEGONDE est riche.",
+        "ALDEGONDE est vertueuse.",
+        "ALDEGONDE est recherchée en mariage par plusieurs seigneurs des environs.",
+        "ALDEGONDE est décidée à se consacrer à Dieu.",
+        "ALDEGONDE refuse constamment les plus illustres alliances."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDEGONDE's parents respected her will. After ALDEGONDE's parents' death, she found herself exposed to the greatest dangers.",
+      "start_char": 526,
+      "end_char": 632,
+      "sentences": [
+        "Ses parents respectèrent cette volonté;",
+        "mais après leur mort, elle se vit exposée aux plus grands dangers."
+      ],
+      "coherence_score": 0.5888116955757141,
+      "atomic_facts": [
+        "ALDEGONDE's parents respected her will.",
+        "After ALDEGONDE's parents' death, she found herself exposed to the greatest dangers."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "A prince, whom historians of that time call Eudo, claimed to marry ALDEGONDE.",
+      "start_char": 633,
+      "end_char": 707,
+      "sentences": [
+        "Un prince, que les historiens du temps nomment Eudo, prétendait l'épouser."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "A prince, whom historians of that time call Eudo, claimed to marry ALDEGONDE."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Unable to overcome the resistance of the saint, he resolved to seize ALDEGONDE. Ce fut là qu'elle apprit l'arrivée de saint Amand et de saint Aubert au monastère deHaumont. ELLE s'y rendit aussitôt et reçut d'eux le voile monastique. ALDEGONDE retourna ensuite au bois de Maubeuge et y bâtit un monastère. Deux de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition vinrent s'y mettre sous la direction d'ALDEGONDE. ALDEGONDE eut sous sa direction deux de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition. Ce fut l'origine du célèbre chapitre de chanoinesses nobles qui subsista jusqu'à la révolution française sous la direction d'ALDEGONDE. Le chapitre de chanoinesses nobles qui subsista jusqu'à la révolution française eut son origine sous la direction d'ALDEGONDE. Des détails historiques précis nous manquent sur la vie de sainte Aldegonde. ALDEGONDE fut abbesse de Maubeuge pendant de longues années, puis y mourut paisiblement au milieu de ses sœurs, vers 685 ou 689.",
+      "start_char": 708,
+      "end_char": 1658,
+      "sentences": [
+        "Ne pouvant vaincre la résistance de la sainte, il résolut de s'em- .",
+        "Ce fut là qu'elle apprit l'arrivée de saint Amand et de saint Aubert au monastère deHaumont.",
+        "Elle s'y rendit aussitôt et reçut d'eux le voile monastique.",
+        "Elle retourna ensuite au bois de Maubeuge et y bâtit un monastère.",
+        "Deux de de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition vinrent s'y mettre sous sa direction.",
+        "Telle fut l'origine du célèbre chapitre de chanoinesses nobles, qui y subsista jusqu'à la révolution française.",
+        "Des détails historiques précis nous manquent sur la vie de sainte Aldegonde.",
+        "Après avoir été de longues années abbesse de Maubeuge, elle y mourut paisiblement au milieu de ses sœurs, vers 685 ou 689."
+      ],
+      "coherence_score": 0.7146171927452087,
+      "atomic_facts": [
+        "Unable to overcome the resistance of the saint, he resolved to seize ALDEGONDE.",
+        "Ce fut là qu'elle apprit l'arrivée de saint Amand et de saint Aubert au monastère deHaumont.",
+        "ELLE s'y rendit aussitôt et reçut d'eux le voile monastique.",
+        "ALDEGONDE retourna ensuite au bois de Maubeuge et y bâtit un monastère.",
+        "Deux de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition vinrent s'y mettre sous la direction d'ALDEGONDE.",
+        "ALDEGONDE eut sous sa direction deux de ses nièces, Adeltrude et Madelberte, filles de sainte Waudru, et plusieurs autres personnes de condition.",
+        "Ce fut l'origine du célèbre chapitre de chanoinesses nobles qui subsista jusqu'à la révolution française sous la direction d'ALDEGONDE.",
+        "Le chapitre de chanoinesses nobles qui subsista jusqu'à la révolution française eut son origine sous la direction d'ALDEGONDE.",
+        "Des détails historiques précis nous manquent sur la vie de sainte Aldegonde.",
+        "ALDEGONDE fut abbesse de Maubeuge pendant de longues années, puis y mourut paisiblement au milieu de ses sœurs, vers 685 ou 689."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDEGONDE parait de vive force de sa personne. ALDEGONDE fut obligée de s'enfuir de son domaine de Coursolre et de se cacher dans le bois de Maubeuge (Malbodiuvi) sur la Sambre. Le corps de sainte Aldegonde fut transporté d'abord à Coursolre. La châsse de sainte Aldegonde fut placée dans l'église du chapitre de Maubeuge. Cette chasse précieuse pour l'histoire de l'orfévrerie belge au xvi et au xvne siècle périt, à la révolution française. Les reliques de la sainte reposent aujourd'hui dans une nouvelle châsse, à l'église paroissiale de Maubeuge. Le testament de sainte Aldegon- de, tel que Foppens l'a publié dans les Opera diplomatica de Miraeua, t. III, p. 557, est, d'après Le Glay (Revue des OPEKA DI- PLOMATICA de Mirœus, p. 165), un document, sinon entièrement apocryphe, du moins en grande partie interpolé. ALDEGONDE ne reste plus à Coursolre aucun vestige du temps de sainte ALDEGONDE, sinon un caveau où, d'après la tradition, la sainte se retirait pour prier. Un faubourg de Maubeuge porte encore aujourd'hui le nom de sainte ALDEGONDE, et on y voit une fontaine et une chapelle qui lui sont consacrées. Eugène Coemans parle de sainte ALDEGONDE.",
+      "start_char": 777,
+      "end_char": 2626,
+      "sentences": [
+        "parer de vive force de sa personne.",
+        "Pour éviter ses poursuites, Aldegonde fut obligée de s'enfuir de son domaine de Coursolre et de se cacher dans le bois de Maubeuge (Malbodiuvi) sur la Sambre.",
+        "Le corps de sainte Aldegonde fut transporté d'abord à Coursolre, puis placé, dans une châsse magnifique, dans l'é- glise du chapitre de Maubeuge.",
+        "Cette chasse, précieuse pour l'histoire de l'orfévrerie belge au xvi<> et au xvne siècle périt, à la révolution française, et les reliques de la sainte reposent aujourd'hui dans une nouvelle châsse, à l'église paroissiale de Maubeuge.203 ALDEGONDE —",
+        "ALDRINGEN 204 Le testameiiL de sainte Aldegonde, tel que Foppens l'a publié dans les Opera diplomatica de Miraeua, t. III, p. 557, est, d'après Le Glay (Revue des OPEKA DI- PLOMATICA de Mirœus, p. 165), un document, sinon entièrement apocryphe, du moins en grande partie interpolé.",
+        "Il ne reste plus à Coursolre aucun vestige du temps de sainte Aldegonde, sinon un caveau où, d'après la tradition, la sainte se retirait pour prier.",
+        "Un faubourg de Maubeuge porte encore aujourd'hui son nom, et on y voit une fontaine et une chapelle qui lui sont consacrées.",
+        "Eugène Coemans."
+      ],
+      "coherence_score": 0.6831021904945374,
+      "atomic_facts": [
+        "ALDEGONDE parait de vive force de sa personne.",
+        "ALDEGONDE fut obligée de s'enfuir de son domaine de Coursolre et de se cacher dans le bois de Maubeuge (Malbodiuvi) sur la Sambre.",
+        "Le corps de sainte Aldegonde fut transporté d'abord à Coursolre.",
+        "La châsse de sainte Aldegonde fut placée dans l'église du chapitre de Maubeuge.",
+        "Cette chasse précieuse pour l'histoire de l'orfévrerie belge au xvi et au xvne siècle périt, à la révolution française.",
+        "Les reliques de la sainte reposent aujourd'hui dans une nouvelle châsse, à l'église paroissiale de Maubeuge.",
+        "Le testament de sainte Aldegon- de, tel que Foppens l'a publié dans les Opera diplomatica de Miraeua, t. III, p. 557, est, d'après Le Glay (Revue des OPEKA DI- PLOMATICA de Mirœus, p. 165), un document, sinon entièrement apocryphe, du moins en grande partie interpolé.",
+        "ALDEGONDE ne reste plus à Coursolre aucun vestige du temps de sainte ALDEGONDE, sinon un caveau où, d'après la tradition, la sainte se retirait pour prier.",
+        "Un faubourg de Maubeuge porte encore aujourd'hui le nom de sainte ALDEGONDE, et on y voit une fontaine et une chapelle qui lui sont consacrées.",
+        "Eugène Coemans parle de sainte ALDEGONDE."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AclaSS a écrit sur sainte ALDEGONDE. ALDEGONDE est le IIe jour de Januarii. ALDEGONDE est dans le tome II. ALDEGONDE est mentionné par Mabillon, Ada SS. ALDEGONDE est cité. ALDEGONDE appartient à l'Ordre de S. Benedict. ALDEGONDE est membre de l'Ordre de S. Benedict. ALDEGONDE est dans le livre II.', 'ALDEGONDE est dans le tome II.' ALDEGONDE est mentionné par Ghesquiere, Acta SS. ALDEGONDE est à Belgique au IV\".",
+      "start_char": 2627,
+      "end_char": 2730,
+      "sentences": [
+        "AclaSS.",
+        "Januarii, t. II.",
+        "— Mabillon, Ada SS.",
+        "Ord S. Bened.",
+        ", l. II.'— Ghesquiere, Acta SS.",
+        "Belgii,l IV.—"
+      ],
+      "coherence_score": 0.8681650161743164,
+      "atomic_facts": [
+        "AclaSS a écrit sur sainte ALDEGONDE.",
+        "ALDEGONDE est le IIe jour de Januarii.",
+        "ALDEGONDE est dans le tome II.",
+        "ALDEGONDE est mentionné par Mabillon, Ada SS.",
+        "ALDEGONDE est cité.",
+        "ALDEGONDE appartient à l'Ordre de S. Benedict.",
+        "ALDEGONDE est membre de l'Ordre de S. Benedict.",
+        "ALDEGONDE est dans le livre II.', 'ALDEGONDE est dans le tome II.'",
+        "ALDEGONDE est mentionné par Ghesquiere, Acta SS.",
+        "ALDEGONDE est à Belgique au IV\"."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Molanus, A'ol. est avec ALDEGONDE. Les SS sont présents. ALDEGONDE est sur la page 19 de Belgique. ALDEGONDE est décrite dans le Glay, Cameracum chrittianum sur la page 2<6. ALDEGONDE est traitée dans De Ram, Hagiographie nationale, 1.1. ALDEGONDE est connue sous le nom de MARNIX DE SAINTE-ALDEGONDE (Philippe DE MARNIX, seigneur de SAINTE-). On peut voir plus d'informations sur ALDEGONDE dans MARNIX DE SAINTE-ALDEGONDE (Ph.) ALDEGONDE est ARN. DE, jurisconsulte. ALDEGONDE est professeur à Louvain. ALDEGONDE meurt à Louvain.",
+      "start_char": 2731,
+      "end_char": 3009,
+      "sentences": [
+        "Molanus, A'ol.",
+        "SS.",
+        "Belgii, p. 19.",
+        "Le Glay, Cameracum chrittianum, p. 2<6.",
+        "De Ram, Hagiographie nationale, 1.1.",
+        "ALDEGONDE (Philippe DE MARNIX, seigneur de SAINTE-).",
+        "Voir MARNIX DE SAINTE-ALDEGONDE (Ph.",
+        "ALDENARDO (Arn.",
+        "DE), jurisconsulte, professeur à Louvain, mort en 1470."
+      ],
+      "coherence_score": 0.7144893407821655,
+      "atomic_facts": [
+        "Molanus, A'ol. est avec ALDEGONDE.",
+        "Les SS sont présents.",
+        "ALDEGONDE est sur la page 19 de Belgique.",
+        "ALDEGONDE est décrite dans le Glay, Cameracum chrittianum sur la page 2<6.",
+        "ALDEGONDE est traitée dans De Ram, Hagiographie nationale, 1.1.",
+        "ALDEGONDE est connue sous le nom de MARNIX DE SAINTE-ALDEGONDE (Philippe DE MARNIX, seigneur de SAINTE-).",
+        "On peut voir plus d'informations sur ALDEGONDE dans MARNIX DE SAINTE-ALDEGONDE (Ph.)",
+        "ALDEGONDE est ARN. DE, jurisconsulte.",
+        "ALDEGONDE est professeur à Louvain.",
+        "ALDEGONDE meurt à Louvain."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDEGONDE meurt en 1470. ALDEGONDE naquit à Luxembourg en 1588. ALDEGONDE mourut à Landshut en 1634. ALDEGONDE est fils de Léonard Aldringen et de Marguerite Klaut. Jean d'Aldringen est baron de Grosz-Ligna, comte de Koschitz. ALDEGONDE fut attaché à la domesticité de quelques gentilshommes de Franconie. ALDEGONDE accompagna ces gentilshommes d'abord en France. ALDEGONDE fut ensuite secrétaire du comte Madrucci. Le jeune ALDEGONDE était adjoint à la chancellerie de l'évêque de Trente. Dans ces différentes positions, ALDEGONDE s'appliqua à acquérir la connaissance de plusieurs langues.",
+      "start_char": 2954,
+      "end_char": 3688,
+      "sentences": [
+        "DE), jurisconsulte, professeur à Louvain, mort en 1470.",
+        "ALDRINGEN (Jean D'), homme de guerre, né à Luxembourg en 1588, mort à Landshut en 1634.",
+        "Jean d'Aldringen, baron de Grosz-Ligna, comte de Koschitz, un des généraux de la guerre de trente ans, était fils de Léonard Aldringen et de Marguerite Klaut.",
+        "Attaché d'abord à la domesticité de quelques gentilshommes deFranconie,qu'il accompagna eaFrance, puis secrétaire du comte Madrucci, qui commandait un régimentdansleMilanais;",
+        "adjoint ensuite à la chancellerie de l'évêque de Trente, le jeune Aldringen s'appliqua, dans ces différentes positions, à acquérir la connaissance de plusieurs langues et devint, dit-on, fort habile dans l'art de la calligraphie."
+      ],
+      "coherence_score": 0.717868983745575,
+      "atomic_facts": [
+        "ALDEGONDE meurt en 1470.",
+        "ALDEGONDE naquit à Luxembourg en 1588.",
+        "ALDEGONDE mourut à Landshut en 1634.",
+        "ALDEGONDE est fils de Léonard Aldringen et de Marguerite Klaut.",
+        "Jean d'Aldringen est baron de Grosz-Ligna, comte de Koschitz.",
+        "ALDEGONDE fut attaché à la domesticité de quelques gentilshommes de Franconie.",
+        "ALDEGONDE accompagna ces gentilshommes d'abord en France.",
+        "ALDEGONDE fut ensuite secrétaire du comte Madrucci.",
+        "Le jeune ALDEGONDE était adjoint à la chancellerie de l'évêque de Trente.",
+        "Dans ces différentes positions, ALDEGONDE s'appliqua à acquérir la connaissance de plusieurs langues."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Voir ALDEGONDE est ARN. DE WIEMERSCHE. ALDEGONDE est lié à WIEMERSCHE (Arn. DE). En 1630, ALDEGONDE fut envoyée en Lombardie. En 1630, investie du commandement en chef de l'expédition contre Mantoue, ALDEGONDE fut envoyée en Lombardie. ALDEGONDE assista à l'assaut de cette place et obtint, dit-on, pour sa part dans le riche butin que l'armée recueillit, la belle bibliothèque et le trésor du duc. ALDEGONDE ramena ses troupes d'Italie en Allemagne après la paix de Chirosco, en 1631, mais il ne put rejoindre son compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick. ALDEGONDE fut appelé, vers cette époque, à l'emploi de grand maître de l'artillerie et joignit ses efforts à ceux de Tilly pour disputer à Gustave-Adolphe le passage du Leck; mais une blessure grave qu'ALDEGONDE reçut dans ce combat compromit la défense des Impériaux, de sorte que les Suédois franchirent le fleuve. ALDEGONDE obligea les Suédois à abandonner le haut Palatinat en 1634, mais elle était arrivée au terme de sa glorieuse carrière. ALDEGONDE voulut disputer aux Suédois le passage de l'Isar, près de Landshut, en Bavière. ALDEGONDE périt dans la rivière. ALDEGONDE fut atteint de plusieurs blessures.",
+      "start_char": 3010,
+      "end_char": 6253,
+      "sentences": [
+        "Voir WIEMERSCHE (Arn.",
+        "Aldringen fut envoyé en Lombardie, en 1630, investi du commandement en chef de l'expédition contre Mantoue.",
+        "Il assista à l'assaut de cette place et obtint, dit-on, pour sa part dans le riche butin que l'armée recueillit, la belle bibliothèque et le trésor du duc.",
+        "Après la paix de Chirosco, en 1631, il ramena ses troupes d'Italie en Allemagne, mais il ne put rejoindre son compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick.",
+        "Il fut appelé, vers cette époque, à l'emploi de grand maître de l'artillerie et joignit ses efforts à ceux de Tilly pour disputer à Gustave-Adolphe le passage du Leck;",
+        "mais une blessure grave qu'il reçut dans ce combat compromit la défense des Impériaux, de sorte que les Suédois franchirent le fleuve.",
+        "En 1634, il obligea les Suédois à abandonner le haut Palatinat, mais il était arrivé au terme de sa glorieuse carrière.",
+        "Ayant voulu disputer aux Suédois le passage de l'Isar, près de Landshut, en Bavière, il périt dans la rivière, après avoir été atteint de plusieurs blessure5!. Ses205"
+      ],
+      "coherence_score": 0.6775869727134705,
+      "atomic_facts": [
+        "Voir ALDEGONDE est ARN. DE WIEMERSCHE.",
+        "ALDEGONDE est lié à WIEMERSCHE (Arn. DE).",
+        "En 1630, ALDEGONDE fut envoyée en Lombardie.",
+        "En 1630, investie du commandement en chef de l'expédition contre Mantoue, ALDEGONDE fut envoyée en Lombardie.",
+        "ALDEGONDE assista à l'assaut de cette place et obtint, dit-on, pour sa part dans le riche butin que l'armée recueillit, la belle bibliothèque et le trésor du duc.",
+        "ALDEGONDE ramena ses troupes d'Italie en Allemagne après la paix de Chirosco, en 1631, mais il ne put rejoindre son compatriote Tilly assez à temps pour empêcher la défaite de l'armée impériale à Leipsick.",
+        "ALDEGONDE fut appelé, vers cette époque, à l'emploi de grand maître de l'artillerie et joignit ses efforts à ceux de Tilly pour disputer à Gustave-Adolphe le passage du Leck;",
+        "mais une blessure grave qu'ALDEGONDE reçut dans ce combat compromit la défense des Impériaux, de sorte que les Suédois franchirent le fleuve.",
+        "ALDEGONDE obligea les Suédois à abandonner le haut Palatinat en 1634, mais elle était arrivée au terme de sa glorieuse carrière.",
+        "ALDEGONDE voulut disputer aux Suédois le passage de l'Isar, près de Landshut, en Bavière. ALDEGONDE périt dans la rivière. ALDEGONDE fut atteint de plusieurs blessures."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDEGONDE devint, dit-on, fort habile dans l'art de la calligraphie. ALDEGONDE fut fait embrasser la carrière des armes par le hasard, où il devait conquérir un rang distingué parmi les plus célèbres généraux de son temps. ALDEGONDE s'enrôla au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant. ALDEGONDE eut bientôt l'occasion de signaler son courage et son sang-froid, ce qui lui valut une compagnie dans le régiment du neveu de l'archevêque de Salzbourg. ALDEGONDE gravit successivement les grades de major, de lieutenant-colonel et decolonel au siège de Heidelberg. ALDEGONDE combattit près du pont de Dessau en 1626 avec les Wallons qu'elle commandait. En 1626, ALDEGONDE arrêta Ernest de Mansfeld dans cette position pendant presque un mois. En 1626, la victoire qui amena la dispersion des troupes de Mansfelt fut contribuée plus que personne par ALDEGONDE. En 1626, ALDEGONDE contribua à une brillante victoire. En 162S, ALDEGONDE prit possession du duché de Mecklembourg au nom de Wallenstein.",
+      "start_char": 3459,
+      "end_char": 4583,
+      "sentences": [
+        "adjoint ensuite à la chancellerie de l'évêque de Trente, le jeune Aldringen s'appliqua, dans ces différentes positions, à acquérir la connaissance de plusieurs langues et devint, dit-on, fort habile dans l'art de la calligraphie.",
+        "Le hasard lui fit embrasser la carrière des armes, où il devait conquérir un rang distingué parmi les plus célèbres généraux de son temps.",
+        "Il s'enrôla au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant.",
+        "Il eut bientôt l'occasion de signaler son courage et son sang-froid, ce qui lui valut une compagnie dans le régiment du neveu de l'archevêque de Salzbourg.",
+        "Il gravit successivement les grades de major, de lieutenant-colonel et decolonel au siège de Heidelberg.",
+        "En 1626, il combattit, avec les Wallons qu'il commandait, près du pont de Dessau, arrêta Ernest de Mansfeld dans cette position pendant près d'un mois et contribua plus que personne à la brillante victoire qui amena la dispersion des troupes de Mansfelt.",
+        "En 162S, il prit possession du duché de Mecklembourg, au nom de Wallenstein, dans l'armée duquel il occupait alors l'emploi de commissaire général."
+      ],
+      "coherence_score": 0.6887324452400208,
+      "atomic_facts": [
+        "ALDEGONDE devint, dit-on, fort habile dans l'art de la calligraphie.",
+        "ALDEGONDE fut fait embrasser la carrière des armes par le hasard, où il devait conquérir un rang distingué parmi les plus célèbres généraux de son temps.",
+        "ALDEGONDE s'enrôla au service de l'Empereur et obtint en très-peu de temps le grade de lieutenant.",
+        "ALDEGONDE eut bientôt l'occasion de signaler son courage et son sang-froid, ce qui lui valut une compagnie dans le régiment du neveu de l'archevêque de Salzbourg.",
+        "ALDEGONDE gravit successivement les grades de major, de lieutenant-colonel et decolonel au siège de Heidelberg.",
+        "ALDEGONDE combattit près du pont de Dessau en 1626 avec les Wallons qu'elle commandait.",
+        "En 1626, ALDEGONDE arrêta Ernest de Mansfeld dans cette position pendant presque un mois.",
+        "En 1626, la victoire qui amena la dispersion des troupes de Mansfelt fut contribuée plus que personne par ALDEGONDE.",
+        "En 1626, ALDEGONDE contribua à une brillante victoire.",
+        "En 162S, ALDEGONDE prit possession du duché de Mecklembourg au nom de Wallenstein."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "En 162S, dans l'armée duquel elle occupait alors l'emploi de commissaire général, ALDEGONDE prit possession du duché de Mecklembourg au nom de Wallenstein. ALDEGONDE assista, comme ambassadeur, au congrès de Lübeck. Après la paix avec le Danemark, ALDEGONDE commanda devant Magdebourg. ALDR1NGEN est une personne différente de ALDEGONDE. ALEGAMBE est une personne différente de ALDEGONDE. ALDEGONDE repose au monastère de Bruhl, près de Ratisbonne. Deux frères d'ALDEGONDE occupèrent de hautes positions ecclésiastiques : Paul fut évêque de Tripoli, suffragant de Strasbourg, et devint comte après la mort du général; ALDEGONDE mourut en 1644. Marc Aldiïngen (dout la notice suit) fut évêque de Seckau en Styrie; ALDEGONDE hérita de son frère Paul du titre de comte.",
+      "start_char": 4436,
+      "end_char": 6670,
+      "sentences": [
+        "En 162S, il prit possession du duché de Mecklembourg, au nom de Wallenstein, dans l'armée duquel il occupait alors l'emploi de commissaire général.",
+        "Il assista, comme ambassadeur, au congrès de Lübeck et, après la paix avec le Danemark, commanda devant Magdebourg.",
+        "ALDR1NGEN",
+        "ALEGAMBE",
+        "206 restes reposent au monastère de Bruhl, près de Ratisbonne.",
+        "Deux frères du général Aldringen -occupèrent de hautes positions ecclésiastiques : Paul fut évêque de Tripoli, suffragant de Strasbourg, et devint comte après la mort du général;",
+        "il mourut en 1644.",
+        "Marc Aldiïngen (dout la notice suit) fut évêque de Seckau en Styrie;",
+        "il hérita de son frère Paul du titre de comte et mourut en 1654."
+      ],
+      "coherence_score": 0.669638991355896,
+      "atomic_facts": [
+        "En 162S, dans l'armée duquel elle occupait alors l'emploi de commissaire général, ALDEGONDE prit possession du duché de Mecklembourg au nom de Wallenstein.",
+        "ALDEGONDE assista, comme ambassadeur, au congrès de Lübeck.",
+        "Après la paix avec le Danemark, ALDEGONDE commanda devant Magdebourg.",
+        "ALDR1NGEN est une personne différente de ALDEGONDE.",
+        "ALEGAMBE est une personne différente de ALDEGONDE.",
+        "ALDEGONDE repose au monastère de Bruhl, près de Ratisbonne.",
+        "Deux frères d'ALDEGONDE occupèrent de hautes positions ecclésiastiques : Paul fut évêque de Tripoli, suffragant de Strasbourg, et devint comte après la mort du général;",
+        "ALDEGONDE mourut en 1644.",
+        "Marc Aldiïngen (dout la notice suit) fut évêque de Seckau en Styrie;",
+        "ALDEGONDE hérita de son frère Paul du titre de comte."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDEGONDE mourut en 1654. ALDEGONDE est Comic de Yillermont.",
+      "start_char": 6606,
+      "end_char": 6792,
+      "sentences": [
+        "il hérita de son frère Paul du titre de comte et mourut en 1654.",
+        "Comic de Yillermont."
+      ],
+      "coherence_score": 0.6203280687332153,
+      "atomic_facts": [
+        "ALDEGONDE mourut en 1654.",
+        "ALDEGONDE est Comic de Yillermont."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

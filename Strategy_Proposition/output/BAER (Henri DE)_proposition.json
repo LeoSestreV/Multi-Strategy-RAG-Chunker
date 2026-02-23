@@ -1,0 +1,57 @@
+{
+  "source_file": "BAER (Henri DE).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:58:29.233609",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BAER est imprimeur.",
+      "start_char": 0,
+      "end_char": 43,
+      "sentences": [
+        "BAER (Henri DE), imprimeur, ma thématicien,"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAER est imprimeur."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BAER est théoricien.",
+      "start_char": 0,
+      "end_char": 43,
+      "sentences": [
+        "BAER (Henri DE), imprimeur, ma thématicien,"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAER est théoricien."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BAER naquit à Louvain au XVIe siècle.",
+      "start_char": 44,
+      "end_char": 72,
+      "sentences": [
+        "né à Louvain au XVIe siècle."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAER naquit à Louvain au XVIe siècle."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

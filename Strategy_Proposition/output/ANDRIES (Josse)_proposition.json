@@ -1,0 +1,100 @@
+{
+  "source_file": "ANDRIES (Josse).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:50:05.415440",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "ANDRIES (Josse) est né à Courtrai le 15 avril 1588. ANDRIES (Josse) est mort à Bruxelles le 21 novembre 1658. ANDRIES (Josse) entra dans l'ordre des Jésuites à Louvain en 1606. ANDRIES (Josse) fit sa profession le 3 mai 1623. ANDRIES (Josse) fut immédiatement après envoyé à Bruxelles pour y enseigner les humanités. Les talents et la piété d'ANDRIES (Josse) l'appelèrent au ministère de la chaire. ANDRIES (Josse) se consacra entièrement au ministère de la chaire. ANDRIES (Josse) brilla par son zèle durant près de quarante ans. ANDRIES distribue des prières et des petites compositions ascétiques à ses auditeurs pendant ses sermons. Les sermons d'ANDRIES ne sont pas dépourvus d'éloquence.",
+      "start_char": 0,
+      "end_char": 689,
+      "sentences": [
+        "ANDRIES (Josse), écrivain ecclésiastique, prédicateur, né à Courtrai le 15 avril 1588, mort à Bruxelles le 21 novembre 1658.",
+        "11 entra dans l'ordre des Jésuites à Louvain, en 1606, et fit sa profession le 3 mai 1623.",
+        "Jl fut immédiatement après envoyé à Bruxelles pour y enseigner les humanités.",
+        "Mais bientôt ses talents et sa piété l'appelèrent au ministère de la chaire, auquel il se consacra entièrement et où il brilla par son zèle durant près de quarante ans.",
+        "Pendant ses sermons, qui n'étaient point dépourvus d'éloquence, il distribuait à ses auditeurs des prières et des petites compositions ascétiques,imprimées en feuilles et en placards et qui lui donnèrent une grande popularité."
+      ],
+      "coherence_score": 0.6881073117256165,
+      "atomic_facts": [
+        "ANDRIES (Josse) est né à Courtrai le 15 avril 1588.",
+        "ANDRIES (Josse) est mort à Bruxelles le 21 novembre 1658.",
+        "ANDRIES (Josse) entra dans l'ordre des Jésuites à Louvain en 1606.",
+        "ANDRIES (Josse) fit sa profession le 3 mai 1623.",
+        "ANDRIES (Josse) fut immédiatement après envoyé à Bruxelles pour y enseigner les humanités.",
+        "Les talents et la piété d'ANDRIES (Josse) l'appelèrent au ministère de la chaire.",
+        "ANDRIES (Josse) se consacra entièrement au ministère de la chaire.",
+        "ANDRIES (Josse) brilla par son zèle durant près de quarante ans.",
+        "ANDRIES distribue des prières et des petites compositions ascétiques à ses auditeurs pendant ses sermons.",
+        "Les sermons d'ANDRIES ne sont pas dépourvus d'éloquence."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les autres écrits d'ANDRIES traitent des sujets de méditation et de piété. Ses écrits sont en latin, en français ou en flamand. La plupart des écrits d'ANDRIES ont été traduits en italien, en espagnol, en allemand et en anglais. ANDRIES énumération détaillée est donné par Paquot (Mémoires littéraires,in-So,t.XII,pp.286-290) et les frères DeBacker (Bibliothèque des écrivains delà Compagnie de Jésus, t. I, pp. 18-20, et t. VII, p. 24) ANDRIES joui de plus de vogue de leur temps peu d'auteurs de cette catégorie Répandues à des milliers d'exemplaires et sans cesse réimprimées au xvue siècle compositions de ANDRIES compositions de ANDRIES se distinguent par une grande ferveur et une connaissance approfondie des vérités de la religion. ANDRIES mourut à l'âge de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude. ANDRIES est mort à l'âge de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude. ANDRIES est Bon JcSainl.",
+      "start_char": 690,
+      "end_char": 1498,
+      "sentences": [
+        "Ses autres écrits sont fort nombreux et traitent des sujets de méditation et de piété ;",
+        "ils sont en latin, en français ou en flamand.",
+        "La plupart ont été traduits en italien, en espagnol, en allemand et en anglais.",
+        "Paquot (Mémoires littéraires,in-So,t.XII,pp.286-290) etles frèresDeBacker (Bibliothèque des écrivains delà Compagnie de Jésus, t. I, pp. 18-20, et t. VII, p. 24) en donnent l'énumération détaillée.",
+        "Peu d'auteurs de cette catégorie ont joui de plus de vogue de , leur temps.",
+        "Répandues à des milliers d'exemplaires et sans cesse réimprimées au xvue siècle",
+        ", les compositions de Josse Andries se distinguent par une grande ferveur et une connaissance approfondie des vérités de la religion.",
+        "Il mourut âgé de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude.",
+        "Bon JcSainl"
+      ],
+      "coherence_score": 0.6760562658309937,
+      "atomic_facts": [
+        "Les autres écrits d'ANDRIES traitent des sujets de méditation et de piété.",
+        "Ses écrits sont en latin, en français ou en flamand.",
+        "La plupart des écrits d'ANDRIES ont été traduits en italien, en espagnol, en allemand et en anglais.",
+        "ANDRIES énumération détaillée est donné par Paquot (Mémoires littéraires,in-So,t.XII,pp.286-290) et les frères DeBacker (Bibliothèque des écrivains delà Compagnie de Jésus, t. I, pp. 18-20, et t. VII, p. 24)",
+        "ANDRIES joui de plus de vogue de leur temps peu d'auteurs de cette catégorie",
+        "Répandues à des milliers d'exemplaires et sans cesse réimprimées au xvue siècle compositions de ANDRIES",
+        "compositions de ANDRIES se distinguent par une grande ferveur et une connaissance approfondie des vérités de la religion.",
+        "ANDRIES mourut à l'âge de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude.",
+        "ANDRIES est mort à l'âge de soixante et onze ans, épuisé par les mortifications, la prédication et l'étude.",
+        "ANDRIES est Bon JcSainl."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANDRIES a le nom Bon JcSainl.",
+      "start_char": 1487,
+      "end_char": 1498,
+      "sentences": [
+        "Bon JcSainl"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ANDRIES a le nom Bon JcSainl."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ANDRIES est -Gcnuis.",
+      "start_char": 1498,
+      "end_char": 1506,
+      "sentences": [
+        "-Gcnuis."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ANDRIES est -Gcnuis."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

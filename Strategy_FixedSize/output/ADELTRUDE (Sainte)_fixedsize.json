@@ -1,0 +1,498 @@
+{
+  "source_file": "ADELTRUDE (Sainte).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:15:00.866593",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 31,
+  "chunks": [
+    {
+      "text": "ADELTRUDE (Sainte). Les actes de saint Bavon nous font connaître qu'il eut de son mariage avec la fille du comte Adilian, une fille nommée Adeltrude ou Agglethrude. Dès sa tendre jeunesse, elle montra tant de vertu, que son exemple contribua beaucoup à la conversion de son père. Après sa mort, vers 657, elle se retira à Wintershoven, un des domaines que son père possédait dans la Hesbaie. Elle consacra sa fortune à de œuvres de charité et seconda, par sa générosité, les travaux évangéliques de saint Landoald et de ses compagnons, circonstance dont plusieurs écrivains ont conclu sans fondement qu'elle était venue avec eux dans nos provinces.",
+      "start_char": 0,
+      "end_char": 648,
+      "sentences": [
+        "ADELTRUDE (Sainte).",
+        "Les actes de saint Bavon nous font connaître qu'il eut de son mariage avec la fille du comte Adilian, une fille nommée Adeltrude ou Agglethrude.",
+        "Dès sa tendre jeunesse, elle montra tant de vertu, que son exemple contribua beaucoup à la conversion de son père.",
+        "Après sa mort, vers 657, elle se retira à Wintershoven, un des domaines que son père possédait dans la Hesbaie.",
+        "Elle consacra sa fortune à de œuvres de charité et seconda, par sa générosité, les travaux évangéliques de saint Landoald et de ses compagnons, circonstance dont plusieurs écrivains ont conclu sans fondement qu'elle était venue avec eux dans nos provinces."
+      ],
+      "coherence_score": 0.6809823513031006,
+      "char_count": 648
+    },
+    {
+      "text": "écrivains ont conclu sans fondement qu'elle était venue avec eux dans nos provinces. Pour confirmer cette assertion, on s'est prévalu de ce que le corps de sainte Adeltrude a été inhumé dans l'église de Wintershoven, ainsi que ceux de saint Landoald et de ses compagnons. Sa fête est marquée dans le martyrologe sous le 19 mars. Souvent on confond par erreur sainte Adeltrude de Wintershoven avec sainte Aldetrude, abbesse de Maubeuge. (Voyez Ghesquiere, Ada SS. Belgii, t. II, pp. 453-458, et t. III, pp. 345 et suiv. ) P. F. X. de Bnm. ADENÈS ou ADANS, surnommé le Roi, poëte, né dans le Brabant, XIIIe siècle.",
+      "start_char": 564,
+      "end_char": 1176,
+      "sentences": [
+        "Pour confirmer cette assertion, on s'est prévalu de ce que le corps de sainte Adeltrude a été inhumé dans l'église de Wintershoven, ainsi que ceux de saint Landoald et de ses compagnons.",
+        "Sa fête est marquée dans le martyrologe sous le 19 mars.",
+        "Souvent on confond par erreur sainte",
+        "Adeltrude de Wintershoven avec sainte Aldetrude, abbesse de Maubeuge.",
+        "(Voyez Ghesquiere, Ada SS.",
+        "Belgii, t. II, pp. 453-458, et t. III, pp. 345 et suiv.",
+        ") P. F. X. de Bnm.",
+        "ADENÈS ou ADANS, surnommé le Roi, poëte,",
+        "né dans le Brabant, XIIIe siècle."
+      ],
+      "coherence_score": 0.6981505751609802,
+      "char_count": 612
+    },
+    {
+      "text": "Bnm. ADENÈS ou ADANS, surnommé le Roi, poëte, né dans le Brabant, XIIIe siècle. Sur cet écrivain, à coup sûr un des plus considérables, quoiqu'un des moins renommés de son temps, l'histoire littéraire ne possède guère d'autres détails que ceux dont nous sommes redevables à lui-même et qui se trouvent semés çà et là dans ses écrits comme par hasard. Si le nom d'Adenès, sous lequel il est plus généralement connu, n'est tout simplement qu'uu de ces diminutifs dont l'usage fut si commun au moyen âge, ou si, comme le pense M. Paulin Paris {Histoire littéraire de la France, t. XX, p. 679), il fut donné à notre Adam pour le distinguer du célèbre Adam de la Halle, son émule et son contemporain, c'est ce qu'il est impossible de déci-65 ADENÊS \" 66 der.",
+      "start_char": 1097,
+      "end_char": 1850,
+      "sentences": [
+        "ADENÈS ou ADANS, surnommé le Roi, poëte,",
+        "né dans le Brabant, XIIIe siècle.",
+        "Sur cet écrivain, à coup sûr un des plus considérables, quoiqu'un des moins renommés de son temps, l'histoire littéraire ne possède guère d'autres détails que ceux dont nous sommes redevables à lui-même et qui se trouvent semés çà et là dans ses écrits comme par hasard.",
+        "Si le nom d'Adenès, sous lequel il est plus généralement connu, n'est tout simplement qu'uu de ces diminutifs dont l'usage fut si commun au moyen âge, ou si, comme le pense M. Paulin Paris {Histoire littéraire de la France, t. XX, p. 679), il fut donné à notre Adam pour le distinguer du célèbre Adam de la Halle, son émule et son contemporain, c'est ce qu'il est impossible de déci-65 ADENÊS \" 66 der.",
+        "Adenès"
+      ],
+      "coherence_score": 0.7420592308044434,
+      "char_count": 753
+    },
+    {
+      "text": "émule et son contemporain, c'est ce qu'il est impossible de déci-65 ADENÊS \" 66 der. Nous n'avons pas des lumières plus certaines pour déterminer d'une manière précise la signification de son surnom le Roi. Adenès le prit-il parce que, selon M. Paris (ouvr. cit , p. 677), il occupa, à la cour du due de Brabant Henri III, la charge de chef ou roi des ménestrels, fonc tion très-complexe, en vertu de laquelle celui qui s'en trouvait investi était à la fois » chef d'orchestre, directeur de théâtre, et s'il nous est permis d'ajouter • intendant des plaisirs ? . Ou parce que, d'après de La Serna Santander (Mémoire historique sur la bibliothèque dite de Bour gogne, p. 118) et Ferdinand Wolf (Ueber die alt-franzõsichen Helden gedichte, p.",
+      "start_char": 1766,
+      "end_char": 2506,
+      "sentences": [
+        "Nous n'avons pas des lumières plus certaines pour déterminer d'une manière précise la signification de son surnom le Roi.",
+        "Adenès",
+        "le prit-il parce que, selon M. Paris (ouvr.",
+        "cit",
+        ", p. 677), il occupa, à la cour du due de Brabant Henri III, la charge de chef ou roi des ménestrels, fonc tion très-complexe, en vertu de laquelle celui qui s'en trouvait investi était à la fois » chef d'orchestre, directeur de théâtre, et s'il nous est permis d'ajouter • intendant des plaisirs ? .",
+        "cit",
+        "cit",
+        "cit",
+        "die"
+      ],
+      "coherence_score": 0.584459662437439,
+      "char_count": 740
+    },
+    {
+      "text": "gogne, p. 118) et Ferdinand Wolf (Ueber die alt-franzõsichen Helden gedichte, p. 30), il fut attaché au service du même prince en qualité de héraut ou de roi d'armes? Ou parce que,s'ilfautencroireM. Francisque Michel (Examen critique du roman de Berte, p. 7), il fut chef ou roi d'une de ces associations littéraires qui, connues sous le nom de puys et instituées à l'exemple des cours d'amour de la Pro vence, existaient en Flandre depuis la première moitié du XIIIe siècle et s'y sont perpétuées jusqu'à nos jours sous la dé nomination plus moderne de sociétés de rhétorique? Ou bien parce que, d'après l'opinion de Roquefort (État de la poésie française pendant les XIIe et XIIIe siècles, p.",
+      "start_char": 2426,
+      "end_char": 3120,
+      "sentences": [
+        "Ou parce que,s'ilfautencroireM. Francisque Michel (Examen critique du roman de Berte, p. 7), il fut chef ou roi d'une de ces associations littéraires qui, connues sous le nom de puys et instituées à l'exemple des cours d'amour de la Pro vence, existaient en Flandre depuis la première moitié du XIIIe siècle et s'y sont perpétuées jusqu'à nos jours sous la dé nomination plus moderne de sociétés de rhétorique?",
+        "die"
+      ],
+      "coherence_score": 0.4136306047439575,
+      "char_count": 694
+    },
+    {
+      "text": "de Roquefort (État de la poésie française pendant les XIIe et XIIIe siècles, p. 138), il obtint simplement une cou ronne dans quelque concours poétique ouvert par l'une ou l'autre de ces compa gnies? Rien ne nous permet de l'aftirmer. On ne possède pas des renseignements plus positifs sur le lieu de naissance, sur la famille , ni sur la position sociale d'Adenès. Cependant nous pouvons ad mettre, d'après une conjecture géné ralement consacrée, qu'il fut d'origne brabançonne. En effet, il nous apprend lui-même,dans un poëme,inédit encore, de ' Cléomadès, qu'il dut à la munificence du due de Brabant Henri III le bienfait de son instruction littéraire et de son éduca tion.",
+      "start_char": 3041,
+      "end_char": 3719,
+      "sentences": [
+        "Adenès",
+        "Rien ne nous permet de l'aftirmer.",
+        "On ne possède pas des renseignements plus positifs sur le lieu de naissance, sur la famille , ni sur la position sociale d'Adenès.",
+        "Cependant nous pouvons ad mettre, d'après une conjecture géné ralement consacrée, qu'il fut d'origne brabançonne.",
+        "En effet, il nous apprend lui-même,dans un poëme,inédit encore, de ' Cléomadès, qu'il dut à la munificence du due de Brabant Henri III le bienfait de son instruction littéraire et de son éduca tion."
+      ],
+      "coherence_score": 0.6554575562477112,
+      "char_count": 678
+    },
+    {
+      "text": "Brabant Henri III le bienfait de son instruction littéraire et de son éduca tion. On sait que ce prince, qui gouverna le duché depuis l'an 1248 jusqu'à sa mort, survenue en 1261, accueillait volon tiers les poëtes et qu'il cultivait luimême les lettres avec quelque succès, comme l'attestent trois ou quatre de ses chansons que le temps nous a conservées. BIOOR. RAT. — T. I. C'est de lui qu'Adenès entend parler en disant : Menestrex au bon due Henri FUI. Cil in'nlcvn cl nom Et me fist mon mustier apremlre. De ces lignes on a déduit naturelle ment que notre poëte vit le jour dans le Brabant, qu'il appartenait à une famille peu favorisée des dons de la fortune et que sa naissance ne saurait guère être reportée au delà de l'année 1240.",
+      "start_char": 3638,
+      "end_char": 4378,
+      "sentences": [
+        "Adenès",
+        "On sait que ce prince, qui gouverna le duché depuis l'an 1248 jusqu'à sa mort, survenue en 1261, accueillait volon tiers les poëtes et qu'il cultivait luimême les lettres avec quelque succès, comme l'attestent trois ou quatre de ses chansons que le temps nous a conservées.",
+        "BIOOR.",
+        "RAT.",
+        "— T. I.",
+        "C'est de lui qu'Adenès entend parler en disant :",
+        "Menestrex au bon due Henri FUI.",
+        "Cil in'nlcvn cl nom",
+        "Et me fist mon mustier apremlre.",
+        "De ces lignes on a déduit naturelle ment que notre poëte vit le jour dans le Brabant, qu'il appartenait à une famille peu favorisée des dons de la fortune et que sa naissance ne saurait guère être reportée au delà de l'année 1240."
+      ],
+      "coherence_score": 0.6669783592224121,
+      "char_count": 740
+    },
+    {
+      "text": "fortune et que sa naissance ne saurait guère être reportée au delà de l'année 1240. On y voit aussi qu'une fois initié à l'art de la poésie, il obtint la position officielle de ménestrel de la cour de son généreux protecteur. Si, à ce titre, il vécut dans une certaine familiarité littéraire avec Henri III, on ne le sait pas d'une ma nière certaine; mais rien n'autorise à en douter. En effet, dans plusieurs passages de son poëme de Cléomadès, il manifeste le plus vif attachement pour ce prince.",
+      "start_char": 4295,
+      "end_char": 4793,
+      "sentences": [
+        "On y voit aussi qu'une fois initié à l'art de la poésie, il obtint la position officielle de ménestrel de la cour de son généreux protecteur.",
+        "Si, à ce titre, il vécut dans une certaine familiarité littéraire avec Henri III, on ne le sait pas d'une ma nière certaine;",
+        "mais rien n'autorise à en douter.",
+        "En effet, dans plusieurs passages de son poëme de Cléomadès, il manifeste le plus vif attachement pour ce prince."
+      ],
+      "coherence_score": 0.7214388847351074,
+      "char_count": 498
+    },
+    {
+      "text": "de son poëme de Cléomadès, il manifeste le plus vif attachement pour ce prince. Même lorsque, le 28 février 1261, le duc, se trouvant malade à Louvain et sentant venir la mort, eut fait ouvrir toutes larges les portes de son hôtel, afin que, riches et pauvres, on laissât pénétrer autour de sa couche tous ceux qui le souhaiteraient, Adenès assista pieusement à cette belle agonie, durant laquelle, dit-il, loin d'a voir besoin de sermons, le mourant prê chait lui-même les autres et distribuait des aumônes. Je meïsmes aussi i fui, Qui puis bien dire, sans dnutance, K'ains plus bele reconnaissance Ne pot avoir mes hom mortes Que il ol.",
+      "start_char": 4714,
+      "end_char": 5352,
+      "sentences": [
+        "Adenès",
+        "Même lorsque, le 28 février 1261, le duc, se trouvant malade à Louvain et sentant venir la mort, eut fait ouvrir toutes larges les portes de son hôtel, afin que, riches et pauvres, on laissât pénétrer autour de sa couche tous ceux qui le souhaiteraient, Adenès assista pieusement à cette belle agonie, durant laquelle, dit-il, loin d'a voir besoin de sermons, le mourant prê chait lui-même les autres et distribuait des aumônes.",
+        "Je meïsmes aussi i fui,",
+        "Qui puis bien dire, sans dnutance, K'ains plus bele reconnaissance",
+        "Ne pot avoir mes hom mortes Que il ol."
+      ],
+      "coherence_score": 0.5412288308143616,
+      "char_count": 638
+    },
+    {
+      "text": "dnutance, K'ains plus bele reconnaissance Ne pot avoir mes hom mortes Que il ol. Diex en soit Iocs] Bien des années après ce jour, il se souvint encore avec attendrissement de la triste et touchante scène dont il avait été témoin, et s'écria dans l'élan de sa douleur et de sa reconnaissance : Loiaus princes fu el genlis, Et bons, el biaus, et dous, et fraus, Et courtois. Nous ignorons quelle fut, à la cour de Brabnnt, la position d'Adenès durant les longues querelles intestines dont le duché fut le théâtre après la mort de Henri III et qui s'élevèrent à l'occasion de la tutelle des enfants mineurs encore de ce prince.",
+      "start_char": 5272,
+      "end_char": 5897,
+      "sentences": [
+        "Adenès",
+        "Ne pot avoir mes hom mortes Que il ol.",
+        "Diex en soit Iocs] Bien des années après ce jour, il se souvint encore avec attendrissement de la triste et touchante scène dont il avait été témoin, et s'écria dans l'élan de sa douleur et de sa reconnaissance :",
+        "Loiaus princes fu el genlis, Et bons, el biaus, et dous, et fraus, Et courtois.",
+        "Nous ignorons quelle fut, à la cour de Brabnnt, la position d'Adenès durant les longues querelles intestines dont le duché fut le théâtre après la mort de Henri III et qui s'élevèrent à l'occasion de la tutelle des enfants mineurs encore de ce prince."
+      ],
+      "coherence_score": 0.6465564370155334,
+      "char_count": 625
+    },
+    {
+      "text": "s'élevèrent à l'occasion de la tutelle des enfants mineurs encore de ce prince. On sait que ce fut seulement en 1267 que l'aîné, Henri, disgracié de la nature et faible d'esprit, se retira dans un mo- > 67 ADENÈS 68 nasière d'augustins à Dijon, après avoir abdiqué l'autorité ducale en faveur de son frère puîné, Jean, premier du nom ; que celui-ci, alors à peine âgé de seize ans, fut inauguré l'année suivante et que Godefroid, le plus jeune des trois fils du feu duc, fut intesti du comté d'Arschot. Ces deux princes paraissent avoir con tinué à noire poëte la protection et la bienveillance dont leur père l'avait ho- • noré; car il s'exprime en ces termes dans le poëme de Cléomadès : Lui (Jean) et mon seignor Godefroit Maintes fois m'ont gardé de froit.",
+      "start_char": 5818,
+      "end_char": 6578,
+      "sentences": [
+        "On sait que ce fut seulement en 1267 que l'aîné, Henri, disgracié de la nature et faible d'esprit, se retira dans un mo- > 67 ADENÈS 68 nasière d'augustins à Dijon, après avoir abdiqué l'autorité ducale en faveur de son frère puîné, Jean, premier du nom ;",
+        "que celui-ci, alors à peine âgé de seize ans, fut inauguré l'année suivante et que Godefroid, le plus jeune des trois fils du feu duc, fut intesti du comté d'Arschot.",
+        "Ces deux princes paraissent avoir con tinué à noire poëte la protection et la bienveillance dont leur père l'avait ho- • noré;",
+        "car il s'exprime en ces termes dans le poëme de Cléomadès : Lui (Jean) et mon seignor Godefroit Maintes fois m'ont gardé de froit."
+      ],
+      "coherence_score": 0.7253039479255676,
+      "char_count": 760
+    },
+    {
+      "text": "Cléomadès : Lui (Jean) et mon seignor Godefroit Maintes fois m'ont gardé de froit. Cependant il ne resta pas longtemps à la cour du nouveau duc, soit que son imagination, surexcitée par les créations romanesques et par les poétiques inci dents des gestes au récit desquels il al lait consacrer exclusivement son talent, lui eût inspiré le goût des voyages loin tains et des aventures peut-être, soit qu'il n'eût pas trouvé dans Jean un ad mirateur assez fervent des lettres fran çaises, ce prince, poëte lui-même, s'adonnant plus spécialement à la culture de la langue flamande, comme on peut l'inférer des neuf chansons qu'il nous a laissées et qui sont écrites dans cet idiome.",
+      "start_char": 6496,
+      "end_char": 7175,
+      "sentences": [
+        "cit",
+        "Cependant il ne resta pas longtemps à la cour du nouveau duc, soit que son imagination, surexcitée par les créations romanesques et par les poétiques inci dents des gestes au récit desquels il al lait consacrer exclusivement son talent, lui eût inspiré le goût des voyages loin tains et des aventures peut-être, soit qu'il n'eût pas trouvé dans Jean un ad mirateur assez fervent des lettres fran çaises, ce prince, poëte lui-même, s'adonnant plus spécialement à la culture de la langue flamande, comme on peut l'inférer des neuf chansons qu'il nous a laissées et qui sont écrites dans cet idiome.",
+        "cit",
+        "cit",
+        "cit"
+      ],
+      "coherence_score": 0.6444333791732788,
+      "char_count": 679
+    },
+    {
+      "text": "l'inférer des neuf chansons qu'il nous a laissées et qui sont écrites dans cet idiome. Quel qu'ait été le motif réel de son départ du Brabant, nous le trouvons attaché, en 1269, à Gui de Dampierre, futur comte de Flandre, dont le père, Guillaume, avait été un zélé protecteur des poètes, selon le témoignage de Marie de France et d'autres écrivains contemporains. Gui lui-même avait hérité de son père le goût de la poésie, comme l'atteste Adenès dans ces vers de son chant des Enfances Ogier: I i jongleōur deveront bien pleurer Quant Il morra; car moult pourront aller Ains que tel prince puissent mais recouvrer.",
+      "start_char": 7089,
+      "end_char": 7704,
+      "sentences": [
+        "Adenès",
+        "Quel qu'ait été le motif réel de son départ du Brabant, nous le trouvons attaché, en 1269, à Gui de Dampierre, futur comte de Flandre, dont le père, Guillaume, avait été un zélé protecteur des poètes, selon le témoignage de Marie de France et d'autres écrivains contemporains.",
+        "Gui lui-même avait hérité de son père le goût de la poésie, comme l'atteste Adenès dans ces vers de son chant des Enfances Ogier: I i jongleōur deveront bien pleurer Quant Il morra;",
+        "car moult pourront aller Ains que tel prince puissent mais recouvrer."
+      ],
+      "coherence_score": 0.6658495664596558,
+      "char_count": 615
+    },
+    {
+      "text": "Il morra; car moult pourront aller Ains que tel prince puissent mais recouvrer. La nouvelle position d'Adenès devait lui sourire d'autant plus que son maître, l'un des principaux grands vassaux de la France, du chef de sa mère, Marguerite de Flandre, se préparait à prendre part à la deuxième croisade organisée par le roi saint Louis. Aussi bien cette expédition allait offrir au poëte l'occasion de voir de près le spectacle de ces grands coups d'épée qu'il s'apprêtait à décrire dans ses chants. En effet, nous le voyons, au printemps de l'année 1270, suivre, avec tout le corps des ménestrels, Gui de Dampierre au port d'Aigues-Mortes, où se rassemblait l'armée royale.",
+      "start_char": 7625,
+      "end_char": 8298,
+      "sentences": [
+        "Adenès",
+        "car moult pourront aller Ains que tel prince puissent mais recouvrer.",
+        "La nouvelle position d'Adenès devait lui sourire d'autant plus que son maître, l'un des principaux grands vassaux de la France, du chef de sa mère, Marguerite de Flandre, se préparait à prendre part à la deuxième croisade organisée par le roi saint Louis.",
+        "Aussi bien cette expédition allait offrir au poëte l'occasion de voir de près le spectacle de ces grands coups d'épée qu'il s'apprêtait à décrire dans ses chants.",
+        "En effet, nous le voyons, au printemps de l'année 1270, suivre, avec tout le corps des ménestrels, Gui de Dampierre au port d'Aigues-Mortes, où se rassemblait l'armée royale."
+      ],
+      "coherence_score": 0.6632086038589478,
+      "char_count": 673
+    },
+    {
+      "text": "ménestrels, Gui de Dampierre au port d'Aigues-Mortes, où se rassemblait l'armée royale. On sait que cette croisade, destinée d'abord à soutenir le pouvoir déjà chan celant des chrétiens en Syrie, fut brus quement détournée de son cours par l'in fluence égoïste du roi Charles de Sicile et dirigée vers Tunis. Arrivée en Afrique, le 18 juillet, elle rentra en Europe le 18 novembre, après avoir accompli quel ques infructueux faits d'armes et vu mou rir, deux mois auparavant, le roi Louis non loin des ruines historiques de Car thage. Adenès descendit-il avec son maître sur la côte d'Afrique? ou resta-t-il dans l'un des navires qui se tinrent à l'ancre sur la rade de Tunis, avec les maisons de la reine de Navarre, de la comtesse d'Ar tois et de la femme de Philippe de France ?",
+      "start_char": 8211,
+      "end_char": 8992,
+      "sentences": [
+        "Adenès",
+        "On sait que cette croisade, destinée d'abord à soutenir le pouvoir déjà chan celant des chrétiens en Syrie, fut brus quement détournée de son cours par l'in fluence égoïste du roi Charles de Sicile et dirigée vers Tunis.",
+        "Arrivée en Afrique, le 18 juillet, elle rentra en Europe le 18 novembre, après avoir accompli quel ques infructueux faits d'armes et vu mou rir, deux mois auparavant, le roi Louis non loin des ruines historiques de Car thage.",
+        "Adenès descendit-il avec son maître sur la côte d'Afrique?",
+        "ou resta-t-il dans l'un des navires qui se tinrent à l'ancre sur la rade de Tunis, avec les maisons de la reine de Navarre, de la comtesse d'Ar tois et de la femme de Philippe de France ?"
+      ],
+      "coherence_score": 0.6859811544418335,
+      "char_count": 781
+    },
+    {
+      "text": "reine de Navarre, de la comtesse d'Ar tois et de la femme de Philippe de France ? Aucun document ne nous renseigne à ce sujet. De sorte que notre poëte se vit peut-être trompé dans l'espoir qu'il de vait nourrir d'assister à quelque impor tante action militaire, ou de s'y mêler, à l'exemple de son poétique prédécesseur, Quesnes ou Conon de Béthune. La flotte ayant transporté l'armée royale de Tunis à Trapani, en Sicile, vers le milieu du mois de novembre 1270, nous y retrouvons Adenès visitant tour à tour les villes de Montréale, Palerme, Catane et Messine.",
+      "start_char": 8911,
+      "end_char": 9474,
+      "sentences": [
+        "Adenès",
+        "Aucun document ne nous renseigne à ce sujet.",
+        "De sorte que notre poëte se vit peut-être trompé dans l'espoir qu'il de vait nourrir d'assister à quelque impor tante action militaire, ou de s'y mêler, à l'exemple de son poétique prédécesseur, Quesnes ou Conon de Béthune.",
+        "La flotte ayant transporté l'armée royale de Tunis à Trapani, en Sicile, vers le milieu du mois de novembre 1270, nous y retrouvons Adenès visitant tour à tour les villes de Montréale, Palerme, Catane et Messine."
+      ],
+      "coherence_score": 0.6083380579948425,
+      "char_count": 563
+    },
+    {
+      "text": "Adenès visitant tour à tour les villes de Montréale, Palerme, Catane et Messine. Vers la fm de janvier 1271, il passe, avec la maison de Gui de Dampierre, le détroit du Phare; puis, il traverse, à petites journées, toute l'Italie du sud au nord, par Cosenza, Naples, Capoue, Home, Viterbe, Florence, Bo logne, Modène, Reggio, Parme, Bergame, Milan, Novare et Verceil. Le 11 mai, il opère l'ascension du grand Saint-Bernard, dîne au célèbre hospice et arrive le lendemain à Villeneuve sul le lac de Genève. Deux jours après, il atteint Lausanne et prend le chemin de Paris par Dôle, Châtillon, Bar-sur-Aube et Provins.",
+      "start_char": 9394,
+      "end_char": 10011,
+      "sentences": [
+        "Adenès",
+        "Vers la fm de janvier 1271, il passe, avec la maison de Gui de Dampierre, le détroit du Phare;",
+        "puis, il traverse, à petites journées, toute l'Italie du sud au nord, par Cosenza, Naples, Capoue, Home, Viterbe, Florence, Bo logne, Modène, Reggio, Parme, Bergame, Milan, Novare et Verceil.",
+        "Le 11 mai, il opère l'ascension du grand Saint-Bernard, dîne au célèbre hospice et arrive le lendemain à Villeneuve sul le lac de Genève.",
+        "Deux jours après, il atteint Lausanne et prend le chemin de Paris par Dôle, Châtillon, Bar-sur-Aube et Provins."
+      ],
+      "coherence_score": 0.6433310508728027,
+      "char_count": 617
+    },
+    {
+      "text": "Lausanne et prend le chemin de Paris par Dôle, Châtillon, Bar-sur-Aube et Provins. S'il ne fut pas donné à notre poëte de prendre un rôle actif dans l'expédition avortée de Tunis, au moins il rapporta de son voyage une foule de souvenirs 69 ADENÈS 70 dont il enrichit plus tard son poëme des I Enfances Ogier et particulièrement celui de Cléomadis. On a prétendu (Ferdin. Wolf, ouvr. cit , p. 31) qu'Adenès suivit à Paris la princesse Marie de Brabant, lorsqu'elle épousa, en 1274, le roi Philippe le Hardi, et qu'il resta, depuis cette époque, atta ché au service de cette reine. Cependant ce fait n'est guère probable; car nous savons, par deux états de dépense de la maison de Gui de Dampierre, que, pen dant les années 1275 et 1276, notre poëte fut encore l'objet des libéralités de ce prince.",
+      "start_char": 9929,
+      "end_char": 10726,
+      "sentences": [
+        "Adenès",
+        "cit",
+        "S'il ne fut pas donné à notre poëte de prendre un rôle actif dans l'expédition avortée de Tunis, au moins il rapporta de son voyage une foule de souvenirs 69 ADENÈS 70 dont il enrichit plus tard son poëme des I Enfances Ogier et particulièrement celui de Cléomadis.",
+        "On a prétendu (Ferdin.",
+        "Wolf, ouvr.",
+        "cit",
+        ", p. 31) qu'Adenès suivit à Paris la princesse Marie de Brabant, lorsqu'elle épousa, en 1274, le roi Philippe le Hardi, et qu'il resta, depuis cette époque, atta ché au service de cette reine.",
+        "Cependant ce fait n'est guère probable;",
+        "car nous savons, par deux états de dépense de la maison de Gui de Dampierre, que, pen dant les années 1275 et 1276, notre poëte fut encore l'objet des libéralités de ce prince.",
+        "cit",
+        "cit"
+      ],
+      "coherence_score": 0.5230808854103088,
+      "char_count": 797
+    },
+    {
+      "text": "années 1275 et 1276, notre poëte fut encore l'objet des libéralités de ce prince. Puis, d'ailleurs, Adenès lui-même, après nous avoir dit qu'il écrivit sa geste des Enfances Ogier à la demande du comte de Flandre, ajoute : Ce livre veuil la roïne envoyer Marie. En outre, à la fin du roman de Cléomadès, le dernier de ses écrits, il nous ap prend lui-même qu'il appartenait à Gui de Dampierre : Et (Diex) gart le bon conte Guion De Flandres, cui loer doit on; Car en lui maint, par vérité, Fois bonnours et charité; Et certes, se à lui n’estoie, De la bonté plus parleroie De lui, etc. Il résulte évidemment de là qu'il était encore attaché à la maison de Flandre, alors que la princesse brabançonne portait déjà depuis longtemps la couronne des lis.",
+      "start_char": 10645,
+      "end_char": 11395,
+      "sentences": [
+        "Adenès",
+        "Puis, d'ailleurs, Adenès lui-même, après nous avoir dit qu'il écrivit sa geste des Enfances Ogier à la demande du comte de Flandre, ajoute :",
+        "Ce livre veuil la roïne envoyer Marie.",
+        "En outre, à la fin du roman de Cléomadès, le dernier de ses écrits, il nous ap prend lui-même qu'il appartenait à Gui de Dampierre : Et (Diex) gart le bon conte Guion De Flandres, cui loer doit on;",
+        "Car en lui maint, par vérité, Fois bonnours et charité;",
+        "Et certes, se à lui n’estoie, De la bonté plus parleroie De lui, etc. Il résulte évidemment de là qu'il était encore attaché à la maison de Flandre, alors que la princesse brabançonne portait déjà depuis longtemps la couronne des lis."
+      ],
+      "coherence_score": 0.7278462648391724,
+      "char_count": 750
+    },
+    {
+      "text": "que la princesse brabançonne portait déjà depuis longtemps la couronne des lis. Jusqu'à quelle époque demeura-t-il à la cour de Gui? Aucun renseignement ne nous permet de le préciser. Entra t-il même au service de la reine Marie ? Aucun fait ne nous éclaire sur cette question, bien qu'il nous soit difficile de comprendre comment il eût pu, sans avoir longtemps séjourné sur les bords de la Seine, étudier aussi profondément qu'il paraît l'avoir fait le dialecte de l'Ile-de-France; car, ainsi que l'observe avec raison M. Paulin Paris (ouvr. cit ,' p.",
+      "start_char": 11316,
+      "end_char": 11869,
+      "sentences": [
+        "cit",
+        "cit",
+        "Jusqu'à quelle époque demeura-t-il à la cour de Gui?",
+        "Aucun renseignement ne nous permet de le préciser.",
+        "Entra t-il même au service de la reine Marie ?",
+        "Aucun fait ne nous éclaire sur cette question, bien qu'il nous soit difficile de comprendre comment il eût pu, sans avoir longtemps séjourné sur les bords de la Seine, étudier aussi profondément qu'il paraît l'avoir fait le dialecte de l'Ile-de-France;",
+        "car, ainsi que l'observe avec raison M. Paulin Paris (ouvr.",
+        "cit",
+        "M. Paulin Paris (ouvr.",
+        "cit",
+        "die"
+      ],
+      "coherence_score": 0.5519219636917114,
+      "char_count": 553
+    },
+    {
+      "text": "l'Ile-de-France; car, ainsi que l'observe avec raison M. Paulin Paris (ouvr. cit ,' p. 683), » Nulle part la langue et l'ortho- « graphe du XIIIe siècle ne sont plus » nettement et plus heureusement repré- « sentées que dans les manuscrits con- « servés de ses ouvrages, et qui, souvent • exécutés sous ses yeux, sont tous con- « formes les uns aux autres. Quoi qu'il en soit, d'après deux indications fournies par le poële lui-même, l’ne dans les En fances Ogier, l'autre dans Jierie aux gram piés, il allait parfois à Saint-Denis consul ter quelque moine ou la librairie de cette illustre abbaye sur les Ystoires qu'il s'oc cupait de traduire en poëmes.",
+      "start_char": 11783,
+      "end_char": 12438,
+      "sentences": [
+        "cit",
+        "cit",
+        "car, ainsi que l'observe avec raison M. Paulin Paris (ouvr.",
+        "cit",
+        ",' p. 683), » Nulle part la langue et l'ortho- « graphe du XIIIe siècle ne sont plus » nettement et plus heureusement repré- « sentées que dans les manuscrits con- « servés de ses ouvrages, et qui, souvent • exécutés sous ses yeux, sont tous con- « formes les uns aux autres.",
+        "Quoi qu'il en soit, d'après deux indications fournies par le poële lui-même, l’ne dans les En fances Ogier, l'autre dans Jierie aux gram piés, il allait parfois à Saint-Denis consul ter quelque moine ou la librairie de cette illustre abbaye sur les Ystoires qu'il s'oc cupait de traduire en poëmes.",
+        "M. Paulin Paris (ouvr.",
+        "cit"
+      ],
+      "coherence_score": 0.5609869956970215,
+      "char_count": 655
+    },
+    {
+      "text": "cette illustre abbaye sur les Ystoires qu'il s'oc cupait de traduire en poëmes. Ces voyages, qui avaient toujours lieu au printemps, Ou lans k'yver convient cesser, Que abrissel prennent à boulonner Et herbeieile commencent ù lever, il les faisait probablement à la suite du comte Gui, que des liens de famille unis saient à la reine Marie et que, d'ailleurs, ses obligations de vassal de la France devaient assez souvent amener auprès de son suzerain Philippe le Hardi. Peut-être chacun de ces voyages était-il pour Adenès l'occasion de se voir admis auprès de la reine elle-même, qui, fille et sœur de poëte, ne pouvait manquer de faire bon accueil à l'ancien protégé de son père, le duc Henri III, et au ménestrel titulaire du comte de Flandre.",
+      "start_char": 12359,
+      "end_char": 13106,
+      "sentences": [
+        "Adenès",
+        "Ces voyages, qui avaient toujours lieu au printemps, Ou lans k'yver convient cesser, Que abrissel prennent à boulonner Et herbeieile commencent ù lever, il les faisait probablement à la suite du comte Gui, que des liens de famille unis saient à la reine Marie et que, d'ailleurs, ses obligations de vassal de la France devaient assez souvent amener auprès de son suzerain Philippe le Hardi.",
+        "Peut-être chacun de ces voyages était-il pour Adenès",
+        "l'occasion de se voir admis auprès de la reine elle-même, qui, fille et sœur de poëte, ne pouvait manquer de faire bon accueil à l'ancien protégé de son père, le duc Henri III, et au ménestrel titulaire du comte de Flandre."
+      ],
+      "coherence_score": 0.6536908745765686,
+      "char_count": 747
+    },
+    {
+      "text": "protégé de son père, le duc Henri III, et au ménestrel titulaire du comte de Flandre. C'est sans' doute dans une de ces vi sites qu'Adenès fut présenté à Blanche de France, sœur du roi, et, depuis 1275, veuve de Ferdinand, infant de Castille, à Robert II, comte d'Artois et neveu de Philippe le Hardi, ainsi qu'à Mahaut, fille de ce prince. C'est là, sans doute, aussi que l'idée de son poëme de Cléomadès lui fut suggérée par la reine Marie et par la princesse Blanche, auxquelles il fait allusion dans ces vers : .... Ce me fail reconforter Que me daignierent commander Que je ceste estoire entendisse Et à rimer l'entrepreïsse Deux Dames en cui maint la flour De sens, de biaulé, de valour; mais dont il a pris soin de nous faire connaître le nom dans un acrostiche placé à la fin de ce chant.",
+      "start_char": 13021,
+      "end_char": 13817,
+      "sentences": [
+        "Adenès",
+        "C'est sans' doute dans une de ces vi sites qu'Adenès fut présenté à Blanche de France, sœur du roi, et, depuis 1275, veuve de Ferdinand, infant de Castille, à Robert II, comte d'Artois et neveu de Philippe le Hardi, ainsi qu'à Mahaut, fille de ce prince.",
+        "C'est là, sans doute, aussi que l'idée de son poëme de Cléomadès lui fut suggérée par la reine Marie et par la princesse Blanche, auxquelles il fait allusion dans ces vers : ....",
+        "Ce me fail reconforter Que me daignierent commander Que je ceste estoire entendisse Et à rimer l'entrepreïsse Deux Dames en cui maint la flour De sens, de biaulé, de valour;",
+        "mais dont il a pris soin de nous faire connaître le nom dans un acrostiche placé à la fin de ce chant."
+      ],
+      "coherence_score": 0.6971936225891113,
+      "char_count": 796
+    },
+    {
+      "text": "soin de nous faire connaître le nom dans un acrostiche placé à la fin de ce chant. On ignore en quelle année Adenès mourut. M. Paulin Paris (ouvr. cit , p. G82) assure que notre poëte se trouvait encore, en 1296, au service du comte de Flandre; mais nous ne savons sur quelles preuves cette opinion est fondée, à moins qu'il n'y ait dans cette indication une erreur typo graphique et qu'il ne faille lire 1276 au lieu de 1296. Quoi qu'il en soit, nous 71 ADENÉS — ADOLPHE DE WALDECK 72 pensons que l'on peut, sans risquer de trop s'éloigner de la vérité, rapporter la mort du ménestrel brabançon à l'une des quinze dernières annees du XIIIe siècle. 11 nous reste d'Adenès quatre grandes compositions épiques : les Enfances 0- gier, Berte aux grans pie's, Buevon de Commarchis et Cléomadès.",
+      "start_char": 13735,
+      "end_char": 14524,
+      "sentences": [
+        "Adenès",
+        "cit",
+        "cit",
+        "cit",
+        "On ignore en quelle année Adenès mourut.",
+        "M. Paulin Paris (ouvr.",
+        "cit",
+        ", p. G82) assure que notre poëte se trouvait encore, en 1296, au service du comte de Flandre;",
+        "mais nous ne savons sur quelles preuves cette opinion est fondée, à moins qu'il n'y ait dans cette indication une erreur typo graphique et qu'il ne faille lire 1276 au lieu de 1296.",
+        "Quoi qu'il en soit, nous 71 ADENÉS —",
+        "ADOLPHE DE WALDECK",
+        "72 pensons que l'on peut, sans risquer de trop s'éloigner de la vérité, rapporter la mort du ménestrel brabançon à l'une des quinze dernières annees du XIIIe siècle.",
+        "11 nous reste d'Adenès quatre grandes compositions épiques : les Enfances 0- gier, Berte aux grans pie's, Buevon de Commarchis et Cléomadès."
+      ],
+      "coherence_score": 0.6141831874847412,
+      "char_count": 789
+    },
+    {
+      "text": "les Enfances 0- gier, Berte aux grans pie's, Buevon de Commarchis et Cléomadès. La deuxième est la seule qui ait été publiée jusqu'à ce jour. Celle des Enfances Ogier, qui com prend au delà de 8,000 vers et que l'on regarde comme le premier ouvrage de notre ménestrel, est, d'après l'analyse qu'en a donnée M. Paulin Paris, une paraphrase un peu traînante, quoique gé néralement versifiée avec élégance , du poëme rude, mais animé, que Raimbert de Paris écrivit, au commencement du XIIIe siècle , sur les aventures de cet Ogier le Danois dont la merveilleuse légende se mêle si étroitement à celle des paladins de Charlemagne. Le deuxième poëme créé par Adenès est Berte aux grans piés.",
+      "start_char": 14445,
+      "end_char": 15131,
+      "sentences": [
+        "Adenès",
+        "La deuxième est la seule qui ait été publiée jusqu'à ce jour.",
+        "Celle des Enfances Ogier, qui com prend au delà de 8,000 vers et que l'on regarde comme le premier ouvrage de notre ménestrel, est, d'après l'analyse qu'en a donnée M. Paulin Paris, une paraphrase un peu traînante, quoique gé néralement versifiée avec élégance , du poëme rude, mais animé, que Raimbert de Paris écrivit, au commencement du XIIIe siècle , sur les aventures de cet Ogier le Danois dont la merveilleuse légende se mêle si étroitement à celle des paladins de Charlemagne.",
+        "Le deuxième poëme créé par Adenès est Berte aux grans piés."
+      ],
+      "coherence_score": 0.6867590546607971,
+      "char_count": 686
+    },
+    {
+      "text": "paladins de Charlemagne. Le deuxième poëme créé par Adenès est Berte aux grans piés. Il a pour sujet la légende de celte Berthe, fille du roi Flore de Hongrie, dont les romanciers du moyen âge ont fait la mère de Char lemagne, soit d'après une chronique pro vençale, inédite encore, mais mentionnée par M. Paulin Paris (Hist. litt, de lα France, t. XX, p. 702), soit d'après la chronique allemande de Weihenstephan que l'on rapporte au XIIIe siècle et que le baron von Arelin nous a fait connaître (Aelteste Sage ueber die Geburt und Ju gend Karls des Grossen) , soit d'après des récits populaires dont Godefroid de Viterbe {Chronic, part. XVII, ap. PISTOU, t. II, p.",
+      "start_char": 15047,
+      "end_char": 15714,
+      "sentences": [
+        "Adenès",
+        "cit",
+        "cit",
+        "cit",
+        "cit",
+        "Le deuxième poëme créé par Adenès est Berte aux grans piés.",
+        "Il a pour sujet la légende de celte Berthe, fille du roi Flore de Hongrie, dont les romanciers du moyen âge ont fait la mère de Char lemagne, soit d'après une chronique pro vençale, inédite encore, mais mentionnée par M. Paulin Paris (Hist.",
+        "litt, de lα France,",
+        "t. XX, p. 702), soit d'après la chronique allemande de Weihenstephan que l'on rapporte au XIIIe siècle et que le baron von Arelin nous a fait connaître (Aelteste",
+        "Sage",
+        "ueber",
+        "die",
+        "Geburt und",
+        "Ju gend",
+        "Karls des Grossen)",
+        ", soit d'après des récits populaires dont Godefroid de Viterbe {Chronic, part.",
+        "XVII, ap."
+      ],
+      "coherence_score": 0.6137562990188599,
+      "char_count": 667
+    },
+    {
+      "text": "populaires dont Godefroid de Viterbe {Chronic, part. XVII, ap. PISTOU, t. II, p. 300) s'était déjà fait l'écho un siècle avant Adenès, et peut-être même antérieurement à la chronique provençale dont il vient d'être parlé (1). Beuvon de Commarchis, qui est la troi sième chanson de notre poëte et que l'on regarde comme la plus faible de ses pro ti) Dans le cours de celle notice , nous avons constamment écrit Berte aux gvans piés par res pect pour l’orthographe des manuscrits existants.",
+      "start_char": 15634,
+      "end_char": 16122,
+      "sentences": [
+        "Adenès",
+        "XVII, ap.",
+        "PISTOU, t. II, p. 300) s'était déjà fait l'écho un siècle avant Adenès, et peut-être même antérieurement à la chronique provençale dont il vient d'être parlé (1).",
+        "Beuvon de Commarchis, qui est la troi sième chanson de notre poëte et que l'on regarde comme la plus faible de ses pro ti) Dans le cours de celle notice",
+        ", nous avons constamment écrit Berte aux gvans piés par res pect pour l’orthographe des manuscrits existants."
+      ],
+      "coherence_score": 0.6604260802268982,
+      "char_count": 488
+    },
+    {
+      "text": "écrit Berte aux gvans piés par res pect pour l’orthographe des manuscrits existants. Mais nous croyons qu'il faut lire Berte an gran pié,conformément à la légende allemande, d'après laquelle la mere de la véritable Berthe (appelée Bertha mit dem grossen Fuss) reconnut sa lille à la différence qu'il y avait entre les deux pieds de la prétendue mère de Charlemagne el conformé-ductions, constitue une simple imitation ou plutôt un simple remaniement du Siége de Barbaslre, l'une des branches du cycle romanesque d'Aimeri de Narbonne et de ses enfants. Enfin, le dernier ouvrage d'Adenès ,c'est le roman de Cléomadès. Il est le plus considérable des écrits de notre ménes trel; car il ne comporte pas moins de 18,844 vers octosyllabiques.",
+      "start_char": 16038,
+      "end_char": 16775,
+      "sentences": [
+        "Adenès",
+        "Mais nous croyons qu'il faut lire Berte an gran pié,conformément à la légende allemande, d'après laquelle la mere de la véritable Berthe (appelée Bertha mit dem grossen Fuss) reconnut sa lille à la différence qu'il y avait entre les deux pieds de la prétendue mère de Charlemagne el conformé-ductions, constitue une simple imitation ou plutôt un simple remaniement du Siége de Barbaslre, l'une des branches du cycle romanesque d'Aimeri de Narbonne et de ses enfants.",
+        "Enfin, le dernier ouvrage d'Adenès",
+        ",c'est le roman de Cléomadès.",
+        "Il est le plus considérable des écrits de notre ménes trel;",
+        "car il ne comporte pas moins de 18,844 vers octosyllabiques."
+      ],
+      "coherence_score": 0.6736608743667603,
+      "char_count": 737
+    },
+    {
+      "text": "de notre ménes trel; car il ne comporte pas moins de 18,844 vers octosyllabiques. La scène se passe sous le règne de Dioclétien et le sujet paraît emprunté aux traditions espagnoles ou mauresques. C'est un roman d'aventures dont celui de Valentin et Orson, si populaire qu'il soit encore aujourd'hui, n'est qu'une contrefaçon grossière, et dont la biblio graphie nous fait connaître plusieurs re productions, en prose française et espa gnole, publiées vers la fin du XVe et au commencement du XVIe siècle. Sansdoute, comme s'exprime le savant éditeur du roman de Berte aux grans piés, le poëme de Cléomadès est trop long pour offrir une lecture constamment attachante ; mais il abonde en traits intéressants pour l'histoire des mœurs contemporaines.",
+      "start_char": 16694,
+      "end_char": 17443,
+      "sentences": [
+        "car il ne comporte pas moins de 18,844 vers octosyllabiques.",
+        "La scène se passe sous le règne de Dioclétien et le sujet paraît emprunté aux traditions espagnoles ou mauresques.",
+        "C'est un roman d'aventures dont celui de Valentin et Orson, si populaire qu'il soit encore aujourd'hui, n'est qu'une contrefaçon grossière, et dont la biblio graphie nous fait connaître plusieurs re productions, en prose française et espa gnole, publiées vers la fin du XVe et au commencement du XVIe siècle.",
+        "Sansdoute, comme s'exprime le savant éditeur du roman de Berte aux grans piés, le poëme de Cléomadès est trop long pour offrir une lecture constamment attachante ;",
+        "mais il abonde en traits intéressants pour l'histoire des mœurs contemporaines."
+      ],
+      "coherence_score": 0.718549370765686,
+      "char_count": 749
+    },
+    {
+      "text": "mais il abonde en traits intéressants pour l'histoire des mœurs contemporaines. Il est précieux pour notre pays à un double titre, d'abord parce qu'il est l'œuvre d'un Brabançon, ensuite parce qu'il nous donne un aperçu des pérégrinations que Gui de Flandre a dû faire dans différen tes parties de l'Italie, en 1270 et en 1271, et qu'il fournit plusieurs détails précieux sur les ducs de Brabant Henri III et Jean Ier. Aussi la commission chargée par l'Académie royale de Belgique de mettre en lumière les grands écrivains nationaux qui se sont exprimés en langue française, a-t-elle décidé que Cléomadès fera partie de cette série de publications, et c'est à l'auteur de la présente notice qu'est dévolu l'honneur de procurer la première édition de cet ouvrage. André Van Hasselt.",
+      "start_char": 17364,
+      "end_char": 18145,
+      "sentences": [
+        "mais il abonde en traits intéressants pour l'histoire des mœurs contemporaines.",
+        "Il est précieux pour notre pays à un double titre, d'abord parce qu'il est l'œuvre d'un Brabançon, ensuite parce qu'il nous donne un aperçu des pérégrinations que Gui de Flandre a dû faire dans différen tes parties de l'Italie, en 1270 et en 1271, et qu'il fournit plusieurs détails précieux sur les ducs de Brabant Henri III et Jean Ier.",
+        "Aussi la commission chargée par l'Académie royale de Belgique de mettre en lumière les grands écrivains nationaux qui se sont exprimés en langue française, a-t-elle décidé que Cléomadès fera partie de cette série de publications, et c'est à l'auteur de la présente notice qu'est dévolu l'honneur de procurer la première édition de cet ouvrage.",
+        "André Van Hasselt."
+      ],
+      "coherence_score": 0.6486531496047974,
+      "char_count": 781
+    },
+    {
+      "text": "dévolu l'honneur de procurer la première édition de cet ouvrage. André Van Hasselt. ADOLPHE DE WALDECK, évêque meni a ce vers de Godefroid de Vilcrbe qui, par lant de Pepin le Bref, dit: Eius sponsa fuit grandis pede nomine Berta. D'ailleurs, celte opinion s'accorde parfaitement avec les Reali di Franria, ou il est dit (lib. VI, cap. Il) : lo vi avviso che Berta ha un pié un pocco maggior dell’ altro, ed e il pie destro. 73 ADOLPHE DE WALDECK — ADORNES li de Liége, 1301. Voir WALDECK ( Adol phe DE.",
+      "start_char": 18062,
+      "end_char": 18565,
+      "sentences": [
+        "ADOLPHE DE WALDECK",
+        "André Van Hasselt.",
+        "ADOLPHE DE WALDECK, évêque meni a ce vers de Godefroid de Vilcrbe qui, par lant de Pepin le Bref, dit: Eius sponsa fuit grandis pede nomine Berta.",
+        "D'ailleurs, celte opinion s'accorde parfaitement avec les Reali di Franria, ou il est dit (lib.",
+        "VI, cap.",
+        "Il) : lo vi avviso",
+        "che Berta ha un pié un pocco maggior dell’ altro, ed e",
+        "il pie destro.",
+        "73",
+        "ADOLPHE DE WALDECK —",
+        "ADORNES li de Liége, 1301.",
+        "Voir",
+        "WALDECK (",
+        "Adol phe DE."
+      ],
+      "coherence_score": 0.6269804835319519,
+      "char_count": 503
+    }
+  ]
+}

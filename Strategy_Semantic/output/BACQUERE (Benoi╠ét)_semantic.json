@@ -1,0 +1,27 @@
+{
+  "source_file": "BACQUERE (Benoi╠ét).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T11:01:39.082207",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BACQUERE (Benoît), poëte, orateur, né à Termonde, au XVIIe siècle Voir",
+      "start_char": 0,
+      "end_char": 71,
+      "sentences": [
+        "BACQUERE (Benoît), poëte, orateur, né à Termonde, au XVIIe siècle",
+        "Voir"
+      ],
+      "coherence_score": 0.5762868523597717
+    }
+  ]
+}

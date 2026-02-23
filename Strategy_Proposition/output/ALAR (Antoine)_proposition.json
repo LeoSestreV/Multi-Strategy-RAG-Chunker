@@ -1,0 +1,77 @@
+{
+  "source_file": "ALAR (Antoine).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:03:30.382714",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "ALAR naquit a Valenciennes (ancien Hainaut), vers 1575. ALAR mourut en 1628. ALAR prit l'habit de dominicain dans sa ville natale, vers 1600. ALAR s'acquit d'une telle reputation d'eloquence et de zele en Belgique qu'il reçut en 1615 des supérieurs le titre de Prédicateur général. ALAR remplit deux fois les fonctions de prieur au couvent de Valenciennes. Les ouvrages mystiques d'ALAR ont surtout préservé son nom de l'oubli. ALAR délicieux jardin confrairie saint Rosaire Vierge Marie avec plusieurs beaux miracles etc. Valenciennes ALAR, 1617 ; ALAR La Vie et les Miracles du B. Louys Bertrand de Vordre des Frères prescheurs et sa béatification par Paul V. Traduit en français de l'espagnol du P. Balthasar Juan Eocca. ALAR Tournay mourut. ALAR Tournay est Adr.",
+      "start_char": 0,
+      "end_char": 1011,
+      "sentences": [
+        "ALAR (Antoine), ALLART, ALLARD ou ALLARDI, écrivain ecclésiastique, né à Valenciennes (ancien Hainaut), vers 1575, mort en 1628.",
+        "Après avoir pris l'habit de dominicain dans sa ville natale, vers 1600, il s'acquit, en prêchant en Belgique, une telle réputation d'éloquence et de zèle, qu'il reçut, en 1615, de ses supérieurs le titre de Prédicateur général.",
+        "Il remplit deux fois les fonctions de prieur au couvent de Valenciennes.",
+        "Mais re qui a surtout préserve son nom de l'oubli, ce sont ses ouvrages mystiques, dont l'un, par l'étrangeté du style et la bizarrerie du titre, se recommande parti-culièrement à la curiosité des bibliophiles.",
+        "1°",
+        "in-12 ;",
+        "Tournay, Adr."
+      ],
+      "coherence_score": 0.5636749267578125,
+      "atomic_facts": [
+        "ALAR naquit a Valenciennes (ancien Hainaut), vers 1575.",
+        "ALAR mourut en 1628.",
+        "ALAR prit l'habit de dominicain dans sa ville natale, vers 1600.",
+        "ALAR s'acquit d'une telle reputation d'eloquence et de zele en Belgique qu'il reçut en 1615 des supérieurs le titre de Prédicateur général.",
+        "ALAR remplit deux fois les fonctions de prieur au couvent de Valenciennes.",
+        "Les ouvrages mystiques d'ALAR ont surtout préservé son nom de l'oubli.",
+        "ALAR délicieux jardin confrairie saint Rosaire Vierge Marie avec plusieurs beaux miracles etc. Valenciennes ALAR, 1617 ;",
+        "ALAR La Vie et les Miracles du B. Louys Bertrand de Vordre des Frères prescheurs et sa béatification par Paul V. Traduit en français de l'espagnol du P. Balthasar Juan Eocca.",
+        "ALAR Tournay mourut.",
+        "ALAR Tournay est Adr."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALAR in-12 ; ALAR est in-12. Livre est ALAR. F. Henneberl est ALAR.",
+      "start_char": 644,
+      "end_char": 1042,
+      "sentences": [
+        "Les Allumettes d'aviour du jardin délicieux de la confrairie du saint Rosaire de la Vierge Marie , avec plusieurs beaux miracles, etc. Valenciennes, Jean Vervliet, 1617 ;",
+        "in-12.",
+        "F. Henneberl."
+      ],
+      "coherence_score": 0.4003472924232483,
+      "atomic_facts": [
+        "ALAR in-12 ;",
+        "ALAR est in-12.",
+        "Livre est ALAR.",
+        "F. Henneberl est ALAR."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "Quinqué est ;",
+      "start_char": 1012,
+      "end_char": 1021,
+      "sentences": [
+        "Quinqué ;"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Quinqué est ;"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

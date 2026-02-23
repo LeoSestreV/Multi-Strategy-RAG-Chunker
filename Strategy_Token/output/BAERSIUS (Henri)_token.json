@@ -1,0 +1,30 @@
+{
+  "source_file": "BAERSIUS (Henri).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T11:03:27.613969",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAERSIUS (Henri), imprimeur, ma thématicien. Louvain, XVIe siècle. Voir",
+      "start_char": 0,
+      "end_char": 71,
+      "sentences": [
+        "BAERSIUS (Henri), imprimeur, ma thématicien.",
+        "Louvain, XVIe siècle.",
+        "Voir"
+      ],
+      "coherence_score": 0.7774962186813354,
+      "token_count": 29
+    }
+  ]
+}

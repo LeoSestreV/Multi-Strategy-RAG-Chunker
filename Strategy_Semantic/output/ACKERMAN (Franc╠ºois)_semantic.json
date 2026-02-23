@@ -1,0 +1,81 @@
+{
+  "source_file": "ACKERMAN (Franc╠ºois).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:13:32.329930",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ACKERMAN (François), homme de guerre, né à Gand vers 1330, mort en 1387. Il était issu d'une famille noble et devint, sous la plume de De Meyere, Franciscus Agricola. Daus la guerre ci vile qu'excitèrent, en Flandre, les excès du comte Louis de Maie et de sa cour, il n'hésita pas à se ranger sous le dra peau de sa ville natale, et il se montra bientôt digne, par ses exploits, d'être compté parmi ses capitaines les plus habiles et les plus valeureux. Aussi Philippe van Artevelde, à peine investi du pouvoir suprême dans la commune, nomma-t-il Ackerman chef du corps des Reisers; fort de trois mille hommes des plus intrépides, que De Meyere et Olivier de Dixmude ont accusés, bien à tort, de brigandage. C'était une colonne mobile de partisans qu'il fallut porter bientôt 15 ACKERMAN 16 à douze mille geus d'armes et qui devait se porter dans la Hesbaye et le Brabant, .pour escorter les vivres que les bourgeois de Liége, de Bruxelles, et surtout de Louvain, tous favorables aux insurgés de Gand, tenaient en réserve pour secourir la ville. L'heureux commandant amena plus de six cents voitures de farine et de froment; et, diplomate intelligent autant que brave général, il obtint, chemin fai sant, de la duchesse de Brabant, une promesse d'intervention près de son beaufrère. Mais le comte ne voulait accorder la paix qu'à des conditions telles qu'au cun homme d'honneur ne pouvait y sou scrire. Il en fut cruellement puni peu après par la honteuse défaite de son ar mée, à Beverholt,et par la prise deBruges, qui en fut la suite. Ackerman rendit en core d'éminents services à cette occasion, et peu s'en fallut lue Louis de Maie luimême ne tombât entre ses mains. Bien que, à l'exception de Termonde et d'Audenarde, la Flandre entière se fût soumise à la commune de Gand, il était facile de prévoir que tôt ou tard, si elle était aban donnée à elle-même, les forces de l'in surrection seraient écrasées par celles du roi de France, qui marchait au secours du comte et de son gendre, le duc de Bour gogne. Ackerman se mit donc volontiers à la tête d'une ambassade pour demander des secours à Richard II, roi d'Angle terre. Cette démarche réussit, et un traité d'alliance était déjà conclu quand on ap prit la mort de Philippe van Artevelde, à la funeste journée de Roosebeke, et la res tauration de l'autorité du comte dans tout le pays, la ville de Gand seule exceptée. Là même, un grand nombre de bour geois pensaient qu'il fallait demander la paix, en obtenant du prince des condi tions moins dures. Ce n'était pas l'opi nion d'Ackerman et du doyen Pierre Vanden Bossche, qui ne jugeaient pas le moment favorable pour négocier et qui comptaient encore sur l'alliance anglaise; et comme ils conservaient tout leur ascen dant sur la multitude, le parti de la ré sistance l'emporta. Ackerman, appelé à la succession de Philippe van Artevelde, se hâta de prouver que les ressources de la commune étaient loin d'être épuisées. Malgré une défense opiniâtre de la gar nison française, il prit d'assaut la place forte d'Ardenbourg, la saccagea entière ment et fit conduire à Gand un butin immense. Moins heureux devant Bruges, que la noblesse défendit avec succès, il prit sa revanche à la bataille de Dunkerque, où ses forces réunies à celles des Anglais firent essuyer une grande défaite à l'armée des princes. Peu après, il se rendit encore maître, par stratagème, de l'importante ville d'Audenarde, si sou vent funeste aux Gantois. Ces succès, mêlés de revers, semblaient devoir perpétuer la guerre civile, quand le comte Louis de Maie, cause première de tant de malheurs, mourut à Saint-Bertin, poignardé, dit-on, par le duc de Berry, le 9 janvier 1384 (n. s.). Cette mort en levait un principal obstacle à la paix, qu'on espérait d'autant plus qu'une trêve venait de se conclure.",
+      "start_char": 0,
+      "end_char": 3787,
+      "sentences": [
+        "ACKERMAN (François), homme de guerre, né à Gand vers 1330, mort en 1387.",
+        "Il était issu d'une famille noble et devint, sous la plume de De Meyere, Franciscus Agricola.",
+        "Daus la guerre",
+        "ci vile qu'excitèrent, en Flandre, les excès du comte Louis de Maie et de sa cour, il n'hésita pas à se ranger sous le dra peau de sa ville natale, et il se montra bientôt digne, par ses exploits, d'être compté parmi ses capitaines les plus habiles et les plus valeureux.",
+        "Aussi Philippe van Artevelde, à peine investi du pouvoir suprême dans la commune, nomma-t-il Ackerman chef du corps des Reisers;",
+        "fort de trois mille hommes des plus intrépides, que De Meyere et Olivier de Dixmude ont accusés, bien à tort, de brigandage.",
+        "C'était une colonne mobile de partisans qu'il fallut porter bientôt 15 ACKERMAN 16 à douze mille geus d'armes et qui devait se porter dans la Hesbaye et le Brabant, .pour escorter les vivres que les bourgeois de Liége, de Bruxelles, et surtout de Louvain, tous favorables aux insurgés de Gand, tenaient en réserve pour secourir la ville.",
+        "L'heureux commandant amena plus de six cents voitures de farine et de froment;",
+        "et, diplomate intelligent autant que brave général, il obtint, chemin fai sant, de la duchesse de Brabant, une promesse d'intervention près de son beaufrère.",
+        "Mais le comte ne voulait accorder la paix qu'à des conditions telles qu'au cun homme d'honneur ne pouvait y sou scrire.",
+        "Il en fut cruellement puni peu après par la honteuse défaite de son ar mée, à Beverholt,et par la prise deBruges, qui en fut la suite.",
+        "Ackerman rendit en core d'éminents services à cette occasion, et peu s'en fallut lue Louis de Maie luimême ne tombât entre ses mains.",
+        "Bien que, à l'exception de Termonde et d'Audenarde, la Flandre entière se fût soumise à la commune de Gand, il était facile de prévoir que tôt ou tard, si elle était aban donnée à elle-même, les forces de l'in surrection seraient écrasées par celles du roi de France, qui marchait au secours du comte et de son gendre, le duc de Bour gogne.",
+        "Ackerman se mit donc volontiers à la tête d'une ambassade pour demander des secours à Richard II, roi d'Angle terre.",
+        "Cette démarche réussit, et un traité d'alliance était déjà conclu quand on ap prit la mort de Philippe van Artevelde, à la funeste journée de Roosebeke, et la res tauration de l'autorité du comte dans tout le pays, la ville de Gand seule exceptée.",
+        "Là même, un grand nombre de bour geois pensaient qu'il fallait demander la paix, en obtenant du prince des condi tions moins dures.",
+        "Ce n'était pas l'opi nion d'Ackerman et du doyen Pierre Vanden Bossche, qui ne jugeaient pas le moment favorable pour négocier et qui comptaient encore sur l'alliance anglaise;",
+        "et comme ils conservaient tout leur ascen dant sur la multitude, le parti de la ré sistance l'emporta.",
+        "Ackerman, appelé à la succession de Philippe van Artevelde, se hâta de prouver que les ressources de la commune étaient loin d'être épuisées.",
+        "Malgré une défense opiniâtre de la gar nison française, il prit d'assaut la place forte d'Ardenbourg, la saccagea entière ment et fit conduire à Gand un butin immense.",
+        "Moins heureux devant Bruges, que la noblesse défendit avec succès, il prit sa revanche à la bataille de Dunkerque, où ses forces réunies à celles des Anglais firent essuyer une grande défaite à l'armée des princes.",
+        "Peu après, il se rendit encore maître, par stratagème, de l'importante ville d'Audenarde, si sou vent funeste aux Gantois.",
+        "Ces succès, mêlés de revers, semblaient devoir perpétuer la guerre civile, quand le comte Louis de Maie, cause première de tant de malheurs, mourut à Saint-Bertin, poignardé, dit-on, par le duc de Berry, le 9 janvier 1384 (n. s.).",
+        "Cette mort en levait un principal obstacle à la paix, qu'on espérait d'autant plus qu'une trêve venait de se conclure."
+      ],
+      "coherence_score": 0.6897953152656555
+    },
+    {
+      "text": "Mais les hostilités recommencèrent par le fait du seigneur d'Escornaix, qui surprit Audenarde, dont la garnison était affaiblie et moins sur ses gardes par suite même de l'armistice. Ackerman , profondément irrité de cet af front, prit une vengeance éclatante. Ayant appris que le gouverneur de Damme et ses principaux officiers s'étaient rendus à Bruges, le chef gantois marcha préci pitamment sur la première de ces villes et s'en empara de nuit par escalade. Il y trouva sept dames de haut rang, venues pour rendre visite à l'épouse du comman dant absent ; le vainqueur les invita à un festin somptueux, et les voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il, mais jamais » aux femmes, et bien que vos chevaliers » aient indignement traité les nôtres, » j'aurai autant d'égards pour vous que « si vous étiez mes propres filles. Il tint parole, et par ce procédé, si rare alors, il se fit beaucoup d'amis dans la noblesse. Cependant la prise d'une ville aussi importante que Damme avait porté le trouble dans le camp ennemi, et Ac kerman, qui s'y était enfermé avec quinze cents hommes d'élite, se vit bientôt assié gé par une armée de cent mille hommes commandés par Charles VI. Pendant six semaines, les attaques se multiplièrent 17 ACKERMAN — ADALBAUD 18 jour et nuit avec*une violence toujours croissante, sans ébranler la fermeté des Gantois et non sans grandes pertes pour les assiégeants. Cependant, le secours promis par les Anglais ne se montrait pas, les munitions de guerre s'épui saient, les vivres et l'eau potable sur tout manquaient dans la place. Le vail lant capitaine dut songer à faire sa retraite et l'effectua si heureusement qu'il ramena, presque sans perte, sa troupe à Gand, où il fut reçu avec les plus vives acclamations. L'armée royale se vengea comme se vengent les lâches : elle dévasta, par le fer et le feu, les cantons paisibles des Quatre-Métiers, et reprit en suite le chemin de la Prance, sans même oser paraître sous les murs de Gand. Le duc de Bourgogne commença, dès lors, à comprendre que ce n'était pas la force qui pouvait soumettre la puis sante commune, et prêta plus volontiers l'oreille aux conseils du chevalier de Heyle, homme généralement considéré à Gand et qui n'avait rien tant à cœur que de procurer une paix durable à sa patrie. Suivant le désir du duc lui-même, le chevalier se rendit d'abord près d'Ackerman, qui se tenait au château de Gavre et sous le sceau du secret, il lui communiqua son projet de pacification. Après s'être recueilli un instant, l'illustre guerrier répondit : » Là où Monseigneur de Bour- » gogne voudra tout pardonner et la bonne » ville de Gand tenir en ses franchises, je » ne seroi jà rebelle, mais diligent grande- » ment de venir à paix. » Il fut en effet un membre influent de la deputation qui se rendit à Tournai et y négocia le traité de paix signé le 18 décembre 1385, aux conditions les plus honorables pour les Gantois. Ackerman revint à Gand sans crainte, mais il refusa une place à la cour ou un emploi à l'armée que lui offrit Phi lippe le Hardi, résolu qu'il était de passer le reste de ses jours dans le calme de la vie privée. Deux ans après, comme il se rendait, le 22 juillet, à l'abbaye de Saint-Pierre, il fut assassiné par un fils naturel du sire d'IIerzeele, qui lui impu tait la mort de son père. Ainsi tomba sous la dague d'un vil meurtrier ce grand citoyen, que les historiens attachés au parti du comte proclament eux-mêmes un homme de bien, chaste et humain, aussi sage au conseil que redoutable à la guerre. J.-J. De Smet",
+      "start_char": 3788,
+      "end_char": 7356,
+      "sentences": [
+        "Mais les hostilités recommencèrent par le fait du seigneur d'Escornaix, qui surprit Audenarde, dont la garnison était affaiblie et moins sur ses gardes par suite même de l'armistice.",
+        "Ackerman",
+        ", profondément irrité de cet af front, prit une vengeance éclatante.",
+        "Ayant appris que le gouverneur de Damme et ses principaux officiers s'étaient rendus à Bruges, le chef gantois marcha préci pitamment sur la première de ces villes et s'en empara de nuit par escalade.",
+        "Il y trouva sept dames de haut rang, venues pour rendre visite à l'épouse du comman dant absent ;",
+        "le vainqueur les invita à un festin somptueux, et les voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il, mais jamais » aux femmes, et bien que vos chevaliers » aient indignement traité les nôtres, » j'aurai autant d'égards pour vous que « si vous étiez mes propres filles.",
+        "Il tint parole, et par ce procédé, si rare alors, il se fit beaucoup d'amis dans la noblesse.",
+        "Cependant la prise d'une ville aussi importante que Damme avait porté le trouble dans le camp ennemi, et Ac kerman, qui s'y était enfermé avec quinze cents hommes d'élite, se vit bientôt assié gé par une armée de cent mille hommes commandés par Charles VI.",
+        "Pendant six semaines, les attaques se multiplièrent 17 ACKERMAN —",
+        "ADALBAUD 18 jour et nuit avec*une violence toujours croissante,",
+        "sans ébranler la fermeté des Gantois et non sans grandes pertes pour les assiégeants.",
+        "Cependant, le secours promis par les Anglais ne se montrait pas, les munitions de guerre s'épui saient, les vivres et l'eau potable sur tout manquaient dans la place.",
+        "Le vail lant capitaine dut songer à faire sa retraite et l'effectua si heureusement qu'il ramena, presque sans perte, sa troupe à Gand, où il fut reçu avec les plus vives acclamations.",
+        "L'armée royale se vengea comme se vengent les lâches : elle dévasta, par le fer et le feu, les cantons paisibles des Quatre-Métiers, et reprit en suite le chemin de la Prance, sans même oser paraître sous les murs de Gand.",
+        "Le duc de Bourgogne commença, dès lors, à comprendre que ce n'était pas la force qui pouvait soumettre la puis sante commune, et prêta plus volontiers l'oreille aux conseils du chevalier de Heyle, homme généralement considéré à Gand et qui n'avait rien tant à cœur que de procurer une paix durable à sa patrie.",
+        "Suivant le désir du duc lui-même, le chevalier se rendit d'abord près d'Ackerman, qui se tenait au château de Gavre et sous le sceau du secret, il lui communiqua son projet de pacification.",
+        "Après s'être recueilli un instant, l'illustre guerrier répondit : »",
+        "Là où Monseigneur de Bour- » gogne voudra tout pardonner et la bonne » ville de Gand tenir en ses franchises, je » ne seroi jà rebelle, mais diligent grande- » ment de venir à paix. »",
+        "Il fut en effet un membre influent de la deputation qui se rendit à Tournai et y négocia le traité de paix signé le 18 décembre 1385, aux conditions les plus honorables pour les Gantois.",
+        "Ackerman revint à Gand sans crainte, mais il refusa une place à la cour ou un emploi à l'armée que lui offrit Phi lippe le Hardi, résolu qu'il était de passer le reste de ses jours dans le calme de la vie privée.",
+        "Deux ans après, comme il se rendait, le 22 juillet, à l'abbaye de Saint-Pierre, il fut assassiné par un fils naturel du sire d'IIerzeele, qui lui impu tait la mort de son père.",
+        "Ainsi tomba sous la dague d'un vil meurtrier ce grand citoyen, que les historiens attachés au parti du comte proclament eux-mêmes un homme de bien, chaste et humain, aussi sage au conseil que redoutable à la guerre.",
+        "J.-J.",
+        "De Smet"
+      ],
+      "coherence_score": 0.699250340461731
+    }
+  ]
+}

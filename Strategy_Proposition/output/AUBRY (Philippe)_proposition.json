@@ -1,0 +1,410 @@
+{
+  "source_file": "AUBRY (Philippe).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:05:43.386342",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 18,
+  "chunks": [
+    {
+      "text": "AUBRY (Philippe) was born in 1740, at Bellevaux, near Bouillon. AUBRY descended from jacobites refugees, of Irish origin. La réunion du duché de Bouillon à la république française, en 1795, plaça le curé Aubry dans une position délicate. AUBRY écrivit des mémoires pour satisfaire au ... AUBRY envoya à la Société d'agriculture de Paris un aperçu des progrès que cet art avait réalisés depuis cinquante ans dans le pays qu'il habitait (1808). AUBRY donna à une société des renseignements sur les variétés de pommes de terre cultivées dans un départeament des Ardennes et dans celui des Forêts. En 1812, AUBRY donna à la même compagnie des renseignements. AUBRY donna à la compagnie des renseignements sur les variétés de pommes de terre cultivées dans ledéparteament des Ardennes et dans celui des Forêts. Ces modestes élucubrations prouvent une parfaite connaissance du pays. AUBRY a des élucubrations qui prouvent une parfaite connaissance du pays.",
+      "start_char": 0,
+      "end_char": 1759,
+      "sentences": [
+        "AUBRY (Philippe)naquit en 1740, à Bellevaux, près de Bouillon.",
+        "Il descendait de jacobites réfugiés, d'origine irlandaise.",
+        "La réunion du duché de Bouillon à la république française, en 1795, plaça le curé Aubry dans une position délicate.",
+        "Outre des mémoires écrits pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux, sur les défrichements, sur le .",
+        "droit de vain« pâture, il envoya à la Société d'agriculture de Paris un aperçu des progrès que cet art avait réalisés depuis cinquante ans dans le pays qu'il habitait (1808).",
+        "En 1812, il donna à la même compagnie des renseignements sur les variétés de pommes de terre cultivées dans ledéparteraentdes Ardennes et dans celui des Forêts.",
+        "Ces modestes élucubrations prouvent une parfaite connaissance du pays,une entente remarquable de l'économie rurale."
+      ],
+      "coherence_score": 0.6502113342285156,
+      "atomic_facts": [
+        "AUBRY (Philippe) was born in 1740, at Bellevaux, near Bouillon.",
+        "AUBRY descended from jacobites refugees, of Irish origin.",
+        "La réunion du duché de Bouillon à la république française, en 1795, plaça le curé Aubry dans une position délicate.",
+        "AUBRY écrivit des mémoires pour satisfaire au ...",
+        "AUBRY envoya à la Société d'agriculture de Paris un aperçu des progrès que cet art avait réalisés depuis cinquante ans dans le pays qu'il habitait (1808).",
+        "AUBRY donna à une société des renseignements sur les variétés de pommes de terre cultivées dans un départeament des Ardennes et dans celui des Forêts.",
+        "En 1812, AUBRY donna à la même compagnie des renseignements.",
+        "AUBRY donna à la compagnie des renseignements sur les variétés de pommes de terre cultivées dans ledéparteament des Ardennes et dans celui des Forêts.",
+        "Ces modestes élucubrations prouvent une parfaite connaissance du pays.",
+        "AUBRY a des élucubrations qui prouvent une parfaite connaissance du pays."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "At the age of 27, AUBRY replaced his uncle in the cauldron of his native village.",
+      "start_char": 122,
+      "end_char": 192,
+      "sentences": [
+        "A vingt-sept ans, il remplaçason oncle à la cuve de son village natal."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "At the age of 27, AUBRY replaced his uncle in the cauldron of his native village."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "The young priest had already involved himself in the movement that was agitating the public opinion at that time in favor of the lower clergy with portion congruous (1765)",
+      "start_char": 193,
+      "end_char": 343,
+      "sentences": [
+        "Le jeune prêtre s'était déjà mêlé au mouvement dont était agitée à cette époque l'o- pinion publique en faveur du bas clergé à portion congrue (1765);"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "The young priest had already involved himself in the movement that was agitating the public opinion at that time in favor of the lower clergy with portion congruous (1765)"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AUBRY n'avait pas intérêt à une répartition plus équitable des richesses ecclésiastiques. Ce même esprit de justice AUBRY guida dans un procès qu'il fit aux moines de Saint-Hubert, propriétaires des deux tiers de la commune, pour les forcer d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787). AUBRY fallait-il prêter serment au pouvoir révolutionnaire? AUBRY se distingua de presque tous ses confrères en jurant obéissance aux lois nouvelles. AUBRY avait une droiture de sens et une indépendance courageuse. AUBRY aimait à consacrer de courts loisirs à des travaux littéraires. AUBRY écrivit des mémoires pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux. AUBRY écrivit des mémoires pour satisfaire aux enquêtes du gouvernement français sur les défrichements. Aubry est encore auteur.",
+      "start_char": 344,
+      "end_char": 1825,
+      "sentences": [
+        "quoique, personnellement, il n'eût pas intérêt à une répartition plus équitable des richesses ecclésiastiques.",
+        "Ce même esprit de justice",
+        "le guida dans un procès qu'il fit aux moines de Saint-Hubert, propriétaires des deux tiers de la commune, pour les forcer d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787).",
+        "Fallait-il prêter serment au pouvoir révolutionnaire?",
+        "Avec une droiture de sens et une indépendance courageuse, rares de tout temps, mais surtout à cette époque, Philippe Aubry se distingua de presque tous ses confrères en jurant obéissance aux lois nouvelles.",
+        "Ce digne prêtre aimait à consacrer de courts loisirs à des travaux littéraires.",
+        "Outre des mémoires écrits pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux, sur les défrichements, sur le .",
+        "Aubry est encore auteur â'Observations sur Vldstoire de Bouillon."
+      ],
+      "coherence_score": 0.6660137176513672,
+      "atomic_facts": [
+        "AUBRY n'avait pas intérêt à une répartition plus équitable des richesses ecclésiastiques.",
+        "Ce même esprit de justice",
+        "AUBRY guida dans un procès qu'il fit aux moines de Saint-Hubert, propriétaires des deux tiers de la commune, pour les forcer d'entretenir son église, comme leurs titres de propriété les y obligeaient (1785-1787).",
+        "AUBRY fallait-il prêter serment au pouvoir révolutionnaire?",
+        "AUBRY se distingua de presque tous ses confrères en jurant obéissance aux lois nouvelles.",
+        "AUBRY avait une droiture de sens et une indépendance courageuse.",
+        "AUBRY aimait à consacrer de courts loisirs à des travaux littéraires.",
+        "AUBRY écrivit des mémoires pour satisfaire à des enquêtes du gouvernement français sur l'utilité du partage des biens communaux.",
+        "AUBRY écrivit des mémoires pour satisfaire aux enquêtes du gouvernement français sur les défrichements.",
+        "Aubry est encore auteur."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUBRY est encore un auteur. AUBRY a été imprimé de tout cela. La crudition, qui n'était que un délassement pour AUBRY, ne l'a jamais fait oublier la charité. Dès l'apparition de la vaccine, AUBRY s'est chargé gratuitement d'appliquer autour de lui cette utile découverte. AUBRY a compris sur-le-champ tout le prix de cette découverte, ce qui dénote un esprit exempt de routine. AUBRY a mérité ainsi la médaille d'or, qui lui fut décernée par le roi Guillaume en 1824. AUBRY s'éteignit doucement en 1829, entouré des regrets de ses paroissiens. AUBRY avait soixante-deux ans de ministère. AUBRY avait quatre-vingt-neuf ans d'existence. F. Henneberl. AUBRY vivait au XIIIe siècle.",
+      "start_char": 1760,
+      "end_char": 2514,
+      "sentences": [
+        "Aubry est encore auteur â'Observations sur Vldstoire de Bouillon.",
+        "Eicn de tout cela n'a été imprimé.",
+        "L'crudition, qui n'était pour lui qu'un délassement, ne lui fit jamais oublier la charité.",
+        "Dès l'apparition de la vaccine, il se chargea gratuitement d'appliquer autour de lui cetteutile découverte, dont il avait compris sur-le-champ tout le prix, ce qui dénote un esprit exempt de routine.",
+        "Il mérita ainsi la médaille d'or, qui lui fut décernée par le roi Guillaume en 1824.",
+        "Le bon curé s'éteignit doucement en 1829, entouré des regrets de ses paroissiens.",
+        "Il avait soixante-deux ans de ministère, et quatre-vingt-neuf ans d'existence.",
+        "F. Henneberl.",
+        "AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle."
+      ],
+      "coherence_score": 0.7004515528678894,
+      "atomic_facts": [
+        "AUBRY est encore un auteur.",
+        "AUBRY a été imprimé de tout cela.",
+        "La crudition, qui n'était que un délassement pour AUBRY, ne l'a jamais fait oublier la charité.",
+        "Dès l'apparition de la vaccine, AUBRY s'est chargé gratuitement d'appliquer autour de lui cette utile découverte. AUBRY a compris sur-le-champ tout le prix de cette découverte, ce qui dénote un esprit exempt de routine.",
+        "AUBRY a mérité ainsi la médaille d'or, qui lui fut décernée par le roi Guillaume en 1824.",
+        "AUBRY s'éteignit doucement en 1829, entouré des regrets de ses paroissiens.",
+        "AUBRY avait soixante-deux ans de ministère.",
+        "AUBRY avait quatre-vingt-neuf ans d'existence.",
+        "F. Henneberl.",
+        "AUBRY vivait au XIIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ozeray, Gazette des miles, 15 fév.",
+      "start_char": 2411,
+      "end_char": 2445,
+      "sentences": [
+        "Ozeray, Gazette des miles, 15 fév."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Ozeray, Gazette des miles, 15 fév."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AUCHY (Michel D') seigneur du Mesnil était vivant au XIIIe siècle. M. Dinaux est porté à croire que AUBRY était fils de Pierre du Mesnil qui suivit Philippe d'Alsace en Palestine et qui, à la journée de Bouvines, partagea la captivité de Ferrand de Portugal. Quoi qu'il en soit, AUBRY occupait un rang distingué parmi les chevaliers qui ne dédaignaient pas de lutter avec les trouvères dans l'art de composer des dits et des chansons. AUBRY enjoyed great influence at the court of Gui de Dampierre. AUBRY was one of the cautions designated by this prince, when his disagreement with Béatrice de Courtrai was submitted to the arbitrage of Charles d'Anjou. Charles d'Anjou arbitrated AUBRY's disagreement with Béatrice de Courtrai. In 1275, Gui de Dampierre gave several féodales rentes to AUBRY, notably on the espier of Cassel. AUBRY remplit des missions importantes en Angleterre et fut, lors du traité conclu à Montreuil entre Gui et Edouard 1er, l'un des pièges qui se constituèrent prisonniers pour garantir l'exécution des engagements imposés au comte de Flandre. Il faut-il Apres avoir rappelé ces titres de AUBRY à l'estime de ses contemporains, reproduire une anecdote rapportee par M. Dinaux?",
+      "start_char": 2452,
+      "end_char": 3820,
+      "sentences": [
+        "AUCHY (Michel D'), seigneur du Mesnil, vivait au XIIIe siècle.",
+        "M. Dinaux est porté à croire qu'il était fils de Pierre du Mesnil qui suivit Philippe d'Alsace en Palestine et qui, à la journée de Bouvines, partagea la captivité de Ferrand de Portugal.",
+        "Quoi qu'il en soit, il occupa un rang distingué parmi les chevaliers qui ne dédaignaient pas de lutter avec les trouvères dans l'art de composer des dits et des chansons.",
+        "Michel d'Auchy jouissait d'une grande influence à la cour de Gui de Dampierre.",
+        "Il fut l'une des cautions désignées par ce prince, lorsque son différend avec Béatrice de Courtrai fut soumis à l'arbitrage de Charles d'Anjou.",
+        "En 1275, Gui de Dampierre lui donna plusieurs rentes féodales, notamment sur l'espier de Cassel.",
+        "Des documents officiels nous apprennent que Michel d'Auchy remplit des missions importantes en Angleterre et fut, lors du traité conclu à Montreuil entre Gui et Edouard 1er, l'un des pièges qui se constituèrent prisonniers pour garantir l'exécution des engagements imposés au comte de Flandre.",
+        "Faut-il,",
+        "après avoir rappelé ces titres de Michel d'Auchy à l'estime de ses contemporains, reproduire une anecdote rapportée par M. Dinaux?"
+      ],
+      "coherence_score": 0.6551233530044556,
+      "atomic_facts": [
+        "AUCHY (Michel D') seigneur du Mesnil était vivant au XIIIe siècle.",
+        "M. Dinaux est porté à croire que AUBRY était fils de Pierre du Mesnil qui suivit Philippe d'Alsace en Palestine et qui, à la journée de Bouvines, partagea la captivité de Ferrand de Portugal.",
+        "Quoi qu'il en soit, AUBRY occupait un rang distingué parmi les chevaliers qui ne dédaignaient pas de lutter avec les trouvères dans l'art de composer des dits et des chansons.",
+        "AUBRY enjoyed great influence at the court of Gui de Dampierre.",
+        "AUBRY was one of the cautions designated by this prince, when his disagreement with Béatrice de Courtrai was submitted to the arbitrage of Charles d'Anjou.",
+        "Charles d'Anjou arbitrated AUBRY's disagreement with Béatrice de Courtrai.",
+        "In 1275, Gui de Dampierre gave several féodales rentes to AUBRY, notably on the espier of Cassel.",
+        "AUBRY remplit des missions importantes en Angleterre et fut, lors du traité conclu à Montreuil entre Gui et Edouard 1er, l'un des pièges qui se constituèrent prisonniers pour garantir l'exécution des engagements imposés au comte de Flandre.",
+        "Apres avoir rappelé ces titres de AUBRY à l'estime de ses contemporains, reproduire une anecdote rapportee par M. Dinaux?"
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "AUBRY's manuscript of poésies which existed in Douai some years ago, is not found anymore, and his works are known only by the modern translation of a single song. Quesncs de Béthune planted the lily of Flanders on the walls of Constantinople, while AUBRY only thought about singing his loves or those of others. Did AUBRY belong to Artois, and, as it was thought, to the city itself of Arras? Some Flemish words mixed in his language allow him to be traced higher towards the north. AUBRY's compositions are dedicated to the seigneur de Nesle, and a châtelain of Bruges, at that time, named himself Jean de Nesle. The best critics agree to salute in AUBRY one of the princes of lyric poetry in the Middle Ages. It can even be attributed to AUBRY the invention of the romance. Indeed, a part of AUBRY's poems stands out for the use of a refrain, which closes each couplet, without generally undergoing any variation. AUBRY chanta ces romances et on a conservé la musique de quelques-unes d'entre elles. Ces romances constituent le plus précieux fleuron de AUBRY couronne poétique.",
+      "start_char": 2874,
+      "end_char": 6407,
+      "sentences": [
+        "Malheureusement, le manuscrit de ses poésies qui existait à Douai, il y a quelques années, ne se retrouve plus, et l'on ne connaît ses œuvres que par la traduction moderne d'une seule chanson.",
+        "Tandis que son confrère en poésie, Quesncs de Béthune, plantait l'éteudard de Flandre sur les murs de Constantinople, Audefroy ne songeait qu'à chanter ses amours ou celles d'autrui.",
+        "Appartenait-il à l'Artois, et, comme on l'a pensé, à la ville même d'Arras ?",
+        "Quelques mots flamands mêlés à son langage autorisent à le faire remonter plus haut vers le nord.",
+        "Il faut noter encore que plusieurs de ses compositions sont dédiées au seigneur de Nesle, et qu'un châtelain de Bruges, à cette époque, s'est nommé Jean de Nesle.",
+        "Les meilleurs critiques sont d'accord pour saluer en lui un des princes de la poésie lyrique au moyen âge.",
+        "On peut même lui attribuer l'invention de la romance.",
+        "En effet, une partie de ses poésies se signale par l'usage d'un refrain, qui vient clore chaque couplet, sans subir, en général, aucune variation.",
+        "Ces romances se chantaient : on a conservé la musique de quelques - unes d'entre elles.",
+        "Elles constituent le plus précieux fleuron de sa couronne poétique, Ce sontde courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs."
+      ],
+      "coherence_score": 0.7133582830429077,
+      "atomic_facts": [
+        "AUBRY's manuscript of poésies which existed in Douai some years ago, is not found anymore, and his works are known only by the modern translation of a single song.",
+        "Quesncs de Béthune planted the lily of Flanders on the walls of Constantinople, while AUBRY only thought about singing his loves or those of others.",
+        "Did AUBRY belong to Artois, and, as it was thought, to the city itself of Arras?",
+        "Some Flemish words mixed in his language allow him to be traced higher towards the north.",
+        "AUBRY's compositions are dedicated to the seigneur de Nesle, and a châtelain of Bruges, at that time, named himself Jean de Nesle.",
+        "The best critics agree to salute in AUBRY one of the princes of lyric poetry in the Middle Ages.",
+        "It can even be attributed to AUBRY the invention of the romance.",
+        "Indeed, a part of AUBRY's poems stands out for the use of a refrain, which closes each couplet, without generally undergoing any variation.",
+        "AUBRY chanta ces romances et on a conservé la musique de quelques-unes d'entre elles.",
+        "Ces romances constituent le plus précieux fleuron de AUBRY couronne poétique."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUBRY aurait enlevé une châtelaine du Hainaut, la daine dé Maing. AUBRY fut poursuivi par l'époux outragé et atteint près de Verberie. AUBRY se serait vu réduit, après avoir compromis son honneur, à verser son sang. Un profond remords se serait réveillé chez AUBRY et les deux coupables. La dame de AUCHY était AUBRY. AUDEFROY LE BASTARD était autre personne que AUBRY. AUBRY se serait retirée dans un monastère pour y finir ses jours dans la pénitence, et le sire du Mesnil aurait entrepris un voyage d'expiation en terresainte. Ce récit paraît peu digne de foi pour AUBRY. Le 6 novembre 1288, AUBRY dicta son testament et lègue trois cents livres à son fils ou au chevalier qui acquittera le vœu d'un pèlerinage outre mer, qu'il n'a pu faire lui-même, et il y nomme non-seulement sa sœur Isabelle et sa mère Flandrine, mais aussi sa femme Marguerite. Gui de Dampierre, en témoignage de son affection pour AUBRY.",
+      "start_char": 3821,
+      "end_char": 4760,
+      "sentences": [
+        "Michel d'Auchy aurait enlevé une châtelaine du Hainaut, la daine dé Maing.",
+        "Poursuivi par l'époux outragé et atteiut près de Verberie, il se serait vu réduit, après avoir compromis son honneur, à verser son sang, et dès lors un profond remords se serait réveillé chez les deux coupables.",
+        "La dame de333 AUCHY",
+        "- AUDEFROY LE BASTARD",
+        "Maing se serait retirée dans un monastère pour y finir ses jours dans la pénitence, et le sire du Mesnil aurait entrepris un voyage d'expiation en terresainte.",
+        "Ce récit paraît peu digne de foi.",
+        "En effet, dans son testament dicté le 6 novembre 1288 (le jour même de sa mort, selon M. Dinaux), Michel d'Auchy lègue trois cents livres à son fils ou au chevalier qui acquittera le vœu d'un pèlerinage outre mer, qu'il n'a pu faire luimême, et il y nomme non-seulement sa sœur Isabelle et sa mère Flandrine, mais aussi sa femme Marguerite.",
+        "Gui de Dampierre, en témoignage de son affection pour Michel d'Auchy"
+      ],
+      "coherence_score": 0.6247512698173523,
+      "atomic_facts": [
+        "AUBRY aurait enlevé une châtelaine du Hainaut, la daine dé Maing.",
+        "AUBRY fut poursuivi par l'époux outragé et atteint près de Verberie.",
+        "AUBRY se serait vu réduit, après avoir compromis son honneur, à verser son sang.",
+        "Un profond remords se serait réveillé chez AUBRY et les deux coupables.",
+        "La dame de AUCHY était AUBRY.",
+        "AUDEFROY LE BASTARD était autre personne que AUBRY.",
+        "AUBRY se serait retirée dans un monastère pour y finir ses jours dans la pénitence, et le sire du Mesnil aurait entrepris un voyage d'expiation en terresainte.",
+        "Ce récit paraît peu digne de foi pour AUBRY.",
+        "Le 6 novembre 1288, AUBRY dicta son testament et lègue trois cents livres à son fils ou au chevalier qui acquittera le vœu d'un pèlerinage outre mer, qu'il n'a pu faire lui-même, et il y nomme non-seulement sa sœur Isabelle et sa mère Flandrine, mais aussi sa femme Marguerite.",
+        "Gui de Dampierre, en témoignage de son affection pour AUBRY."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUBRY fit apposer son sceau sur l'acte de ses dernières volontés. AUDEFROY LE BASTARD, trouvère au XIIIe siècle, est né en Artois ou en Flandre et est AUBRY. Durant l'époque du moyen âge, où la chevalerie jetait le plus grand éclat,on ne croyait pas déroger en s'adonnant aux Muses : et c'est parmi les plus vaillants hommes d'armes que AUBRY rencontre les meilleurs trouvères. Elles sont des courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs. Ces cinq romances ont été publiées par Legrand d'Aussy. Elles ont également été publiées par M. Paulin Paris. Ce sont Bêle Isabeaus qui ont été publiées. Bêle Idoine ont également été publiées. Argentine ont également été publiées. Bêle Emmelos ont également été publiées.",
+      "start_char": 4760,
+      "end_char": 6574,
+      "sentences": [
+        ", fit apposer son sceau sur l'acte de ses dernières volontés.",
+        "AUDEFROY LE BASTARD, trouvère au XIIIe siècle, né en Artois ou en Flandre.",
+        "A l'époque du moyeu âge, où la chevalerie jetait le plus grand éclat,on ne croyait pas déroger en s'adonnant aux Muses : et c'est parmi les plus vaillants hommes d'armes qu'on rencontre les meilleurs trouvères.",
+        "Elles constituent le plus précieux fleuron de sa couronne poétique, Ce sontde courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs.",
+        "Cinq d'entre elles ont été publiées : d'abord par Legrand d'Aussy, puis par M. Paulin Paris.",
+        "Ce sont : Bêle Isabeaus, Bêle Idoine, Argentine, Bêle Emmelos, Béa- Iris."
+      ],
+      "coherence_score": 0.7160585522651672,
+      "atomic_facts": [
+        "AUBRY fit apposer son sceau sur l'acte de ses dernières volontés.",
+        "AUDEFROY LE BASTARD, trouvère au XIIIe siècle, est né en Artois ou en Flandre et est AUBRY.",
+        "Durant l'époque du moyen âge, où la chevalerie jetait le plus grand éclat,on ne croyait pas déroger en s'adonnant aux Muses : et c'est parmi les plus vaillants hommes d'armes que AUBRY rencontre les meilleurs trouvères.",
+        "Elles sont des courtes épopées, pleines de couleur et d'émotion : rien ne nous introduit mieux dans la vie de ces temps à demi barbares, où la délicatesse des sentiments côtoie si souvent la rudesse des mœurs.",
+        "Ces cinq romances ont été publiées par Legrand d'Aussy.",
+        "Elles ont également été publiées par M. Paulin Paris.",
+        "Ce sont Bêle Isabeaus qui ont été publiées.",
+        "Bêle Idoine ont également été publiées.",
+        "Argentine ont également été publiées.",
+        "Bêle Emmelos ont également été publiées."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Kervyn üe Lellenhove est AUBRY. AUBRY Diex etc. Le tournoi veinqui, la pucèle a conquise, Kl li rois li donna, AUBRY l'a à femme pri-c, El sa terre l'emporte, à haute liouor l'a mise.clc. Nous admirerons en passant avec quelle aisance le poëte manie l'alexandrin, ce vers. vers ceci si peu usité jusqu'à la renaissance. AUBRY peut-on rien trouver dp mieux coupé et de plus harmonieux que la première strophe d'Argentine : Au novel lems pascour que florist l'aubespine, Espuusu li cuens Guis la bien fuilc Argentine. AUBRY furent bonemest, bras à bras, souz courtine Que six biaus fils en ot. AUBRY puis l'aubry munslra haïne, l'our ce que inieus amoit sa pucèle Sabine. Qui convent a a mal mari Souvent s'en part ù euer AUBRY marri. The lyricism of love in AUBRY's songs is a bit monotonous.",
+      "start_char": 4822,
+      "end_char": 8327,
+      "sentences": [
+        "Kervyn üe Lellenhove.",
+        "Hé Diex! etc.",
+        "Tout le tournoi veinqui, la pucèle a conquise, Kl li rois li donna, si l'a à femme pri-c, El sa terre l'emporte, à haute liouor l'a mise.clc.",
+        "Nous admirerons en passant avec quelle aisance le poëte manie l'alexandrin, ce.",
+        "vers si peu usité jusqu'à la renaissance.",
+        "Peut-on rien trouver dp mieux coupé et de plus harmonieux que la première strophe d'Argentine : Au novel lems pascour que florist l'aubespine, Espuusu li cuens Guis la bien fuilc Argentine.",
+        "Tans furent bonemest, bras à bras, souz courtine Que six biaus fils en ot.",
+        "Puis li munslra haïne, l'our ce que inieus amoit sa pucèle Sabine.",
+        "Qui convent a a mal mari Souvent s'en part ù euer marri.",
+        "Leur lyrisme amoureux est un peu monotone."
+      ],
+      "coherence_score": 0.6556505560874939,
+      "atomic_facts": [
+        "Kervyn üe Lellenhove est AUBRY.",
+        "AUBRY Diex etc.",
+        "Le tournoi veinqui, la pucèle a conquise, Kl li rois li donna, AUBRY l'a à femme pri-c, El sa terre l'emporte, à haute liouor l'a mise.clc.",
+        "Nous admirerons en passant avec quelle aisance le poëte manie l'alexandrin, ce vers.",
+        "vers ceci si peu usité jusqu'à la renaissance.",
+        "AUBRY peut-on rien trouver dp mieux coupé et de plus harmonieux que la première strophe d'Argentine : Au novel lems pascour que florist l'aubespine, Espuusu li cuens Guis la bien fuilc Argentine.",
+        "AUBRY furent bonemest, bras à bras, souz courtine Que six biaus fils en ot.",
+        "AUBRY puis l'aubry munslra haïne, l'our ce que inieus amoit sa pucèle Sabine.",
+        "Qui convent a a mal mari Souvent s'en part ù euer AUBRY marri.",
+        "The lyricism of love in AUBRY's songs is a bit monotonous."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUBRY was of noble house, but it appears he never fought.",
+      "start_char": 5130,
+      "end_char": 5217,
+      "sentences": [
+        "Audefroy le Bastard était de noble maison, mais il ne paraît pas avoir jamais guerroyé."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUBRY was of noble house, but it appears he never fought."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Béa-Iris ont également été publiées.",
+      "start_char": 6501,
+      "end_char": 6574,
+      "sentences": [
+        "Ce sont : Bêle Isabeaus, Bêle Idoine, Argentine, Bêle Emmelos, Béa- Iris."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Béa-Iris ont également été publiées."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AUBRY toutesces belles victimes de l'amour mises en scène par l'auteur finissent par recevoir la récompense de leur constance. AUBRY ne donne les beaux rôles de ses petits drames aux mères AUBRY ne donne les beaux rôles de ses petits drames aux pères Le père d'AUBRY commence par la faire fustiger jusqu'au sang. AUBRY l'enferme : Or est la hele Idoine en la tour seule mise, .Mais pour ce ne changea son euer en nule guii-e : Ele est si elle l'amour (jarsilion esprise Il n'est rien en cesl mont quele tant aime et [prise, En pleurant le regrette, quar bien en est aprisc. AUBRY sent clolour et pninc Bien, AUBRY doit avoir joie prochaine. Le père, de guerre lasse, fait de sa tille l'enjeu d'un tournoi : Riches fu li tournois ilrsous la tour anlivc, AUBRY veut qu'Idoine soit sive. Chasciins pur sa proesce AUBRY veut que le tournoi soit sive.",
+      "start_char": 6575,
+      "end_char": 7398,
+      "sentences": [
+        "Toutesces belles victimes de l'amour, mises en scène par l'auteur, finissent par recevoir la récompense de leur constance.",
+        "Le poëte ne donne les beaux rôles de ses petits drames ni aux mères ni aux pères",
+        ", il les réserve aux jeunes chevaliers.",
+        "Le père de la belle Idoine commence par la faire fustiger jusqu'au sang.",
+        "Puis il l'enferme : Or est la hele Idoine en la tour seule mise, .Mais pour ce ne changea son euer en nule guii-e :",
+        "Qu'èle est si île l'amour (jarsilion esprise",
+        "Qu'il n'est rien en cesl mont quele tant aime et [prise, En pleurant le regrette, quar bien en est aprisc.",
+        "Qui d'aniour sent clolour et pninc Bien duit avoir joie prochaine.",
+        "Le père, de guerre lasse, fait de sa tille l'enjeu d'un tournoi : Riches fu li tournois ilrsous la tour anlivc, Chasciins pur sa proesce veut qu'Idoine soit sive."
+      ],
+      "coherence_score": 0.702000081539154,
+      "atomic_facts": [
+        "AUBRY toutesces belles victimes de l'amour mises en scène par l'auteur finissent par recevoir la récompense de leur constance.",
+        "AUBRY ne donne les beaux rôles de ses petits drames aux mères",
+        "AUBRY ne donne les beaux rôles de ses petits drames aux pères",
+        "Le père d'AUBRY commence par la faire fustiger jusqu'au sang.",
+        "AUBRY l'enferme : Or est la hele Idoine en la tour seule mise, .Mais pour ce ne changea son euer en nule guii-e :",
+        "Ele est si elle l'amour (jarsilion esprise",
+        "Il n'est rien en cesl mont quele tant aime et [prise, En pleurant le regrette, quar bien en est aprisc.",
+        "AUBRY sent clolour et pninc Bien, AUBRY doit avoir joie prochaine.",
+        "Le père, de guerre lasse, fait de sa tille l'enjeu d'un tournoi : Riches fu li tournois ilrsous la tour anlivc, AUBRY veut qu'Idoine soit sive.",
+        "Chasciins pur sa proesce AUBRY veut que le tournoi soit sive."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La bêle s'escrie : « Cuins Garsile saîve ! » Li cui'ns qui chevalier ne duule ne esquive AUBRY a fait le jour vuidier maint cheval cl main le yvc. AUBRY n'a jamais eu à repentir, AUDENAERDE S36 AUDENAERDE S36 Ains m'i fait loiaument l'Espérance de guerredon, El sr j'ai servi en pardon Sans rien mériter Bien weil pour ma dame mourir, Si li est bon. Oncqucs n'a m ai a repentirNe si soi faire niespnson reste cl'Audefroid le Bastard dix-sept pièces conservées en manuscrit à la Bibliothèque impériale de France. AUBRY le Romancero français est de M. Aubry Paris. 1835. est l'année du Romancero français d'Aubry.",
+      "start_char": 7399,
+      "end_char": 8840,
+      "sentences": [
+        "Et la bêle s'escrie : « Cuins Garsile saîve ! »",
+        "Li cui'ns qui chevalier ne duule ne esquive A fait le jour vuidier maint cheval cl main le yvc.",
+        "Oncqucs n'a m ai a repentirNe si soi faire niespnson,535 AUDEFROY LE BASTARD",
+        "- AUDENAERDE S36 Ains m'i fait loiaumenl Icuii' Espérance de guerredon, El sr j'ai servi en pardon Sans rien mérir Bien weil pour ma dame mourir, Si li est bon.",
+        "11 nous reste cl'Audefroid le Bastard dix-sept pièces conservées en manuscrit à la Bibliothèque impériale de France.",
+        "Le Romancero français, de M. Paulin Paris;"
+      ],
+      "coherence_score": 0.6360920667648315,
+      "atomic_facts": [
+        "La bêle s'escrie : « Cuins Garsile saîve ! »",
+        "Li cui'ns qui chevalier ne duule ne esquive AUBRY a fait le jour vuidier maint cheval cl main le yvc.",
+        "AUBRY n'a jamais eu à repentir, AUDENAERDE S36",
+        "AUDENAERDE S36 Ains m'i fait loiaument l'Espérance de guerredon, El sr j'ai servi en pardon Sans rien mériter Bien weil pour ma dame mourir, Si li est bon.",
+        "Oncqucs n'a m ai a repentirNe si soi faire niespnson reste cl'Audefroid le Bastard dix-sept pièces conservées en manuscrit à la Bibliothèque impériale de France.",
+        "AUBRY le Romancero français est de M. Aubry Paris.",
+        "1835. est l'année du Romancero français d'Aubry."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "AUBRY's chansons do not have the variety nor the interest of his romances.",
+      "start_char": 8210,
+      "end_char": 8284,
+      "sentences": [
+        "Les chansons d'Audefroy n'ont pas la variété ni l'intérêt de ses romances."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUBRY's chansons do not have the variety nor the interest of his romances."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "However, the same qualities of rhythm and sweet naivety stand out in them.",
+      "start_char": 8328,
+      "end_char": 8407,
+      "sentences": [
+        "Cependant les mêmes qualités de rhythme et de douce naïveté s'y font remarquer."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "However, the same qualities of rhythm and sweet naivety stand out in them."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "This couplet serves as a witness:",
+      "start_char": 8408,
+      "end_char": 8428,
+      "sentences": [
+        "Témoin, ce couplet :"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "This couplet serves as a witness:"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

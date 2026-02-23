@@ -1,0 +1,92 @@
+{
+  "source_file": "AELST (Guillaume VAN).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:22:40.426774",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AELST (Guillaume VAN), écrivain ecclésiastique, mort à Anvers en 1659, où il semble être né vers l'an 1600 On a peu de détails sur la vie de Guillaume van Aelst ; on sait cependant qu'il ouvrit une école dans sa ville natale, qu'il se maria et qu'il eut une fille nommée Catherine. C'est elle-même qui nous donne ce détail, dans la préface d'un livre publié après la mort de son père. Le titre de cet ouvrage nous est inconnu. Guillaume van Aelst connaissait parfaitement le latin et le français, et on lui doit les publications suivantes, qui ne sont à proprement parler que des traductions ; mais elles ont été très-estimées, car le premier ouvrage a eu jusqu'à quatre éditions différentes : 1° De X eerste boeken der Nederlandsche oorloglien, bescreven door den Eeno.",
+      "start_char": 0,
+      "end_char": 770,
+      "sentences": [
+        "AELST (Guillaume VAN), écrivain ecclésiastique, mort à Anvers",
+        "en 1659, où il semble être né vers l'an 1600",
+        "On a peu de détails sur la vie de Guillaume van Aelst ;",
+        "on sait cependant qu'il ouvrit une école dans sa ville natale, qu'il se maria et qu'il eut une fille nommée Catherine.",
+        "C'est elle-même qui nous donne ce détail, dans la préface d'un livre publié après la mort de son père.",
+        "Le titre de cet ouvrage nous est inconnu.",
+        "Guillaume van Aelst connaissait parfaitement le latin et le français, et on lui doit les publications suivantes, qui ne sont à proprement parler que des traductions ;",
+        "mais elles ont été très-estimées, car le premier ouvrage a eu jusqu'à quatre éditions différentes : 1° De X eerste boeken der Nederlandsche oorloglien, bescreven door den Eeno."
+      ],
+      "coherence_score": 0.6575441360473633,
+      "char_count": 770
+    },
+    {
+      "text": "différentes : 1° De X eerste boeken der Nederlandsche oorloglien, bescreven door den Eeno. Pater Faminianus Strada, priester der Maetschappy van Jesus, aenvanghende met liet vertreck van Keyser Karel V tot liet begin der regeringlie van Alexander Farnesius, hertog van Parma en Placencen, op (1) Wacrluidzockende rcdeneringen over den twist, opziglclyk den vryen graenhandel in het koningnjk der iVederlanden, tuasclicn eenen grondcigenucr, ccncn boer en ecnen koopman in vretnde granen. (iiind, chez Snoeck-Ducaju, 1824 ; in-8° de 55 pages.nieuw in V latyn overzien en verbeiert ende ver der t met de voornaemMe personagien, seer conslig naer 't leven in 't coper gesneden. Het ticeede deel begint met het stadthouderschap van Alexander Farneze, enz. , van het jaer MDLXXVIII M het jaer MDXO.",
+      "start_char": 680,
+      "end_char": 1473,
+      "sentences": [
+        "Pater Faminianus Strada, priester der Maetschappy van Jesus, aenvanghende met liet vertreck van",
+        "Keyser",
+        "Karel V",
+        "tot liet begin der regeringlie van",
+        "Alexander Farnesius, hertog van Parma en Placencen, op (1)",
+        "Wacrluidzockende rcdeneringen over den twist, opziglclyk den vryen graenhandel in het koningnjk der iVederlanden, tuasclicn eenen grondcigenucr, ccncn boer en ecnen koopman in vretnde granen.",
+        "(iiind, chez Snoeck-Ducaju, 1824 ;",
+        "in-8° de 55 pages.nieuw in V latyn overzien en verbeiert ende ver der t met de voornaemMe personagien, seer conslig naer 't leven in 't coper gesneden.",
+        "Het ticeede deel begint met het stadthouderschap van Alexander Farneze, enz.",
+        ", van het jaer MDLXXVIII M het jaer MDXO."
+      ],
+      "coherence_score": 0.6115844249725342,
+      "char_count": 793
+    },
+    {
+      "text": "stadthouderschap van Alexander Farneze, enz. , van het jaer MDLXXVIII M het jaer MDXO. Amstel. , ty pis Nicolas van Ravensteyn, 1649; in-8°. Une première édition avait déjà paru en 1634, chez la veuve Verdussen, à Anvers, in-folio; une autre en 1646, chez la veuve Cnobbaert, in-8°; enfin une quatrième édition fut publiée en 1659, à Delft, chez Jacques Sayery, in-8°. Nous ignorons la date de la troisième. 2o De Eensaemheydt van Philagia dienende tot gheestelyke oeffeningen in de eensaemheydt. Anvers, chez Jacques.van Ghelen, 1646 ; il en existe une autre édition de 1664; in-18. Cet ouvrage est traduit du français du Père Paul Barry, de la Compagnie de Jésus. De Liefde Godts, door den saligen Francisons de Sales. Anvers, 1651 et 1658, in-8°, chez Aernout van Brakel. P. D. Ruyi.",
+      "start_char": 1387,
+      "end_char": 2173,
+      "sentences": [
+        ", van het jaer MDLXXVIII M het jaer MDXO.",
+        "Amstel.",
+        ", ty pis Nicolas van Ravensteyn, 1649;",
+        "in-8°.",
+        "Une première édition avait déjà paru en 1634, chez la veuve Verdussen, à Anvers, in-folio;",
+        "une autre en 1646, chez la veuve Cnobbaert, in-8°;",
+        "enfin une quatrième édition fut publiée en 1659, à Delft, chez Jacques Sayery, in-8°.",
+        "Nous ignorons la date de la troisième.",
+        "2o",
+        "De Eensaemheydt van Philagia dienende tot gheestelyke oeffeningen in de eensaemheydt.",
+        "Anvers, chez Jacques.van Ghelen, 1646 ;",
+        "il en existe une autre édition de 1664;",
+        "in-18.",
+        "Cet ouvrage est traduit du français du Père Paul Barry, de la Compagnie de Jésus.",
+        "De Liefde Godts, door den saligen Francisons de Sales.",
+        "Anvers, 1651 et 1658, in-8°, chez Aernout van Brakel.",
+        "P. D. Ruyi."
+      ],
+      "coherence_score": 0.530933141708374,
+      "char_count": 786
+    },
+    {
+      "text": "Francisons de Sales. Anvers, 1651 et 1658, in-8°, chez Aernout van Brakel. P. D. Ruyi. Bibliolhecascriplorum Anlvcrpiensium, t. III, p. 124. Mnnuscrit appartenant a lu DiUiolhèque royale de Bruxelles, n° 11598.",
+      "start_char": 2087,
+      "end_char": 2297,
+      "sentences": [
+        "Anvers, 1651 et 1658, in-8°, chez Aernout van Brakel.",
+        "P. D. Ruyi.",
+        "Bibliolhecascriplorum",
+        "Anlvcrpiensium,",
+        "t. III, p. 124.",
+        "Mnnuscrit appartenant a lu DiUiolhèque royale de Bruxelles, n° 11598."
+      ],
+      "coherence_score": 0.7359997034072876,
+      "char_count": 210
+    }
+  ]
+}

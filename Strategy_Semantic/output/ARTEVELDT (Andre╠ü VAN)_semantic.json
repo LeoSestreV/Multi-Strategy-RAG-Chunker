@@ -1,0 +1,27 @@
+{
+  "source_file": "ARTEVELDT (Andre╠ü VAN).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:45:02.858319",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ARTEVELDT (André VAN), peintre à Anvers en 1570. Voir",
+      "start_char": 0,
+      "end_char": 53,
+      "sentences": [
+        "ARTEVELDT (André VAN), peintre à Anvers en 1570.",
+        "Voir"
+      ],
+      "coherence_score": 0.5409015417098999
+    }
+  ]
+}

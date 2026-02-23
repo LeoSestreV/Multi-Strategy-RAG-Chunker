@@ -1,0 +1,54 @@
+{
+  "source_file": "BAILLIEUR (Corneille DE).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:06:33.519940",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAILLIEUR (Corneille DE) est peintre de bas-reliefs et d'ornements. BAILLIEUR (Corneille DE) fut doyen de la corporation de Saint-Luc, à Anvers, en 1643. BAILLIEUR (Corneille DE) fut doyen de la corporation de Saint-Luc, à Anvers, en 1685. BAILLIEUR (Corneille DE) fut doyen de deux périodes différentes de la corporation de Saint-Luc, à Anvers. BAILLIEUR (Corneille DE) exécuta des bas-reliefs à l'hôtel de ville d'Anvers. Certains biographes nomment erronément BAILLIEUR (Corneille DE) Corneille de Baillet. BAILLIEUR possède l'adresse Ad. BAILLIEUR possède le numéro Siret.",
+      "start_char": 0,
+      "end_char": 321,
+      "sentences": [
+        "BAILLIEUR (Corneille DE), peintre de bas-reliefs et d'ornements.",
+        "Il fut doyen de la corporation de Saint-Luc, à Anvers, à des dates fort éloignées l'une de l'autre, en 1643 et en 1685.",
+        "Il exécuta des bas-reliefs à l'hôtel de ville d'Anvers.",
+        "Ce peintre est nommé, erronément, par quelques biographes, Corneille de Baillet."
+      ],
+      "coherence_score": 0.6267274022102356,
+      "atomic_facts": [
+        "BAILLIEUR (Corneille DE) est peintre de bas-reliefs et d'ornements.",
+        "BAILLIEUR (Corneille DE) fut doyen de la corporation de Saint-Luc, à Anvers, en 1643.",
+        "BAILLIEUR (Corneille DE) fut doyen de la corporation de Saint-Luc, à Anvers, en 1685.",
+        "BAILLIEUR (Corneille DE) fut doyen de deux périodes différentes de la corporation de Saint-Luc, à Anvers.",
+        "BAILLIEUR (Corneille DE) exécuta des bas-reliefs à l'hôtel de ville d'Anvers.",
+        "Certains biographes nomment erronément BAILLIEUR (Corneille DE) Corneille de Baillet.",
+        "BAILLIEUR possède l'adresse Ad.",
+        "BAILLIEUR possède le numéro Siret."
+      ],
+      "proposition_count": 8
+    },
+    {
+      "text": "BAILLIEUR (Corneille DE) est.",
+      "start_char": 0,
+      "end_char": 64,
+      "sentences": [
+        "BAILLIEUR (Corneille DE), peintre de bas-reliefs et d'ornements."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAILLIEUR (Corneille DE) est."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

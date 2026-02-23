@@ -1,0 +1,260 @@
+{
+  "source_file": "ALGOET (Franc╠ºois-Antoine).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:17:35.694199",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 11,
+  "chunks": [
+    {
+      "text": "ALGOET fut ministre et théologien calviniste, né à Ypres vers 1536 et mort dans l'exil. ALGOET avait été moine dominicain dans sa ville natale. Un sectaire prisonnier en 1567 donna des informations sur ALGOET qui était un homme de trente ans environ, porteur d'une barbe noire. Cela pourrait expliquer pourquoi nos chroniqueurs flamands lui donnent le nom ou le surnom de : de Swarte. Il aurait fait sa première apparition comme ministre de la religion nouvelle dès 1565, si l'on en croit le Gueusianismus Tlandriœ occidentalis. ALGOET ne quitta son monastère que l'année suivante. Jean Ballin, moine à Clairmarais, semble être mieux informé. L'abjuration des moines était alors chose assez commune. il s'agit ici de l'un des prédicateurs les plus renommés de l'ordre de Saint-Dominique. L'événement se trouve-t-il consigné dans les écrits du temps, sous la date de 1566.",
+      "start_char": 0,
+      "end_char": 939,
+      "sentences": [
+        "ALGOET (François-Antoine), ministre et théologien calviniste, né à Ypres vers 1536 et mort dans l'exil, avait été moine dominicain dans sa ville natale.",
+        "L'interrogatoire d'un sectaire, fait prisonnier en 1567, nous apprend en outre que c'était un homme de trente ans environ, » porteur d'une barbe noire.",
+        "«Voilà, sans doute, pourquoi nos chroniqueurs flamands lui donnent le nom ou le surnom de : de Swarte.",
+        "Ce serait dès 1565 qu'il aurait fait sa première apparition comme ministre delà religion nouvelle, si l'on en croit le Gueusianismus Tlandriœ occidentalis ;",
+        "mais Jean Ballin, moine à Clairmarais, semble être mieux informé en déclarant qu'Algoet ne quitta son monastère que l'année suivante.",
+        "L'abjuration des moines était alors chose assez commune ;",
+        "mais il s'agit ici de l'un des prédicateurs les plus renommés de l'ordre de Saint-Dominique.",
+        "Aussi l'événement se trouve-t-il consigné dans les écrits du temps, sous la date de 1566."
+      ],
+      "coherence_score": 0.6531896591186523,
+      "atomic_facts": [
+        "ALGOET fut ministre et théologien calviniste, né à Ypres vers 1536 et mort dans l'exil.",
+        "ALGOET avait été moine dominicain dans sa ville natale.",
+        "Un sectaire prisonnier en 1567 donna des informations sur ALGOET qui était un homme de trente ans environ, porteur d'une barbe noire.",
+        "Cela pourrait expliquer pourquoi nos chroniqueurs flamands lui donnent le nom ou le surnom de : de Swarte.",
+        "Il aurait fait sa première apparition comme ministre de la religion nouvelle dès 1565, si l'on en croit le Gueusianismus Tlandriœ occidentalis.",
+        "ALGOET ne quitta son monastère que l'année suivante.",
+        "Jean Ballin, moine à Clairmarais, semble être mieux informé.",
+        "L'abjuration des moines était alors chose assez commune.",
+        "il s'agit ici de l'un des prédicateurs les plus renommés de l'ordre de Saint-Dominique.",
+        "L'événement se trouve-t-il consigné dans les écrits du temps, sous la date de 1566."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALGOET fut le premier aux Pays-Bas qui osât prétendre que la religion du Christ ne devrait point considérer les églises comme des maisons de Dieu. ALIX DE LOUVAIN les propres à la méditation et à la prière. IL annonça qu'il tiendrait en plein champ, à Wulvergem, village situé à mi-chemin entre Messine et Warneton, un prêche aux flambeaux dans la soirée du 11 juin 1566. ALGOET ouvrit plus hardiment l'ère des assemblées emiaslonnées. Herman Modet et quelques autres tirèrent un si grand parti et perfectionnèrent l'organisation jusqu'à en faire des camps retranchés et, au retour dans les villes, de véritables marches triomphales. ALGOET ouvrit une époque d'assemblées emiaslonnées. ALGOET épousa une femme mariée d'Ypres avec laquelle il vécut de vie scandaleuse fort longtemps. Une femme mariée d'Ypres vécut de vie scandaleuse fort longtemps avec ALGOET. Le moine de Clairmarais dit que... C'est le moine de Clairmarais qui affirme ... Si le fait avait été exact, les inquisiteurs n'auraient pas manqué d'en faire mention dans leurs rapports ou dans leurs sentences.",
+      "start_char": 940,
+      "end_char": 2136,
+      "sentences": [
+        "Ce qui donne, dès ce moment-là , une valeur historique à la personnalité d'Algoet, c'est qu'il fut le premier aux Pays-Bas qui osât prétendre que la religion du Christ ne devait point considérer les églises comme des maisons de Dieu, seu-221 ALGOET —",
+        "ALIX DE LOUVAIN '222 les propres à la méditation et à la prière.",
+        "Il annonça qu'il tiendrait en plein champ, à Wulvergem, village situé à mi-chemin entre Messine et Warneton, un prêche aux flambeaux dans la soirée du 11 juin 1566.",
+        "Cette tentative ayant été couronnée d'un succès inattendu, il ouvrit plus hardiment l'ère des assemblées emiaslonnées, comme l'on disait alors, dont Herman Modet et quelques autres devaient tirer un si grand parti et perfectionner l'organisation jusqu'à en faire des camps retranchés et, au retour dans les villes, de véritables marches triomphales.",
+        "Algoet aurait « épousé » une femme mariée d'Ypres avec la- » quelle il avait vécu de vie scandaleuse « fort longtemps.",
+        "» C'est le moine de Clairmarais qui le dit.",
+        "Si le fait avait été exact, il est à supposer que les inquisiteurs n'auraient pas manqué d'en faire mention dans leurs rapports ou dans leurs sentences : or, l'on n'y trouve rien de pareil."
+      ],
+      "coherence_score": 0.688897430896759,
+      "atomic_facts": [
+        "ALGOET fut le premier aux Pays-Bas qui osât prétendre que la religion du Christ ne devrait point considérer les églises comme des maisons de Dieu.",
+        "ALIX DE LOUVAIN les propres à la méditation et à la prière.",
+        "IL annonça qu'il tiendrait en plein champ, à Wulvergem, village situé à mi-chemin entre Messine et Warneton, un prêche aux flambeaux dans la soirée du 11 juin 1566.",
+        "ALGOET ouvrit plus hardiment l'ère des assemblées emiaslonnées. Herman Modet et quelques autres tirèrent un si grand parti et perfectionnèrent l'organisation jusqu'à en faire des camps retranchés et, au retour dans les villes, de véritables marches triomphales.",
+        "ALGOET ouvrit une époque d'assemblées emiaslonnées.",
+        "ALGOET épousa une femme mariée d'Ypres avec laquelle il vécut de vie scandaleuse fort longtemps.",
+        "Une femme mariée d'Ypres vécut de vie scandaleuse fort longtemps avec ALGOET.",
+        "Le moine de Clairmarais dit que...",
+        "C'est le moine de Clairmarais qui affirme ...",
+        "Si le fait avait été exact, les inquisiteurs n'auraient pas manqué d'en faire mention dans leurs rapports ou dans leurs sentences."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALGOET - 221",
+      "start_char": 940,
+      "end_char": 1190,
+      "sentences": [
+        "Ce qui donne, dès ce moment-là , une valeur historique à la personnalité d'Algoet, c'est qu'il fut le premier aux Pays-Bas qui osât prétendre que la religion du Christ ne devait point considérer les églises comme des maisons de Dieu, seu-221 ALGOET —"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ALGOET - 221"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Il fit plus. ALGOET Sis. ALGOET et ALGOET III.",
+      "start_char": 1256,
+      "end_char": 4572,
+      "sentences": [
+        "Il fit plus.",
+        "Sis.",
+        "Il et III."
+      ],
+      "coherence_score": 0.7007929682731628,
+      "atomic_facts": [
+        "Il fit plus.",
+        "ALGOET Sis.",
+        "ALGOET et ALGOET III."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "Les inquisiteurs auraient mentionné le fait s'il était exact. Le fait n'ayant pas été mentionné par les inquisiteurs, il est à supposer qu'il n'était pas exact. ALGOET est autrement grave et beaucoup plus certaine Les gâtons, auditeurs d'Algoet étaient toujours munis pour le défendre au besoin, servirent plus d'une fois, à l'issue de ses sermons, à tout briser à l'intérieur des églises. Des dévastations de ce genre commises, au mois d'août 1566, à Ingelmunster, à Dadizeele, à Iseghem et à Emelghem, sont toutes officiellement attribuées à ALGOET. Son dernier exploit de l'espèpe, et qui démontre chez lui une audnC'e assez rare, fut de s'emparer de l'é- glise de Notre-Dame de Briele, aux portes de la ville d'Ypres. ALGOET avait perdu toute influence et tout prestige quatre mois plus tard, en février 1567. ALGOET se sentait heureux de pouvoir se sauver en Angleterre avec les plus compromis d'entre ses partisans. ALGOET s'est joint aux rangs de l'émigration flamande qui comptait, à Norwich, plusieurs milliers de calvinistes et deux pasteurs. Ysbrand Balk, dit Trabius, était l'un des pasteurs.",
+      "start_char": 1947,
+      "end_char": 3112,
+      "sentences": [
+        "Si le fait avait été exact, il est à supposer que les inquisiteurs n'auraient pas manqué d'en faire mention dans leurs rapports ou dans leurs sentences : or, l'on n'y trouve rien de pareil.",
+        "Chose bien autrement grave et beaucoup plus certaine",
+        ", c'est que les gâtons, clontles auditeurs d'Algoetétaient toujours munis pour le défendre au besoin, servirent plus d'une fois, à l'issue de ses sermons, à tout briser à l'intérieur des églises.",
+        "Des dévastations de ce genre commises, au mois d'août 1566, à Ingelmunster, à Dadizeele, à Iseghem et à Emelghem, lui sont toutes officiellement attribuées.",
+        "Son dernier exploit de l'espèpe, et qui démontre chez lui une audnC'e assez rare, fut de s'emparer de l'é- glise de Notre-Dame de Briele, aux portes de la ville d'Ypres.",
+        "Quelques mois plus tard, en février 1567, Algoet avait perdu toute influence et tout prestige, et il s'pstimait heureux de pouvoir se sauver en Angleterre avec les plus compromis d'entre ses partisans.",
+        "Il s'en vint grossir les rangs de l'émigration flamande qui comptait, à Norwich, plusieurs milliers de calvinistes et deux pasteurs, Ysbrand Balk, dit Trabius, et Charles Ityckewaert, dit Théophile."
+      ],
+      "coherence_score": 0.7070395946502686,
+      "atomic_facts": [
+        "Les inquisiteurs auraient mentionné le fait s'il était exact.",
+        "Le fait n'ayant pas été mentionné par les inquisiteurs, il est à supposer qu'il n'était pas exact.",
+        "ALGOET est autrement grave et beaucoup plus certaine",
+        "Les gâtons, auditeurs d'Algoet étaient toujours munis pour le défendre au besoin, servirent plus d'une fois, à l'issue de ses sermons, à tout briser à l'intérieur des églises.",
+        "Des dévastations de ce genre commises, au mois d'août 1566, à Ingelmunster, à Dadizeele, à Iseghem et à Emelghem, sont toutes officiellement attribuées à ALGOET.",
+        "Son dernier exploit de l'espèpe, et qui démontre chez lui une audnC'e assez rare, fut de s'emparer de l'é- glise de Notre-Dame de Briele, aux portes de la ville d'Ypres.",
+        "ALGOET avait perdu toute influence et tout prestige quatre mois plus tard, en février 1567.",
+        "ALGOET se sentait heureux de pouvoir se sauver en Angleterre avec les plus compromis d'entre ses partisans.",
+        "ALGOET s'est joint aux rangs de l'émigration flamande qui comptait, à Norwich, plusieurs milliers de calvinistes et deux pasteurs.",
+        "Ysbrand Balk, dit Trabius, était l'un des pasteurs."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Charles Ityckewaert, dit Théophile, était l'autre pasteur. Quatre années plus tard, la prédication et l'étude avaient été vouées à ALGOET. ALGOET avait reparu sa haute exaltation de moine défroqué. Des disputes tellement vives ont eu lieu entre ALGOET et ses collègues. L'évêque anglican a cru de son devoir d'intervenir. Algoet fut suspendu. Leur consistoire fut dissous. Algoet reçut plus tard un autre emploi. Algoet ne reçut point d'autre emploi. Il est presque impossible de dire quelle part Algoet revient dans les ouvrages de polémique religieuse publiés de 1567 à 1572.",
+      "start_char": 2914,
+      "end_char": 3679,
+      "sentences": [
+        "Il s'en vint grossir les rangs de l'émigration flamande qui comptait, à Norwich, plusieurs milliers de calvinistes et deux pasteurs, Ysbrand Balk, dit Trabius, et Charles Ityckewaert, dit Théophile.",
+        "Au bout de quatre années vouées à la prédication et à l'étude, son exaltation de moine défroqué reparut.",
+        "Il eut avec des collègues des disputes tellement vives que l'évêque anglican crut de son devoir d'intervenir.",
+        "Les trois pasteurs furent suspendus et leur consistoire dissous.",
+        "Algoet fut le seul d'entre eux qui, plus tard, ne reçut point d'autre emploi.",
+        "Il serait presque impossible de dire quelle part lui revient dans les ouvrages de polémique religieuse publiés de 1567 à 1572, sous l'inspiration et très-probablement aux frais de l'Église flamande de Norwich."
+      ],
+      "coherence_score": 0.693482518196106,
+      "atomic_facts": [
+        "Charles Ityckewaert, dit Théophile, était l'autre pasteur.",
+        "Quatre années plus tard, la prédication et l'étude avaient été vouées à ALGOET.",
+        "ALGOET avait reparu sa haute exaltation de moine défroqué.",
+        "Des disputes tellement vives ont eu lieu entre ALGOET et ses collègues.",
+        "L'évêque anglican a cru de son devoir d'intervenir.",
+        "Algoet fut suspendu.",
+        "Leur consistoire fut dissous.",
+        "Algoet reçut plus tard un autre emploi.",
+        "Algoet ne reçut point d'autre emploi.",
+        "Il est presque impossible de dire quelle part Algoet revient dans les ouvrages de polémique religieuse publiés de 1567 à 1572."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ces ouvrages furent publiés sous l'inspiration et très-probablement aux frais de l'Église flamande de Norwich. Nous avons vu quelques-uns de ces ouvrages. Ces ouvrages ne nous ont rien appris. ALGOET entretint avec B^llinger commerce épistolaire permet tout au moins de supposer qu'il fut le traducteur du traité intitulé Somma der est imprimé à Norwich par Antoine Solen. C. A.. tUhlenbeek est le traducteur du traité. ALGOET est Arch. ALGOET est du Royaume, à Bruxelles, Chambre des Comptes, t. XXXVI et f.XI. Les Annales de la Soeiéléd'Emulation de la Flandre sont t. II. J.-S. Huriis est Hisloru",
+      "start_char": 3470,
+      "end_char": 4157,
+      "sentences": [
+        "Il serait presque impossible de dire quelle part lui revient dans les ouvrages de polémique religieuse publiés de 1567 à 1572, sous l'inspiration et très-probablement aux frais de l'Église flamande de Norwich.",
+        "Nous en avons vu quelques-uns, et ils ne nous ont rien appris.",
+        "Le commerce épistolaire qu'Algoet entretint avec B^llinger, le réformateur de Zurich, permet tout au plus de supposer qu'il fut le traducteur du traité intitulé :",
+        "Christelyke Religie van Ballinger, imprimé à Norwich par Antoine Solen.",
+        "C. A.. tUhlenbeek.",
+        "Arch.",
+        "du Royaume, à Bruxelles , Chambre des Comptes, t. XXXVI et f.XI.",
+        "Annales de la Soeiéléd'Emulation de la Flandre, t. II.",
+        "— J.-S. Huriis Hisloru"
+      ],
+      "coherence_score": 0.6975021362304688,
+      "atomic_facts": [
+        "Ces ouvrages furent publiés sous l'inspiration et très-probablement aux frais de l'Église flamande de Norwich.",
+        "Nous avons vu quelques-uns de ces ouvrages.",
+        "Ces ouvrages ne nous ont rien appris.",
+        "ALGOET entretint avec B^llinger commerce épistolaire permet tout au moins de supposer qu'il fut le traducteur du traité intitulé",
+        "Somma der est imprimé à Norwich par Antoine Solen.",
+        "C. A.. tUhlenbeek est le traducteur du traité.",
+        "ALGOET est Arch.",
+        "ALGOET est du Royaume, à Bruxelles, Chambre des Comptes, t. XXXVI et f.XI.",
+        "Les Annales de la Soeiéléd'Emulation de la Flandre sont t. II.",
+        "J.-S. Huriis est Hisloru"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le traité est intitulé Somma der ALGOET est de France. Des réfugiés étrangers, etc., sont en Angleterre. La terre est Land. ALGOET catalogues les ALGOET catalogues les aulx prophètes de la Flandre Ms. est catalogué par ALGOET Le Ms. nn84IG est catalogué par ALGOET ALGOET Uydrage loi de oudheidkunde en gesclticdenis, enz , van Zeeuwsrh-Vfaanderen,dQci II (Voir de llervormde Vlugtetingcn vanY'peren in Engeland, door H.-Q. Janssen. ALGOET — Musée brit.",
+      "start_char": 3906,
+      "end_char": 4517,
+      "sentences": [
+        "Somma der",
+        "ofIhe",
+        "foreign réfugiés, etc., in England.",
+        "Land.",
+        "Catalogue des [",
+        "aulx prophètes de la Flandre, pur Jean lialliu, religieux de Clermarelz :",
+        "Ms.",
+        "nn84IG.",
+        "Uydrage loi de oudheidkunde en gesclticdenis, enz , van Zeeuwsrh-Vfaanderen,dQci II (Voir de llervormde Vlugtetingcn vanY'peren in Engeland, door H.-Q. Janssen.",
+        "— Musée brit."
+      ],
+      "coherence_score": 0.6923485398292542,
+      "atomic_facts": [
+        "Le traité est intitulé Somma der",
+        "ALGOET est de France.",
+        "Des réfugiés étrangers, etc., sont en Angleterre.",
+        "La terre est Land.",
+        "ALGOET catalogues les",
+        "ALGOET catalogues les aulx prophètes de la Flandre",
+        "Ms. est catalogué par ALGOET",
+        "Le Ms. nn84IG est catalogué par ALGOET",
+        "ALGOET Uydrage loi de oudheidkunde en gesclticdenis, enz , van Zeeuwsrh-Vfaanderen,dQci II (Voir de llervormde Vlugtetingcn vanY'peren in Engeland, door H.-Q. Janssen.",
+        "ALGOET — Musée brit."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "18i6.l »ol in-8\" —Bilil.delions.",
+      "start_char": 4205,
+      "end_char": 4239,
+      "sentences": [
+        ", 18i6.l »ol in-8\" —Bilil.delions."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "18i6.l »ol in-8\" —Bilil.delions."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ALGOET est à Londres Landsw.",
+      "start_char": 4518,
+      "end_char": 4535,
+      "sentences": [
+        "à Londres Landsw."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ALGOET est à Londres Landsw."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ALGOET bourglei/s papers,",
+      "start_char": 4541,
+      "end_char": 4558,
+      "sentences": [
+        "Burglei/s papers,"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ALGOET bourglei/s papers,"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

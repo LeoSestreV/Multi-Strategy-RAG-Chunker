@@ -1,0 +1,167 @@
+{
+  "source_file": "AMELRY (Franc╠ºois).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:31:31.002765",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "AMELRY ( François), écrivain ecclésiastique, vivait au XVIe siècle. Sweertius (Athene Belgicæ, p. 238) et Foppens (Bibliolheca Belgica, t. I, p. 281) ont donné sur François Amelry, carme, une courte note que la plupart des autres biographes n'ont fait que copier. M. J. de Meyer, dans la Biographie des hommes remarquables de la Flandre occidentale (t. I, pp. 2-3) en traduisant la note de Foppens, ajoute qu'il a vainement cherché des détails sur la vie d'Amelry, sur la date de sa naissance et sur celle de sa mort. Tout ce que nous en savons, c'est qu'il était bachelier en théologie et prieur du couvent des carmes à Ypres, et qu'il a séjourné dans cette dernière ville vers le milieu du xvie siècle. Les biographes ne mentionnent d'Amelry que trois traités écrits en latin. Nous croyons que ce religieux n'a laissé que des ouvrages écrits en langue flamande dont voici la liste : lo Fen cleen traectaetkin van de waerde des helichSacraments. TY'pte,iaS;",
+      "start_char": 0,
+      "end_char": 956,
+      "sentences": [
+        "AMELRY (",
+        "François), écrivain ecclésiastique, vivait au XVIe siècle.",
+        "Sweertius (Athene Belgicæ, p. 238) et Foppens (Bibliolheca Belgica, t. I, p. 281) ont donné sur François Amelry, carme, une courte note que la plupart des autres biographes n'ont fait que copier.",
+        "M. J. de Meyer, dans la Biographie des hommes remarquables de la Flandre occidentale (t. I, pp. 2-3) en traduisant la note de Foppens, ajoute qu'il a vainement cherché des détails sur la vie d'Amelry, sur la date de sa naissance et sur celle de sa mort.",
+        "Tout ce que nous en savons, c'est qu'il était bachelier en théologie et prieur du couvent des carmes à Ypres, et qu'il a séjourné dans cette dernière ville vers le milieu du xvie siècle.",
+        "Les biographes ne mentionnent d'Amelry que trois traités écrits en latin.",
+        "Nous croyons que ce religieux n'a laissé que des ouvrages écrits en langue flamande dont voici la liste : lo Fen cleen traectaetkin van de waerde des helichSacraments.",
+        "TY'pte,iaS;"
+      ],
+      "coherence_score": 0.6745418906211853
+    },
+    {
+      "text": "in-8<>, 22 if. C'est un des premiers livres imprimés à Yprès. 2o Veel schoonebeweghelike ende vierighe ghebeden. Ghemaect by broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den",
+      "start_char": 957,
+      "end_char": 1147,
+      "sentences": [
+        "in-8<>, 22 if.",
+        "C'est un des premiers livres imprimés à Yprès.",
+        "2o",
+        "Veel",
+        "schoonebeweghelike ende vierighe ghebeden.",
+        "Ghemaect by broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den"
+      ],
+      "coherence_score": 0.4210873544216156
+    },
+    {
+      "text": "Carmeliten Typren. TAntwerpen, 1549 ; 45 ff. La deuxième édition de cet ouvrage a été imprimée à Anvers, en 1552. 3° Een schoon ende profitelycke ivtlegghingJie, oft declaralie opten",
+      "start_char": 1148,
+      "end_char": 1330,
+      "sentences": [
+        "Carmeliten Typren.",
+        "TAntwerpen, 1549 ;",
+        "45 ff.",
+        "La deuxième édition de cet ouvrage a été imprimée à Anvers, en 1552.",
+        "3° Een schoon ende profitelycke ivtlegghingJie, oft declaralie opten"
+      ],
+      "coherence_score": 0.48316270112991333
+    },
+    {
+      "text": "CXIII psalm van David Ghemaect by B. Fransoys261 AMELRY — AMMONIUS 262 Amelry. TAntwerpen, 1551. In-8°, 16 ff.",
+      "start_char": 1331,
+      "end_char": 1442,
+      "sentences": [
+        "CXIII",
+        "psalm van",
+        "David",
+        "Ghemaect by B. Fransoys261 AMELRY —",
+        "AMMONIUS 262 Amelry.",
+        "TAntwerpen, 1551.",
+        "In-8°, 16 ff."
+      ],
+      "coherence_score": 0.5453788638114929
+    },
+    {
+      "text": "Le portrait de l'auteur se trouve sur le titre. 4o Een Deuot Boecxken leerende hoe men God dienen sal, door den gheleerden pater broeder Fransoys Amelry",
+      "start_char": 1443,
+      "end_char": 1595,
+      "sentences": [
+        "Le portrait de l'auteur se trouve sur le titre.",
+        "4o Een",
+        "Deuot",
+        "Boecxken leerende hoe men God dienen sal,",
+        "door den gheleerden pater broeder Fransoys Amelry"
+      ],
+      "coherence_score": 0.5742579698562622
+    },
+    {
+      "text": "TAntwerpen, 1551. In-8°, 34 ff. goth La deuxième édition est aussi d'Anvers, 1552. 5o Hen Dyalogus ofte tsamensprekinge der sielen en scriftuerlyck bewys, die siele tot hennisse van haren bruydegom treckende. Ghemaect by den eerweerdighen heere broeder Fransoys Amelry....",
+      "start_char": 1597,
+      "end_char": 1870,
+      "sentences": [
+        "TAntwerpen, 1551.",
+        "In-8°, 34 ff.",
+        "goth",
+        "La deuxième édition est aussi d'Anvers, 1552.",
+        "5o",
+        "Hen",
+        "Dyalogus ofte",
+        "tsamensprekinge",
+        "der sielen en scriftuerlyck bewys, die siele tot hennisse van haren bruydegom treckende.",
+        "Ghemaect by den eerweerdighen heere broeder Fransoys Amelry...."
+      ],
+      "coherence_score": 0.5211803913116455
+    },
+    {
+      "text": "Antwerpen, 1551. In , 32 ff. La deuxième édition est d'Anvers, 1552. 6o Een Dyalogus oft tsamen sprekinge van die kersten siele.",
+      "start_char": 1871,
+      "end_char": 2001,
+      "sentences": [
+        "Antwerpen, 1551.",
+        "In",
+        ", 32 ff.",
+        "La deuxième édition est d'Anvers, 1552.",
+        "6o Een",
+        "Dyalogus oft tsamen",
+        "sprekinge van die kersten siele."
+      ],
+      "coherence_score": 0.4954493045806885
+    },
+    {
+      "text": "Ghemaeclby Β. Fran soys Amelry, prior van den Carmeliten Typren. Antwerpen, 1551. In-8°, 43 ff. car. goth.",
+      "start_char": 2002,
+      "end_char": 2108,
+      "sentences": [
+        "Ghemaeclby Β.",
+        "Fran soys Amelry,",
+        "prior van den Carmeliten Typren.",
+        "Antwerpen, 1551.",
+        "In-8°, 43 ff.",
+        "car. goth."
+      ],
+      "coherence_score": 0.5182034969329834
+    },
+    {
+      "text": "7° Een zeer costello ende wtnemende troostelic Santboucxkin, inhoudende diversche sermoenen ende bedynghen",
+      "start_char": 2109,
+      "end_char": 2215,
+      "sentences": [
+        "7° Een",
+        "zeer costello",
+        "ende wtnemende",
+        "troostelic",
+        "Santboucxkin, inhoudende diversche",
+        "sermoenen ende bedynghen"
+      ],
+      "coherence_score": 0.44484764337539673
+    },
+    {
+      "text": "Ghemaect by broeder Franchoys Amelry < (Portrait de l'auteur.) Yper, 1552. In-8°, 54 ff. car. goth. Une édition antérieure avait été imprimée à Anvers, par S. Cock, en 1551. Les diverses éditions des ouvrages d'Amelry sont extrêmement rares. Vander Haeghen",
+      "start_char": 2216,
+      "end_char": 2476,
+      "sentences": [
+        "Ghemaect",
+        "by broeder Franchoys Amelry",
+        "< (Portrait de l'auteur.) Yper, 1552.",
+        "In-8°, 54 ff.",
+        "car.",
+        "goth.",
+        "Une édition antérieure avait été imprimée à Anvers, par S. Cock, en 1551.",
+        "Les diverses éditions des ouvrages d'Amelry sont extrêmement rares.",
+        "Vander",
+        "Haeghen"
+      ],
+      "coherence_score": 0.5635104775428772
+    }
+  ]
+}

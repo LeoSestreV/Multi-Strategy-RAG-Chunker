@@ -1,0 +1,1955 @@
+{
+  "source_file": "ASSENEDE (Thierry VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:01:07.501009",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 68,
+  "chunks": [
+    {
+      "text": "ASSENEDE est écrivain. ASSENEDE est poète flamand du XIIIe siècle. On voit DIE-DERICK. DIE-DERICK est. VAN est ASSENEDE. ASSENEDE naquit dans la seconde moitié du XVIe siècle à Bauffe, près de Chièvres. ASSIGMES (Jean D') de famille noble fit ses études au prieuré de Bois-Seigneur-Isaac. ASSENEDE eut pour maîtres des chanoines réguliers de Saint-Augustin. ASSENEDE entra lui-même dans l'ordre de Cîteaux. ASSENEDE fut sous-prieur à l'abbaye de Cambron.",
+      "start_char": 0,
+      "end_char": 463,
+      "sentences": [
+        "ASSENEDE (Thierry VAN), écrivain, poëte flamand du XIIIe siècle.",
+        "Voir",
+        "DIE- DERICK",
+        "VAN",
+        "ASSENEDE",
+        "ASSIGMES (Jean D'), de famille noble, naquit, dans la seconde moitié du XVIe siècle, à Bauffe, près de Chièvres, et fit ses études au prieuré de Bois-Seigneur-Isaac, où il eut pour maîtres des chanoines réguliers de Saint-Augustin.",
+        "Il entra lui-même dans l'ordre de Cîteaux, et, après avoir été sous-prieur à l'abbaye de Cambron, il devint, en 1618, abbé de Nizelles."
+      ],
+      "coherence_score": 0.7876113057136536,
+      "atomic_facts": [
+        "ASSENEDE est écrivain.",
+        "ASSENEDE est poète flamand du XIIIe siècle.",
+        "On voit DIE-DERICK.",
+        "DIE-DERICK est.",
+        "VAN est ASSENEDE.",
+        "ASSENEDE naquit dans la seconde moitié du XVIe siècle à Bauffe, près de Chièvres.",
+        "ASSIGMES (Jean D') de famille noble fit ses études au prieuré de Bois-Seigneur-Isaac.",
+        "ASSENEDE eut pour maîtres des chanoines réguliers de Saint-Augustin.",
+        "ASSENEDE entra lui-même dans l'ordre de Cîteaux.",
+        "ASSENEDE fut sous-prieur à l'abbaye de Cambron."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE devint, en 1618, abbé de Nizelles. ASSENEDE mourut presque octogénaire en 1642. ASSENEDE est loué pour sa piété et sa science. Les nombreux ouvrages mystiques ou historiques qu'il a laissés se distinguent au moins par la piquante singularité de leurs titres, tout fait dans le goût du temps. 1» Cabinet des choses les plus signalées advenues au sacré ordre de Cîteaux est écrit par ASSENEDE. Par Jean d'Assignies, religieux de Cambron. 1» Cabinet des choses les plus signalées advenues au sacré ordre de Cîteaux est écrit par ASSENEDE. ASSENEDE est né à Douai. Balthasar Bellèrc l'a né à Douai en l'an 1598. ASSENEDE est dans.",
+      "start_char": 328,
+      "end_char": 880,
+      "sentences": [
+        "Il entra lui-même dans l'ordre de Cîteaux, et, après avoir été sous-prieur à l'abbaye de Cambron, il devint, en 1618, abbé de Nizelles.",
+        "Il mourut presque octogénaire en 1642.",
+        "On vante sa piété et sa science.",
+        "Les nombreux ouvrages mystiques ou historiques qu'il a laissés se distinguent au moins par la piquante singula' ité de leurs titres, tout si fait dans le goût du temps.",
+        "En voici la liste : 1» Cabinet des choses les plus signalées advenues au sacré ordre de Cîteaux.",
+        "Douai, Balthasar Bellèrc, 1598;",
+        "in"
+      ],
+      "coherence_score": 0.6143656373023987,
+      "atomic_facts": [
+        "ASSENEDE devint, en 1618, abbé de Nizelles.",
+        "ASSENEDE mourut presque octogénaire en 1642.",
+        "ASSENEDE est loué pour sa piété et sa science.",
+        "Les nombreux ouvrages mystiques ou historiques qu'il a laissés se distinguent au moins par la piquante singularité de leurs titres, tout fait dans le goût du temps.",
+        "1» Cabinet des choses les plus signalées advenues au sacré ordre de Cîteaux est écrit par ASSENEDE.",
+        "Par Jean d'Assignies, religieux de Cambron.",
+        "1» Cabinet des choses les plus signalées advenues au sacré ordre de Cîteaux est écrit par ASSENEDE.",
+        "ASSENEDE est né à Douai.",
+        "Balthasar Bellèrc l'a né à Douai en l'an 1598.",
+        "ASSENEDE est dans."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Vies des personnes illustres en sainteté de l'ordre de Cîteaux se trouve. ASSENEDE est dans le volume 2. So.2<> contient ASSENEDE. ASSENEDE est composé de 2 volumes. ASSENEDE a une taille in-4°. ASSENEDE est imprimé à Douai et Mons en 1598, puis en 1606. Le Diadème des ecclésiastiques ou religieux est composé il y a plus de neuf cents ans par R. P. Smaragdus, abbé de Saint-Michel et mis en langue vulgaire par F. Jean d'Assignies, religieux de Cambron. ASSENEDE est très Le livre est très Le livre est utile",
+      "start_char": 878,
+      "end_char": 1221,
+      "sentences": [
+        "in",
+        "So.2<>",
+        "2 vol.",
+        "in-4°.",
+        "Douai et Mons, 1598, 1606.",
+        "3<> Le Diadème des ecclésiastiques ou religieux, composé en latin il y a plus de neuf cents ans par R. P. Smaragdus, abbé de Saint-Michel, et mis en langue vulgaire par F. Jean d'Assignies, religieux de Cambron.",
+        "Livre très",
+        "utile"
+      ],
+      "coherence_score": 0.4964178204536438,
+      "atomic_facts": [
+        "Vies des personnes illustres en sainteté de l'ordre de Cîteaux se trouve.",
+        "ASSENEDE est dans le volume 2.",
+        "So.2<> contient ASSENEDE.",
+        "ASSENEDE est composé de 2 volumes.",
+        "ASSENEDE a une taille in-4°.",
+        "ASSENEDE est imprimé à Douai et Mons en 1598, puis en 1606.",
+        "Le Diadème des ecclésiastiques ou religieux est composé il y a plus de neuf cents ans par R. P. Smaragdus, abbé de Saint-Michel et mis en langue vulgaire par F. Jean d'Assignies, religieux de Cambron.",
+        "ASSENEDE est très",
+        "Le livre est très",
+        "Le livre est utile"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre est utile pour ceux et celles qui veulent perfectionner leur vie Le livre est Mons, Ch. Le livre est de la quatrième édition. Le livre s'intitule 'Miroir de discipline'. Le livre contient ensemble les vingt pas des bons religieux et vingtcinq mémoriaux traduits en langue vulgaire par F. Jean d'Assignies, religieux de Cambron. ASSENEDE est Mons,Michel. Un coffret spirituel rempli d'espilres mellijlues de sainct Bernard et d'un petit traicté du vice de propriété monastique, composé par le R. abbé JeanTrithemius est mis en nostre vulgaire par F. Jean d'Assignies, religieux de Cambron. Le coffret spirituel est à Douai, veuve Laurent Kellam, en 1619 . ASSENEDE est écrit dans le livre 'Vie et miracles de saint Martin de Tours'. Le livre 'Vie et miracles de saint Martin de Tours' a été publié à Douai en 1625.",
+      "start_char": 1222,
+      "end_char": 1904,
+      "sentences": [
+        "pour ceux et celles qui veullent perfectionner leur vie",
+        "Mons, Ch.",
+        "4o",
+        "Miroir de discipline",
+        ", ensemble les vingt pas des bons religieux, et vingtcinq mémoriaux de sainct Bonaventure, cardinal, évêque d'Albe, docteur séraphique de l'Église, traduit de latin en langue vulgaire par F. Jean d'Assignies,religieux de Cambron.",
+        "Mons,Michel;",
+        "Coffret spirituel rempli d'espilres mellijlues de sainct Bernard, et d'un petit traicté du vice de propriété monastique, composé par le R. abbé JeanTrithemius, le tout mis en nostre vulgaire par F. Jean d'Assignies, religieux de Cambron.",
+        "Douai, veuve Laurent Kellam, 1619 ;",
+        "in-12.",
+        "6<> Vie et miracles de saint Martin de Tours."
+      ],
+      "coherence_score": 0.49507030844688416,
+      "atomic_facts": [
+        "Le livre est utile pour ceux et celles qui veulent perfectionner leur vie",
+        "Le livre est Mons, Ch.",
+        "Le livre est de la quatrième édition.",
+        "Le livre s'intitule 'Miroir de discipline'.",
+        "Le livre contient ensemble les vingt pas des bons religieux et vingtcinq mémoriaux traduits en langue vulgaire par F. Jean d'Assignies, religieux de Cambron.",
+        "ASSENEDE est Mons,Michel.",
+        "Un coffret spirituel rempli d'espilres mellijlues de sainct Bernard et d'un petit traicté du vice de propriété monastique, composé par le R. abbé JeanTrithemius est mis en nostre vulgaire par F. Jean d'Assignies, religieux de Cambron.",
+        "Le coffret spirituel est à Douai, veuve Laurent Kellam, en 1619 .",
+        "ASSENEDE est écrit dans le livre 'Vie et miracles de saint Martin de Tours'.",
+        "Le livre 'Vie et miracles de saint Martin de Tours' a été publié à Douai en 1625."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE, 1604. ASSENEDE est publié à Douay, en 1630. ASSENEDE est né à Douai, en 1634. Le Testament ou Mémorial perpétuel de Jean d'Assignies a une taille de 10o. Jean d'Assignies a laissé un Testament ou Mémorial perpétuel. ASSENEDE est né à Douai. Jean Fampoux est le lieu de naissance d'ASSENEDE. L'année de naissance d'ASSENEDE est 1635. Le format du livre est in-12. Le livre a un format de 12 lignes",
+      "start_char": 1289,
+      "end_char": 2514,
+      "sentences": [
+        "Michel, 1604.",
+        "Douay, 1630;",
+        "Douai, 1634;",
+        "10o",
+        "Testament ou Mémorial perpétuel de Jean d'Assignies.",
+        "Douai, Jean Fampoux, 1635;",
+        "in-12."
+      ],
+      "coherence_score": 0.5094631910324097,
+      "atomic_facts": [
+        "ASSENEDE, 1604.",
+        "ASSENEDE est publié à Douay, en 1630.",
+        "ASSENEDE est né à Douai, en 1634.",
+        "Le Testament ou Mémorial perpétuel de Jean d'Assignies a une taille de 10o.",
+        "Jean d'Assignies a laissé un Testament ou Mémorial perpétuel.",
+        "ASSENEDE est né à Douai.",
+        "Jean Fampoux est le lieu de naissance d'ASSENEDE.",
+        "L'année de naissance d'ASSENEDE est 1635.",
+        "Le format du livre est in-12.",
+        "Le livre a un format de 12 lignes"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est à [605. 5°]. La Bibliotheca Belgica est Foppcns. Brasseur est ASSIGN1ES — D'Assonleville dit que Philippe II est clément. D'Assonleville dit que Philippe II est bening. ASSENEDE fut chargé d'une mission confidentielle et délicate auprès du seigneur Jean de Mérode, dont la nièce avait été instituée héritière du comte de Berghes qu'on venait d'assassiner dans les prisons d'Espagne. Par les dépêches secrètes que la régente avait adressées au roi contre la plupart des seigneurs belges, notamment contre d'Egmont et de Homes, et que d'Assonleville rédigeait en grande partie, ainsi que par la correspondance politique si active qu'il entretenait avec de Granvelle, personnage toujours bien disposé pour le duc d'Albe, ASSENEDE aura beaucoup contribué à la résolution de Philippe II de confier à ce cruel Espagnol le gouvernement des Pays-Bas. Par ordre du duc d'Albe, ASSENEDE partit, au mois de janvier 1569, pour une nouvelle mission en Angleterre, afin de régler le différend qui s'était élevé au sujet de la saisie des navires néerlandais dans les ports britanniques et de la saisie faite par réciproque, dans les Pays-Bas, des personnes et des biens des Anglais. ASSENEDE fut reçu non par la reine Elisabeth, en raison des motifs qui concernaient le gouvernement espagnol.",
+      "start_char": 1569,
+      "end_char": 8621,
+      "sentences": [
+        "] 605. 5°",
+        "Foppcns, Bibliotheca Belgica.",
+        "— Brasseur,507",
+        "Au mois de mai 1567, il fut chargé d'une mission confidentielle et délicate auprès du seigneur Jean de Mérode, dont la nièce avait été instituée héritière du comte de Berghes qu'on venait d'assassi ner dans les prisons d'Espagne.",
+        "Par les dépêches secrètes que la régente avait adressées au roi contre la plupart des seigneurs belges, notamment contre d'Egmont et de Homes, et que d'Assonleville rédigeait en grande partie, ainsi que par la correspondance politique si active qu'il entretenait avec de Granvelle, personnage toujours bien disposé pour le duc d'Albe, notre conseiller aura beaucoup contribué à la résolution de Philippe II de confier à ce cruel Espagnol le gouvernement des Pays-Bas.",
+        "Par or dre du duc d'Albe, il partit, au mois de janvier 1569, pour une nouvelle mission en Angleterre, afin de régler le différend qui s'était élevé au sujet de la saisie des navires néerlandais dans les ports britan niques et de la saisie faite,",
+        "par récipro cité, dans les Pays-Bas, des personnes et des biens des Anglais.",
+        "La reine Elisabeth ne le reçut pas, à cause des motifs qui re gardaient le gouvernement espagnol."
+      ],
+      "coherence_score": 0.6139675974845886,
+      "atomic_facts": [
+        "ASSENEDE est à [605. 5°].",
+        "La Bibliotheca Belgica est Foppcns.",
+        "Brasseur est ASSIGN1ES —",
+        "D'Assonleville dit que Philippe II est clément.",
+        "D'Assonleville dit que Philippe II est bening.",
+        "ASSENEDE fut chargé d'une mission confidentielle et délicate auprès du seigneur Jean de Mérode, dont la nièce avait été instituée héritière du comte de Berghes qu'on venait d'assassiner dans les prisons d'Espagne.",
+        "Par les dépêches secrètes que la régente avait adressées au roi contre la plupart des seigneurs belges, notamment contre d'Egmont et de Homes, et que d'Assonleville rédigeait en grande partie, ainsi que par la correspondance politique si active qu'il entretenait avec de Granvelle, personnage toujours bien disposé pour le duc d'Albe, ASSENEDE aura beaucoup contribué à la résolution de Philippe II de confier à ce cruel Espagnol le gouvernement des Pays-Bas.",
+        "Par ordre du duc d'Albe, ASSENEDE partit, au mois de janvier 1569, pour une nouvelle mission en Angleterre, afin de régler le différend qui s'était élevé au sujet de la saisie des navires néerlandais dans les ports britanniques et de la saisie faite",
+        "par réciproque, dans les Pays-Bas, des personnes et des biens des Anglais.",
+        "ASSENEDE fut reçu non par la reine Elisabeth, en raison des motifs qui concernaient le gouvernement espagnol."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre 'Vie et miracles de saint Martin de Tours' est imprimé dans le volume in-8<>. Le volume du livre 'Vie et miracles de saint Martin de Tours' est le 7. ASSENEDE embrase l'âme à la Jiayne du péché et l'amour de la vertu, par la considération de la passion de Jésus-Christ. Ces allumettes vives sont distinguées en vingt et un exercices. Le R.P. Dom Jean d'Assignies, abbé de Nizelles est l'auteur de ces exercices. Ce livre est publié à Douai par Gérard Pinchon en 1629. Le format du livre est in-12. Il s'agit d'un ouvrage de taille petite. Le format du livre est de la catégorie 8°. Cela indique que le livre est de taille moyenne.",
+      "start_char": 1905,
+      "end_char": 2195,
+      "sentences": [
+        "Douai, 1625 ;",
+        "in-8<>. 7",
+        "Allumettes vives pour embrazer l'âme à la Jiayne du péché et l'amour de la vertu,",
+        "par la considération de la passion de Jésus- Christ, distinguées en vingt et un exercices, par le R. P. Dom Jean d'Assignies, abbé de Nizelles.- Douai, Gérard Pinchon, 1629;",
+        "in-12.",
+        "8°"
+      ],
+      "coherence_score": 0.4481501579284668,
+      "atomic_facts": [
+        "Le livre 'Vie et miracles de saint Martin de Tours' est imprimé dans le volume in-8<>.",
+        "Le volume du livre 'Vie et miracles de saint Martin de Tours' est le 7.",
+        "ASSENEDE embrase l'âme à la Jiayne du péché et l'amour de la vertu, par la considération de la passion de Jésus-Christ.",
+        "Ces allumettes vives sont distinguées en vingt et un exercices.",
+        "Le R.P. Dom Jean d'Assignies, abbé de Nizelles est l'auteur de ces exercices.",
+        "Ce livre est publié à Douai par Gérard Pinchon en 1629.",
+        "Le format du livre est in-12.",
+        "Il s'agit d'un ouvrage de taille petite.",
+        "Le format du livre est de la catégorie 8°.",
+        "Cela indique que le livre est de taille moyenne."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est l'auteur du Fasciculus Myrrhœ. Le format du livre de ASSENEDE est in-4°. Le Fasciculus Myrrhœ de ASSENEDE est un guide pour les âmes dévotes et ambitieuses, qui veulent cheminer avec repos et conscience dans la vie, dressé sur les avis de Louis de Blois. Le Testament ou Mémorial perpétuel de Jean d'Assignies est en format in-12. Le sujet du livre est 'llo' Le livre est sur le sujet 'ASSENEDE'. L'Abbrégé des doux et enjlambez sermons du pieux et mellijlu docteur sainct Bernard est le titre du livre. Le livre sert de chaufoir spirituel pour réchauffer y Le livre contient des sermons du saint et très savant docteur saint Bernard. ASSENEDE refroidit dans le lieu de sa mort, et au désir des choses spirituelles et célestes, par le R. P. F. Jean d'Assignies, abbé de Nizelles.",
+      "start_char": 2196,
+      "end_char": 2790,
+      "sentences": [
+        "Fasciculus Myrrhœ",
+        "in-4°.",
+        "9o Bourdon des âmes dévotes et ambitieuses de cheminer avec repos et conscience au pèlerinage de cette vie, dressé sur les avis de Louis de Blois, par Jean d'Assignies.",
+        "in-12.",
+        "llo",
+        "Abbrégé des doux et enjlambez sermons du pieux et mellijlu docteur sainct Bernard, servant de chaufoir spirituel pour y réchaufer",
+        "Vume refroidie en l'a- mour de son Lieu, et au désir des choses spirituelles et célestes, par le R. P. F. Jean d'Assignies, abbé de Nizelles."
+      ],
+      "coherence_score": 0.41583487391471863,
+      "atomic_facts": [
+        "ASSENEDE est l'auteur du Fasciculus Myrrhœ.",
+        "Le format du livre de ASSENEDE est in-4°.",
+        "Le Fasciculus Myrrhœ de ASSENEDE est un guide pour les âmes dévotes et ambitieuses, qui veulent cheminer avec repos et conscience dans la vie, dressé sur les avis de Louis de Blois.",
+        "Le Testament ou Mémorial perpétuel de Jean d'Assignies est en format in-12.",
+        "Le sujet du livre est 'llo'",
+        "Le livre est sur le sujet 'ASSENEDE'.",
+        "L'Abbrégé des doux et enjlambez sermons du pieux et mellijlu docteur sainct Bernard est le titre du livre.",
+        "Le livre sert de chaufoir spirituel pour réchauffer y",
+        "Le livre contient des sermons du saint et très savant docteur saint Bernard.",
+        "ASSENEDE refroidit dans le lieu de sa mort, et au désir des choses spirituelles et célestes, par le R. P. F. Jean d'Assignies, abbé de Nizelles."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Douay est le lieu. Jean Serrurier est qui. ASSENEDE est dans la Bibliotheca Belgica. ASSENEDE est originaire de ASSONLEVILLE 508 Originel Cœnobiorum. ASSENEDE provient de Hannoniœ. Wautcrs et Tarlier, Communes du lirabant., sont des lieux où ASSENEDE a flori. ASSENEDE a fleuri entre Wautcrs et Tarlier, Communes du lirabant. ASSONEVILLE (Jacques D') ou DASSONVILLE est un endroit où ASSENEDE a prospéré. DASSONVILLE ou ASSONEVILLE (Jacques D') est un lieu où ASSENEDE a flori. ASSENEDE, dessinateur et graveur, est né à Anvers au commencement du XVIIe siècle.",
+      "start_char": 2791,
+      "end_char": 3135,
+      "sentences": [
+        "Douay,",
+        "Jean Serrurier;",
+        "F. iicnncbcn.",
+        "ASSONLEVILLE 508 Originel Cœnobiorum",
+        "Hannoniœ",
+        "Wautcrs et Tarlier, Communes du lirabant.",
+        "ASSONEVILLE (Jacques D') ou DASSONVILLE, dessinateur et graveur, né à Anvers au commencement du XVIIe siècle, y florissait entre les années 1653 et 1666."
+      ],
+      "coherence_score": 0.6626942157745361,
+      "atomic_facts": [
+        "Douay est le lieu.",
+        "Jean Serrurier est qui.",
+        "ASSENEDE est dans la Bibliotheca Belgica.",
+        "ASSENEDE est originaire de ASSONLEVILLE 508 Originel Cœnobiorum.",
+        "ASSENEDE provient de Hannoniœ.",
+        "Wautcrs et Tarlier, Communes du lirabant., sont des lieux où ASSENEDE a flori.",
+        "ASSENEDE a fleuri entre Wautcrs et Tarlier, Communes du lirabant.",
+        "ASSONEVILLE (Jacques D') ou DASSONVILLE est un endroit où ASSENEDE a prospéré.",
+        "DASSONVILLE ou ASSONEVILLE (Jacques D') est un lieu où ASSENEDE a flori.",
+        "ASSENEDE, dessinateur et graveur, est né à Anvers au commencement du XVIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'année est 1639. ASSENEDE a flori entre les années 1653 et 1666. Les gravures d'ASSENEDE, exécutées avec goût, sont fort recherchées, B\"* dtSaim-Genois. Piron, Lcvensbcschryving, 2e byvocgsel. ASSONLEVILLE (Christophe D') ou ASSONVILLE ou DASSONLEVILLE (1), chevalier, seigneur de Hauteville, baron de Bouchaut, docteur en droit, membre du conseil privé et du conseil d'État, trésorier de la Toison d'or et diplomate, naquit à Arras vers 1528. ASSENEDE mourut à Bruxelles le 10 avril 1607. ASSENEDE est issu d'une famille noble du Cambrésis. ASSENEDE entra au conseil privé en 1555, probablement sous les auspices du puissant ministre de Granvelle qui a été évêque du diocèse d'Assonleville et a toujours eu en lui un correspondant très-dévoué et actif. Le premier janvier de l'année suivante, ASSENEDE posa un acte politique qui devait fixer sur lui l'attention de Philippe II : dans un mémoire motivé, il conseilla à ce monarque d'adopter pour les Pays-Bas la forme de gouvernement établie en Es-p«gne. Ce projet liberticide entrait dans les vues de ce souverain et fut reproduit en 1570; ASSENEDE se rendit à Bruges le 29 avril 1566 avec trois autres diplomates, le fils du jurisconsulte Pierre iEgidius était du nombre.",
+      "start_char": 2814,
+      "end_char": 4956,
+      "sentences": [
+        "1639",
+        "ASSONEVILLE (Jacques D') ou DASSONVILLE, dessinateur et graveur, né à Anvers au commencement du XVIIe siècle, y florissait entre les années 1653 et 1666.",
+        "Sesgravures, exécutées avec goût, sont fort recherchées, B»* dtSaim-Genois.",
+        "Piron, Lcvensbcschryving, 2e byvocgsel.",
+        "ASSONLEVILLE (Christophe D') ou ASSONVILLE ou DASSONLEVILLE (1), chevalier, seigneur de Hauteville, baron de Bouchaut, docteur en droit, membre du conseil privé et du conseil d'État, trésorier de la Toison d'or et diplomate, naquit à Arras vers 1528 et mourut à Bruxelles le 10 avril 1607.",
+        "Il était issu d'une famille noble du Cambrésis.",
+        "En 1555, il entra au conseil privé, probablement sous les auspices du puissant ministre de Granvelle qui a été évêque du diocèse de d'Assonleville et a toujours eu en lui un correspondant très-dévoué et actif.",
+        "Le premier janvier de l'année suivante, il posa un acte politique qui devait fixer sur lui l'attention de Philippe II : dans un mémoire motivé, il conseilla à ce monarque d'adopter pour les Pays-Bas la forme de gouvernement établie en Es- p«gne.",
+        "Ce projet liberticide entrait dans les vues de ce souverain et fut reproduit en 1570;",
+        "Le 29 avril 1566, il se rendit à Bruges avec trois autres diplomates—lefils du jurisconsulte Pierre iEgidius était du nombre—pour reprendre ces négociations avec les ambassadeurs (I) Son véritable nom csld'Assoiilcville ;"
+      ],
+      "coherence_score": 0.6391721367835999,
+      "atomic_facts": [
+        "L'année est 1639.",
+        "ASSENEDE a flori entre les années 1653 et 1666.",
+        "Les gravures d'ASSENEDE, exécutées avec goût, sont fort recherchées, B\"* dtSaim-Genois.",
+        "Piron, Lcvensbcschryving, 2e byvocgsel.",
+        "ASSONLEVILLE (Christophe D') ou ASSONVILLE ou DASSONLEVILLE (1), chevalier, seigneur de Hauteville, baron de Bouchaut, docteur en droit, membre du conseil privé et du conseil d'État, trésorier de la Toison d'or et diplomate, naquit à Arras vers 1528. ASSENEDE mourut à Bruxelles le 10 avril 1607.",
+        "ASSENEDE est issu d'une famille noble du Cambrésis.",
+        "ASSENEDE entra au conseil privé en 1555, probablement sous les auspices du puissant ministre de Granvelle qui a été évêque du diocèse d'Assonleville et a toujours eu en lui un correspondant très-dévoué et actif.",
+        "Le premier janvier de l'année suivante, ASSENEDE posa un acte politique qui devait fixer sur lui l'attention de Philippe II : dans un mémoire motivé, il conseilla à ce monarque d'adopter pour les Pays-Bas la forme de gouvernement établie en Es-p«gne.",
+        "Ce projet liberticide entrait dans les vues de ce souverain et fut reproduit en 1570;",
+        "ASSENEDE se rendit à Bruges le 29 avril 1566 avec trois autres diplomates, le fils du jurisconsulte Pierre iEgidius était du nombre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Anvers est le lieu de naissance d'ASSENEDE, dessinateur et graveur, au commencement du XVIIe siècle. ASSENEDE travaillea dans le genre de Van Ostade. Ce véritable nom d'ASSENEDE est 'Assoiilcville'. ASSENEDE les Icllrcs qui nous resten! de lui.anglais. ASSENEDE prit une grande part dans la création des nouveaux évêchés et dans les moyens mis en pratique pour les doter. ASSENEDE fut nommé commissaire avec Hopperus et contribua beaucoup à obtenir le consentement des abbés de Tongerloo, d'Affligliem et de Saint-Bernard. Quant à l'opposition que l'érection des évêchés rencontrait en Gueldre et en Frise, ASSENEDE était d'avis qu'il fallait obéir au temps et ne pas forcer le pays à cela quant à présent (Lettre du 15 janvier 1566) Nous trouvons la personne d'ASSENEDE et sa plume dans toutes les phases de la question si grave du compromis des nobles. ASSENEDE mit en rapport avec la régente le nommé Andrelec, espèce d'espion qui scrutait toutes les démarches des confédérés.",
+      "start_char": 2982,
+      "end_char": 5726,
+      "sentences": [
+        "ASSONEVILLE (Jacques D') ou DASSONVILLE, dessinateur et graveur, né à Anvers au commencement du XVIIe siècle, y florissait entre les années 1653 et 1666.",
+        "Il travailla dans le genre de Van Ostade.",
+        "Le 29 avril 1566, il se rendit à Bruges avec trois autres diplomates—lefils du jurisconsulte Pierre iEgidius était du nombre—pour reprendre ces négociations avec les ambassadeurs (I) Son véritable nom csld'Assoiilcville ;",
+        "uinsi qu'il »igiio les Icllrcs qui nous resten!",
+        "de lui.anglais.",
+        "Il prit une grande part dans la création des nouveaux évêchés et dans les moyens mis en pratique pour les doter.",
+        "Il avait été nommé commissaire avec Hopperus et contribua beaucoup à obtenir le consentement des abbés de Tongerloo, d'Affligliem et de Saint-Bernard.",
+        "Quant à l'opposition que l'érection des évêchés rencontrait en Gueldre et en Frise, il était d'avis qu'il fallait obéir au tems et ne pas forcer le pays à cela quant à présent (Lettre du 15 janvier 1566)",
+        "Nous trouvons sa personne et sa plume dans toutes les phases de la question si grave du compromis des nobles.",
+        "Il a mis en rapport avec la régente le nommé Andrelec, espèce d'espion qui scrutait toutes les démarches des confédérés."
+      ],
+      "coherence_score": 0.6377354264259338,
+      "atomic_facts": [
+        "Anvers est le lieu de naissance d'ASSENEDE, dessinateur et graveur, au commencement du XVIIe siècle.",
+        "ASSENEDE travaillea dans le genre de Van Ostade.",
+        "Ce véritable nom d'ASSENEDE est 'Assoiilcville'.",
+        "ASSENEDE les Icllrcs qui nous resten!",
+        "de lui.anglais.",
+        "ASSENEDE prit une grande part dans la création des nouveaux évêchés et dans les moyens mis en pratique pour les doter.",
+        "ASSENEDE fut nommé commissaire avec Hopperus et contribua beaucoup à obtenir le consentement des abbés de Tongerloo, d'Affligliem et de Saint-Bernard.",
+        "Quant à l'opposition que l'érection des évêchés rencontrait en Gueldre et en Frise, ASSENEDE était d'avis qu'il fallait obéir au temps et ne pas forcer le pays à cela quant à présent (Lettre du 15 janvier 1566)",
+        "Nous trouvons la personne d'ASSENEDE et sa plume dans toutes les phases de la question si grave du compromis des nobles.",
+        "ASSENEDE mit en rapport avec la régente le nommé Andrelec, espèce d'espion qui scrutait toutes les démarches des confédérés."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ceclrcs qui nous restent D'Assonleville dit que Philippe II est justicier. D'Assonleville dit que Philippe II est juste. Le 26 mars 1570, les commissaires anglais arrivèrent à Bruxelles pour terminer cette négociation ; le duc d'Albe désigna encore ASSENEDE avec Viglius , Noircarmes et Schetz, afin de s'entendre avec eux. Durant le mois de juin 1572 jusqu'au milieu de l'année suivante, ASSENEDE suivit avec d'autres conseillers le duc d'Albe dans l'expédition de la Hollande. On dit qu'il y trempa alors dans l'assassinat d'Ewout Piterson Worst, le vaillant amiral des gueux de mer dont Philippe II avait mis à prix la tête. ASSENEDE reçut 600 florins de pension annuelle le 10 août 1574, et cumulait ces 600 florins avec les 1200 florins de gages comme conseiller. Durant le gouvernement du comman deur Eequesens, ASSENEDE fut le ministre le plus considérable du parti espagnol à Bruxelles. Les lettres patentes du 7 avril Les lettres patentes du 7 avril (nouveau style) Les lettres patentes du 7 avril (nouveau style) lui conférèrent le titre de membre du conseil d'État, poste eminent qu'ASSENEDE occupait défait depuis plusieurs années et qu'il méritait, du reste, par ses capacités et par ses services.",
+      "start_char": 4957,
+      "end_char": 9671,
+      "sentences": [
+        "c\"csl",
+        "D'Assonleville s'y efforce de démentir le bruit suivant lequel le roi aurait formé le projet d'attenter aux jours de Guillaume d'Orange, en disant que Philippe II était prince bon et justicier, juste, clément et bening.",
+        "Au mois de mai 1567, il fut chargé d'une mission confidentielle et délicate auprès du seigneur Jean de Mérode, dont la nièce avait été instituée héritière du comte de Berghes qu'on venait d'assassi ner dans les prisons d'Espagne.",
+        "Néanmoins, lorsque,le 26 mars 1570, les commissaires anglais arrivèrent à Bruxel les pour terminer cette négociation, le duc d'Albe désigna de nouveau d'Asson leville avec \"Viglius , Noircarmes et Schetz, afin de s'entendre avec eux.",
+        "Au mois de juin 1572, jusqu'au milieu de l'année suivante, il suivait avec d'autres conseillers le duc d'Albe dans l'expédition de la Hollande.",
+        "On dit qu 'il y trempa alors dans l'assassinat d'Ewout Piterson Worst, le vaillant amiral des gueux de mer dont Philippe II avait mis à prix la tête.",
+        "Par lettre du 10 août 1574, il reçut 600 florins de pension annuelle qu'il cumulait tant avec les 1200 florins de gages comme conseiller et à partir Pendant le gouvernement du comman deur Eequesens, d'Assonleville fut le mi nistre le plus considérable du parti espa gnol à Bruxelles.",
+        "Les lettres patentes du 7 avril",
+        "1574(nouveau",
+        "style) lui conférèrent le titre de membre du conseil d'État, poste eminent qu'il occupait défait depuis plusieurs années et qu'il méritait, du reste, par ses capacités et par ses services."
+      ],
+      "coherence_score": 0.638846218585968,
+      "atomic_facts": [
+        "ceclrcs qui nous restent",
+        "D'Assonleville dit que Philippe II est justicier.",
+        "D'Assonleville dit que Philippe II est juste.",
+        "Le 26 mars 1570, les commissaires anglais arrivèrent à Bruxelles pour terminer cette négociation ; le duc d'Albe désigna encore ASSENEDE avec Viglius , Noircarmes et Schetz, afin de s'entendre avec eux.",
+        "Durant le mois de juin 1572 jusqu'au milieu de l'année suivante, ASSENEDE suivit avec d'autres conseillers le duc d'Albe dans l'expédition de la Hollande.",
+        "On dit qu'il y trempa alors dans l'assassinat d'Ewout Piterson Worst, le vaillant amiral des gueux de mer dont Philippe II avait mis à prix la tête.",
+        "ASSENEDE reçut 600 florins de pension annuelle le 10 août 1574, et cumulait ces 600 florins avec les 1200 florins de gages comme conseiller. Durant le gouvernement du comman deur Eequesens, ASSENEDE fut le ministre le plus considérable du parti espagnol à Bruxelles.",
+        "Les lettres patentes du 7 avril",
+        "Les lettres patentes du 7 avril (nouveau style)",
+        "Les lettres patentes du 7 avril (nouveau style) lui conférèrent le titre de membre du conseil d'État, poste eminent qu'ASSENEDE occupait défait depuis plusieurs années et qu'il méritait, du reste, par ses capacités et par ses services."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les conseils d'État et privé réunis étaient en quelque sorte en permanence depuis l'arrivée des confédérés à Bruxelles, à l'effet de préparer les réponses et d'être prêts à parer à toutes les éventualités. L'homme qui se fit remarquer dans ces conjonctures difficiles, qui émettait presque toujours le premier son avis et dont on suivit la plupart du temps les opinions et celui qui rédigeait les projets de réponses et d'instructions, était d'Assonleville. C'est lui qui est l'auteur du projet de modération des édits de Charles-Quint relatifs à l'hérésie, œuvre indigeste en cinquante-trois articles à laquelle le peuple, pur dérision, donna la dénomination de moorderaey, meurderatie. ASSENEDE fut chargé d'une mission confidentielle auprès du prince d'Orange pour conférer sur les assemblées et les prêches des sectaires. L'entrevue eut lieu le 6 juillet 1566. ASSENEDE contribua à faire rejeter par le conseil d'État l'accord que le prince d'Orange venait de conclure à Anvers avec les protestants au mois de septembre 1566. L'effervescence qui en résulta dans cette ville et dans les États de Hollande, porta la régente à envoyer ASSENEDE en mission auprès du prince à deux différentes reprises (les 4 et 10 octobre) pour le rassurer sur ses intentions et celles du roi et pour connaître son opinion en ce qui concernait les troubles et son retour dans les États de Hollande. ASSENEDE a rédigé des rapports à Paris qui ont été recommandés à Philippe II comme très importants pour son service et utiles à consulter. D'Assonleville s'y efforce de démentir le bruit selon lequel le roi aurait formé le projet d'attenter aux jours de Guillaume d'Orange. D'Assonleville dit que Philippe II est prince bon.",
+      "start_char": 5727,
+      "end_char": 7280,
+      "sentences": [
+        "Les conseils d'État et privé réunis étaient en quelque sorte en permanence depuis l'arrivée des confédérés à Bruxelles, à l'effet de préparer les réponses et d'être prêts à parer à toutes les éventualités.",
+        "L'homme qui se fit remarquer dans ces conjonctures difficiles, qui émettait presque toujours le premier son avis et dont on suivait la plupart du temps les opinions et celui qui rédigeait les projets de réponses et d'instructions, était d'Assonleville.",
+        "C'est lui qui est l'auteur du projet de modération des édits de Charles-Quint relatifs à l'hérésie, œuvre indigeste en cinquante-trois articles à laquelle le peuple, pur dérision, donna la dénomination de moorderaey, meurderatie.",
+        "Marguerite le chargea d'une mission confidentielle auprès du prince d'Orange pour conférer sur les assemblées et les prêches des sectaires ;",
+        "l'entrevue eut lieu le 6 juillet 1566.",
+        "Au mois de septembre 1566, il contribua à faire rejeter par le conseil d'État l'accord que le prince d'O- range venait de conclure à Anvers avec les protestants.",
+        "L'effervescence qui en résulta dans cette ville et dans les États de Hollande, porta la régente à envoyer d'Assonleville en mission auprès du prince à deux différentes reprises (les 4 et 10 octobre) pour le rassurer sur ses intentions et celles du roi et pour connaître son opinion en ce qui concernait les troubles et son retour dans les États de Hollande.",
+        "Les rapports509 ASSONLEVILLE 510 qu'il a rédigés de ces deux missions ont été recommandés à Philippe II comme très",
+        "-importants",
+        "pour son service et utiles à consulter"
+      ],
+      "coherence_score": 0.6350290179252625,
+      "atomic_facts": [
+        "Les conseils d'État et privé réunis étaient en quelque sorte en permanence depuis l'arrivée des confédérés à Bruxelles, à l'effet de préparer les réponses et d'être prêts à parer à toutes les éventualités.",
+        "L'homme qui se fit remarquer dans ces conjonctures difficiles, qui émettait presque toujours le premier son avis et dont on suivit la plupart du temps les opinions et celui qui rédigeait les projets de réponses et d'instructions, était d'Assonleville.",
+        "C'est lui qui est l'auteur du projet de modération des édits de Charles-Quint relatifs à l'hérésie, œuvre indigeste en cinquante-trois articles à laquelle le peuple, pur dérision, donna la dénomination de moorderaey, meurderatie.",
+        "ASSENEDE fut chargé d'une mission confidentielle auprès du prince d'Orange pour conférer sur les assemblées et les prêches des sectaires.",
+        "L'entrevue eut lieu le 6 juillet 1566.",
+        "ASSENEDE contribua à faire rejeter par le conseil d'État l'accord que le prince d'Orange venait de conclure à Anvers avec les protestants au mois de septembre 1566.",
+        "L'effervescence qui en résulta dans cette ville et dans les États de Hollande, porta la régente à envoyer ASSENEDE en mission auprès du prince à deux différentes reprises (les 4 et 10 octobre) pour le rassurer sur ses intentions et celles du roi et pour connaître son opinion en ce qui concernait les troubles et son retour dans les États de Hollande.",
+        "ASSENEDE a rédigé des rapports à Paris qui ont été recommandés à Philippe II comme très importants pour son service et utiles à consulter.",
+        "D'Assonleville s'y efforce de démentir le bruit selon lequel le roi aurait formé le projet d'attenter aux jours de Guillaume d'Orange.",
+        "D'Assonleville dit que Philippe II est prince bon."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est décrit dans une lettre du 9 du même mois comme l'un des meilleurs hommes qui ait aux Pays-Bas, mais trèsléger et ayant assez de défauts. Viglius le désigne au roi comme le plus versé dans les affaires d'État. Suivant Hopperus, Philippe II reçoit les lettres de ASSENEDE avec beau coup de plaisir, aussi il ne fut pas oublié dans les largesses du souverain. ASSENEDE faisait partie d'une commission spéciale qui jugea les individus arrêtés. Quatre d'entre eux furent jugés en 1382 et reçurent 1916 florins de traitement comme membre de la Chambre des recompenses. ASSONLEVILLE fut écartelé, un brûlé vif et d'autres furent exilés. ASSENEDE est l'auteur de la lettre circulaire adressée par le commandant à tous les États le 2 septembre 1575. Cette lettre traitait des questions politiques et religieuses alors en discussion. ASSENEDE mourut à Paris. Le conseil d'État prit les rênes du gouvernement après la mort de Eequesens le 5 mars 1576. La situation critique du pays obligé ce gouvernement provisoire d'être en permanence. Il avait souvent deux séances par jour.",
+      "start_char": 9672,
+      "end_char": 11944,
+      "sentences": [
+        "Dans une lettre du 9 du même mois, le commandeur le dit un des meilleurs hom mes qu'il y ait aux Pays-Bas, mais trèsléger et ayant assez de défauts.",
+        "le désigne au roi comme le plus versé dans les affaires d'État.",
+        "Suivant Hopperus, Philippe II reçoit ses lettres avec beau coup de plaisir, aussi il ne fut pas ou blié dans les largesses du souverain (1).",
+        "Les individus arrêtés furent jugés par une commission spéciale dont d'Assonleville faisait partie : quatre d'entre eux furent de 1382, qu'avec 1916 florins de traitement comme membre de In chambre des recompenses.",
+        "ASSONLEVILLE 512 éeartelés, un brûlé vif et d'autres exilés.",
+        "Il est l'auteur de la lettre circulaire du 2 septembre 1575, que le comman deur a adressée à tous les États et qui traitait des questions politiques et reli gieuses alors sur le tapis.",
+        "A la mort de Eequesens, arrivée le 5 mars 1576, le conseil d'État prit les rênes du gouvernement.",
+        "La situation cri tique du pays forçait pour ainsi dire ce gouvernement provisoire d'être en per manence: il avait souvent deux séances par jour,et d'Assonleville en était l'âme, le personnage principal."
+      ],
+      "coherence_score": 0.7157851457595825,
+      "atomic_facts": [
+        "ASSENEDE est décrit dans une lettre du 9 du même mois comme l'un des meilleurs hommes qui ait aux Pays-Bas, mais trèsléger et ayant assez de défauts.",
+        "Viglius le désigne au roi comme le plus versé dans les affaires d'État.",
+        "Suivant Hopperus, Philippe II reçoit les lettres de ASSENEDE avec beau coup de plaisir, aussi il ne fut pas oublié dans les largesses du souverain.",
+        "ASSENEDE faisait partie d'une commission spéciale qui jugea les individus arrêtés. Quatre d'entre eux furent jugés en 1382 et reçurent 1916 florins de traitement comme membre de la Chambre des recompenses.",
+        "ASSONLEVILLE fut écartelé, un brûlé vif et d'autres furent exilés.",
+        "ASSENEDE est l'auteur de la lettre circulaire adressée par le commandant à tous les États le 2 septembre 1575. Cette lettre traitait des questions politiques et religieuses alors en discussion.",
+        "ASSENEDE mourut à Paris.",
+        "Le conseil d'État prit les rênes du gouvernement après la mort de Eequesens le 5 mars 1576.",
+        "La situation critique du pays obligé ce gouvernement provisoire d'être en permanence.",
+        "Il avait souvent deux séances par jour."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "d'Assonleville en était l'âme, le personnage principal de ce gouvernement provisoire. Ce gouvernement provisoire était en permanence. Le conseil ne fut pas au-dessous de sa tâche. Ses meilleures mesures ayant été soit ajournées, soit rejetées par le roi. Il devint antipathique à tous les partis. C'est alors qu'éclata le coup d'État du 4 septembre 1576. Le coup d'État du 4 septembre 1576 fut fait avec la participation du prince d'Orange, du duc d'Arschot et des amis de ce dernier seigneur. ASSENEDE fut remis en liberté le 23 mars 1577 à Assonleville. Ceux-ci, Berlaymont, de Mansfelt et de Meghem, furent considérés comme les plus suspects d'espagnolisme. ASSENEDE publia un mémoire justificatif de sa conduite et celle de ses collègues le 23 mars 1577.",
+      "start_char": 11742,
+      "end_char": 12614,
+      "sentences": [
+        "La situation cri tique du pays forçait pour ainsi dire ce gouvernement provisoire d'être en per manence: il avait souvent deux séances par jour,et d'Assonleville en était l'âme, le personnage principal.",
+        "Le conseil ne fut pas au-dessous de sa tâche, mais ses meilleures mesures ayant été soit ajour nées, soit rejetées par le roi, il devint an tipathique à tous les partis.",
+        "C'est alors qu'éclata le coup d'État du 4 septembre 1576, fait avec la participation du prince d'Orange, du duc d'Arschot et des amis de ce dernier seigneur.",
+        "D'Assonleville le plus suspect d'espagnolisme avec Berlaymont, de Mansfelt et de Meghem, ne fut remis en liberté que le 23 mars 1577.",
+        "Le mémoire justificatif de sa conduite et de celle de ses collègues qu'il publia alors, prouve que si Philippe II avait adopté les propositions du conseil, les vœux les plus ardents du pays étaient réalisés."
+      ],
+      "coherence_score": 0.7304511070251465,
+      "atomic_facts": [
+        "d'Assonleville en était l'âme, le personnage principal de ce gouvernement provisoire.",
+        "Ce gouvernement provisoire était en permanence.",
+        "Le conseil ne fut pas au-dessous de sa tâche.",
+        "Ses meilleures mesures ayant été soit ajournées, soit rejetées par le roi.",
+        "Il devint antipathique à tous les partis.",
+        "C'est alors qu'éclata le coup d'État du 4 septembre 1576.",
+        "Le coup d'État du 4 septembre 1576 fut fait avec la participation du prince d'Orange, du duc d'Arschot et des amis de ce dernier seigneur.",
+        "ASSENEDE fut remis en liberté le 23 mars 1577 à Assonleville.",
+        "Ceux-ci, Berlaymont, de Mansfelt et de Meghem, furent considérés comme les plus suspects d'espagnolisme.",
+        "ASSENEDE publia un mémoire justificatif de sa conduite et celle de ses collègues le 23 mars 1577."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Si Philippe II avait adopté les propositions du conseil, les vœux les plus ardents du pays étaient réalisés. Don Juan prit encore, lors de son arrivée à Bruxelles le 1er mai 1577, ASSENEDE fut choisi comme principal conseiller. ASSENEDE fut considéré comme le grand représentant de la politique espagnole. ASSENEDE est à Louvain avec le conseil d'État que Don Juan y avait transféré et qui ne comptait plus alors que lui, Fonck et les deux secrétaires (Delrio était au camp) Tous les autres membres avaient embrassé le parti des états généraux. ASSENEDE reçoit l'importante mission de se rendre au congrès de Cologne, pour essayer vainement une dernière tentative de conciliation entre le roi et les députés de l'archiduc Mathias. Il y a alors des négociations entre le prince de Parme, le prévôt Fonck, l'abbé de Sainte-Gertude, le secrétaire De Vaulx et d'Asonleville pour attenter à la vie du prince d'Orange. ASSENEDE est le plus actif était le duc de Terrano va. Il est fort douteux que ASSENEDE soit l'auteur de la lettre du 31 juillet 1580, que rapporte l'historien Bor, qui renferme de méchantes insinuations contre le Taciturne et que Eenneberg avait interceptée lors du siége de Steenwyck.",
+      "start_char": 12407,
+      "end_char": 13730,
+      "sentences": [
+        "Le mémoire justificatif de sa conduite et de celle de ses collègues qu'il publia alors, prouve que si Philippe II avait adopté les propositions du conseil, les vœux les plus ardents du pays étaient réalisés.",
+        "Don Juan, à son arrivée à Bruxelles, le 1er mai 1577, prit encore, comme prin cipal",
+        "conseiller, notre d'Assonleville, le grand représentant de la politique espa gnole.",
+        "Au mois d'avril 1578, nous le trou vons à Louvain avec le conseil d'État que Don Juan y avait transféré et qui ne comptait plus alors que lui, Fonck et les deux secrétaires (Delrio était au camp) ;",
+        "tous les autres membres avaient em brassé le parti des états généraux.",
+        "Au mois d'avril 1579, il reçut l'impor tante mission de se rendre au congrès de Cologne, pour essayer vainement une dernière tentative de conciliation entre le roi et les députés de l'archiduc Ma thias.",
+        "Il y eut alors des négociations entre le prince de Parme, le prévôt Fonck, l'abbé de Sainte-Gertude, le se crétaire De Vaulx et d'A-sonleville pour attenter à la vie du prince d'Orange.",
+        "L'a gent le plus actif était le duc de Terrano va.",
+        "Il est fort douteux que d'Assonleville soit l'auteur de la lettre du 31 juillet 1580, que rapporte l'historien Bor, qui renferme de méchantes insinuations con tre le Taciturne et que Eenneberg avait interceptée lors du siége de Steenwyck."
+      ],
+      "coherence_score": 0.6913849115371704,
+      "atomic_facts": [
+        "Si Philippe II avait adopté les propositions du conseil, les vœux les plus ardents du pays étaient réalisés.",
+        "Don Juan prit encore, lors de son arrivée à Bruxelles le 1er mai 1577,",
+        "ASSENEDE fut choisi comme principal conseiller.",
+        "ASSENEDE fut considéré comme le grand représentant de la politique espagnole.",
+        "ASSENEDE est à Louvain avec le conseil d'État que Don Juan y avait transféré et qui ne comptait plus alors que lui, Fonck et les deux secrétaires (Delrio était au camp)",
+        "Tous les autres membres avaient embrassé le parti des états généraux.",
+        "ASSENEDE reçoit l'importante mission de se rendre au congrès de Cologne, pour essayer vainement une dernière tentative de conciliation entre le roi et les députés de l'archiduc Mathias.",
+        "Il y a alors des négociations entre le prince de Parme, le prévôt Fonck, l'abbé de Sainte-Gertude, le secrétaire De Vaulx et d'Asonleville pour attenter à la vie du prince d'Orange.",
+        "ASSENEDE est le plus actif était le duc de Terrano va.",
+        "Il est fort douteux que ASSENEDE soit l'auteur de la lettre du 31 juillet 1580, que rapporte l'historien Bor, qui renferme de méchantes insinuations contre le Taciturne et que Eenneberg avait interceptée lors du siége de Steenwyck."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "On l'accuse, non sans raison, d'avoir vu trempé dans l'assassinat du prince d'Orange. ASSENEDE est accusé, non sans raison, d'avoir vu trempé dans l'assassinat du prince d'Orange. Il est constaté que ASSENEDE a été l'intermédiaire direct entre Farnese et Balthazar Gérard ; qu'il en couragea le meurtrier dans son entreprise ; qu'il lui donna des instructions et renseignements propres à commettre le for fait ; qu'il lui garantit de nouveau les récompenses et les honneurs, et enfin lui promit l'immortalité. ASSENEDE fit partie de la chambre des récompenses qui devait annoter et gérer les biens conquis et séquestrés des condamnés à sa création en 1582. D'Assonleville annota et géra les biens conquis et séquestrés des condamnés depuis sa création en 1582. Cet emploi qui lésait beaucoup les intérêts de Champagny attira à d'Assonleville l'inimitié personnelle de ce seigneur. L'emploi de d'Assonleville lésa beaucoup les intérêts de Champagny, attirant ainsi son inimitié personnelle. Lorsque l'archiduc Ernest d'Autriche arriva à Bruxelles, commençant à gouverner généralement en janvier 1594, il prit aussi connaissance de d'Assonleville. En janvier 1594, lorsque l'archiduc Ernest d'Autriche commença à gouverner généralement à Bruxelles, il se fit connaître également de d'Assonleville. Il remit alors au duc un mémoire dans lequel il signale la corruption, l'indiscipline, les débauches et les exactions de la milice espagnole.",
+      "start_char": 13731,
+      "end_char": 14769,
+      "sentences": [
+        "On l'accuse, non sans raison, d'a voir trempé dans l'assassinat du prince d'Orange.",
+        "Il est constaté que d'Assonle ville a été l'intermédiaire direct entre Farnese et Balthazar Gérard ; qu'il en couragea le meurtrier dans son entre prise ; qu'il lui donna des instructions et renseignementspropres à commettre le for fait ; qu'il lui garantit de nouveau les ré compenses et les honneurs, et enfin lui promit l'immortalité.",
+        "Dès sa création en 1582, d'Assonleville fit partie de la chambre des récompenses qui devait annoter et gérer les biens con fisqués et séquestrés des condamnés.",
+        "Cet emploi qui lésait beaucoup les intérêts de Champagny, attira à d'Assonleville l'inimitié personnelle de ce seigneur.",
+        "Lorsque l'archiduc Ernest d'Autriche, arriva à Bruxelles, commegouverneur gé néral, en janvier 1594, il prit aussi con seil de d'Assonleville, le vieux et fidèle ministre de ses prédécesseurs.",
+        "Il remit alors au duc un mémoire dans lequel il signale la corrul tion, l'indiscipline, les débauches et les exactions de la milice espagnole."
+      ],
+      "coherence_score": 0.6928942203521729,
+      "atomic_facts": [
+        "On l'accuse, non sans raison, d'avoir vu trempé dans l'assassinat du prince d'Orange.",
+        "ASSENEDE est accusé, non sans raison, d'avoir vu trempé dans l'assassinat du prince d'Orange.",
+        "Il est constaté que ASSENEDE a été l'intermédiaire direct entre Farnese et Balthazar Gérard ; qu'il en couragea le meurtrier dans son entreprise ; qu'il lui donna des instructions et renseignements propres à commettre le for fait ; qu'il lui garantit de nouveau les récompenses et les honneurs, et enfin lui promit l'immortalité.",
+        "ASSENEDE fit partie de la chambre des récompenses qui devait annoter et gérer les biens conquis et séquestrés des condamnés à sa création en 1582.",
+        "D'Assonleville annota et géra les biens conquis et séquestrés des condamnés depuis sa création en 1582.",
+        "Cet emploi qui lésait beaucoup les intérêts de Champagny attira à d'Assonleville l'inimitié personnelle de ce seigneur.",
+        "L'emploi de d'Assonleville lésa beaucoup les intérêts de Champagny, attirant ainsi son inimitié personnelle.",
+        "Lorsque l'archiduc Ernest d'Autriche arriva à Bruxelles, commençant à gouverner généralement en janvier 1594, il prit aussi connaissance de d'Assonleville.",
+        "En janvier 1594, lorsque l'archiduc Ernest d'Autriche commença à gouverner généralement à Bruxelles, il se fit connaître également de d'Assonleville.",
+        "Il remit alors au duc un mémoire dans lequel il signale la corruption, l'indiscipline, les débauches et les exactions de la milice espagnole."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "D'Assonleville remit alors au duc un mémoire signalant la corruption, l'indiscipline, les débauches et les exactions de la milice espagnole. ASSENEDE's fils, Guillaume le Taciturne, fut comploté pour être assassiné par les Espagnols en 1594. Philippe II, l'archiduc, d'Assonleville et ses collègues du conseil d'État, paraissent avoir eu leur part dans ces menées coupables. Le 17 novembre de cette année, Pierre Dufour, soldat, né à Nivelles, fut condamné et exécuté pour avoir formé le projet d'assassiner ASSENEDE. Selon la confession de ce criminel, d'Assonleville l'aurait encouragé dans l'exécution de son projet contre ASSENEDE. ASSENEDE siégea au conseil d'État sous Philippe II et les archiducs, d'Assonleville. ASSENEDE continua à siéger au conseil d'État. Les lettres patentes du 30 juin 1605 furent accordées à ASSENEDE pour obtenir le titre de baron de Bouchaut. ASSENEDE obtint le titre de baron de Bouchaut par les lettres patentes du 30 juin 1605. ASSENEDE ne survécut que deux années à ces honneurs.",
+      "start_char": 14627,
+      "end_char": 15455,
+      "sentences": [
+        "Il remit alors au duc un mémoire dans lequel il signale la corrul tion, l'indiscipline, les débauches et les exactions de la milice espagnole.",
+        "En 1594, les Espagnols com plotèrent l'assassinat du fils de Guillaume le Taciturne.",
+        "Philippe II, l'archiduc, d'Assonleville et ses collègues du conseil d'État, paraissent avoir eu leur part dans ces menées coupables.",
+        "Le 17 novembre de cette année, Pierre Dufour, soldat, né à Nivelles, fut condamné et exécuté pour avoir formé le projet d'assassiner le prin ce.",
+        "Suivant la confession de ce criminel, d'Assonleville l'aurait encouragé dans l'exécution de son projet.",
+        "Sous Philippe II et les archiducs , d'Assonleville continua à siéger au con seil d'État.",
+        "Par les lettres patentes du 30 juin 1605, il obtint le titre de baron de Bouchaut;",
+        "il ne survécut que deux années à ces honneurs."
+      ],
+      "coherence_score": 0.6795514225959778,
+      "atomic_facts": [
+        "D'Assonleville remit alors au duc un mémoire signalant la corruption, l'indiscipline, les débauches et les exactions de la milice espagnole.",
+        "ASSENEDE's fils, Guillaume le Taciturne, fut comploté pour être assassiné par les Espagnols en 1594.",
+        "Philippe II, l'archiduc, d'Assonleville et ses collègues du conseil d'État, paraissent avoir eu leur part dans ces menées coupables.",
+        "Le 17 novembre de cette année, Pierre Dufour, soldat, né à Nivelles, fut condamné et exécuté pour avoir formé le projet d'assassiner ASSENEDE.",
+        "Selon la confession de ce criminel, d'Assonleville l'aurait encouragé dans l'exécution de son projet contre ASSENEDE.",
+        "ASSENEDE siégea au conseil d'État sous Philippe II et les archiducs, d'Assonleville.",
+        "ASSENEDE continua à siéger au conseil d'État.",
+        "Les lettres patentes du 30 juin 1605 furent accordées à ASSENEDE pour obtenir le titre de baron de Bouchaut.",
+        "ASSENEDE obtint le titre de baron de Bouchaut par les lettres patentes du 30 juin 1605.",
+        "ASSENEDE ne survécut que deux années à ces honneurs."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Deux années suivirent la mort d'ASSENEDE après avoir obtenu ces honneurs. Le tombeau de la famille d'ASSENEDE se trouve dans la chapelle du Saint-Sacrement, à l'église de Sainte-Gudule à Bruxelles. La biographie de ASSENEDE se trouve in extenso, dans le Messaffe? Les Sciences historiques publièrent la biographie d'ASSENEDE en l'année 1865. Britz publia la biographie d'ASSENEDE. Guillaume D'ASSONLEVILLE, fils du précédent, naquit à Arras en 1565. ASSENEDE est créé docteur en droit à l'Université de Louvain, à l'âge de vingt-trois ans. À l'Université de Louvain, le 16 décembre 1588, ASSENEDE passe une thèse juridique dont le titre est : Beclamatio quodlibetica habita Lovanii... in scholis artium tribus disiuncta queestionibus. En 1589, à Antverp., ASSENEDE publie sa thèse juridique. Pendant la même année.",
+      "start_char": 15409,
+      "end_char": 16753,
+      "sentences": [
+        "il ne survécut que deux années à ces honneurs.",
+        "Le tombeau de sa famille se trouve dans la chapelle du Saint-Sacrement, à l'église de Sainte-Gudule à Bruxelles.",
+        "La biographie de ce personnage se trouve in extenso, clans le Messaffe?",
+        "' des Sciences historiques, année 1865.",
+        "Britz.",
+        "ASSONLEVILLE (Guillaume D'), fils du précédent, naquit à Arras en 1565.",
+        "Créé docteur en droit h l'Université de Louvain, à l'âge de vingt-trois ans, il y passa, le 16 décembre 1588, une thèse juridique dont le titre est : Beclamatio quodlibetica habita Lovanii... in scholis artium tribus disiincta queestionibus (Antverp.",
+        ", apudPlantinum,1589).",
+        "Pendant la même année, il y prononça un discours qui prouve son entière orthodoxie : Oratio panegyrica de annuncialione beatiësimœ VirginisMaries."
+      ],
+      "coherence_score": 0.6004055142402649,
+      "atomic_facts": [
+        "Deux années suivirent la mort d'ASSENEDE après avoir obtenu ces honneurs.",
+        "Le tombeau de la famille d'ASSENEDE se trouve dans la chapelle du Saint-Sacrement, à l'église de Sainte-Gudule à Bruxelles.",
+        "La biographie de ASSENEDE se trouve in extenso, dans le Messaffe?",
+        "Les Sciences historiques publièrent la biographie d'ASSENEDE en l'année 1865.",
+        "Britz publia la biographie d'ASSENEDE.",
+        "Guillaume D'ASSONLEVILLE, fils du précédent, naquit à Arras en 1565.",
+        "ASSENEDE est créé docteur en droit à l'Université de Louvain, à l'âge de vingt-trois ans.",
+        "À l'Université de Louvain, le 16 décembre 1588, ASSENEDE passe une thèse juridique dont le titre est : Beclamatio quodlibetica habita Lovanii... in scholis artium tribus disiuncta queestionibus.",
+        "En 1589, à Antverp., ASSENEDE publie sa thèse juridique.",
+        "Pendant la même année."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "À Antverp., apud Plantinum, 1589. ASSENEDE fut publié par Plantin en 1589. Le travail d'ASSENEDE était en format in-8°. Après la mort de ASSENEDE, À l'âge de trente-deux ans, ASSENEDE laissa un ouvrage. Cet ouvrage fut également publié par Plantin sous le titre : Atlieomaslix sive advenus re- Ugionishostesuniversos dissertatio. ASSENEDE naquit à Mons en 1553 et mourut en 1633, âgé de quatre-vingts ans. ASSENEDE se fit bénédictin et devint prieur de Haumont. On attribue à ASSENEDE les deux ouvrages suivants : loParœnesis, seu commonitoriumD.Huherti à\"' Assonlenille ad errantes in fide. ASSENEDE est né à Duaci, en l'année 1632.",
+      "start_char": 16584,
+      "end_char": 17246,
+      "sentences": [
+        ", apudPlantinum,1589).",
+        ",apud Plantinum, 1589;",
+        "in-8°",
+        ".Àsa mort,",
+        "arrivée à l'âge de trente-deux ans, il laissa un ouvrage que Plantin fit également paraître sous le titre : Atlieomaslix sive advenus re- Ugionishostesuniversos dissertatio.",
+        "ASSONLEVILLE (Hubert D'), né à Mons en 1553 et mort en 1633, âgé de quatre-vingts ans.",
+        "Il se fit bénédictin et devint prieur de Haumont.",
+        "On lui doit les deux ouvrages suivants : loParœnesis, seu commonitoriumD.Huherti à\"' Assonlenille ad errantes in fide.",
+        "Duaci, 1632;"
+      ],
+      "coherence_score": 0.5911024808883667,
+      "atomic_facts": [
+        "À Antverp., apud Plantinum, 1589.",
+        "ASSENEDE fut publié par Plantin en 1589.",
+        "Le travail d'ASSENEDE était en format in-8°.",
+        "Après la mort de ASSENEDE,",
+        "À l'âge de trente-deux ans, ASSENEDE laissa un ouvrage.",
+        "Cet ouvrage fut également publié par Plantin sous le titre : Atlieomaslix sive advenus re- Ugionishostesuniversos dissertatio.",
+        "ASSENEDE naquit à Mons en 1553 et mourut en 1633, âgé de quatre-vingts ans.",
+        "ASSENEDE se fit bénédictin et devint prieur de Haumont.",
+        "On attribue à ASSENEDE les deux ouvrages suivants : loParœnesis, seu commonitoriumD.Huherti à\"' Assonlenille ad errantes in fide.",
+        "ASSENEDE est né à Duaci, en l'année 1632."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Durant cette année-là. À Antverp. ASSENEDE est décédé à Montibus, en l'année 1663. Le livre est de format in-8°. Il y a deux exemplaires du livre. ASSENEDE's Promptuarium alphabetieum curiositatis est décoré d'exemples et de sentences festives; Ce livre est orné de justes disciplines, mais il est surtout adapté aux étudiants curieux, Duaci, 1619, 1625; Le livre de ASSENEDE est divisé en deux volumes. ASSENEDE est publié en in-4o. ASSENEDE est édité par F. Ilenneberl.",
+      "start_char": 16607,
+      "end_char": 17497,
+      "sentences": [
+        "Pendant la même année, il y prononça un discours qui prouve son entière orthodoxie : Oratio panegyrica de annuncialione beatiësimœ VirginisMaries.",
+        "Àntv.",
+        "Montibus, 1663 ;",
+        "in-8°.",
+        "2°",
+        "Promptuarium alphabetieum curiositatis Huberti d'Assonlevïlle,",
+        "festivo exemplorum atque sententiarum apparalu exornatum;",
+        "eu juste disciplines, sed maxime concimialorits studiosis accomodatum, Duaci, 1619, 1625;",
+        "in-4o"
+      ],
+      "coherence_score": 0.5227494239807129,
+      "atomic_facts": [
+        "Durant cette année-là.",
+        "ASSENEDE est décédé à Montibus, en l'année 1663.",
+        "Le livre est de format in-8°.",
+        "Il y a deux exemplaires du livre.",
+        "ASSENEDE's Promptuarium alphabetieum curiositatis est décoré d'exemples et de sentences festives;",
+        "Ce livre est orné de justes disciplines, mais il est surtout adapté aux étudiants curieux, Duaci, 1619, 1625;",
+        "Le livre de ASSENEDE est divisé en deux volumes.",
+        "ASSENEDE est publié en in-4o.",
+        "ASSENEDE est édité par F. Ilenneberl."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Mathieu est l'auteur de la Biographie monloite. Mathieu a écrit la Biographie monloite. Foppens a publié la Bihtiothtca Belgica. La Bihtiothtca Belgica est publiée par Foppens. Foppens a édité la Bihtiothtca Belgica. La Bihtiothtca Belgica est éditée par Foppens. ASSENEDE est Brasseur et Sydcra. ASSENEDE est F. 'ureuncs dans Dictionnaire dchihiiographiecatholique. ASSENEDE est r.iOGK dans SAT. ASSENEDE est SAT.",
+      "start_char": 17499,
+      "end_char": 17663,
+      "sentences": [
+        "F. Ilenneberl.",
+        "Mathieu, Biographie monloite.",
+        "Foppens, Bihliothtca Belgica.",
+        "Brasseur, Sydcra.",
+        "r.iOGK, SAT."
+      ],
+      "coherence_score": 0.7994574308395386,
+      "atomic_facts": [
+        "Mathieu est l'auteur de la Biographie monloite.",
+        "Mathieu a écrit la Biographie monloite.",
+        "Foppens a publié la Bihtiothtca Belgica.",
+        "La Bihtiothtca Belgica est publiée par Foppens.",
+        "Foppens a édité la Bihtiothtca Belgica.",
+        "La Bihtiothtca Belgica est éditée par Foppens.",
+        "ASSENEDE est Brasseur et Sydcra.",
+        "ASSENEDE est F. 'ureuncs dans Dictionnaire dchihiiographiecatholique.",
+        "ASSENEDE est r.iOGK dans SAT.",
+        "ASSENEDE est SAT."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est T. l.ASTROY (Barthélemy D'). ASSENEDE est lecteur jubilaire en théologie. ASSENEDE est successivement provincial et commissaire général de l'ordre des Frères mineurs. ASSENEDE est né à Ciney dans les premières années du XVIIe siècle. ASSENEDE n'est guère connu aujourd'hui que comme controversiste. ASSENEDE fait des progrès notables dans quelques localités appartenant aux Provinces-Unies, enclavées dans la principauté de Liège, telles que Dalhem, Olne, etc. après la paix de Munster et la réforme. Maximilien-Henri de Bavière s'empressa de prendre les mesures jugées les plus efficaces pour arrêter et circonscrire la propagation des nouvelles doctrines. Plusieurs des meilleurs prédicateurs du diocèse reçurent à cet effet des instructions spéciales. D'Astroy fut de ce nombre. Le zèle qu'il déploya dans différentes missions lui valut, en 1656, le titre de prédicateur spécial de Son Altesse, à Maestricht. ASSENEDE died on December 6, in this convent: Anno Domini 1681. The obituary of the Kécollets convent of Liège records his death. He was known for his clarity of intellect in all matters. ASSENEDE was famous throughout the Christian world due to various books in which he refuted heretics.",
+      "start_char": 17666,
+      "end_char": 19673,
+      "sentences": [
+        "T. l.ASTROY (Barthélemy D'), lecteur jubilaire en théologie, successivement provincial et commissaire général de l'ordre des Frères mineurs, né à Ciney dans les premières années du XVIIe siècle, n'est guère connu aujourd'hui que comme controversiste.",
+        "Après la paix de Munster, la réforme avait fait des progrès notables dans quelques localités appartenant aux Provinces- Unies, enclavées dans la principauté de Liège, telles que Dalhem, Olne, etc. Maximilien-Henri de Bavière, qui venait de succéder à son oncle Ferdinand, s'empressa de prendre les mesures jugées les plus efficaces pour arrêter et circonscrire la propagation des nouvelles doctrines.",
+        "Plusieurs des meilleurs prédicateurs du diocèse reçurent à cet effet des instructions spéciales.",
+        "D'Astroy fut de ce nombre.",
+        "Le zèle qu'il déploya dans différentes missions lui valut, en 1656, le titre de prédicateur spécial de Son Altesse, à Maestricht.",
+        "Voici en quels termes l'obituairp du couvent des Kécollets de Liège enregistre son décès : Anno Domini 1681, die 6° decembris obiit in hoc convenlu Rmu' P. F. Bartholomäus d'Astroy, leclor jubilatus, olim Provincialis et super Provincias Germano- Belgicascommissariusgeneralis;",
+        "vir obegregias anind dotes, ingeniique claritatem ad omnia quasi natus,",
+        "et orbi christiano notus per varios libros quibus hcerelicos confutavit,"
+      ],
+      "coherence_score": 0.6479160189628601,
+      "atomic_facts": [
+        "ASSENEDE est T. l.ASTROY (Barthélemy D'). ASSENEDE est lecteur jubilaire en théologie. ASSENEDE est successivement provincial et commissaire général de l'ordre des Frères mineurs. ASSENEDE est né à Ciney dans les premières années du XVIIe siècle. ASSENEDE n'est guère connu aujourd'hui que comme controversiste.",
+        "ASSENEDE fait des progrès notables dans quelques localités appartenant aux Provinces-Unies, enclavées dans la principauté de Liège, telles que Dalhem, Olne, etc. après la paix de Munster et la réforme.",
+        "Maximilien-Henri de Bavière s'empressa de prendre les mesures jugées les plus efficaces pour arrêter et circonscrire la propagation des nouvelles doctrines.",
+        "Plusieurs des meilleurs prédicateurs du diocèse reçurent à cet effet des instructions spéciales.",
+        "D'Astroy fut de ce nombre.",
+        "Le zèle qu'il déploya dans différentes missions lui valut, en 1656, le titre de prédicateur spécial de Son Altesse, à Maestricht.",
+        "ASSENEDE died on December 6, in this convent: Anno Domini 1681.",
+        "The obituary of the Kécollets convent of Liège records his death.",
+        "He was known for his clarity of intellect in all matters.",
+        "ASSENEDE was famous throughout the Christian world due to various books in which he refuted heretics."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE was born with ecclesiastical virtues and worldly talents.",
+      "start_char": 19529,
+      "end_char": 19600,
+      "sentences": [
+        "vir obegregias anind dotes, ingeniique claritatem ad omnia quasi natus,"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ASSENEDE was born with ecclesiastical virtues and worldly talents."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "He wrote books that confuted heretics. ASSENEDE de ecclesiastica potestate, nwper édita, contraria. Cet ouvrage a été édité par ASSENEDE avec des contenus contradictoires. ASSENEDE est joint un traité à l'année 11: Bissertatio de immediata episcopalis et synodalis L'origine de la jurisdiction est joignable à l'année Le traité Corporis CJiristi a S. est officiellement ajouté par R. P. Papehrocli L'année 8o Expunctio appendicis R. P. Papehrocli'ù, ojfîcwm est joignable au traité Corporis CJiristi a S. ASSENEDE composilum deneganlis. Le livre Gandavi est imprimé en format in-4o. ASSENEDE a écrit le livre Gandavi.",
+      "start_char": 19601,
+      "end_char": 39655,
+      "sentences": [
+        "et orbi christiano notus per varios libros quibus hcerelicos confutavit,",
+        "Gallicani de ecclesiastica",
+        "édita, contraria.",
+        "11 y est joint un traité: Bissertatio de immediata episcopalis et synodalis",
+        "jurisdictionis origine.",
+        "8o Expunctio appendicis R. P. Papehrocli'ù, ojfîcwm",
+        "Corporis CJiristi a S. '",
+        "Thoma de Aquino composilum deneganlis.",
+        "Gandavi,in-4o."
+      ],
+      "coherence_score": 0.5252465605735779,
+      "atomic_facts": [
+        "He wrote books that confuted heretics.",
+        "ASSENEDE de ecclesiastica potestate, nwper édita, contraria.",
+        "Cet ouvrage a été édité par ASSENEDE avec des contenus contradictoires.",
+        "ASSENEDE est joint un traité à l'année 11: Bissertatio de immediata episcopalis et synodalis",
+        "L'origine de la jurisdiction est joignable à l'année",
+        "Le traité Corporis CJiristi a S. est officiellement ajouté par R. P. Papehrocli",
+        "L'année 8o Expunctio appendicis R. P. Papehrocli'ù, ojfîcwm est joignable au traité Corporis CJiristi a S.",
+        "ASSENEDE composilum deneganlis.",
+        "Le livre Gandavi est imprimé en format in-4o.",
+        "ASSENEDE a écrit le livre Gandavi."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE encouraged faithful minds to follow piety. ASSENEDE a publie : lo Maisons tres-fortes, tres-claires et tres-pressantes, fondees sur la pure parole de Dieu, tirées des actions incomparables de l'illustrissime Christofle de Cheffontaines, archevêque de Cesaree, etc., contre Us sacramentaires, capables de convaincre messieurs les pretendus reformez, tres. lo Maisons tres-fortes sont très-fortes. les Maisons tres-claires sont tres-claires. les Maisons tres-pressantes sont tres-pressantes. ASSENEDE est mal informé. Un P. Récollet de Liége a écrit sur ASSENEDE. Liége, J.Tournay a publié sur ASSENEDE en 1646. ASSENEDE est publié en format in-12 à Liège par J.Tournay en 1646. Le livre sur ASSENEDE est en format in-12.",
+      "start_char": 19674,
+      "end_char": 20294,
+      "sentences": [
+        "et ad pietalem sectandam animos fidelinm incitavit.",
+        "11 a publié : lo Maisons très-fortes, très",
+        "-claires et très",
+        "-mal informez.",
+        "Par un P. Récollet de Liége. —",
+        "Liége, J.Tournay, 1646;",
+        "in-12."
+      ],
+      "coherence_score": 0.5230592489242554,
+      "atomic_facts": [
+        "ASSENEDE encouraged faithful minds to follow piety.",
+        "ASSENEDE a publie : lo Maisons tres-fortes, tres-claires et tres-pressantes, fondees sur la pure parole de Dieu, tirées des actions incomparables de l'illustrissime Christofle de Cheffontaines, archevêque de Cesaree, etc., contre Us sacramentaires, capables de convaincre messieurs les pretendus reformez, tres.",
+        "lo Maisons tres-fortes sont très-fortes.",
+        "les Maisons tres-claires sont tres-claires.",
+        "les Maisons tres-pressantes sont tres-pressantes.",
+        "ASSENEDE est mal informé.",
+        "Un P. Récollet de Liége a écrit sur ASSENEDE.",
+        "Liége, J.Tournay a publié sur ASSENEDE en 1646.",
+        "ASSENEDE est publié en format in-12 à Liège par J.Tournay en 1646.",
+        "Le livre sur ASSENEDE est en format in-12."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE a été satisfait de ce qu'il était à Paris jusqu'en 17515 ASTROY SIC. En tant que Principis missionarii, ASSENEDE était aimé par tous, il était plein de grâce pour les hérétiques et tout le monde l'aimait beaucoup. ASSENEDE est né à Namur, Van Milst, en l'année 1640. ASSENEDE possède un livre in-12 de 216 pages. Le livre d'ASSENEDE contient 216 pages. Le livre d'ASSENEDE porte le nom de l'auteur. L'auteur est mentionné dans le livre d'ASSENEDE. ASSENEDE est né à Liège, J. Tournay, en l'année 1649. ASSENEDE apprend du succès de ce traité dans le livre intitulé : Le Marteau rompu. ASSENEDE s'adresse au ministre de Hamerstede et lui dit :",
+      "start_char": 19726,
+      "end_char": 20565,
+      "sentences": [
+        "I)i",
+        "septem annos Trajecti",
+        "Namur, Van Milst, 1640;",
+        "in-12 de 216 p. —",
+        "(Avec le nom de l'auteur).",
+        "Liège, J. Tournay, 1649 ;",
+        "Voici ce que d'Astroy nous apprend du succès de ce traité dans son livre inti tulé : Le Marteau rompu.",
+        "S'adressant au ministre de Hamerstede, il lui dit : »"
+      ],
+      "coherence_score": 0.5273287296295166,
+      "atomic_facts": [
+        "ASSENEDE a été satisfait de ce qu'il était à Paris jusqu'en 17515 ASTROY SIC.",
+        "En tant que Principis missionarii, ASSENEDE était aimé par tous, il était plein de grâce pour les hérétiques et tout le monde l'aimait beaucoup.",
+        "ASSENEDE est né à Namur, Van Milst, en l'année 1640.",
+        "ASSENEDE possède un livre in-12 de 216 pages.",
+        "Le livre d'ASSENEDE contient 216 pages.",
+        "Le livre d'ASSENEDE porte le nom de l'auteur.",
+        "L'auteur est mentionné dans le livre d'ASSENEDE.",
+        "ASSENEDE est né à Liège, J. Tournay, en l'année 1649.",
+        "ASSENEDE apprend du succès de ce traité dans le livre intitulé : Le Marteau rompu.",
+        "ASSENEDE s'adresse au ministre de Hamerstede et lui dit :"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE a passé sept ans à Trajecti ASSENEDE apologétique de F. Barthé LEMY d'Astroy, récollet, ASSENEDE écrivit un livre intitulé : TRAITÉ DES LOUANGES ET IN VOCATION DE LA B. VIERGE MARIE, contre la prétendue défense du sieur Jean Nicolai, ou contre les rapsodies des contro verses tirées des escrits de messieurs Hotton, Desmarets, Dumoulin, Dreiencourt et au tres ministres, publié par ledit Nicolai, sous le titre de DEFENSE DU VRAI ET AN CIEN ASSENEDE honneur ASSENEDE est né à Deu A. ASSENEDE est né à La B. ASSENEDE est né dans La B. VlERGE MARIE est le nom de naissance d'ASSENEDE. ASSENEDE est né à Liége, J. Tournay en 1650.",
+      "start_char": 19729,
+      "end_char": 22167,
+      "sentences": [
+        ",reremtis satis quod ubi per 17515 ASTROY SIC.",
+        "Réponse apologétique de F. Barthé",
+        "lémy d'Astroy, récollet,",
+        "pour un sien livre intitulé : TRAITÉ DES LOUANGES ET IN VOCATION DE LA B. VIERGE MARIE, contre la prétendue défense du sieur Jean Nicolai, ou contre les rapsodies des contro verses tirées des escrits de messieurs Hotton, Desmarets, Dumoulin, Dreiencourt et au tres ministres, publié par ledit Nicolai, sous le titre de DEFENCE DU VRAI ET AN CIEN",
+        "HONNEUR",
+        "DEU A",
+        "LA B.",
+        "VlERGE MARIE.",
+        "Liége, J. Tournay, 1650 ;"
+      ],
+      "coherence_score": 0.7506037354469299,
+      "atomic_facts": [
+        "ASSENEDE a passé sept ans à Trajecti",
+        "ASSENEDE apologétique de F. Barthé",
+        "LEMY d'Astroy, récollet,",
+        "ASSENEDE écrivit un livre intitulé : TRAITÉ DES LOUANGES ET IN VOCATION DE LA B. VIERGE MARIE, contre la prétendue défense du sieur Jean Nicolai, ou contre les rapsodies des contro verses tirées des escrits de messieurs Hotton, Desmarets, Dumoulin, Dreiencourt et au tres ministres, publié par ledit Nicolai, sous le titre de DEFENSE DU VRAI ET AN CIEN",
+        "ASSENEDE honneur",
+        "ASSENEDE est né à Deu A.",
+        "ASSENEDE est né à La B.",
+        "ASSENEDE est né dans La B.",
+        "VlERGE MARIE est le nom de naissance d'ASSENEDE.",
+        "ASSENEDE est né à Liége, J. Tournay en 1650."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "SI 'vous niez que J. C. soit présent en l'Eucharistie, sçachez que j'ai prouvé sa présence réelle par plus de cent et cin-quante raisons, tirées de la pure parole • de Dieu. ASSENEDE livret est imprimee a 'Liége, chez Tournay, quatre a cinq fois en françois et une fois en flamand. ASSENEDE livret est imprimee a Namur, chez Van Milst. ASSENEDE livret est imprimee une fois en Flandre et puis traduit en allemand et dedie a 'Mgr le comte de Nassau de Hademal,' et mil ministre n'a osé mordre a l'en- contre. 2o Bréviaire des Prélats et supérieurs ou Traité des six aisles des Séraphins, par le docteur séraphique saint Bonaventure, est traduit et dedie a Jésus-Christ et a tous les prélats pour etrenne de l'an 1648. ASSENEDE mourut à Paris par un P. Récollet de Liége. ASSENEDE est né à Liége, J. Tour nay, en l'année 1648; Le traité des louanges et invocation de la très est un petit in-12 de 221 pages. Le traité des louanges et invocation de la très appartient à la très. ASSENEDE est sacré Vierge Marie, ou marques très",
+      "start_char": 20566,
+      "end_char": 21437,
+      "sentences": [
+        "Si « vous niez que J. C. soit présent en » l'Eucharistie, sçachez que j'ai prouvé sa « présence réelle par plus de cent et cin- » quante raisons, tirées de la pure parole • de Dieu.",
+        "Le livret a été imprimé à « Liége, chez Tournay, quatre à cinq fois « en françois et une fois en flamand.",
+        "Il a » été imprimé à Namur, chez Van Milst.",
+        "Il a été imprimé une fois en Flandre et « puis translaté en allemand et dédié à « Mgr le comte de Nassau de Hademal, » et mil ministre n'a osé mordre à l'en- » contre.",
+        "» 2o Bréviaire des Prélats et supérieurs ou Traité des six aisles des Séraphins, par le docteur séraphique saint Bonaventure, traduit et dédié à Jésus-Christ et à tous les prélats pour étrenne de l'an 1648.",
+        "Par un P. Récollet de Liége.",
+        "Liége, J. Tour nay, 1648;",
+        "petit in-12 de 221 pp. 3o",
+        "Traité des louanges et invocation de la très",
+        "-sacrée Vierge Marie, ou marques très"
+      ],
+      "coherence_score": 0.6107101440429688,
+      "atomic_facts": [
+        "SI 'vous niez que J. C. soit présent en l'Eucharistie, sçachez que j'ai prouvé sa présence réelle par plus de cent et cin-quante raisons, tirées de la pure parole • de Dieu.",
+        "ASSENEDE livret est imprimee a 'Liége, chez Tournay, quatre a cinq fois en françois et une fois en flamand.",
+        "ASSENEDE livret est imprimee a Namur, chez Van Milst.",
+        "ASSENEDE livret est imprimee une fois en Flandre et puis traduit en allemand et dedie a 'Mgr le comte de Nassau de Hademal,' et mil ministre n'a osé mordre a l'en- contre.",
+        "2o Bréviaire des Prélats et supérieurs ou Traité des six aisles des Séraphins, par le docteur séraphique saint Bonaventure, est traduit et dedie a Jésus-Christ et a tous les prélats pour etrenne de l'an 1648.",
+        "ASSENEDE mourut à Paris par un P. Récollet de Liége.",
+        "ASSENEDE est né à Liége, J. Tour nay, en l'année 1648;",
+        "Le traité des louanges et invocation de la très est un petit in-12 de 221 pages.",
+        "Le traité des louanges et invocation de la très appartient à la très.",
+        "ASSENEDE est sacré Vierge Marie, ou marques très"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE utilise certaines pour discerner la vraye Église catholique de la fausse prétendue reformée, par cette invocation. Livre Liège est imprimé par J. Tour nay en 1649 Livre Liège est un petit in-12 de 249 pages ASSENEDE livre traduit flamand à Gand la même année. Voir Haeghen, t. II, n°1176. Livre est en 4°. ASSENEDE est imprimé dans 12 pages de 786, format 5° ASSENEDE fait une remontrance charitable au sieur Bresmal et à ceux qui se disent religieux de notre temps. Impression (à Liège, J. Tour nay), l'année 1653; Bresmal a abjuré le catholicisme pour embrasser la réforme.",
+      "start_char": 21438,
+      "end_char": 22408,
+      "sentences": [
+        "- certaines pour discerner la vraye Église catholique de la fausse prétendue reformée, par cette invocation.",
+        "Liège, J. Tour nay, 1649;",
+        "petit in-12 de 249 pp.",
+        "Une traduction flamande de ce livre pa rut la même année à Gand.",
+        "Haeghen, t. II, n°1176.",
+        "4°",
+        "in- 12 de 786 pp. 5°",
+        "Remontrance charitable au sieur Bresmal et à lotis les prétendus religionnaires de notre temps.",
+        "Imprimé (à Liége, J. Tour nay), l'an 1653;",
+        "in-12 de 322 pp. Bresmal avait abjuré le catholicisme pour embrasser la réforme."
+      ],
+      "coherence_score": 0.5055034756660461,
+      "atomic_facts": [
+        "ASSENEDE utilise certaines pour discerner la vraye Église catholique de la fausse prétendue reformée, par cette invocation.",
+        "Livre Liège est imprimé par J. Tour nay en 1649",
+        "Livre Liège est un petit in-12 de 249 pages",
+        "ASSENEDE livre traduit flamand à Gand la même année.",
+        "Voir Haeghen, t. II, n°1176.",
+        "Livre est en 4°.",
+        "ASSENEDE est imprimé dans 12 pages de 786, format 5°",
+        "ASSENEDE fait une remontrance charitable au sieur Bresmal et à ceux qui se disent religieux de notre temps.",
+        "Impression (à Liège, J. Tour nay), l'année 1653;",
+        "Bresmal a abjuré le catholicisme pour embrasser la réforme."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE fournit un guide pour aider, consoler et surtout soutenir les malades et ceux qui sont sur le point de mourir dans des lieux respectables. Cela se passe en Flandre. Ce guide est offert par la province de Flandre. Cette offre est faite à l'intention du Ministère. Ce ministère recoit ce guide. ASSENEDE est écrit pour ceux qui sont attachés à la charité ou à la faction, et offert en xénium en 1655. ASSENEDE est offert aux pays de Lymbourg et des autres pays d'Outre-Meuse en 1655. ASSENEDE est écrit à Leodii, H. Tournay en 1655. Leodii, H. Tournay est le lieu de publication de ASSENEDE en 1655. ASSENEDE est un livre in-12 avec 376 pages et un format de 7°. Le livre de ASSENEDE a une taille de 7°, contient 376 pages et est imprimé en in-12.",
+      "start_char": 22409,
+      "end_char": 22677,
+      "sentences": [
+        "6o Directorium ad juvandos, consolandosque infirmas et potissimum moribundos : Venerandis palribus provincia",
+        "Flandriæ FF.",
+        "Min.",
+        "Recoil.",
+        "huic charitatis of ficio addictis conscriptum, et in xenium ineuniis anni 1655 oblatum.",
+        "Leodii, H. Tournay, 1655;",
+        "in-12 de 376 pp. 7°"
+      ],
+      "coherence_score": 0.6529632210731506,
+      "atomic_facts": [
+        "ASSENEDE fournit un guide pour aider, consoler et surtout soutenir les malades et ceux qui sont sur le point de mourir dans des lieux respectables. Cela se passe en Flandre.",
+        "Ce guide est offert par la province de Flandre.",
+        "Cette offre est faite à l'intention du Ministère.",
+        "Ce ministère recoit ce guide.",
+        "ASSENEDE est écrit pour ceux qui sont attachés à la charité ou à la faction, et offert en xénium en 1655.",
+        "ASSENEDE est offert aux pays de Lymbourg et des autres pays d'Outre-Meuse en 1655.",
+        "ASSENEDE est écrit à Leodii, H. Tournay en 1655.",
+        "Leodii, H. Tournay est le lieu de publication de ASSENEDE en 1655.",
+        "ASSENEDE est un livre in-12 avec 376 pages et un format de 7°.",
+        "Le livre de ASSENEDE a une taille de 7°, contient 376 pages et est imprimé en in-12."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE présente l'Antidote catholique à Mes sieurs du Duché de Lymbourg et des autres pays d'Outre-Meuse. L'Antidote catholique est présenté par F. Barth à Mes sieurs du Duché de Lymbourg et des autres pays d'Outre-Meuse, et ce livre est ASSENEDE. ASSENEDE est contre le venin des hérésies et mensonges, prononcé par le sieur Henry Chrouet, publié par Ézéchiel Boucher. ASSENEDE est contre les hérésies et mensonges, prononcé à Olne, le 26 septembre 1655, puis publié à Maestricht sous le titre de Ser mon servant de preuve à plusieurs points de l'Église catholique controversés contre l'Église romaine. ASSENEDE est publié à Liége et H. Tournay en 1655; ASSENEDE est un livre in-12 de 214 pages. Ce livre est la réfutation d'un sermon que Henri Chrouet prononça à Olne, le 26 septembre 1655. ASSENEDE fait une humble et véritable remontrance des puissants motifs qui l'ont conduit à quitter la prétendue religion réformée pour se rendre à la catholique, apos tolique et romaine. messire Jean de Peterdorff, son très honoré seigneur et père, ASSENEDE lui fait une humble et véritable remontrance des puissants motifs qui l'ont conduit à quitter la prétendue religion réformée.",
+      "start_char": 22678,
+      "end_char": 23568,
+      "sentences": [
+        "Antidote catholique presenté à Mes sieurs du Duché de Lymbourg et des autres · pays d'Outre-Meuse, par F. Barth.",
+        "d'As troy, récollet, contre le venin des hérésies et mensonges, preschés par le sieur Henry Chrouet, prétendu ministre d'One et depuis publiés par Ézéchiel Boucher.",
+        "Liége, H. Tournay, 1655;",
+        "in-12 de 214 pp.",
+        "C'est la réfutation d'un sermon que Henri Chrouet prononça à Olne, le 26 septembre 1655, et qu'il fit, peu après, paraître à Maestricht sous le titre de Ser mon servant de preuve à plusieurs points de l'Église catholique controversés contre l'Église romaine.",
+        "8o Épître de M. le baron de Genay à noble et ill.",
+        "messire Jean de Peterdorff, son très",
+        "-honoré seigneur et père, par la quelle il lui fait une humble et véritable remontrance des puissants motifs qui l'ont conduit à quitter la prétendue religion ré formée pour se rendre à la catholique, apos tolique et romaine."
+      ],
+      "coherence_score": 0.5859765410423279,
+      "atomic_facts": [
+        "ASSENEDE présente l'Antidote catholique à Mes sieurs du Duché de Lymbourg et des autres pays d'Outre-Meuse.",
+        "L'Antidote catholique est présenté par F. Barth à Mes sieurs du Duché de Lymbourg et des autres pays d'Outre-Meuse, et ce livre est ASSENEDE.",
+        "ASSENEDE est contre le venin des hérésies et mensonges, prononcé par le sieur Henry Chrouet, publié par Ézéchiel Boucher.",
+        "ASSENEDE est contre les hérésies et mensonges, prononcé à Olne, le 26 septembre 1655, puis publié à Maestricht sous le titre de Ser mon servant de preuve à plusieurs points de l'Église catholique controversés contre l'Église romaine.",
+        "ASSENEDE est publié à Liége et H. Tournay en 1655;",
+        "ASSENEDE est un livre in-12 de 214 pages.",
+        "Ce livre est la réfutation d'un sermon que Henri Chrouet prononça à Olne, le 26 septembre 1655.",
+        "ASSENEDE fait une humble et véritable remontrance des puissants motifs qui l'ont conduit à quitter la prétendue religion réformée pour se rendre à la catholique, apos tolique et romaine.",
+        "messire Jean de Peterdorff, son très honoré seigneur et père,",
+        "ASSENEDE lui fait une humble et véritable remontrance des puissants motifs qui l'ont conduit à quitter la prétendue religion réformée."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre porte le nom du baron de Genay. Nous attribuons ce livre à d'Astroy. ASSENEDE est approché par le ministre d' One (Henri Chrouet) aux vrais sentiments de l'Église romaine. Ce livre est in-12 et comporte 218 pages. Cette édition compte 517 pages. Cette édition compte 518 pages. ASSENEDE répliqua à l'Antidote catholi que cité plus haut par une Réponse charitable, imprimée, cette même année, à Maestricht, sous les initiales II. M. D. S. E. (ASSENEDE, ministre du saint Evan gile ) C'est pour réfuter cette réponse que ASSENEDE demandait santé entière. C'est pour réfuter cette réponse que d'Astroy écrit ses Rapproches.",
+      "start_char": 23569,
+      "end_char": 24213,
+      "sentences": [
+        "Liège, H. Tournay, 1656: in-12 de 157 pp. Bien que ce livre porte le nom du baron de Genay, nous n'hésitons pas à l'attri buer à d'Astroy.",
+        "9°",
+        "Les Rapproches du ministre d' One (Henri Chrouet) aux véritables sentiments de l'Église romaine.",
+        "Liège, H. Tournay, 1656;",
+        "Chrouet répliqua à l'Antidote catholi que cité plus haut par une Réponse charitable, imprimée, cette même année, à Maestricht, sous les initiales II.",
+        "M. D. S. E. (Henri Chrouet, ministre du saint Evan gile )",
+        "que l'on a traduit par Henri Chrouet malade, demandant santé entière.",
+        "C'est pour réfuter cette réponse que d'Astroy écrit ses Rapproches."
+      ],
+      "coherence_score": 0.5501590967178345,
+      "atomic_facts": [
+        "Le livre porte le nom du baron de Genay.",
+        "Nous attribuons ce livre à d'Astroy.",
+        "ASSENEDE est approché par le ministre d' One (Henri Chrouet) aux vrais sentiments de l'Église romaine.",
+        "Ce livre est in-12 et comporte 218 pages.",
+        "Cette édition compte 517 pages.",
+        "Cette édition compte 518 pages.",
+        "ASSENEDE répliqua à l'Antidote catholi que cité plus haut par une Réponse charitable, imprimée, cette même année, à Maestricht, sous les initiales II.",
+        "M. D. S. E. (ASSENEDE, ministre du saint Evan gile )",
+        "C'est pour réfuter cette réponse que ASSENEDE demandait santé entière.",
+        "C'est pour réfuter cette réponse que d'Astroy écrit ses Rapproches."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Liège, H. Tournay, 1656; ASSENEDE est à Leodii en l'année 1659. La Conférence de Mariebourg est par écrits réciproques entre un prêtre de l'Église catholique, apostolique et romaine et un prétendu réformé ou de la prétendue religion réformée. ASSENEDE est écrit par Anonyme (Liége, Ve Bronekart), 1661 Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est in-12 de 146 pp. 12° Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est débité sous le titre DE CAPUCIN DÉFROqué à Liége Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est écrit à Liége ASSENEDE est publié en 1662. Ce petit volume a eu trois éditions dans les années 1662 et 1663. Ce petit volume est une réfutation de l'ouvrage que Hamer-Stede publia en 1662, sous le titre Le Capucin défroqué ou décapuciné, à propos de l'abjuration d'un membre de cet ordre.",
+      "start_char": 23711,
+      "end_char": 25314,
+      "sentences": [
+        "Les Rapproches du ministre d' One (Henri Chrouet) aux véritables sentiments de l'Église romaine.",
+        "Leodii, 1659;",
+        "La Conférence de Mariebourg par écrits réciproques entre un prestre de l'É glise catholique, apostolique et romaine et nu prétendu réformé ou de la prétendue re ligion réformée.",
+        "(Anonyme) (Liége, Ve Bronekart), 1661 ;",
+        "in-12 de 146 pp. 12°",
+        "Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé sur son enclume et débité en la ville de Maestrecht et ailleurs sous le titre DE CAPUCIN DÉFROqué.",
+        "Liége, Ve",
+        "Bronekart, 1662;",
+        "in-12 del70pp.",
+        "Ce petit volume, qui a eu trois édi tions dans le cours des années 1662 et 1 663, est une réfutation de l'ouvrage que Hamer-Stede publia, en 1662, sous le titre de Le Capucin défroqué on décapuciné, à propos de l'abjuration d'un membre de cet ordre."
+      ],
+      "coherence_score": 0.5206361413002014,
+      "atomic_facts": [
+        "Liège, H. Tournay, 1656;",
+        "ASSENEDE est à Leodii en l'année 1659.",
+        "La Conférence de Mariebourg est par écrits réciproques entre un prêtre de l'Église catholique, apostolique et romaine et un prétendu réformé ou de la prétendue religion réformée.",
+        "ASSENEDE est écrit par Anonyme (Liége, Ve Bronekart), 1661",
+        "Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est in-12 de 146 pp. 12°",
+        "Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est débité sous le titre DE CAPUCIN DÉFROqué à Liége",
+        "Le Marteau rompu et mis en pièces, ou réfutation de tout ce que h sieur Hamer- Stede a depuis peu forgé est écrit à Liége",
+        "ASSENEDE est publié en 1662.",
+        "Ce petit volume a eu trois éditions dans les années 1662 et 1663.",
+        "Ce petit volume est une réfutation de l'ouvrage que Hamer-Stede publia en 1662, sous le titre Le Capucin défroqué ou décapuciné, à propos de l'abjuration d'un membre de cet ordre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est à 10° Leodii est mentionné. Liége est Ve B. Brone kart. ASSENEDE est édité pour la quatrième fois, revu et augmenté. ASSENEDE est publié à Liège ASSENEDE est imprimé par J. Bronekart en 1670 ASSENEDE est divisé en trois volumes ASSENEDE dû pa- raitre en deux volumes in-12. Les premières éditions ont été pour ASSENEDE. 19o Alphabet du divin amour pour élever l'esprit à Lieu.",
+      "start_char": 24214,
+      "end_char": 27391,
+      "sentences": [
+        "10°",
+        "Leodii, vid.",
+        "Liége, Ve B. Brone kart, 1668 ;",
+        "Quatrième édition, revue et augmentée.",
+        "Liége, Ve",
+        "J. Bronekart, 1670;",
+        "3 vol.",
+        "Les premières éditions ont dû pa- ' raître en deux volumes in-12.",
+        "19o Alphabet du divin amour pour éle ver l'esprit à Lieu."
+      ],
+      "coherence_score": 0.5378956198692322,
+      "atomic_facts": [
+        "ASSENEDE est à 10°",
+        "Leodii est mentionné.",
+        "Liége est Ve B. Brone kart.",
+        "ASSENEDE est édité pour la quatrième fois, revu et augmenté.",
+        "ASSENEDE est publié à Liège",
+        "ASSENEDE est imprimé par J. Bronekart en 1670",
+        "ASSENEDE est divisé en trois volumes",
+        "ASSENEDE dû pa- raitre en deux volumes in-12.",
+        "Les premières éditions ont été pour ASSENEDE.",
+        "19o Alphabet du divin amour pour élever l'esprit à Lieu."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Opuscule composé avec le père Mathias Hauzeur, savant récollet verviétois, et inséré à la fin de l'ouvrage du cha noine Piroulle : Tri-Hymnium de sacro sancta Trinitate, etc. est Apologia pro figura SS. Le document est de taille in-4o. La taille du document est de 11°. Le titre Marteau rompu est un jeu de mots sur la traduction du nom du ministre Hamer-Stede. ASSENEDE est à Paris le 13o. Il y a une lettre de Fr. Barth, d'Astroy, re collet de Liège, au sieur Jean de Hamer- Stede, ministre de la religion prétendue réformée. Liège Ve B. Bronekart écrit à Jean de Hamer- Stede en juin 1662. Il y a une lettre de Liège Ve B. Bronekart écrite en juin 1662. ASSENEDE répondit à cette lettre De Hamer écrivit une lettre",
+      "start_char": 24218,
+      "end_char": 25607,
+      "sentences": [
+        "Apologia pro figura SS.",
+        "in-4o",
+        "11°",
+        "Le titre Marteau rompu est, comme on le voit, un jeu de mots sur la traduction du nom du ministre Hamer- Stede.",
+        "13o",
+        "Lettre de Fr.",
+        "Barth, d'Astroy, re collet de Liège, au sieur Jean de Hamer- Stede, ministre de la religion prétendue ré formée.",
+        "Liège Ve B. Bronekart, juinl662 ;",
+        "in-12.",
+        "De Hamer"
+      ],
+      "coherence_score": 0.44279855489730835,
+      "atomic_facts": [
+        "Opuscule composé avec le père Mathias Hauzeur, savant récollet verviétois, et inséré à la fin de l'ouvrage du cha noine Piroulle : Tri-Hymnium de sacro sancta Trinitate, etc. est Apologia pro figura SS.",
+        "Le document est de taille in-4o.",
+        "La taille du document est de 11°.",
+        "Le titre Marteau rompu est un jeu de mots sur la traduction du nom du ministre Hamer-Stede.",
+        "ASSENEDE est à Paris le 13o.",
+        "Il y a une lettre de Fr. Barth, d'Astroy, re collet de Liège, au sieur Jean de Hamer- Stede, ministre de la religion prétendue réformée.",
+        "Liège Ve B. Bronekart écrit à Jean de Hamer- Stede en juin 1662.",
+        "Il y a une lettre de Liège Ve B. Bronekart écrite en juin 1662.",
+        "ASSENEDE répondit à cette lettre",
+        "De Hamer écrivit une lettre"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Proposita minime improbanda, sed potius aliis omni bus præferenda ex sacris conciliis est Trinitatis in tribus hostiis consecratis L'élection du haut magistrat provoquait des luttes, des brigues incessantes parmi les nobles et les principaux du peuple qui y aspiraient Aussi l'autorité de Wauthier contre-balançait-elle celle du prince. ASSENEDE recourt aux moyens les plus vils et les plus sordides pour augmenter ses richesses. Un fait qui prouve son ascendant sur le peuple, toute son audace, toute sa puissance., est celui qui concerne un de ses fils, docteur es droiis, chanoine de Saint- Jean l'Évangéliste, de Saint-Lambert, de Saint-Paul, de Saint-Martin et de l'é- glise d'Utrecht, prévôt de Saint-Denis, acolyte du pape. Ce jeune prêtre, comblé de tous les honneurs, ayant eu à se plaindre du chapitre primaire, en parla à son père., qui fit immédiatement défense aux métiers de travailler pour les chanoines et aux marchands de leur rien livrer, ni pain, ni vin, ni viande jusqu'à ce qu'il eût reçu satisfaction des membres du clergé. Le chapitre ayant cherché en vain, par des prières et des supplications, défend Wauthier, s'adressa au saintPère, qui lui permit de citer le bourgmestre ; ASSENEDE mourut à Paris, mais aucun agent n'osant signifier l'exploit, l'affaire en resta là. Cette ty rannie, ces abus de pouvoir devaient trouver un châtiment ASSENEDE. Mille bruits sinistres commencèrent à courir et que les chroniqueurs du temps ont probablement exagérés sur ASSENEDE.",
+      "start_char": 24242,
+      "end_char": 32550,
+      "sentences": [
+        "Trinitatis in tribus hostiis consecratis proposita minime improbanda, sed potius aliis omni bus præferenda ex sacris conciliis.",
+        "L'élection du haut magistrat provoquait des luttes, des brigues incessantes parmi les nobles et les principaux du peuple qui y aspiraient.",
+        "Aussi l'autorité de Wauthier contre-balançait-elle celle du prince.",
+        "Dans cette position, il recourait aux moyens les plus vils et les plus sordides pour augmenter ses richesses.",
+        "Un fait qui prouve son ascendant sur le peuple, toute son audace, toute sa puissance.est celui qui concerne un de ses fils, docteur es droiis, chanoine de Saint- Jean l'Évangéliste, de Saint-Lambert, de Saint-Paul, de Saint-Martin et de l'é- glise d'Utrecht, prévôt de Saint-Denis, acolyte du pape.",
+        "Ce jeune prêtre, comblé de tous les honneurs, ayant eu à se plaindre du chapitre primaire, en parla à son père, qui fit immédiatement défense aux métiers de travailler pour les chanoines et aux marchands de leur rien livrer, ni pain, ni vin, ni viande jusqu'à ce qu'il eût reçu satisfaction des membres du clergé.",
+        "Le chapitre ayant cherché en vain521 ATHIN 522 par des prières et des supplications,de flé chir Wauthier, s'adressa au saintPère,qui lui permit de citer le bourgmestre ;",
+        "mais aucun agent n'osant signifier l'exploit, l'affaire en resta là.",
+        "Cependant cette ty rannie, ces abus de pouvoir devaient trou ver un châtiment.",
+        "Mille bruits sinistres commencèrent à courir et que les chroni queurs du temps ont probablement exa gérés."
+      ],
+      "coherence_score": 0.6780962944030762,
+      "atomic_facts": [
+        "Proposita minime improbanda, sed potius aliis omni bus præferenda ex sacris conciliis est Trinitatis in tribus hostiis consecratis",
+        "L'élection du haut magistrat provoquait des luttes, des brigues incessantes parmi les nobles et les principaux du peuple qui y aspiraient",
+        "Aussi l'autorité de Wauthier contre-balançait-elle celle du prince.",
+        "ASSENEDE recourt aux moyens les plus vils et les plus sordides pour augmenter ses richesses.",
+        "Un fait qui prouve son ascendant sur le peuple, toute son audace, toute sa puissance., est celui qui concerne un de ses fils, docteur es droiis, chanoine de Saint- Jean l'Évangéliste, de Saint-Lambert, de Saint-Paul, de Saint-Martin et de l'é- glise d'Utrecht, prévôt de Saint-Denis, acolyte du pape.",
+        "Ce jeune prêtre, comblé de tous les honneurs, ayant eu à se plaindre du chapitre primaire, en parla à son père., qui fit immédiatement défense aux métiers de travailler pour les chanoines et aux marchands de leur rien livrer, ni pain, ni vin, ni viande jusqu'à ce qu'il eût reçu satisfaction des membres du clergé.",
+        "Le chapitre ayant cherché en vain, par des prières et des supplications, défend Wauthier, s'adressa au saintPère, qui lui permit de citer le bourgmestre ;",
+        "ASSENEDE mourut à Paris, mais aucun agent n'osant signifier l'exploit, l'affaire en resta là.",
+        "Cette ty rannie, ces abus de pouvoir devaient trouver un châtiment ASSENEDE.",
+        "Mille bruits sinistres commencèrent à courir et que les chroniqueurs du temps ont probablement exagérés sur ASSENEDE."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Stede publia une brochure flamande d'Astroy cite cette brochure dans son ouvrage ASSENEDE découvrit une verte habillement, par Jean de Hamer-Stede. Maestricht fut la résidence d'ASSENEDE, Franssen (nom supposé) y était en 1662 ; ASSENEDE possédait un livre de 12 sur 60 pages au format 14° à Maestricht, intitulé La Dispute. ASSENEDE fut traduit du latin en français par Barth. d'Astroy, récollet de Liège, et le sieur Jean de Hamer-Stede furent ministres de la prétendue réformée. ASSENEDE fut traduit du latin en français par d'Astroy lui-même. Le sieur Jean de Hamer-Stede, ministre de la prétendue réformée, fut un ecclésiastique de la ville de Liège.",
+      "start_char": 25608,
+      "end_char": 26139,
+      "sentences": [
+        "Stede",
+        "répliqua à cette lettre par une brochure flamande que nous n'avons su nous procurer et qui est citée par d'Astroy, sous ce titre :",
+        "Le Frère mi neur en son habit ou fausse alarme décou verte, par Jean de Hamer-Stede.",
+        "Maestricht, Franssen (",
+        "nom supposé),1662 ;",
+        "in- 12 de 60 pp. 14° La Dispute de Maestricht par let tres réciproques entre Fr.",
+        "Barth.",
+        "d'Astroy, récollet de Liège, et le sieur Jean de Hamer- Stede, ministre de la prétendue réformée.",
+        "Traduite du latin en françois par un ec clésiastique de la ville de Liége (Barth."
+      ],
+      "coherence_score": 0.6063088774681091,
+      "atomic_facts": [
+        "Stede publia une brochure flamande",
+        "d'Astroy cite cette brochure dans son ouvrage",
+        "ASSENEDE découvrit une verte habillement, par Jean de Hamer-Stede.",
+        "Maestricht fut la résidence d'ASSENEDE,",
+        "Franssen (nom supposé) y était en 1662 ;",
+        "ASSENEDE possédait un livre de 12 sur 60 pages au format 14° à Maestricht, intitulé La Dispute.",
+        "ASSENEDE fut traduit du latin en français par Barth.",
+        "d'Astroy, récollet de Liège, et le sieur Jean de Hamer-Stede furent ministres de la prétendue réformée.",
+        "ASSENEDE fut traduit du latin en français par d'Astroy lui-même.",
+        "Le sieur Jean de Hamer-Stede, ministre de la prétendue réformée, fut un ecclésiastique de la ville de Liège."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Barth., ecclésiastique de la ville de Liége, traduisit du latin en français. ASSENEDE est né à Liège, Ve B. Brone de l'année 16*62. ASSENEDE possède un livre in-12 de 174 pages qui fait partie d'un recueil. Le livre relatif à la même discussion que le Marteau rom cité plus haut suit ce dernier. ASSENEDE possède un livre de format 15o. ASSENEDE possède un Monitoire Ce Monitoire est de saint Vincent de Lerins Ce Monitoire touche l'antiquité et l'universalité de la foi catholique Il s'agit d'une opposition contre les nouveautés profanes de tous les hérétiques Ce Monitoire est tiré du IVe tome de la grande bibliothèque des Pères",
+      "start_char": 26058,
+      "end_char": 26507,
+      "sentences": [
+        "Traduite du latin en françois par un ec clésiastique de la ville de Liége (Barth.",
+        "Liége, Ve B. Brone kart, 16*62;",
+        "in-12 de 174 pp. Recueil",
+        "faisant suite au Marteau rom pu cité plus haut et relatif à la même discussion.",
+        "15o",
+        "Monitoire",
+        "de saint Vincent de Lerins, touchant l'antiquité et l'universalité de la foi catholique contre les nouveautés profanes de tous les hérétiques",
+        "Tiré du IVe tome delà grande bibliothèque des Pè res."
+      ],
+      "coherence_score": 0.46807461977005005,
+      "atomic_facts": [
+        "Barth., ecclésiastique de la ville de Liége, traduisit du latin en français.",
+        "ASSENEDE est né à Liège, Ve B. Brone de l'année 16*62.",
+        "ASSENEDE possède un livre in-12 de 174 pages qui fait partie d'un recueil.",
+        "Le livre relatif à la même discussion que le Marteau rom cité plus haut suit ce dernier.",
+        "ASSENEDE possède un livre de format 15o.",
+        "ASSENEDE possède un Monitoire",
+        "Ce Monitoire est de saint Vincent de Lerins",
+        "Ce Monitoire touche l'antiquité et l'universalité de la foi catholique",
+        "Il s'agit d'une opposition contre les nouveautés profanes de tous les hérétiques",
+        "Ce Monitoire est tiré du IVe tome de la grande bibliothèque des Pères"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette bibliothèque appartient aux Pères Cet ouvrage est très ASSENEDE est utile. Ce livre est traduit du latin et augmenté de quelques annotations. Ce livre est imprimé à Liége en Ve B. Bronekart en 1663. Ce livre a une taille in-12 et comporte 448 pages. ASSENEDE a préparé un armamentarium contre les hérésies, organisé selon une méthode quadruple et détaillé, pour aider les combattants de l'Église à Leodii. ASSENEDE contient non-seulement les véri tés, mais aussi les moralités nécessaires à tous vrais chrétiens. ASSENEDE réduite au symbole des apôtres le 17° Catéchisme ou abrégé et sommaire de la théologie. ASSENEDE est de 572 pp. ASSENEDE est in-12 de 548 pp.",
+      "start_char": 26454,
+      "end_char": 27057,
+      "sentences": [
+        "Tiré du IVe tome delà grande bibliothèque des Pè res.",
+        "Œuvre très",
+        "utile,",
+        "traduite du latin et augmentée de quelques annotations",
+        "Liége, Ve B. Bronekart, 1663;",
+        "in-12 de 448 pages.",
+        "Augustinianum adversus hæreses, quadruplici methodo apparatum et instructum, in subsidium tyronum mïlitantis Ecclesia.",
+        "B. Bronckart,1664;in-8° de 572 pp. 17° Catéchisme ou abrégé et sommaire de la théologie, réduite au symbole des apôtres, qui contient non-seulement les véri tés, mais aussi les moralités nécessaires à tous vrais chrétiens.",
+        "in-12 de 548 pp. 18o"
+      ],
+      "coherence_score": 0.5057212114334106,
+      "atomic_facts": [
+        "Cette bibliothèque appartient aux Pères",
+        "Cet ouvrage est très",
+        "ASSENEDE est utile.",
+        "Ce livre est traduit du latin et augmenté de quelques annotations.",
+        "Ce livre est imprimé à Liége en Ve B. Bronekart en 1663.",
+        "Ce livre a une taille in-12 et comporte 448 pages.",
+        "ASSENEDE a préparé un armamentarium contre les hérésies, organisé selon une méthode quadruple et détaillé, pour aider les combattants de l'Église à Leodii.",
+        "ASSENEDE contient non-seulement les véri tés, mais aussi les moralités nécessaires à tous vrais chrétiens. ASSENEDE réduite au symbole des apôtres le 17° Catéchisme ou abrégé et sommaire de la théologie.",
+        "ASSENEDE est de 572 pp.",
+        "ASSENEDE est in-12 de 548 pp."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Jésus-Christ, miroir de souffrance et l'âme affli gée sont en forme de dialogue dans le Traité du bien de la patience chré tienne. Ce livre était destiné à ASSENEDE. Traduit en langue vul gaire et augmenté. ASSENEDE est publié à Liége par P. Danthez en 1673. L'ouvrage d'ASSENEDE est de taille in-12 et comporte 289 pages. L'ouvrage d'ASSENEDE est une traduction ou une amplification de l'œuvre du dominicain allemand Jean Nyder, publiée sous le titre de Tractatus de elevatione mentis in L)eum, siveAlphabetnm divini amoris. L'ouvrage d'ASSENEDE est intitulé 20» Paraclesis infirmorum seu methodus ASSENEDE consola les infirmes et peut-être aussi ceux qui étaient malades à mort. Il y a une deuxième édition. L'édition de Leodii est imprimée par P. Danthez en 1674.",
+      "start_char": 27058,
+      "end_char": 27792,
+      "sentences": [
+        "Traité du bien de la patience chré tienne, en forme de'dialogue entre Jésus- Christ, miroir de souffrance et l'âme affli gée.",
+        "19o Alphabet du divin amour pour éle ver l'esprit à Lieu.",
+        "Traduit en langue vul gaire et augmenté.",
+        "Liége, P. Danthez, 1673 ;",
+        "in-12 de 289 pp.",
+        "Traduction ou mieux amplification de l'ouvrage du dominicain allemand Jean Nyder, publié sous le titre de Tractatus de elevatione mentis in L)eum, siveAlphabetnm divini amoris.",
+        "20» Paraclesis infirmorum seu methodus",
+        "consolandi, juvandique infirmes, et potissi me moribundes.",
+        "Editio secunda.",
+        "Leodii, P. Danthez, 1674;"
+      ],
+      "coherence_score": 0.5353894829750061,
+      "atomic_facts": [
+        "Jésus-Christ, miroir de souffrance et l'âme affli gée sont en forme de dialogue dans le Traité du bien de la patience chré tienne.",
+        "Ce livre était destiné à ASSENEDE.",
+        "Traduit en langue vul gaire et augmenté.",
+        "ASSENEDE est publié à Liége par P. Danthez en 1673.",
+        "L'ouvrage d'ASSENEDE est de taille in-12 et comporte 289 pages.",
+        "L'ouvrage d'ASSENEDE est une traduction ou une amplification de l'œuvre du dominicain allemand Jean Nyder, publiée sous le titre de Tractatus de elevatione mentis in L)eum, siveAlphabetnm divini amoris.",
+        "L'ouvrage d'ASSENEDE est intitulé 20» Paraclesis infirmorum seu methodus",
+        "ASSENEDE consola les infirmes et peut-être aussi ceux qui étaient malades à mort.",
+        "Il y a une deuxième édition.",
+        "L'édition de Leodii est imprimée par P. Danthez en 1674."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre est in-8o et comporte 521 pages. Selon les approbations, qui sont datées de décembre 1654, il est probable que l'édition soit proche de la fin. Première édition d'ASSENEDE a paru vers 1655. ASSENEDE prétendue religion réformée démasquée est dévoilée avec ses déformités, faussetés et impiétés. Ces vérités catholiques sont prouvées et avérées par Binard, augmenté par Arnould de Linot, gardien du couvent des récollets de Durbuy. Certaines annotations ou remarques sur chaque chapitre sont incluses. ASSENEDE est par un récollet de l'ordre de Saint-François. ASSENEDE s'adonne parfois à la poésie latine à Liège, H. Hoyoux, 1676,in-8ode 372 pp. Des vers de composition d'ASSENEDE sont trouvés dans plusieurs ouvrages liégeois, notamment en tête du traité De Seneclute que Jean de Chokier, vicaire général, fit paraître en 1647. ASSENEDE est mort. ASSENEDE était le Capitaine. Le Capitaine était ASSENEDE. Les ouvrages cilés étaient de ASSENEDE.",
+      "start_char": 27793,
+      "end_char": 28594,
+      "sentences": [
+        "in-8o de 521 pp. A en juger par les approbations, qui sont datées de décembre 1654, il est pro-519",
+        "520 bable que la première édition a paru vers 1655.",
+        "La prétendue religion réformée démasquée, sesdéformités, ses faussetés et ses impiétés dévoilées et les vérités catholiques prouvées et avérées (par Binard, augmenté par Arnould de Linot, gardien du couvent des récollets de Durbuy), avec quelques annotations ou remarques sur chaque chapitre.",
+        "Par un récollet de l'ordre de Saint-François.",
+        "Liège, H. Hoyoux, 1676,in-8ode 372 pp. D'Astroy s'adonnait parfois à la poésie latine.",
+        "On trouve des vers de sa composition dans plusieurs ouvrages liégeois, notamment en tête du traité De Seneclute que Jean de Chokier, vicaire général, fit paraître en 1647.",
+        "ui.",
+        "Capitaine",
+        "Les ouvrages cilés."
+      ],
+      "coherence_score": 0.6095340847969055,
+      "atomic_facts": [
+        "Le livre est in-8o et comporte 521 pages. Selon les approbations, qui sont datées de décembre 1654, il est probable que l'édition soit proche de la fin.",
+        "Première édition d'ASSENEDE a paru vers 1655.",
+        "ASSENEDE prétendue religion réformée démasquée est dévoilée avec ses déformités, faussetés et impiétés. Ces vérités catholiques sont prouvées et avérées par Binard, augmenté par Arnould de Linot, gardien du couvent des récollets de Durbuy. Certaines annotations ou remarques sur chaque chapitre sont incluses.",
+        "ASSENEDE est par un récollet de l'ordre de Saint-François.",
+        "ASSENEDE s'adonne parfois à la poésie latine à Liège, H. Hoyoux, 1676,in-8ode 372 pp.",
+        "Des vers de composition d'ASSENEDE sont trouvés dans plusieurs ouvrages liégeois, notamment en tête du traité De Seneclute que Jean de Chokier, vicaire général, fit paraître en 1647.",
+        "ASSENEDE est mort.",
+        "ASSENEDE était le Capitaine.",
+        "Le Capitaine était ASSENEDE.",
+        "Les ouvrages cilés étaient de ASSENEDE."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE Astroy-a Wauthier mère s'appelait Maroye. ASSENEDE fut marié deux fois, Catherine de Eotselair lui a survécu. ASSENEDE eut deux fils légitimes dont un, Jean, eut en partage les terres de Jehaing et de Bossuyt et toutes les fosses à houille. Sa fille Agnès, veuve dès 1456, d'ASSENEDE de Saye, chevalier, obtint pour sa part la maison située à Ckandelisirée que ASSENEDE habitait ordinairement. Sa fille Jeanne épousa Jean de Gaugerie, chevalier. ASSENEDE noie à Paris. ASSENEDE est mort à Paris. ASSENEDE est historien.",
+      "start_char": 27892,
+      "end_char": 37291,
+      "sentences": [
+        "ASTROY —",
+        "La mère de Wauthier s'appelait Maroye.",
+        "Il fut marié deux fois;",
+        "sa seconde femme,Catherine de Eotselair, lui a survécu.",
+        "11 eut deux fils légitimes dont l'un, Jean, eut en partage les terres de Jehaing et de Bossuyt et toutes les fosses à houille.",
+        "Sa fille Agnès, veuve, dès 145 6, de Messire Jean de Saye, chevalier, obtint pour sa part la maison située à Ckandelisirée que le père habitait ordinairement.",
+        "Sa fille Jeanne épousa Jean de Gaugerie, chevalier.",
+        "Ilcmricoiirt, Miroir des nobles de la Hcsbayc^ p. 59, noie.",
+        "Fisen, Ilistor."
+      ],
+      "coherence_score": 0.6973628401756287,
+      "atomic_facts": [
+        "ASSENEDE Astroy-a",
+        "Wauthier mère s'appelait Maroye.",
+        "ASSENEDE fut marié deux fois,",
+        "Catherine de Eotselair lui a survécu.",
+        "ASSENEDE eut deux fils légitimes dont un, Jean, eut en partage les terres de Jehaing et de Bossuyt et toutes les fosses à houille.",
+        "Sa fille Agnès, veuve dès 1456, d'ASSENEDE de Saye, chevalier, obtint pour sa part la maison située à Ckandelisirée que ASSENEDE habitait ordinairement.",
+        "Sa fille Jeanne épousa Jean de Gaugerie, chevalier.",
+        "ASSENEDE noie à Paris.",
+        "ASSENEDE est mort à Paris.",
+        "ASSENEDE est historien."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est mort à 21o. De ces ouvrages, certains étaient de ASSENEDE. L'ouvrage du couvent des rccollcls de Liege était de ASSENEDE. ASSENEDE naquit à Montegnée vers 1382. ASSENEDE mourut à Louvain le 21 mai 1457. Divers membres de la famille riche et puissante d'ASSENEDE ont occupé de hautes dignités dans la principauté de Liège. Wathier, dont le nom s'écrit de diverses manières dans les documents du xve et xvie siècle, Wouter, Walter, Walterus, Guallerus, tFallier, est le petit-fils d'Athin surnommé le bouilleur de Montegnée, à cause des nombreuses fosses àhouille qu'il possédait dans ce village. ASSENEDE fut nommé échevin sous Jean de Bavière. ASSENEDE parvint bientôt à gagner la faveur populaire et une haute position politique grâce à ses intrigues et ses richesses. L'historien Fisen le considérait comme unus e tredecim viris est un mot latin qui signifie 'hommes' ou 'viri' en pluriel.",
+      "start_char": 27959,
+      "end_char": 29542,
+      "sentences": [
+        "21o",
+        "Les ouvrages cilés.",
+        "— L'obiluaire du couvent des rccollcls de Liege.",
+        "ATHIN (Wathier ou Wauthier D'), DATIN ou DATHYN, DATINIUS, seigneur de Jeneffe et de Jehay, successivement échevin, bourgmestre et grand maïeur de la cité de Liége, naquit à Montegnée vers 1382 et mourut à Louvain le 21 mai 1457.",
+        "Différents membres de cette famille riche et puissante ont occupé de hautes dignités dans la principauté de Liege.",
+        "Wathier, dont le nom s'écrit de diverses manières dans les documents du xve et xvie sicèle, Wouter, Walter, Walterus, Guallerus, tFallier,est le petit-fils d'Athin surnommé le bouilleur de Montegnée, à cause des nombreuses fosses àhouille qu'il possédait dans ce village.",
+        "Nommé échevin sous Jean de Bavière, il parvint bientôt, par ses intrigues et ses richesses, à gagner la faveur populaire et une haute position politique.",
+        "L'historien Fisen le dit unus e tredecim",
+        "viris"
+      ],
+      "coherence_score": 0.6124255657196045,
+      "atomic_facts": [
+        "ASSENEDE est mort à 21o.",
+        "De ces ouvrages, certains étaient de ASSENEDE.",
+        "L'ouvrage du couvent des rccollcls de Liege était de ASSENEDE.",
+        "ASSENEDE naquit à Montegnée vers 1382.",
+        "ASSENEDE mourut à Louvain le 21 mai 1457.",
+        "Divers membres de la famille riche et puissante d'ASSENEDE ont occupé de hautes dignités dans la principauté de Liège.",
+        "Wathier, dont le nom s'écrit de diverses manières dans les documents du xve et xvie siècle, Wouter, Walter, Walterus, Guallerus, tFallier, est le petit-fils d'Athin surnommé le bouilleur de Montegnée, à cause des nombreuses fosses àhouille qu'il possédait dans ce village.",
+        "ASSENEDE fut nommé échevin sous Jean de Bavière. ASSENEDE parvint bientôt à gagner la faveur populaire et une haute position politique grâce à ses intrigues et ses richesses.",
+        "L'historien Fisen le considérait comme unus e tredecim",
+        "viris est un mot latin qui signifie 'hommes' ou 'viri' en pluriel."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le rédacteur de son epitaphe à Lou vain le considérait comme un des douze du pays de Liège et de Looz. ASSENEDE paraît avoir lâchement abandonné le peuple et s'est réfugié chez le comte de Namur. À la bataille d'Othée (1408), ASSENEDE était présent. Lorsqu'à la mort du comte de Hainaut, Jean de Bavière songea à dépouiller de la succession de ce comté sa nièce, Jacqueline de Bavière, ASSENEDE servit d'intermédiaire pour mener cette aventure à bonne fin. À la mort du comte de Hainaut, Jean de Bavière avait une intention malveillante envers sa nièce, Jacqueline de Bavière. Il persuada l'élu qu'il obtiendraitaisément du peuple l'argent dont il avait besoin, en échange de la reconnaissance de ses anciens privilèges. ASSENEDE a promis à l'élu que le peuple donnerait facilement de l'argent qu'il nécessitait, en échange de la reconnaissance de ses anciens privilèges. Il négocia si bien cette affaire que les bourgeois offrirent six mille couronnes, dont ASSENEDE en a eu 2400, et le prince octroya le règlement du 30 avril 1417. ASSENEDE a négocié si bien cette affaire que les bourgeois ont offert six mille couronnes à ASSENEDE, qui en a reçu 2400, et le prince a accordé le règlement du 30 avril 1417. ASSENEDE mourut sous Jean Valenrode, qui réintégra le peuple dans tous ses anciens privilèges, et sous son successeur Jean de Heinsberg, Wauthier fut promu aux plus hautes charges de l'État, celles de bourgmestre et de grand maïeur.",
+      "start_char": 29542,
+      "end_char": 30513,
+      "sentences": [
+        ", et le rédacteur de son epitaphe à Lou vain le dit un des douze du pays de Liège et de Looz.",
+        "A la bataille d'Othée (1408), Wauthier paraît avoir lâchement abandonné le peuple et s'être réfugié chez le comte de Namur.",
+        "Lorsqu'à la mort du comte de Hainaut, Jean de Bavière songea à dépouiller de la succession de ce comté sa nièce, Jacqueline de Bavière, Wauthier servit d'intermédiaire pour mener cette aventure à bonne fin.",
+        "Il persuada à l'élu qu'il obtiendraitaisément du peuple l'argent dont il avait besoin, en échange de la reconnaissance de ses anciens privilèges.",
+        "Et en effet, il négocia si bien cette affaire que les bourgeois offrirent six mille couronnes, dont Wathier en eut 2400, et le prince octroya le règlement du 30 avril 1417.",
+        "Sous Jean Valenrode.mort enl419,qui réintégra le peuple dans tous ses anciens privilèges, et sous son successeur Jean de Heinsberg, Wauthier fut promu aux plus hautes charges de l'État, celles de bourgmestre et de grand maïeur."
+      ],
+      "coherence_score": 0.7054082155227661,
+      "atomic_facts": [
+        "Le rédacteur de son epitaphe à Lou vain le considérait comme un des douze du pays de Liège et de Looz.",
+        "ASSENEDE paraît avoir lâchement abandonné le peuple et s'est réfugié chez le comte de Namur.",
+        "À la bataille d'Othée (1408), ASSENEDE était présent.",
+        "Lorsqu'à la mort du comte de Hainaut, Jean de Bavière songea à dépouiller de la succession de ce comté sa nièce, Jacqueline de Bavière, ASSENEDE servit d'intermédiaire pour mener cette aventure à bonne fin.",
+        "À la mort du comte de Hainaut, Jean de Bavière avait une intention malveillante envers sa nièce, Jacqueline de Bavière.",
+        "Il persuada l'élu qu'il obtiendraitaisément du peuple l'argent dont il avait besoin, en échange de la reconnaissance de ses anciens privilèges.",
+        "ASSENEDE a promis à l'élu que le peuple donnerait facilement de l'argent qu'il nécessitait, en échange de la reconnaissance de ses anciens privilèges.",
+        "Il négocia si bien cette affaire que les bourgeois offrirent six mille couronnes, dont ASSENEDE en a eu 2400, et le prince octroya le règlement du 30 avril 1417.",
+        "ASSENEDE a négocié si bien cette affaire que les bourgeois ont offert six mille couronnes à ASSENEDE, qui en a reçu 2400, et le prince a accordé le règlement du 30 avril 1417.",
+        "ASSENEDE mourut sous Jean Valenrode, qui réintégra le peuple dans tous ses anciens privilèges, et sous son successeur Jean de Heinsberg, Wauthier fut promu aux plus hautes charges de l'État, celles de bourgmestre et de grand maïeur."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE employa les moyens les plus honteux pour y parvenir, notamment celui d'acheter les suffrages des métiers. ASSENEDE eut l'art de faire accroire au peuple qu'il devait à lui le rétablissement de ses anciennes libertés. Le bourgmestre de ce temps était ASSENEDE, qui était le chef du magistrat, le chef de la police, et le chef du tribunal des échevins qui jugeait souverainement au civil et au criminel. ASSENEDE avait de gros honoraires, son entrée au conseil privé du prince et il disposait de plusieurs emplois À l'anneau du palais présidé par le prince-évêque, le maïeur, armé et accompagné de ses douze varlets ou sergents, remplissait les fonctions d'officier de justice en matière criminelle. On lui reprochait de vendre la justice et les franchises, d'altérer à son gré les anciennes paix et d'appliquer des amendes et des peines qui n'étaient pas spécifiées dans les statuts sur ASSENEDE. ASSENEDE donnait asile, dans un de ses châteaux, à une bande de malfaiteurs dont ASSENEDE partageait les rapines. L'orage éclata en l'anné 1431. Un ob scur bourgeois parvint à faire succomber cet homme qui venait de triompher si orgueilleusement du premier corps de l'Etat. Un membre de la puissante cor poration des forgerons avait été condamné par le maïeur à une amende qui excé dait celle fixée par la loi",
+      "start_char": 30514,
+      "end_char": 33177,
+      "sentences": [
+        "Il avait employé les moyens les plus honteux pour y parvenir, notamment celui d'acheter les suffrages des métiers.",
+        "Il eut aussi l'art de faire accroire au peuple qu'il devait à lui le rétablissement de ses anciennes libertés.",
+        "Le bourgmestre de ce temps était le chef du magistrat, le chef de la police, et le chef du tribunal des échevins qui jugeait souverainement au civil et au criminel.",
+        "Il avait de gros honoraires, son entrée au conseil privé du prince et il disposait de plusieurs emplois;",
+        "à l'anneau du palais présidé par le prince-évêque, le maïeur, armé et accompagné de ses douze varlets ou sergents, remplissait les fonctions d'officier de justice en matière criminelle.",
+        "On lui reprochait de vendre la justi ce et les franchises, d'altérer à son gré les anciennes paix et d'appliquer des amendes et des peines qui n'étaient pas spécifiées dans les statuts.",
+        "On en vint même au point de prétendre qu'il donnait asile, dans un de ses châteaux, à une bande de malfaiteurs dont il partageait les rapines.",
+        "L'orage éclata en l'anné 1431.",
+        "Un ob scur bourgeois parvint à faire succomber cet homme qui venait de triompher si orgueilleusement du premier corps de l'Etat.",
+        "Un membre de la puissante cor poration des forgerons avait été condamné par le maïeur à une amende qui excé dait celle fixée par la loi ;"
+      ],
+      "coherence_score": 0.6997451186180115,
+      "atomic_facts": [
+        "ASSENEDE employa les moyens les plus honteux pour y parvenir, notamment celui d'acheter les suffrages des métiers.",
+        "ASSENEDE eut l'art de faire accroire au peuple qu'il devait à lui le rétablissement de ses anciennes libertés.",
+        "Le bourgmestre de ce temps était ASSENEDE, qui était le chef du magistrat, le chef de la police, et le chef du tribunal des échevins qui jugeait souverainement au civil et au criminel.",
+        "ASSENEDE avait de gros honoraires, son entrée au conseil privé du prince et il disposait de plusieurs emplois",
+        "À l'anneau du palais présidé par le prince-évêque, le maïeur, armé et accompagné de ses douze varlets ou sergents, remplissait les fonctions d'officier de justice en matière criminelle.",
+        "On lui reprochait de vendre la justice et les franchises, d'altérer à son gré les anciennes paix et d'appliquer des amendes et des peines qui n'étaient pas spécifiées dans les statuts sur ASSENEDE.",
+        "ASSENEDE donnait asile, dans un de ses châteaux, à une bande de malfaiteurs dont ASSENEDE partageait les rapines.",
+        "L'orage éclata en l'anné 1431.",
+        "Un ob scur bourgeois parvint à faire succomber cet homme qui venait de triompher si orgueilleusement du premier corps de l'Etat.",
+        "Un membre de la puissante cor poration des forgerons avait été condamné par le maïeur à une amende qui excé dait celle fixée par la loi"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE assem bla ses compagnons et gagna les autres métiers a sa cause, a l'exception de celui des houilleurs auquel Wauthier était affi lié. ASSENEDE se présentèrent au tribunal des échevins et demandèrent record sur le fait qui avait motivé la condamnation. Les juges embarrassés, soit qu'ils crai gnissent de déplaire au redoutable maïeur, soit qu'ils regardassent la de mande comme non fondée, s'efforcèrent de traîner les choses en longueur. Les métiers, usant alors envers les échevins du même moyen dont s'était servi quel que temps auparavant Wauthier à l'é guard du chapitre, prirent la résolution de ne rien leur vendre ni livrer jusqu'à ce qu'ils eussent donné record. ASSENEDE persistèrent dans leur refus, le peuple les déclara aubains avec ASSENEDE et les chassa de la cité. Wauthier se retira au village de Montegnée. Il est à re marquer que le peuple ou les métiers n'avaient aucun droit de rendre un pareil décret de bannissement, ni les échevins de donner un pareil record. Après la seconde guerre si désastreuse que les Liégeois soutinrent contre les Bourguignons et qui finit par le traité de Malines, du 15 décembre 1431, les partisans de Wauthier parvinrent à nommer ASSENEDE bourgmestres Jean Barléet Guillaume d'Athin,le cousin de Wauthier. ASSENEDE nées secrètes ayant alors eu lieu pour le rappel du grand démagogue Dans la nuit des Eois , du 5 au 6 janvier 1433, il y eut une prise d'armes terrible dans les rues de Liége entre ASSENEDE partisans et leurs adversaires que repré sentaient surtout les métiers",
+      "start_char": 33178,
+      "end_char": 34716,
+      "sentences": [
+        "celui-ci assem bla ses compagnons et gagna les autres métiers à sa cause, à l'exception de celui des houilleurs auquel Wauthier était affi lié.",
+        "Ils se présentèrent au tribunal des échevins et demandèrent record sur le fait qui avait motivé la condamnation.",
+        "Les juges embarrassés, soit qu'ils crai gnissent de déplaire au redoutable maïeur, soit qu'ils regardassent la de mande comme non fondée, s'efforcèrent de traîner les choses en longueur.",
+        "Les métiers, usant alors envers les échevins du même moyen dont s'était servi quel que temps auparavant Wauthier à l'é gard du chapitre, prirent la résolution de ne rien leur vendre ni livrer jusqu'à ce qu'ils eussent donné record.",
+        "Les éche vins ayant persisté clans leur refus, le peuple les déclara aubains avec le maïeur et les chassa de la cité.",
+        "Wauthier se re tira au village de Montegnée.",
+        "Il est à re marquer que le peuple ou les métiers n'avaient aucun droit de rendre un pa reil décret de bannissement, ni les échevins de donner un pareil record.",
+        "Après la seconde guerre si désastreuse que les Liégeois soutinrent contre les Bourguignons et qui finit par le traité de Malines, du 15 décembre 1431, les partisans de Wauthier parvinrent à nommerbourgmestres Jean Barléet Guillaume d'Athin,le cousin de Wauthier.",
+        "Des me nées secrètes ayant alors eu lieu pour le rappel du grand démagogue",
+        ", il y eut dans la nuit des Eois , du 5 au 6 janvier 1433, une prise d'armes terrible dans les rues de Liége entre les partisans des d'Athin et leurs adversaires que repré sentaient surtout les métiers;"
+      ],
+      "coherence_score": 0.6859166026115417,
+      "atomic_facts": [
+        "ASSENEDE assem bla ses compagnons et gagna les autres métiers a sa cause, a l'exception de celui des houilleurs auquel Wauthier était affi lié.",
+        "ASSENEDE se présentèrent au tribunal des échevins et demandèrent record sur le fait qui avait motivé la condamnation.",
+        "Les juges embarrassés, soit qu'ils crai gnissent de déplaire au redoutable maïeur, soit qu'ils regardassent la de mande comme non fondée, s'efforcèrent de traîner les choses en longueur.",
+        "Les métiers, usant alors envers les échevins du même moyen dont s'était servi quel que temps auparavant Wauthier à l'é guard du chapitre, prirent la résolution de ne rien leur vendre ni livrer jusqu'à ce qu'ils eussent donné record.",
+        "ASSENEDE persistèrent dans leur refus, le peuple les déclara aubains avec ASSENEDE et les chassa de la cité.",
+        "Wauthier se retira au village de Montegnée.",
+        "Il est à re marquer que le peuple ou les métiers n'avaient aucun droit de rendre un pareil décret de bannissement, ni les échevins de donner un pareil record.",
+        "Après la seconde guerre si désastreuse que les Liégeois soutinrent contre les Bourguignons et qui finit par le traité de Malines, du 15 décembre 1431, les partisans de Wauthier parvinrent à nommer ASSENEDE bourgmestres Jean Barléet Guillaume d'Athin,le cousin de Wauthier.",
+        "ASSENEDE nées secrètes ayant alors eu lieu pour le rappel du grand démagogue",
+        "Dans la nuit des Eois , du 5 au 6 janvier 1433, il y eut une prise d'armes terrible dans les rues de Liége entre ASSENEDE partisans et leurs adversaires que repré sentaient surtout les métiers"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE partisans essuyèrent une défaite complète ASSENEDE adressa une sup plique à l'évêque de Liége pour réclamer ses biens confisqués et le droit d'en jouir et disposer selon droit et justice. Dans cette occurrence au moins, le célèbre demagogue ASSENEDE paraît avoir eu raison. Les lois liégeoises ne permettaient d'appliquer la peine de la confiscation qu'à ceux qui étaient condamnés pour crime de lèze majesté. ASSENEDE était condamné pour crime de lèze majesté. Or, cette lutte sanglante entre les deux partis à laquelle le souverain était resté étranger, ne pouvait pas être qualifiée de crime de l'espèce. ASSENEDE fait grands legs à son fils naturel, à la mère de celui-ci et à l'enfant naturel de son fils légitime Jean. Wau thier y fait de grands legs à ASSENEDE. ASSENEDE est à ATHIN. Les héritiers et légataires puissants font des instances pour que le testament soit approuvé.",
+      "start_char": 34717,
+      "end_char": 36449,
+      "sentences": [
+        "les d'Athinistes essuyèrent une défaite complète, et une sentence des échevins du 2 avril de la même année, bannit à perpétuité les deux d'Athin et cinquante-deux de leurs complices et confisqua leurs biens.",
+        "En 1456, Wauthier adressa une sup plique à l'évêque de Liége pour réclamer ses biens confisqués et le droit d'en jouir et disposer selon droit et justice.",
+        "Dans cette occurrence au moins, le célèbre demagoguenous paraît avoir eu raison.",
+        "Les loisliégeoises ne permettaient d'appliquer la peine de la confiscation qu'à ceux qui étaient condamnés pour crime de lèzemajesté.",
+        "Or, cette lutte sanglante entre les deux partis à laquelle le souverain était resté étranger, ne pouvait pas être qualifiée de crime de l'espèce.",
+        "Com me trait de mœurs du temps et du tes tateur, nous ferons remarquer que Wau thier y fait de grands legs à son fils naturel, à la mère de celui-ci et à l'en fant naturel de son fils légitime Jean.",
+        "523 ATHIN",
+        "- AUBERT Ô2i Sur les instances de ces héritiers et légataires puissants, le."
+      ],
+      "coherence_score": 0.6247542500495911,
+      "atomic_facts": [
+        "ASSENEDE partisans essuyèrent une défaite complète",
+        "ASSENEDE adressa une sup plique à l'évêque de Liége pour réclamer ses biens confisqués et le droit d'en jouir et disposer selon droit et justice.",
+        "Dans cette occurrence au moins, le célèbre demagogue ASSENEDE paraît avoir eu raison.",
+        "Les lois liégeoises ne permettaient d'appliquer la peine de la confiscation qu'à ceux qui étaient condamnés pour crime de lèze majesté.",
+        "ASSENEDE était condamné pour crime de lèze majesté.",
+        "Or, cette lutte sanglante entre les deux partis à laquelle le souverain était resté étranger, ne pouvait pas être qualifiée de crime de l'espèce.",
+        "ASSENEDE fait grands legs à son fils naturel, à la mère de celui-ci et à l'enfant naturel de son fils légitime Jean.",
+        "Wau thier y fait de grands legs à ASSENEDE.",
+        "ASSENEDE est à ATHIN.",
+        "Les héritiers et légataires puissants font des instances pour que le testament soit approuvé."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Des échevins du 2 avril de la même année bannit à perpétuité ASSENEDE et cinquante-deux de leurs complices et confisqua leurs biens L'empereur Sigismond, cédant au vœu du peuple, confirma le 14 juillet 1437 ce que la loi ne lui permettait ni de con firmer ni de réformer : le jugement de condamnation Le fait sur les instances de ces héritiers et légataires puissants. Le testament est approuvé d'abord par les échevins de Louvain. Le testament est approuvé d'abord par les échevins de Louvain et puis, le 18 mars 1463. Le testament est approuvé d'abord par les échevins de Louvain et puis, le 18 mars 1463, par l'officiel de Liège. ASSENEDE intervint une transaction entre Jean d'Athin fils et les trente-deux métiers, d'après laquelle la moitié des biens confisqués devait être restituée à cet héritier. Historien, ASSENEDE. Il est mort. ASSENEDE est mort.",
+      "start_char": 34717,
+      "end_char": 37298,
+      "sentences": [
+        "les d'Athinistes essuyèrent une défaite complète, et une sentence des échevins du 2 avril de la même année, bannit à perpétuité les deux d'Athin et cinquante-deux de leurs complices et confisqua leurs biens.",
+        "L'empereur Sigismond, cédant au vœu du peuple, confirma, le 14 juillet 1437, ce que la loi ne lui permettait ni de con firmer ni de réformer : le jugement de condamnation.",
+        "- AUBERT Ô2i Sur les instances de ces héritiers et légataires puissants, le.",
+        "testament fut approuvé d'abord par les échevins de Louvain et puis, le 18 mars 1463, parl'ofncial de Liège.",
+        "Mais ce n'est qu'en 1493, qu'intervint une transaction entre Jean d'Athin fils et les trente-deux métiers, d'après laquelle la moitié des biens confisqués devait être restituée à cet héritier.",
+        "Fisen, Ilistor.",
+        "l.eod."
+      ],
+      "coherence_score": 0.6592567563056946,
+      "atomic_facts": [
+        "Des échevins du 2 avril de la même année bannit à perpétuité ASSENEDE et cinquante-deux de leurs complices et confisqua leurs biens",
+        "L'empereur Sigismond, cédant au vœu du peuple, confirma le 14 juillet 1437 ce que la loi ne lui permettait ni de con firmer ni de réformer : le jugement de condamnation",
+        "Le fait sur les instances de ces héritiers et légataires puissants.",
+        "Le testament est approuvé d'abord par les échevins de Louvain.",
+        "Le testament est approuvé d'abord par les échevins de Louvain et puis, le 18 mars 1463.",
+        "Le testament est approuvé d'abord par les échevins de Louvain et puis, le 18 mars 1463, par l'officiel de Liège.",
+        "ASSENEDE intervint une transaction entre Jean d'Athin fils et les trente-deux métiers, d'après laquelle la moitié des biens confisqués devait être restituée à cet héritier.",
+        "Historien, ASSENEDE.",
+        "Il est mort.",
+        "ASSENEDE est mort."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans les pages. Dans les pages suivantes. ASSENEDE est mentionné à la page 18 du tome 11 de Bouille, Ilist.de Liège. De est écrit par Ham, Johnnnis de Los Ç/iro? ASSENEDE est mentionné dans les mémoires de la Commission royale d'histoire. ASSENEDE est mentionné dans Polain, Mélanges hislor. ASSENEDE est mentionné par Thymo, jurisconsulte et chroniqueur, né à Geerle, XIVe-XVe siècle. ASSENEDE est Hisl.de Liège dans le tome II De Gerlache mentionne ASSENEDE dans son Histoire de Liège. ASSENEDE naquit au château d'Aubermont vers le commencement du XVIIe siècle.",
+      "start_char": 37298,
+      "end_char": 37819,
+      "sentences": [
+        ",pp.",
+        "168, 178 eH8G. — Bouille, Ilist.de Liège, t. 11, p.18.—De",
+        "Ham, Johnnnis de Los Ç/iro?ii'«m[coll.",
+        "de la Commission royale d'histoire de 1HW).",
+        ", \\>. 129.—",
+        "Le même, Hisl.de Liège, t.II",
+        "De Gerlache, Histoire de Liège.",
+        "AUBERMONT (Jean-Antoine D'), dominicain, professeur à l'Université de Louvain, naquit au château d'Aubermont vers le commencement du XVIIe siècle et mourut à Louvain le 22 novembre 1686."
+      ],
+      "coherence_score": 0.6270087957382202,
+      "atomic_facts": [
+        "Dans les pages.",
+        "Dans les pages suivantes.",
+        "ASSENEDE est mentionné à la page 18 du tome 11 de Bouille, Ilist.de Liège.",
+        "De est écrit par Ham, Johnnnis de Los Ç/iro?",
+        "ASSENEDE est mentionné dans les mémoires de la Commission royale d'histoire.",
+        "ASSENEDE est mentionné dans Polain, Mélanges hislor.",
+        "ASSENEDE est mentionné par Thymo, jurisconsulte et chroniqueur, né à Geerle, XIVe-XVe siècle.",
+        "ASSENEDE est Hisl.de Liège dans le tome II",
+        "De Gerlache mentionne ASSENEDE dans son Histoire de Liège.",
+        "ASSENEDE naquit au château d'Aubermont vers le commencement du XVIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE mourut à Louvain le 22 novembre 1686. ASSENEDE appartenait à une ancienne et noble famille belge, celle des comtes deRibaucourt. ASSENEDE, jeune encore, entra dans l'ordre de Saint-Dominique, au couvent de Gaud. ASSENEDE s'y fit remarquer par une aptitude extraordinaire pour les études philosophiques et théologiques. ASSENEDE fut envoyé à Louvain et y enseigna successivement la philosophie et la théologie morale en 1643. ASSENEDE resta attaché au corps académique à Louvain. ASSENEDE prit le grade de docteur en théologie en 1652. ASSENEDE quitta pour quelque temps l'enseignement et exerça le saint ministère dans la province de Prise. ASSENEDE revint ensuite à Louvain. ASSENEDE resta attaché au corps académique jusqu'à sa mort.",
+      "start_char": 37633,
+      "end_char": 38433,
+      "sentences": [
+        "AUBERMONT (Jean-Antoine D'), dominicain, professeur à l'Université de Louvain, naquit au château d'Aubermont vers le commencement du XVIIe siècle et mourut à Louvain le 22 novembre 1686.",
+        "Jean d'Aubermont appartenait à une ancienne et noble fomille belge, celle des comtes deRibaucourt;",
+        "il entra, jeune encore, dans l'ordre de Saint-Dominique, au couvent de Gaud, et s'y fit remarquer par une aptitude extraordinaire pour les études philosophiques et théologiques.",
+        "En 1643, il fut envoyé à Louvain et y enseigna successivement la philosophie et la théologie morale.",
+        "Ayant pris le grade de docteur en théologie en 1652, il quitta pour quelque temps l'enseignement et exerça le saint ministère dans la province de Prise ;",
+        "il revint ensuite à Louvain et resta attaché au corps académique jusqu'à sa mort."
+      ],
+      "coherence_score": 0.7070775628089905,
+      "atomic_facts": [
+        "ASSENEDE mourut à Louvain le 22 novembre 1686.",
+        "ASSENEDE appartenait à une ancienne et noble famille belge, celle des comtes deRibaucourt.",
+        "ASSENEDE, jeune encore, entra dans l'ordre de Saint-Dominique, au couvent de Gaud.",
+        "ASSENEDE s'y fit remarquer par une aptitude extraordinaire pour les études philosophiques et théologiques.",
+        "ASSENEDE fut envoyé à Louvain et y enseigna successivement la philosophie et la théologie morale en 1643.",
+        "ASSENEDE resta attaché au corps académique à Louvain.",
+        "ASSENEDE prit le grade de docteur en théologie en 1652.",
+        "ASSENEDE quitta pour quelque temps l'enseignement et exerça le saint ministère dans la province de Prise.",
+        "ASSENEDE revint ensuite à Louvain.",
+        "ASSENEDE resta attaché au corps académique jusqu'à sa mort."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "D'Aubermont nous a laissé plusieurs écrits. ASSENEDE est une oration panégyrique ASSENEDE est à S. Thoniam de Aquino ASSENEDE est à Lovani, en l'an 1650 ASSENEDE est dans un format in-4°. ASSENEDE est mort à Paris. C'est un épicedium. Pour les funérailles du roi. ASSENEDE est appelé dans les funérailles royales de Pldlippi IV. ASSENEDE est à Lovanii, en 1665.",
+      "start_char": 38434,
+      "end_char": 38666,
+      "sentences": [
+        "D'Aubermont nous a laissé plusieurs écrits.qui sont pour la plupart des opuscules de circonstance :1",
+        "° Oratio panegyrica",
+        "in S. Thoniam de Aquino",
+        "Lovanii, 1650;",
+        "in-4°.",
+        "2°",
+        "Epicedium",
+        "in exequiis régis callt.",
+        "Lovanii, 1665;"
+      ],
+      "coherence_score": 0.5209265947341919,
+      "atomic_facts": [
+        "D'Aubermont nous a laissé plusieurs écrits.",
+        "ASSENEDE est une oration panégyrique",
+        "ASSENEDE est à S. Thoniam de Aquino",
+        "ASSENEDE est à Lovani, en l'an 1650",
+        "ASSENEDE est dans un format in-4°.",
+        "ASSENEDE est mort à Paris.",
+        "C'est un épicedium.",
+        "Pour les funérailles du roi.",
+        "ASSENEDE est appelé dans les funérailles royales de Pldlippi IV.",
+        "ASSENEDE est à Lovanii, en 1665."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le texte est in-4°. ASSENEDE possède un texte de format in-4°. Le numéro est 5o. ASSENEDE possède un numéro 5o. Le texte est un épitaphe solennelle. ASSENEDE exequiis Eugenii d'Alamont, Episcopi Gandavensis. ASSENEDE est à Gandavi en l'année 1674. ASSENEDE est dans un livre premier. ASSENEDE est à la page 4. Luctus fuit Ecclesiae.",
+      "start_char": 38667,
+      "end_char": 38794,
+      "sentences": [
+        "in-4».",
+        "5o",
+        "Epitaplnum in solemnibus",
+        "exequiis Eugenii d'Alamont, Episcopi Gandavensis.",
+        "Gandavi, 1674;",
+        "in-1°.",
+        "4<",
+        "Luctus Ecclesiae"
+      ],
+      "coherence_score": 0.4488884508609772,
+      "atomic_facts": [
+        "Le texte est in-4°.",
+        "ASSENEDE possède un texte de format in-4°.",
+        "Le numéro est 5o.",
+        "ASSENEDE possède un numéro 5o.",
+        "Le texte est un épitaphe solennelle.",
+        "ASSENEDE exequiis Eugenii d'Alamont, Episcopi Gandavensis.",
+        "ASSENEDE est à Gandavi en l'année 1674.",
+        "ASSENEDE est dans un livre premier.",
+        "ASSENEDE est à la page 4.",
+        "Luctus fuit Ecclesiae."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE causa dolorem Ecclesiae. ASSENEDE se sauva à Mons. Charles V donna la main de sa fille Marguerite àGuillaume d'Ostrevant fils aîné ASSENEDE. ASSENEDE mourut après quelques mois de mariage. Le duc régent prit une part active, comme négociateur, dans les troubles qui ASSENEDE agitèrent l'évêché de Liége. 527 AUBERT 528 agitèrent l'évêché de Liége. L'évêque Jean d'Arkel n'ayant pas craint de casser le tribunal des XXII, qui lui avait fait son procès et l'avait condamné, cette mesure souleva le pays. Le premier mouvement éclata à Thuin. ASSENEDE assassina Jean Hartis fut le signal de la révolte générale, et l'attitude du peuple devint tout à' coup si menaçante que ASSENEDE d'Arkel fut obligé de se réfugier à Maestricht. Le duc Albert intervint alors comme médiateur entre l'évêque et les Liégeois, qui venaient de nommer Gaultier de Rochefort régent du pays.",
+      "start_char": 38778,
+      "end_char": 45272,
+      "sentences": [
+        "Luctus Ecclesiae",
+        "Il se sauva, non sans peine, à Mons.",
+        "dre des secours efficaces dans sa guerre contre l'Angleterre",
+        "Cette jeune princesse mourut après quelques mois de mariage.",
+        "Le duc régent prit une part active, comme négociateur, dans les troubles qui 527 AUBERT 528 agitèrent l'évêché de Liége.",
+        "L'évêque Jean d'Arkel n'ayant pas craint de casser le tribunal des XXII, qui lui avait fait son procès et l'avait condamné, cette mesure souleva le pays.",
+        "Le premier mouvement éclata à Thuin.",
+        "L'assas sinat de Jean Hartis fut le signal de la révolte générale, et l'attitude du peuple devint tout à\" coup si menaçante que Jean d'Arkel fut obligé de se réfugier à Maestricht.",
+        "C'est alors que le duc Albert in tervint comme médiateur entre l'évêque et les Liégeois, qui venaient de nommer Gaultier de Rochefort régent du pays."
+      ],
+      "coherence_score": 0.6532291173934937,
+      "atomic_facts": [
+        "ASSENEDE causa dolorem Ecclesiae.",
+        "ASSENEDE se sauva à Mons.",
+        "Charles V donna la main de sa fille Marguerite àGuillaume d'Ostrevant fils aîné ASSENEDE.",
+        "ASSENEDE mourut après quelques mois de mariage.",
+        "Le duc régent prit une part active, comme négociateur, dans les troubles qui ASSENEDE agitèrent l'évêché de Liége.",
+        "527 AUBERT 528 agitèrent l'évêché de Liége.",
+        "L'évêque Jean d'Arkel n'ayant pas craint de casser le tribunal des XXII, qui lui avait fait son procès et l'avait condamné, cette mesure souleva le pays.",
+        "Le premier mouvement éclata à Thuin.",
+        "ASSENEDE assassina Jean Hartis fut le signal de la révolte générale, et l'attitude du peuple devint tout à' coup si menaçante que ASSENEDE d'Arkel fut obligé de se réfugier à Maestricht.",
+        "Le duc Albert intervint alors comme médiateur entre l'évêque et les Liégeois, qui venaient de nommer Gaultier de Rochefort régent du pays."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE Gandavensis fuit in funere chrislianissimi sui Episcopi, Francisci Van Horenbelce. Gandavensis in funere sui fuit chrislianissimi sui Episcopi, Francisci Van Horenbelce. ASSENEDE est le deuxième fils de LOUIS IV DE BAVIÈRE et de MARGUERITE, fille de GUILLAUME II, comte de Hainaut. ASSENEDE est mort à la Haye en 1404. Une assemblée des états de Hollande, de Frise et de Zélande a été tenue le 23 février 135S. Albert de Bavière a été déclaré solennellement régent du pays et héritier présomptif de son frère, le comte Guillaume. L'état de démence de son frère, le comte Guillaume, l'a fait enfermer au château du Quesnoy. Le Hainaut a suivi l'exemple des provinces du nord. Le réarent a été reconnu avec525 ASSENEDE a 526 les mêmes pouvoirs à Mous et à Valen ciennes.",
+      "start_char": 38795,
+      "end_char": 40536,
+      "sentences": [
+        "Gandavensis in funere chrislianissimi sui Episcopi, Francisci Van Horenbelce.",
+        "AUBERT OU ALBERT DE BAVIÈRE, comte de Hainaut, de Hollande et de Zélande, né vers 1326, mort, à la Haye, en 1404, était le deuxième fils de Louis IV de Bavière et de Marguerite, fille de Guillaume II, comte de Hainaut.",
+        "Dans une assemblée des états de Hollande, de Frise et de Zélande, tenue le 23 février 135S, Albert de Bavière fut déclaré solennellement régent du pays et héritier présomptif de son frère, le comte Guillaume, que son état de démence avait fait enfermer au château du Quesnoy.",
+        "Le Hainaut suivit l'exemple des provinces du nord et le réarent fut reconnu avec525",
+        "AUBERT 526 les mêmes pouvoirs à Mous et à Valen ciennes."
+      ],
+      "coherence_score": 0.6834275722503662,
+      "atomic_facts": [
+        "ASSENEDE Gandavensis fuit in funere chrislianissimi sui Episcopi, Francisci Van Horenbelce.",
+        "Gandavensis in funere sui fuit chrislianissimi sui Episcopi, Francisci Van Horenbelce.",
+        "ASSENEDE est le deuxième fils de LOUIS IV DE BAVIÈRE et de MARGUERITE, fille de GUILLAUME II, comte de Hainaut.",
+        "ASSENEDE est mort à la Haye en 1404.",
+        "Une assemblée des états de Hollande, de Frise et de Zélande a été tenue le 23 février 135S.",
+        "Albert de Bavière a été déclaré solennellement régent du pays et héritier présomptif de son frère, le comte Guillaume.",
+        "L'état de démence de son frère, le comte Guillaume, l'a fait enfermer au château du Quesnoy.",
+        "Le Hainaut a suivi l'exemple des provinces du nord.",
+        "Le réarent a été reconnu avec525",
+        "ASSENEDE a 526 les mêmes pouvoirs à Mous et à Valen ciennes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE moriebatur in Gandavi anno 1679. Moriebatur ASSENEDE in Gandavi anno 1679. ASSENEDE se trouva à Leodii en l'année 1682 La déclaration sur l'état de l'Église, fait à Paris le 19 mars 1682, est faite par ASSENEDE ASSENEDE est né en 1633. ASSENEDE est mort en 1633. Cet ouvrage est imprimé en format in-8°. Pour cet ouvrage, l'auteur a gardé son identité secrète. ASSENEDE est célèbre à Belgique et en France, etc. Manlissa déclara les déclarations Cleri",
+      "start_char": 38873,
+      "end_char": 39239,
+      "sentences": [
+        "Gandavi, 1679 ;",
+        "Leodii, 1682 ;",
+        "depotestate ecclesiaslica declarationem, Parisiis, 19 marlii 1682, factam.",
+        ", 1633;",
+        "in-8°.",
+        "Pour cet ouvrage, l'auteur a gardé l'anonyme.",
+        "7°",
+        "Manlissa"
+      ],
+      "coherence_score": 0.5229505896568298,
+      "atomic_facts": [
+        "ASSENEDE moriebatur in Gandavi anno 1679.",
+        "Moriebatur ASSENEDE in Gandavi anno 1679.",
+        "ASSENEDE se trouva à Leodii en l'année 1682",
+        "La déclaration sur l'état de l'Église, fait à Paris le 19 mars 1682, est faite par ASSENEDE",
+        "ASSENEDE est né en 1633.",
+        "ASSENEDE est mort en 1633.",
+        "Cet ouvrage est imprimé en format in-8°.",
+        "Pour cet ouvrage, l'auteur a gardé son identité secrète.",
+        "ASSENEDE est célèbre à Belgique et en France, etc.",
+        "Manlissa déclara les déclarations Cleri"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE fuit in-4°. Le format in-4° est celui de la publication d'ASSENEDE ASSENEDE a répondu avec une histoire de 6° ASSENEDE ecrit 'Cleri' ASSENEDE est Gallicani ASSENEDE est Agrippinee. ASSENEDE est célèbre comme un écrivain célèbre en Belgique et en France, etc. Cet ouvrage ne porte pas date ni indication de localité. La date de l'ouvrage n'est pas connue. ASSENEDE a écrit un ouvrage sans date.",
+      "start_char": 38889,
+      "end_char": 39666,
+      "sentences": [
+        "in-4°.",
+        "in-4°.",
+        "6°Respo)isio historico",
+        "-ilieologicaad Cleri",
+        "Gallicani",
+        "Agrippinee",
+        "celebrium in Belgia et Gallia scriptorum, etc.",
+        "potestate, nwper",
+        "Sans date."
+      ],
+      "coherence_score": 0.6374682188034058,
+      "atomic_facts": [
+        "ASSENEDE fuit in-4°.",
+        "Le format in-4° est celui de la publication d'ASSENEDE",
+        "ASSENEDE a répondu avec une histoire de 6°",
+        "ASSENEDE ecrit 'Cleri'",
+        "ASSENEDE est Gallicani",
+        "ASSENEDE est Agrippinee.",
+        "ASSENEDE est célèbre comme un écrivain célèbre en Belgique et en France, etc.",
+        "Cet ouvrage ne porte pas date ni indication de localité.",
+        "La date de l'ouvrage n'est pas connue.",
+        "ASSENEDE a écrit un ouvrage sans date."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE Doctrina quam de primaiu, auctoritate ac hifallUtUitate Romani Pontijicis tradiderunt Lovanienses. Cet ouvrage est l'œuvre la plus notable d'ASSENEDE. Laurea belgica, pars I, p. 112. — est attribué à ASSENEDE. Quelif est Seriptoresordin. ASSENEDE prête un discours. ASSENEDE, p. 709. ASSENEDE est né vers 1326. ALBERT, dont les premiers efforts doivent dû tendre à amener une fusion entre les Hameçons et les Cabeliaux, s'attacha, au contraire, à raviver la haine de ces partis. IL profita de ce qu'on lui avait signalé Bloemsten, gouverneur de Kennemaar, comme s'étant le plus opposé ASSENEDE et comme un des plus chauds partisans du choix de Mathilde, femme du comte Guillaume, en qualité de régente, pour le destituer et le remplacer par Brederode, un des chefs des Hame çons. Les Cabeliaux, irrités de cet acte arbitraire, attaquèrent Brederode, qui se rendait à Kennemaar pour prendre pos session de sa charge, et tuèrent trois per ASSENEDE de sa suite.",
+      "start_char": 38896,
+      "end_char": 41190,
+      "sentences": [
+        "5o Doctrina quam de primaiu, auctoritate ac hifallUtUitate Romani Pontijicis tradiderunt Lovanienses.",
+        "La réponse historico-théologique à la déclaration du clergé français de 1682 est l'ouvrage le plus remarquable d'Aubermont.",
+        "S^guier, Laurea belgica, pars I, p. 112. —",
+        "Quelif, Seriptoresordin.",
+        "Prœdicat.",
+        "Il, p. 709.",
+        "AUBERT OU ALBERT DE BAVIÈRE, comte de Hainaut, de Hollande et de Zélande, né vers 1326, mort, à la Haye, en 1404, était le deuxième fils de Louis IV de Bavière et de Marguerite, fille de Guillaume II, comte de Hainaut.",
+        "Albert, dont les premiers efforts au raient dû tendre à amener une fusion entre les Hameçons et les Cabeliaux, s'attacha, au contraire, à raviver la haine de ces partis.",
+        "Il profita de ce qu'on lui avait signalé Bloemsten, gouverneur de Kennemaar, comme s'étant le plus opposé κ son élection et comme un des plus chauds partisans du choix de Mathilde, femme du comte Guillaume, en qualité de régente, pour le destituer et le remplacer par Brederode, un des chefs des Hame çons.",
+        "Les Cabeliaux, irrités de cet acte arbitraire, attaquèrent Brederode, qui se rendait à Kennemaar pour prendre pos session de sa charge, et tuèrent trois per sonnes de sa suite."
+      ],
+      "coherence_score": 0.655654788017273,
+      "atomic_facts": [
+        "ASSENEDE Doctrina quam de primaiu, auctoritate ac hifallUtUitate Romani Pontijicis tradiderunt Lovanienses.",
+        "Cet ouvrage est l'œuvre la plus notable d'ASSENEDE.",
+        "Laurea belgica, pars I, p. 112. — est attribué à ASSENEDE.",
+        "Quelif est Seriptoresordin.",
+        "ASSENEDE prête un discours.",
+        "ASSENEDE, p. 709.",
+        "ASSENEDE est né vers 1326.",
+        "ALBERT, dont les premiers efforts doivent dû tendre à amener une fusion entre les Hameçons et les Cabeliaux, s'attacha, au contraire, à raviver la haine de ces partis.",
+        "IL profita de ce qu'on lui avait signalé Bloemsten, gouverneur de Kennemaar, comme s'étant le plus opposé ASSENEDE et comme un des plus chauds partisans du choix de Mathilde, femme du comte Guillaume, en qualité de régente, pour le destituer et le remplacer par Brederode, un des chefs des Hame çons.",
+        "Les Cabeliaux, irrités de cet acte arbitraire, attaquèrent Brederode, qui se rendait à Kennemaar pour prendre pos session de sa charge, et tuèrent trois per ASSENEDE de sa suite."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE colonise Adolphe Mnlliicu. ASSENEDE est Hossart. ASSENEDE est Ilisl. ASSENEDE est eccl. ASSENEDE est prof, du Ilainaul. ASSENEDE est de- Icwnrde. ASSENEDE est Histoire générale du Hainaut. ASSENEDE est écrit dans les Annales de la province et du comté de Hainaut. iciiïenberg et Vandervin sont les auteurs de ces annales du comté de Hainaut.",
+      "start_char": 39148,
+      "end_char": 49823,
+      "sentences": [
+        "Colonise",
+        "Adolphe Mnlliicu.",
+        "Hossart, Ilisl.",
+        "eccl.",
+        "et prof, du Ilainaul.",
+        "Annales de la province et du comté de Hainaut.— B°nde ["
+      ],
+      "coherence_score": 0.6848177909851074,
+      "atomic_facts": [
+        "ASSENEDE colonise",
+        "Adolphe Mnlliicu.",
+        "ASSENEDE est Hossart.",
+        "ASSENEDE est Ilisl.",
+        "ASSENEDE est eccl.",
+        "ASSENEDE est prof, du Ilainaul.",
+        "ASSENEDE est de- Icwnrde.",
+        "ASSENEDE est Histoire générale du Hainaut.",
+        "ASSENEDE est écrit dans les Annales de la province et du comté de Hainaut.",
+        "iciiïenberg et Vandervin sont les auteurs de ces annales du comté de Hainaut."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'ouvrage historico-théologique de la réponse au clergé français de 1682 est le plus remarquable d'Aubermont. ASSENEDE ne jouit pas d'un long repos. Renaud et ASSENEDE se disputaient l'héritage de leur père. ASSENEDE est fils du dernier duc de Gueldre. Après une bataille où l'armée de Renaud avait été défaite, Edouard fit jeter ASSENEDE en prison et proscrivit ses partisans. Quelques seigneurs restés fi dèles à Renaud s'étant retirés en Hol lande, ASSENEDE se crut des raisons. ASSENEDE fut arresté avec des motifs restés un mystère. ASSENEDE appela au jugement de ses pairs du Hai naut. ASSENEDE demanda à son jugement par ses pairs du Hai naut. Ces pairs du Hai naut, jaloux de faire reconnaître leurs droits par le régent, envoyèrent le seigneur de Ligne, ex-grand bailli, pour prier ASSENEDE de ne rien précipiter.",
+      "start_char": 39667,
+      "end_char": 42937,
+      "sentences": [
+        "La réponse historico-théologique à la déclaration du clergé français de 1682 est l'ouvrage le plus remarquable d'Aubermont.",
+        "Ce prince ne jouit pas d'un long repos.",
+        "Renaud et Édouard, fils du dernier duc de Gueldre, se disputaient l'héritage de leur père.",
+        "Après une bataille où l'armée de Renaud avait été défaite, Edouard fit jeter celui-ci en prison et proscrivit ses partisans.",
+        "Quelques seigneurs restés fi dèles à Renaud s'étant retirés en Hol lande, Édouard se crut des raisons",
+        "Les motifs de cette arrestation sont restés un mystère.",
+        "Le sire d'Enghien en appela au jugement de ses pairs du Hai naut.",
+        "Ceux-ci, jaloux de faire reconnaître leurs droits par le régent, lui envoyèrent le seigneur de Ligne, ex-grand bailli, pour le prier de ne rien précipiter ;"
+      ],
+      "coherence_score": 0.7027016878128052,
+      "atomic_facts": [
+        "L'ouvrage historico-théologique de la réponse au clergé français de 1682 est le plus remarquable d'Aubermont.",
+        "ASSENEDE ne jouit pas d'un long repos.",
+        "Renaud et ASSENEDE se disputaient l'héritage de leur père.",
+        "ASSENEDE est fils du dernier duc de Gueldre.",
+        "Après une bataille où l'armée de Renaud avait été défaite, Edouard fit jeter ASSENEDE en prison et proscrivit ses partisans.",
+        "Quelques seigneurs restés fi dèles à Renaud s'étant retirés en Hol lande, ASSENEDE se crut des raisons.",
+        "ASSENEDE fut arresté avec des motifs restés un mystère.",
+        "ASSENEDE appela au jugement de ses pairs du Hai naut.",
+        "ASSENEDE demanda à son jugement par ses pairs du Hai naut.",
+        "Ces pairs du Hai naut, jaloux de faire reconnaître leurs droits par le régent, envoyèrent le seigneur de Ligne, ex-grand bailli, pour prier ASSENEDE de ne rien précipiter."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE est Eugène Coemans. Jean était évêque de Liège. ASSENEDE fut marié en premières noces au duc de Gueldre et en secondes noces au duc de Juliers. Catherine épousa Jean-du-duc-de-Gueldre Marguerite épousa Jean-de-Bourgogne Yolande épousa Albert-d'Autriche. ASSENEDE n'eut pas d'enfants de Marguerite-de-Clèves. ASSENEDE est écrit par iciiïenberg et Vandervin, qui sont des toirc du comté de Hainaut.",
+      "start_char": 39791,
+      "end_char": 49880,
+      "sentences": [
+        "Eugène Coemans.",
+        "Jean, évêque de Liège;",
+        "Catherine, mariée en premières noces au duc de Gueldre et en secondes noces au duc de Juliers ;",
+        "Marguerite, qui épousa Jean de Bourgogne, et Yolande, donnée en mariage à Albert d'Autriche.",
+        "Il n'eut pas d'enfants de Marguerite de Clèves.",
+        "iciiïenberg et Vandervin,//i>- toirc du comté de Hainaut."
+      ],
+      "coherence_score": 0.7456586360931396,
+      "atomic_facts": [
+        "ASSENEDE est Eugène Coemans.",
+        "Jean était évêque de Liège.",
+        "ASSENEDE fut marié en premières noces au duc de Gueldre et en secondes noces au duc de Juliers.",
+        "Catherine épousa Jean-du-duc-de-Gueldre",
+        "Marguerite épousa Jean-de-Bourgogne",
+        "Yolande épousa Albert-d'Autriche.",
+        "ASSENEDE n'eut pas d'enfants de Marguerite-de-Clèves.",
+        "ASSENEDE est écrit par iciiïenberg et Vandervin, qui sont des toirc du comté de Hainaut."
+      ],
+      "proposition_count": 8
+    },
+    {
+      "text": "Les pairs du Hai naut envoyèrent le seigneur de Ligne, ex-grand bailli, pour demander à ASSENEDE de ne pas agir imprudemment. Le duc, loin d'écouter les réclamations des pairs du Hai naut, fit trancher la tête au prisonnier. Le duc, malgré les réclamations des pairs du Hai naut, fit couper la tête à ASSENEDE. Cet acte de cruauté eut pour ASSENEDE des terribles conséquences Les frères de la victime pour venger sa mort excitèrent rent le comte de Flandre chez lui se élait réfugié le jeune seigneur d'Enghien pour porter ses armes contre Albert Louis de Maie entra dans le Hainaut son arme y commit d'épouvantables ravages Albert n'avait pas de troupes sous les armes impatient de ne point voir arriver celles qu'il avait demandées en Hollande et en Bavière, il voulut recruter une arme dans le Hainaut",
+      "start_char": 42781,
+      "end_char": 43581,
+      "sentences": [
+        "Ceux-ci, jaloux de faire reconnaître leurs droits par le régent, lui envoyèrent le seigneur de Ligne, ex-grand bailli, pour le prier de ne rien précipiter ;",
+        "mais le duc, loin d'écouter leurs réclamations, fit trancher la tête au prisonnier et s'em para de la ville et du château d'Enghien.",
+        "Cet acte de cruauté eut, pour le régent, de terribles conséquences ;",
+        "les frères de la victime, pour venger sa mort, excitè rent le comte de Flandre, chez lequel le jeune seigneur d'Enghien s'élait réfugié, à porter ses armes contre Albert.",
+        "Louis de Maie entra dans le Hainaut, et son ar mée y commit d'épouvantables ravages.",
+        "Albert n'avait pas de troupes sous les ar mes : impatient de ne point voir arriver celles qu'il avait demandées en Hollande et en Bavière, il voulut recruter une ar mée dans le Hainaut."
+      ],
+      "coherence_score": 0.7429476380348206,
+      "atomic_facts": [
+        "Les pairs du Hai naut envoyèrent le seigneur de Ligne, ex-grand bailli, pour demander à ASSENEDE de ne pas agir imprudemment.",
+        "Le duc, loin d'écouter les réclamations des pairs du Hai naut, fit trancher la tête au prisonnier.",
+        "Le duc, malgré les réclamations des pairs du Hai naut, fit couper la tête à ASSENEDE.",
+        "Cet acte de cruauté eut pour ASSENEDE des terribles conséquences",
+        "Les frères de la victime pour venger sa mort excitèrent rent le comte de Flandre",
+        "chez lui se élait réfugié le jeune seigneur d'Enghien pour porter ses armes contre Albert",
+        "Louis de Maie entra dans le Hainaut",
+        "son arme y commit d'épouvantables ravages",
+        "Albert n'avait pas de troupes sous les armes",
+        "impatient de ne point voir arriver celles qu'il avait demandées en Hollande et en Bavière, il voulut recruter une arme dans le Hainaut"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE envoya des milices pour résister à l'invasion, mais les populations refusèrent argent que le duc avait cru devoir se procurer au moyen de tailles et de gabelles. Les milices, auxquelles se joignirent bientôt les Bavarois et les Hollandais, ne purent cependant tenir contre les forces du comte de Flan dre. L'armée d'Albert fut mise en dé route. Les Flamands l'y poursuivirent Ils allaient livrer un assaut général a la place. Le régent leur fit proposer la paix. ASSENEDE paix conclue Bruxelles jour Pâques 1366 sous médiation du duc de Brabant Wenceslas et Jeanne son épouse. ASSENEDE profita établir relations plus étroites avec roi France Charles V, celui-ci désirant s'allier à un prince dont il pouvait attender des secours efficaces dans sa guerre contre l'Angleterre. Le duc conseilla à l'évêque de rétablir le tribunal des XXII, en limitant sa juridiction et ses pouvoirs, mais l'évêque ne se rendit pas à ce conseil, et, en se soumettant aux exigences du chapitre de Saint-Lambert, il fit la faute de créer un pouvoir au-dessus du sien. En se soumettant aux exigences du chapitre de Saint-Lambert, ASSENEDE fit la faute de créer un pouvoir au-dessus du sien.",
+      "start_char": 43582,
+      "end_char": 45546,
+      "sentences": [
+        "Les populations de ce comté lui envoyèrent des milices bourgeoises pour résister à l'invasion, mais elles refusèrent l'argent que le duc avait cru devoir se procurer au moyen de tailles et de gabelles.",
+        "Ces milices, aux quelles se joignirent bientôt les Bavarois et les Hollandais, ne purent cependant tenir contre les forces du comte de Flan dre, et l'armée d'Albert fut mise en dé route.",
+        "Les Flamands l'y poursuivirent, et ils allaient livrer un assaut général a la place, lorsque le régent leur fit proposer la paix.",
+        "Cette paix fut conclue àBruxelles le jour de Pâques 1366, sous la médiation du duc de Brabant Wenceslas et de Jeanne, son épouse.",
+        "Albert en profita pour établir des re lations plus étroites avec le roi de France Charles V, et celui-ci, désirant s'allier à un prince dont il pouvait atten",
+        "Le duc conseilla à l'évêque de rétablir le tribunal des XXII, en limitant sa juri diction et ses pouvoirs, mais l'évêque ne se rendit pas à ce conseil, et, en se sou mettant aux.",
+        "exigences du chapitre de Saint-Lambert, il fit la faute de créer un pouvoir au-dessus du sien."
+      ],
+      "coherence_score": 0.7183413505554199,
+      "atomic_facts": [
+        "ASSENEDE envoya des milices pour résister à l'invasion, mais les populations refusèrent argent que le duc avait cru devoir se procurer au moyen de tailles et de gabelles.",
+        "Les milices, auxquelles se joignirent bientôt les Bavarois et les Hollandais, ne purent cependant tenir contre les forces du comte de Flan dre.",
+        "L'armée d'Albert fut mise en dé route.",
+        "Les Flamands l'y poursuivirent",
+        "Ils allaient livrer un assaut général a la place.",
+        "Le régent leur fit proposer la paix.",
+        "ASSENEDE paix conclue Bruxelles jour Pâques 1366 sous médiation du duc de Brabant Wenceslas et Jeanne son épouse.",
+        "ASSENEDE profita établir relations plus étroites avec roi France Charles V, celui-ci désirant s'allier à un prince dont il pouvait attender des secours efficaces dans sa guerre contre l'Angleterre.",
+        "Le duc conseilla à l'évêque de rétablir le tribunal des XXII, en limitant sa juridiction et ses pouvoirs, mais l'évêque ne se rendit pas à ce conseil, et, en se soumettant aux exigences du chapitre de Saint-Lambert, il fit la faute de créer un pouvoir au-dessus du sien.",
+        "En se soumettant aux exigences du chapitre de Saint-Lambert, ASSENEDE fit la faute de créer un pouvoir au-dessus du sien."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE a des demeles avec l'evêque de Cambrai, Robert de Ge nève, qui devint pape sous le nom de Clément VII. ASSENEDE voulut s'emparer de quelques biens appartenant à des églises ASSENEDE demanda l'autorisation au prélat LE DUC le fit arrêter et jeter en prison. Cet abus de la force n'ébranla pas LA FERMETÉ DE L'EVÊQUE LE DUC lança contre le régent les foudres de l'Église LE DUC témoigna de son repentir et de sa soumission. ASSENEDE demeura neutre avec tout le diocèse de Cambrai (1378). ASSENEDE voulut réconcilier ce prin ce avec ses sujets, mais ses efforts échouè rent devant l'opiniâtreté du comte. Toutes les sympathies de ASSENEDE restaient néanmoins ac quises au comte et à la noblesse de Flan dre .",
+      "start_char": 45547,
+      "end_char": 46491,
+      "sentences": [
+        "La guerre entre les Liégeois et leur évêque paraissait à peine éteinte que le duc Albert eut, à son tour, des démêlés avec l'évêque de Cambrai, Robert de Ge nève, qui devint pape sous le nom de Clément VII.",
+        "Le duc, ayant voulu s'em parer de quelques biens appartenant à des églises, en avait demandé l'autorisation au prélat.",
+        "Celui-ci ayant refusé, le duc le fît arrêter et jeter en prison.",
+        "Cet abus de la force n'ébranla pas la fermeté de l'évêque : il lança contre le régent les foudres de l'Église et le duc témoigna de son repentir et de sa soumission.",
+        "Plus tard, dans le conflit entre les papes Ur bain VI et Clément VII, Albert demeura neutre avec tout le diocèse de Cambrai (1378).",
+        "Dans la lutte entre Louis de Male et les Gantois, Albert voulut réconcilier ce prin ce avec ses sujets, mais ses efforts échouè rent devant l'opiniâtreté du comte.",
+        "Toutes ses sympathies restaient néanmoins ac quises au comte et à la noblesse de Flan dre ;"
+      ],
+      "coherence_score": 0.7401805520057678,
+      "atomic_facts": [
+        "ASSENEDE a des demeles avec l'evêque de Cambrai, Robert de Ge nève, qui devint pape sous le nom de Clément VII.",
+        "ASSENEDE voulut s'emparer de quelques biens appartenant à des églises",
+        "ASSENEDE demanda l'autorisation au prélat",
+        "LE DUC le fit arrêter et jeter en prison.",
+        "Cet abus de la force n'ébranla pas LA FERMETÉ DE L'EVÊQUE",
+        "LE DUC lança contre le régent les foudres de l'Église",
+        "LE DUC témoigna de son repentir et de sa soumission.",
+        "ASSENEDE demeura neutre avec tout le diocèse de Cambrai (1378).",
+        "ASSENEDE voulut réconcilier ce prin ce avec ses sujets, mais ses efforts échouè rent devant l'opiniâtreté du comte.",
+        "Toutes les sympathies de ASSENEDE restaient néanmoins ac quises au comte et à la noblesse de Flan dre ."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Celui-ci refusa",
+      "start_char": 45873,
+      "end_char": 45937,
+      "sentences": [
+        "Celui-ci ayant refusé, le duc le fît arrêter et jeter en prison."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Celui-ci refusa"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ASSENEDE porta-t-il les édits les plus sé vères pour empêcher les Hennuyers de faire passer des vivres aux Gantois, tandis qu'il permettait aux seigneurs du Hainaut de porter secours au comte de Flandre. ASSENEDE décida d'envoyer une armée en Prusse pour aider les chevaliers teutoniques. Les principaux seigneurs répondirent à son appel. ASSENEDE mit à la tête de l'expédition son fils, Guillaume d'Ostrevant. Un grand nombre de partisans sans avoir fait défaut au moment de partir, l'expédition fut ajournée en 1385. Le régent renouvela ses tentatives pour ramener la paix entre Louis de Male et les Gantois en avril 1382. Guillaume l'Insensé mourut au château du Quesnoy en 13S9. Albert de Bavière fut reconnu souverain de Hainaut et de Hollande. ASSENEDE fit sa joyeuse entrée à Mons le 3 avril. APRES QUELQUE TEMPS ASSENEDE perdit sa femme, Marguerite de Briey, et il épousa en secondes noces Marguerite de Clèves. Ce prince déshonora sa vieillesse en se laissant aller à une honteuse passion pour Adelaïde de Poelgheest. Les Hameçons, jaloux des faveurs accordées par le souverain aux parents et amis d'Adélaïde de Poelgheest, qui appartenait au parti des Cabeliaux, et, enhardi par l'exemple de Guillaume d'Ostrevant, qui ne cachait pas combien ce scandale froissait sa fierté, s'introduisirent dans le palais de la Haye, le 21 septembre 1390, et tuèrent Adélaïde de Poelgheest à coups d'épée. ASSENEDE, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort.",
+      "start_char": 46492,
+      "end_char": 47995,
+      "sentences": [
+        "aussi porta-t-il les édits les plus sé vères pour empêcher les Hennuyers de faire passer des vivres aux Gantois, tandis qu'il permettait aux seigneurs du Hainaut de porter secours au comte de Flandre.",
+        "Le duc Albert ayant résolu d'envoyer une armée en Prusse au secours des che valiers teutoniques, les principaux seigneurs répondirent à son appel,et il mit à la tête de l'expédition son fils, Guillaume d'Ostrevant.",
+        "Un grand nombre de parti sans ayant fait défaut au moment de par tir, l'expédition fut ajournée à 1385.",
+        "En avril 1382, le régent renouvela vai nement ses tentatives pour ramener la paix entre Louis de Male et les Gantois.",
+        "Guillaume l'Insensé étant mort au châ teau du Quesnoy, en 13S9, Albert de Bavière fut reconnu souverain de Hainaut et de Hollande.",
+        "Le 3 avril il fit sa joyeuse entrée à Mons.",
+        "Quelque temps après, ayant perdu sa femme, Marguerite de Briey, il épousa en secondes noces Marguerite de Clèves.",
+        "Ce prince déshonora sa vieillesse en se laissant aller à une honteuse passion pour Adelaïde de Poelgheest.",
+        "Les Hameçons, jaloux des faveurs accordées par le souve rain aux parents et amis de cette femme, qui appartenait au parti des Cabeliaux, et, enhardi par l'exemple de Guillaume d'Ostrevant,qui ne cachait pas combien ce scandale froissait sa fierté,s'introduisirent dans le palais de la Haye, le 21 septembre 1390, et tuèrent Adélaïde de Poelgheest à coups d'épée.",
+        "Le duc, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort."
+      ],
+      "coherence_score": 0.7172070145606995,
+      "atomic_facts": [
+        "ASSENEDE porta-t-il les édits les plus sé vères pour empêcher les Hennuyers de faire passer des vivres aux Gantois, tandis qu'il permettait aux seigneurs du Hainaut de porter secours au comte de Flandre.",
+        "ASSENEDE décida d'envoyer une armée en Prusse pour aider les chevaliers teutoniques. Les principaux seigneurs répondirent à son appel. ASSENEDE mit à la tête de l'expédition son fils, Guillaume d'Ostrevant.",
+        "Un grand nombre de partisans sans avoir fait défaut au moment de partir, l'expédition fut ajournée en 1385.",
+        "Le régent renouvela ses tentatives pour ramener la paix entre Louis de Male et les Gantois en avril 1382.",
+        "Guillaume l'Insensé mourut au château du Quesnoy en 13S9. Albert de Bavière fut reconnu souverain de Hainaut et de Hollande.",
+        "ASSENEDE fit sa joyeuse entrée à Mons le 3 avril.",
+        "APRES QUELQUE TEMPS ASSENEDE perdit sa femme, Marguerite de Briey, et il épousa en secondes noces Marguerite de Clèves.",
+        "Ce prince déshonora sa vieillesse en se laissant aller à une honteuse passion pour Adelaïde de Poelgheest.",
+        "Les Hameçons, jaloux des faveurs accordées par le souverain aux parents et amis d'Adélaïde de Poelgheest, qui appartenait au parti des Cabeliaux, et, enhardi par l'exemple de Guillaume d'Ostrevant, qui ne cachait pas combien ce scandale froissait sa fierté, s'introduisirent dans le palais de la Haye, le 21 septembre 1390, et tuèrent Adélaïde de Poelgheest à coups d'épée.",
+        "ASSENEDE, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "GUILLAUME, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort. GUILLAUME, qui n'avait pas craint de les recevoir à sa cour, crut pouvoir calmer la colère de son père et partit pour la Haye, mais à peine avait-il mis le pied en Hollande qu'il fut poursuivi par les troupes du duc et obligé de chercher un refuge à la cour de France. LE COME D'OSTREVANT, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort. LE COME D'OSTREVANT, l'expédition contre les Frisons put seule faire oublier au duc les rancunes que n'avaient pu éteindre les efforts réunis de la noblesse de Hainaut, de Hollande et de Zelande, joints à ceux de l'évêque de Liège, Jean de Bavière. LE SIÈGE DE GORCUM (1403), furieux, fut le dernier épisode du règne d'Albert. ASSENEDE mourut à la Haye en 1404, après un règne de quarante-six ans. DURANT ce règne, ASSENEDE donna de faibles preuves de sa sollicitude pour les provinces qu'il avait à gouverner. On peut citer de lui plusieurs édits de 1379, en faveur des moulins de la ville de Mons. D'autre part, il accorda des privilèges à la navigation et 329 ÄUSSERT. En 1386, ASSENEDE octroi d'érection d'une fontaine publique sur le marché de cette ville. AUBREMÉ est l'octroi que donna ASSENEDE en 1386. Les funérailles du comte se firent sans pompe.",
+      "start_char": 47996,
+      "end_char": 49028,
+      "sentences": [
+        "Guillaume, qui n'avait pas craint de les recevoir à sa cour, crut pouvoir calmeria colère de son père et partit pour la Haye, mais à peine avait-il mis le pied en Hollande qu'il fut poursuivi par les troupes du duc et obligé de chercher un refuge à la cour de France.",
+        "L'expédition du comte d'Ostrevant contre les Frisons put seule faire oublier au duc les rancunes que n'avaient pu éteindre les efforts réunis de la noblesse de Hainaut, de Hollande et de Zelande, joints à ceux de l'évêque de Liège, Jean de Bavière.",
+        "Le siége de Gorcum (1403) fut le der nier épisode du règne d'Albert.",
+        "11 mou rut à la Haye en 1404, après un règne de quarante-six ans, pendant lequel il donna de faibles preuves de sa sollicitude pour les provinces qu'il avait à gouverner.",
+        "On peut cependant citer de lui plusieurs édits de 1379, en faveur des moulins de la ville de Mons et de la navigation et 329 ÄUßERT",
+        "- AUBREMÉ 530 l'octroi d'érection d'une fontaine publique sur le marché de cette ville, en 1386.",
+        "Les funérailles du comte se firent sans pompe."
+      ],
+      "coherence_score": 0.7091207504272461,
+      "atomic_facts": [
+        "GUILLAUME, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort. GUILLAUME, qui n'avait pas craint de les recevoir à sa cour, crut pouvoir calmer la colère de son père et partit pour la Haye, mais à peine avait-il mis le pied en Hollande qu'il fut poursuivi par les troupes du duc et obligé de chercher un refuge à la cour de France.",
+        "LE COME D'OSTREVANT, furieux, cita les coupables à son tribunal et, sur leur refus de comparaître, les condamna à mort. LE COME D'OSTREVANT, l'expédition contre les Frisons put seule faire oublier au duc les rancunes que n'avaient pu éteindre les efforts réunis de la noblesse de Hainaut, de Hollande et de Zelande, joints à ceux de l'évêque de Liège, Jean de Bavière.",
+        "LE SIÈGE DE GORCUM (1403), furieux, fut le dernier épisode du règne d'Albert.",
+        "ASSENEDE mourut à la Haye en 1404, après un règne de quarante-six ans.",
+        "DURANT ce règne, ASSENEDE donna de faibles preuves de sa sollicitude pour les provinces qu'il avait à gouverner.",
+        "On peut citer de lui plusieurs édits de 1379, en faveur des moulins de la ville de Mons.",
+        "D'autre part, il accorda des privilèges à la navigation et 329 ÄUSSERT.",
+        "En 1386, ASSENEDE octroi d'érection d'une fontaine publique sur le marché de cette ville.",
+        "AUBREMÉ est l'octroi que donna ASSENEDE en 1386.",
+        "Les funérailles du comte se firent sans pompe."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ASSENEDE's veuve, Marguerite de Clèves, revêtue d'habits d'emprunt, alla déposer sur son tombeau ses clefs, sa bourse et sa ceinture ne signe d'abandon de la communauté. Albert laissait un grand nombre d'enfants naturels. ASSENEDE avait six enfants naturels du premier mariage : Guillaume d'Ostrevant, qui avait épousé Marie de Bourgogne et lui succéda. ASSENEDE mourut à la fleur de l'âge.",
+      "start_char": 49029,
+      "end_char": 49388,
+      "sentences": [
+        "Sa veuve, Marguerite de Clèves, revêtue d'habits d'emprunt, alla déposer sur son tombeau ses clefs, sa bourse et sa ceinture ne signe d'abandon de la communauté.",
+        "Albert laissait un grand nombre d'enfants naturels, et six de son premier mariage : Guillaume d'Ostrevant, qui avait épousé Marie de Bourgogne et qui lui succéda ;",
+        "Albert, mort à la fleur de l'âge;"
+      ],
+      "coherence_score": 0.705001711845398,
+      "atomic_facts": [
+        "ASSENEDE's veuve, Marguerite de Clèves, revêtue d'habits d'emprunt, alla déposer sur son tombeau ses clefs, sa bourse et sa ceinture ne signe d'abandon de la communauté.",
+        "Albert laissait un grand nombre d'enfants naturels.",
+        "ASSENEDE avait six enfants naturels du premier mariage : Guillaume d'Ostrevant, qui avait épousé Marie de Bourgogne et lui succéda.",
+        "ASSENEDE mourut à la fleur de l'âge."
+      ],
+      "proposition_count": 4
+    }
+  ]
+}

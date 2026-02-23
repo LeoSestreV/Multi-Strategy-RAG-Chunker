@@ -1,0 +1,179 @@
+{
+  "source_file": "ALBERT (Saint).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:24:36.723482",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "ALBERT (Saint) , dit DE LOUVAIN, mort le 24 novembre 1192. Il était fils de Godefroid III, duc de Basse-Lotharingie et de Marguerite de Limbourg. A la mort de Godefroid III, son fils aîné, Henri 1er prit, en lui succédant, le titre de duc de Brabant, et Albert entra au chapitre de Saint-Lambert h Liège. Il193 ALBERT DE LOUVAIN 194 était archidiacre do cet illustre chapitre quand mourut, en 1191, Rodolphe de Zæhringen, évêque de Liège. Les chanoi nes de Saint-Lambert, voulant lui donner un successeur également puissant, mais plus pieux et plus instruit, jetèrent les yeux sur Albert de Louvain, qui fut canoniquement élu, le 8 septembre 1191, malgré l'opposition du comte Baudouin V de Hainaut, qui fit donner quelques voix à son neveu, Albert de Rethel. Voir ce nom.",
+      "start_char": 0,
+      "end_char": 772,
+      "sentences": [
+        "ALBERT (Saint)",
+        ", dit DE LOUVAIN, mort le 24 novembre 1192.",
+        "Il était fils de Godefroid III, duc de Basse-Lotharingie et de Marguerite de Limbourg.",
+        "A la mort de Godefroid III, son fils aîné, Henri 1er prit, en lui succédant, le titre de duc de Brabant, et Albert entra au chapitre de Saint-Lambert h Liège.",
+        "Il193 ALBERT DE LOUVAIN 194 était archidiacre do cet illustre chapitre quand mourut, en 1191, Rodolphe de Zæhringen, évêque de Liège.",
+        "Les chanoi nes de Saint-Lambert, voulant lui donner un successeur également puissant, mais plus pieux et plus instruit, jetèrent les yeux sur Albert de Louvain, qui fut canoniquement élu, le 8 septembre 1191, malgré l'opposition du comte Baudouin V de Hainaut, qui fit donner quelques voix à son neveu, Albert de Rethel.",
+        "Voir ce nom.",
+        "Voir",
+        "Voir"
+      ],
+      "coherence_score": 0.7259875535964966,
+      "char_count": 772
+    },
+    {
+      "text": "Hainaut, qui fit donner quelques voix à son neveu, Albert de Rethel. Voir ce nom. ) Albert de Louvain envoya peu après une députation du chapitre de Liège à l'empereur Henri VI, qui se trouvait alors en Italie, pour lui notifier son élec tion et demander l'investiture ; mais une ambassade de Baudouin de Hainaut l'a vait déjà précédé près de l'Empereur, sollicitant également l'appui du suzerain pour Albert de Rethel. Henvi VI fit des promesses aux deux partis, et fixa, pour l'année suivante, une diète à Worms, afin d'y décider l'affaire. Dans l'entre-temps, Thierri, comte de Hostade et favori de l'Empereur, avait profité de son crédit à la cour pour prépa rer la candidature de son frère Lothaire, alors prévôt à Bonn.",
+      "start_char": 691,
+      "end_char": 1416,
+      "sentences": [
+        "Voir ce nom.",
+        ") Albert de Louvain envoya peu après une députation du chapitre de Liège à l'empereur Henri VI, qui se trouvait alors en Italie, pour lui notifier son élec tion et demander l'investiture ;",
+        "mais une ambassade de Baudouin de Hainaut l'a vait déjà précédé près de l'Empereur, sollicitant également l'appui du suzerain pour Albert de Rethel.",
+        "Henvi VI fit des promesses aux deux partis, et fixa, pour l'année suivante, une diète à Worms, afin d'y décider l'affaire.",
+        "Dans l'entre-temps, Thierri, comte de Hostade et favori de l'Empereur, avait profité de son crédit à la cour pour prépa rer la candidature de son frère Lothaire, alors prévôt à Bonn.",
+        "Voir",
+        "Voir"
+      ],
+      "coherence_score": 0.7232816219329834,
+      "char_count": 725
+    },
+    {
+      "text": "la cour pour prépa rer la candidature de son frère Lothaire, alors prévôt à Bonn. Celui-ci, connaissant le faible de Henri VI, eut l'adresse d'y ajou ter l'influence d'une somme de 1500 livres d'argent, et l'Empereur se déclara pour lui. A la diète de Worms,il écarta, en effet, sous un vain prétexte, les prétentions des deux Albert et donna l'investiture de la principauté de Liége à Lothaire de Hos tade. Malgré les réclamations du chapitre de Liége, qui voyait ses droits méconnus, et la générosité d'Albert de Rethel, qui renonça en pleine diète en faveur d'Al bert de Louvain, l'Empereur tint bon, et Lothaire, soutenu par une armée du comte du Hainaut, prit possession de l'évêché de Liège. Albert de Louvain ré solut de soumettre cette compétition au souverain pontife.",
+      "start_char": 1335,
+      "end_char": 2112,
+      "sentences": [
+        "Celui-ci, connaissant le faible de Henri VI, eut l'adresse d'y ajou ter l'influence d'une somme de 1500 livres d'argent, et l'Empereur se déclara pour lui.",
+        "A la diète de Worms,il écarta, en effet, sous un vain prétexte, les prétentions des deux Albert et donna l'investiture de la principauté de Liége à Lothaire de Hos tade.",
+        "Malgré les réclamations du chapitre de Liége, qui voyait ses droits méconnus, et la générosité d'Albert de Rethel, qui renonça en pleine diète en faveur d'Al bert de Louvain, l'Empereur tint bon, et Lothaire, soutenu par une armée du comte du Hainaut, prit possession de l'évêché de Liège.",
+        "Albert de Louvain ré solut de soumettre cette compétition au souverain pontife."
+      ],
+      "coherence_score": 0.7217435836791992,
+      "char_count": 777
+    },
+    {
+      "text": "Albert de Louvain ré solut de soumettre cette compétition au souverain pontife. Caché sous le dégui sement d'un domestique, il parvint à se rendre secrètement à Rome,où le pape Célestin III, ayant reconnu ses droits, con firma son élection et le nomma même cardinal. Il revint ensuite en Brabant, par des voies détournées, afin d'éviter les émissaires de l'Empereur qui gardaient toutes les grandes routes. A la nouvelle BIOG. NAT. — T. I. de son arrivée, l'Empereur ordonna, sous les plus terribles menaces, à Henri 1er d'expulser son frère du Brabant ; mais Albert, prévoyant les maux qui allaient fondre sur le duc, le prévint et se retira dans le Limbourg, puis à Reims en Cham pagne. Ce fut là qu'il reçut la consécra tion épiscopale, le 19 septembre 1192, des mains de l'archevêque.",
+      "start_char": 2033,
+      "end_char": 2821,
+      "sentences": [
+        "Albert de Louvain ré solut de soumettre cette compétition au souverain pontife.",
+        "Caché sous le dégui sement d'un domestique, il parvint à se rendre secrètement à Rome,où le pape Célestin III, ayant reconnu ses droits, con firma son élection et le nomma même cardinal.",
+        "Il revint ensuite en Brabant, par des voies détournées, afin d'éviter les émissaires de l'Empereur qui gardaient toutes les grandes routes.",
+        "A la nouvelle BIOG.",
+        "NAT.",
+        "— T. I. de son arrivée, l'Empereur ordonna, sous les plus terribles menaces, à Henri 1er d'expulser son frère du Brabant ;",
+        "mais Albert, prévoyant les maux qui allaient fondre sur le duc, le prévint et se retira dans le Limbourg, puis à Reims en Cham pagne.",
+        "Ce fut là qu'il reçut la consécra tion épiscopale, le 19 septembre 1192, des mains de l'archevêque."
+      ],
+      "coherence_score": 0.6869717240333557,
+      "char_count": 788
+    },
+    {
+      "text": "reçut la consécra tion épiscopale, le 19 septembre 1192, des mains de l'archevêque. Cette persistance d'Albert irrita Henri VI au plus haut degré ; il accourut lui-même à Liège et cita Henri de Brabant devant son tri bunal suzerain. Ce prince connaissait les violences de Henri VI ; il s'agissait pour lui de perdre ses États et probablement la vie ou de se détacher de son frère. 11 n'était pas assez fort pour résister par la voie des armes au puissant Empereur; il fallut donc céder et reconnaître Lothaire de Hostade. Abandonné de tous, Albert de Louvain continua de mener, à Reims, une vie simple et retirée, cherchant sa consolation dans la prière et la pratique des bonnes œuvres.",
+      "start_char": 2738,
+      "end_char": 3425,
+      "sentences": [
+        "Cette persistance d'Albert irrita Henri VI au plus haut degré ;",
+        "il accourut lui-même à Liège et cita Henri de Brabant devant son tri bunal suzerain.",
+        "Ce prince connaissait les violences de Henri VI ;",
+        "il s'agissait pour lui de perdre ses États et probablement la vie ou de se détacher de son frère.",
+        "11 n'était pas assez fort pour résister par la voie des armes au puissant Empereur;",
+        "il fallut donc céder et reconnaître Lothaire de Hostade.",
+        "Abandonné de tous, Albert de Louvain continua de mener, à Reims, une vie simple et retirée, cherchant sa consolation dans la prière et la pratique des bonnes œuvres."
+      ],
+      "coherence_score": 0.6820347905158997,
+      "char_count": 687
+    },
+    {
+      "text": "retirée, cherchant sa consolation dans la prière et la pratique des bonnes œuvres. Bientôt pressé par le besoin, il y fut obligé de mettre en gage le seul cheval qu'il possédât, afin de se procurer le strict nécessaire. Ses vertus et sa misère ne devaient ce pendant pas l'abriter contre le ressenti ment des partisans de l'évêque de Liége. Trois seigneurs allemands, pour com plaire à l'Empereur, se réunirent à Maestricht et résolurent de se défaire d'Albert de Louvain. A cet effet, ils vinrent s'éta blir à Reims, feignant avoir encouru eux-mêmes la disgrâce de l'Empereur, parvinrent à gagner la confiance de l'é vêque exilé et à se faire recevoir dans son intimité. Cette manœuvre cachait leurs projets homicides. Une occasion propice pour les accomplir se présenta le 24 novembre 1192.",
+      "start_char": 3343,
+      "end_char": 4135,
+      "sentences": [
+        "Bientôt pressé par le besoin, il y fut obligé de mettre en gage le seul cheval qu'il possédât, afin de se procurer le strict nécessaire.",
+        "Ses vertus et sa misère ne devaient ce pendant pas l'abriter contre le ressenti ment des partisans de l'évêque de Liége.",
+        "Trois seigneurs allemands, pour com plaire à l'Empereur, se réunirent à Maestricht et résolurent de se défaire d'Albert de Louvain.",
+        "A cet effet, ils vinrent s'éta blir à Reims, feignant avoir encouru eux-mêmes la disgrâce de l'Empereur, parvinrent à gagner la confiance de l'é vêque exilé et à se faire recevoir dans son intimité.",
+        "Cette manœuvre cachait leurs projets homicides.",
+        "Une occasion propice pour les accomplir se présenta le 24 novembre 1192."
+      ],
+      "coherence_score": 0.7012563943862915,
+      "char_count": 792
+    },
+    {
+      "text": "homicides. Une occasion propice pour les accomplir se présenta le 24 novembre 1192. Profitant d'une pro menade solitaire qu'ils faisaient avec l'in fortuné prélat aux environs de Reims, ils se jetèrent sur lui, l'assassinèrent cruelle ment et s'enfuirent en Allemagne près de l'empereur Henri VI. La nouvelle de cet attentat souleva une si violente indignation dans le Bra bant, le Limbourg, les provinces du bas Rhin et même dans le pays de Liége, que l'évêque Lothaire, ne se croyant plus I en sûreté dans sa forteresse de Huy, la 195 ALBERT DE LOUVAIN - ALBERT II quitta secrètement et se réfugia près de l'Empereur en Allemagne. D'après les coutumes du temps, le sang versé demandait non-seulement justice, mais encore vengeance.",
+      "start_char": 4052,
+      "end_char": 4785,
+      "sentences": [
+        "Une occasion propice pour les accomplir se présenta le 24 novembre 1192.",
+        "Profitant d'une pro menade solitaire qu'ils faisaient avec l'in fortuné prélat aux environs de Reims, ils se jetèrent sur lui, l'assassinèrent cruelle ment et s'enfuirent en Allemagne près de l'empereur Henri VI.",
+        "La nouvelle de cet attentat souleva une si violente indignation dans le Bra bant, le Limbourg, les provinces du bas Rhin et même dans le pays de Liége, que l'évêque Lothaire, ne se croyant plus I en sûreté dans sa forteresse de Huy, la 195 ALBERT DE LOUVAIN",
+        "- ALBERT II quitta secrètement et se réfugia près de l'Empereur en Allemagne.",
+        "D'après les coutumes du temps, le sang versé demandait non-seulement justice, mais encore vengeance."
+      ],
+      "coherence_score": 0.6974177956581116,
+      "char_count": 733
+    },
+    {
+      "text": "du temps, le sang versé demandait non-seulement justice, mais encore vengeance. Le duc de Bra bant, celui de Limbourg, leurs amis, leurs alliés et presque tous les grands vassaux du bas Rhin se réunirent donc à Cologne, au commencement de l'année 1193, et résolurent de tirer une éclatante vengeance du meurtre d'Albert de Lou vain. On commença par ravager le comté d'Hostade, pour se tourner ensuite contre l'Empereur. Henri VI, craignant pour sa couronne, envoya plusieurs ambassa des aux princes confédérés, leur demanda une entrevue à Coblence et promit de réparer tous ses torts.",
+      "start_char": 4706,
+      "end_char": 5290,
+      "sentences": [
+        "Le duc de Bra bant, celui de Limbourg, leurs amis, leurs alliés et presque tous les grands vassaux du bas Rhin se réunirent donc à Cologne, au commencement de l'année 1193, et résolurent de tirer une éclatante vengeance du meurtre d'Albert de Lou vain.",
+        "On commença par ravager le comté d'Hostade, pour se tourner ensuite contre l'Empereur.",
+        "Henri VI, craignant pour sa couronne, envoya plusieurs ambassa des aux princes confédérés, leur demanda une entrevue à Coblence et promit de réparer tous ses torts."
+      ],
+      "coherence_score": 0.7230888605117798,
+      "char_count": 584
+    },
+    {
+      "text": "confédérés, leur demanda une entrevue à Coblence et promit de réparer tous ses torts. Il tint, en effet, parole : s'étant rendu lui-même à Coblen ce, il y lit humblement réparation d'hon neur au duc de Brabant, combla de présents tous les princes alliés, exila ceux qui avaient trempé dans le meurtre et fonda, dans l'église de Saint-Lambert à Liège, deux autels expiatoires. La paix fut ainsi établie. Quant à Lothaire de Hostade, il mourut repentant, en 1194, à Rome, où il était allé implorer la clé mence de Célestin III. Les reliques de saint Albert de Louvain reposaient à Bruxelles, au couvent des Carmélites, couvent qui n'existe plus depuis la fin du siècle dernier. Eugène Coemans. Geschiedenis van sint Albertus van Leuven, door J. David. Antwerpen, 1845. Fisen, Hist. Eccles. Leod.",
+      "start_char": 5205,
+      "end_char": 5998,
+      "sentences": [
+        "Il tint, en effet, parole : s'étant rendu lui-même à Coblen ce, il y lit humblement réparation d'hon neur au duc de Brabant, combla de présents tous les princes alliés, exila ceux qui avaient trempé dans le meurtre et fonda, dans l'église de Saint-Lambert à Liège, deux autels expiatoires.",
+        "La paix fut ainsi établie.",
+        "Quant à Lothaire de Hostade, il mourut repentant, en 1194, à Rome, où il était allé implorer la clé mence de Célestin III.",
+        "Les reliques de saint Albert de Louvain reposaient à Bruxelles, au couvent des Carmélites, couvent qui n'existe plus depuis la fin du siècle dernier.",
+        "Eugène Coemans.",
+        "Geschiedenis van sint Albertus van Leuven, door J. David.",
+        "Antwerpen, 1845.",
+        "Fisen, Hist.",
+        "Eccles.",
+        "Leod."
+      ],
+      "coherence_score": 0.6816904544830322,
+      "char_count": 793
+    },
+    {
+      "text": "Albertus van Leuven, door J. David. Antwerpen, 1845. Fisen, Hist. Eccles. Leod. , 1696. — Foullon, Historia Lcodiensis, 1735. — De Villenfagne, Recherches sur la ci-devant Principautéde Liege Liége, 1817. — Butkens, Trophées sacrés et profanes du duché de Brabant, 1724. Ernst, Histoire du Lim bourg, 1837-1848. ALBERT, comte de Mosellane, ar chevêque de Magdebourg, mort en 981. Voir ADELBERT, comte de Mosellane. ALBERT DE CUYCK, évêque de Liége. Voir",
+      "start_char": 5919,
+      "end_char": 6372,
+      "sentences": [
+        "Antwerpen, 1845.",
+        "Fisen, Hist.",
+        "Eccles.",
+        "Leod.",
+        ", 1696. —",
+        "Foullon, Historia Lcodiensis, 1735.",
+        "— De Villenfagne, Recherches sur la ci-devant Principautéde Liege",
+        "Liége, 1817.",
+        "— Butkens, Trophées sacrés et profanes du duché de Brabant, 1724.",
+        "Ernst, Histoire du Lim bourg, 1837-1848.",
+        "ALBERT, comte de Mosellane, ar chevêque de Magdebourg, mort en 981.",
+        "Voir",
+        "ADELBERT, comte de Mosellane.",
+        "ALBERT DE CUYCK, évêque de Liége.",
+        "Voir"
+      ],
+      "coherence_score": 0.6678099632263184,
+      "char_count": 453
+    }
+  ]
+}

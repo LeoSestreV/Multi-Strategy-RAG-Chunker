@@ -1,0 +1,147 @@
+{
+  "source_file": "AYALA (Gabriel).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:56:25.341695",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "AYALA (Gabriel)vit le jour à Anvers, au commencement du XVIe siècle (1). Il était fils de Grégoire et d'une N..., de Witte, par laquelle Gabriel fut apparenté à plusieurs familles aristocratiques d'Anvers. Il étudia la médecine à Louvain, sous le professeur Jérémie Drivère. Non satisfait du seul titre de licencié, il prolongea ses études et parvint aux honneurs du doctorat en médecine, au mois d'a- vril 1556. Gabriel Ayala, précédé sans doute par la renommée de savant médecin, vint s'établir à Bruxelles, où il s'adonna à la pratique de son art. Les magistrats lui conférèrent le titre de médecin pensionnaire de la ville, et le premier ministre du roi, le cardinal de Granvelle, lui accorda sa confiance en le nommant son médecin, pendant tout le temps qu'il résida dans notre pays.",
+      "start_char": 0,
+      "end_char": 788,
+      "sentences": [
+        "AYALA (Gabriel)vit le jour à Anvers, au commencement du XVIe siècle (1).",
+        "Il était fils de Grégoire et d'une N..., de Witte, par laquelle Gabriel fut apparenté à plusieurs familles aristocratiques d'Anvers.",
+        "Il étudia la médecine à Louvain, sous le professeur Jérémie Drivère.",
+        "Non satisfait du seul titre de licencié, il prolongea ses études et parvint aux honneurs du doctorat en médecine, au mois d'a- vril 1556.",
+        "Gabriel Ayala, précédé sans doute par la renommée de savant médecin, vint s'établir à Bruxelles, où il s'adonna à la pratique de son art.",
+        "Les magistrats lui conférèrent le titre de médecin pensionnaire de la ville, et le premier ministre du roi, le cardinal de Granvelle, lui accorda sa confiance en le nommant son médecin, pendant tout le temps qu'il résida dans notre pays."
+      ],
+      "coherence_score": 0.6998039484024048,
+      "token_count": 237
+    },
+    {
+      "text": "Si ces distinctions flatteuses lui firent occuper le premier rang parmi les praticiens de Bruxelles, Gabriel Ayala sut s'en rendre digne. Au milieu d'une clientèle nombreuse et choisie, il sut trouver assez de loisir pour publier quelques ouvrages dont voici les titres : 1° Popularia epigrammata medica, ad Eeverendiss ac ïlluslriss.cardinalemGranvellanum. Antverpiœ, sans date; in-12. — Ibid., 1562, G. Sylvius; in-4<> de 82 pages chiffrées sur le recto; 2° Carmen pro verâ medicinà, ad lieverendissimumacilluslrissimumcardinalem Granvellanum, ad eumdem de lue pestilenti elegiarum liber tenus. Antverpise, G. Sylvius ; in-4o Ces deux ouvrages sont sans chiffres ; le premier contient 10 pages, le second 32. Les écrits de Gabriel Ayala sont dédiés au cardinal Grnnvelle, qu'il appelle son Mécène.",
+      "start_char": 789,
+      "end_char": 1592,
+      "sentences": [
+        "Si ces distinctions flatteuses lui firent occuper le premier rang parmi les praticiens de Bruxelles, Gabriel Ayala sut s'en rendre digne.",
+        "Au milieu d'une clientèle nombreuse et choisie, il sut trouver assez de loisir pour publier quelques ouvrages dont voici les titres : 1°",
+        "Popularia epigrammata medica, ad Eeverendiss",
+        "ac ïlluslriss.cardinalemGranvellanum.",
+        "Antverpiœ, sans date;",
+        "in-12.",
+        "— Ibid., 1562, G. Sylvius;",
+        "in-4<> de 82 pages chiffrées sur le recto;",
+        "2°",
+        "Carmen pro verâ medicinà,",
+        "ad lieverendissimumacilluslrissimumcardinalem Granvellanum, ad eumdem de lue pestilenti elegiarum liber tenus.",
+        "Antverpise, G. Sylvius ;",
+        "in-4o",
+        "Ces deux ouvrages sont sans chiffres ;",
+        "le premier contient 10 pages, le second 32.",
+        "Les écrits de Gabriel Ayala sont dédiés au cardinal Grnnvelle, qu'il appelle son Mécène."
+      ],
+      "coherence_score": 0.4718567132949829,
+      "token_count": 251
+    },
+    {
+      "text": "Ces deux ouvrages sont sans chiffres ; le premier contient 10 pages, le second 32. Les écrits de Gabriel Ayala sont dédiés au cardinal Grnnvelle, qu'il appelle son Mécène. Ils n'offrent pas une grande valeur pour la pratique médicale. Ses titres à la recommandation de la postérité doivent être cherchés dans la connaissance qu'il a montrée des belles-lettres (I) Ceci ressort du commencement de lu cinquième élégie : Andoverpa mihi est pallia, luiudet surtout de la poésie latine. Après la publication de son dernier ouvrage, nous n'avons pu découvrir aucun détail sur notre compatriote. Est-il mort peu de temps après ? A-t-il suivi le cardinal Granvelle, lors de son départ de Belgique, en 1563 , ou a-t-il continué à exercer son art à Bruxelles ? c. Broeckx. Paquot, Mémoires, etc., in-8». — Eloy, Dictionnaire historique de la mcdccine,elc—",
+      "start_char": 1421,
+      "end_char": 2266,
+      "sentences": [
+        "Ces deux ouvrages sont sans chiffres ;",
+        "le premier contient 10 pages, le second 32.",
+        "Les écrits de Gabriel Ayala sont dédiés au cardinal Grnnvelle, qu'il appelle son Mécène.",
+        "Ils n'offrent pas une grande valeur pour la pratique médicale.",
+        "Ses titres à la recommandation de la postérité doivent être cherchés dans la connaissance qu'il a montrée des belles-lettres (I)",
+        "Ceci ressort du commencement de lu cinquième élégie : Andoverpa mihi est pallia, luiudet surtout de la poésie latine.",
+        "Après la publication de son dernier ouvrage, nous n'avons pu découvrir aucun détail sur notre compatriote.",
+        "Est-il mort peu de temps après ?",
+        "A-t-il suivi le cardinal Granvelle, lors de son départ de Belgique, en 1563 , ou a-t-il continué à exercer son art à Bruxelles ?",
+        "c. Broeckx.",
+        "Paquot, Mémoires, etc., in-8».",
+        "— Eloy, Dictionnaire historique de la mcdccine,elc—"
+      ],
+      "coherence_score": 0.5969380140304565,
+      "token_count": 251
+    },
+    {
+      "text": "c. Broeckx. Paquot, Mémoires, etc., in-8». — Eloy, Dictionnaire historique de la mcdccine,elc— Broeckx, Notice sur Gabriel d'Ayala, docteur en médecine, médecin pensionnaire de ta ville de Bruxelles. Anvers, 18JÔS in-8 Broeckx, Dissertation sur les médecins poêles belges. Anvers, 1858 ; in-8°. AYASASA (Antoine-Albert-Joseph, comte D'), général de cavalerie, gouverneur d'Ostende, commandeur de l'ordre de Marie-Thérèse, né à Mons, le 15 octobre 1715, mort sans postérité en 1779. 11 appartenait à une famille originaire de Bilbao, en Espagne. Son père était venu s'établir en Belgique, au commencement du xv nie siècle, et servit dans le régiment wallon Claude de Ligne, en qualitéde lieutenant-colonel.",
+      "start_char": 2172,
+      "end_char": 2880,
+      "sentences": [
+        "c. Broeckx.",
+        "Paquot, Mémoires, etc., in-8».",
+        "— Eloy, Dictionnaire historique de la mcdccine,elc—",
+        "Broeckx, Notice sur Gabriel d'Ayala, docteur en médecine, médecin pensionnaire de ta ville de Bruxelles.",
+        "Anvers, 18JÔS",
+        "in-8",
+        "Broeckx, Dissertation sur les médecins poêles belges.",
+        "Anvers, 1858 ;",
+        "in-8°.",
+        "AYASASA (Antoine-Albert-Joseph, comte D'), général de cavalerie, gouverneur d'Ostende, commandeur de l'ordre de Marie-Thérèse, né à Mons, le 15 octobre 1715, mort sans postérité en 1779.",
+        "11 appartenait à une famille originaire de Bilbao, en Espagne.",
+        "Son père était venu s'établir en Belgique, au commencement du xv nie siècle, et servit dans le régiment wallon Claude de Ligne, en qualitéde lieutenant-colonel."
+      ],
+      "coherence_score": 0.5173894762992859,
+      "token_count": 245
+    },
+    {
+      "text": "Son père était venu s'établir en Belgique, au commencement du xv nie siècle, et servit dans le régiment wallon Claude de Ligne, en qualitéde lieutenant-colonel. Le jeune comte d'Ayasasa entra au service à l'âge de seize ans, dans le régiment des cuirassiers, no 4, et, après être passé par tous les grades, il arriva à celui de colonel, en 1752. Il s'était distingué par plusieurs traits de courage, notamment en 1739, à la bataille de Krotzka, où les Turcs remportèrent une grande victoire sur les Autrichiens, à celle de Mohvitz, en 1741, où la cavalerie autrichienne se couvrit de gloire et obligea l'armée prussienne à se replier ; enfin, au combat de Trautenau, en 1745, qui fut défavorable aux armes autrichiennes.",
+      "start_char": 2720,
+      "end_char": 3440,
+      "sentences": [
+        "Son père était venu s'établir en Belgique, au commencement du xv nie siècle, et servit dans le régiment wallon Claude de Ligne, en qualitéde lieutenant-colonel.",
+        "Le jeune comte d'Ayasasa entra au service à l'âge de seize ans, dans le régiment des cuirassiers, no 4, et, après être passé par tous les grades, il arriva à celui de colonel, en 1752.",
+        "Il s'était distingué par plusieurs traits de courage, notamment en 1739, à la bataille de Krotzka, où les Turcs remportèrent une grande victoire sur les Autrichiens, à celle de Mohvitz, en 1741, où la cavalerie autrichienne se couvrit de gloire et obligea l'armée prussienne à se replier ;",
+        "enfin, au combat de Trautenau, en 1745, qui fut défavorable aux armes autrichiennes."
+      ],
+      "coherence_score": 0.7379210591316223,
+      "token_count": 219
+    },
+    {
+      "text": "enfin, au combat de Trautenau, en 1745, qui fut défavorable aux armes autrichiennes. Le colonel d'Ayasasa prit part également à la guerre de sept ans et se distingua d'une manière éclatante à la célèbre bataille de Collin (1757); aussi obtint-il, en cette circonstance, la croix de chevalier de l'ordre de Marie-Thérèse. L'année suivante, à Hbchkirch, il contribua à la victoire que remportèrent les Autrichiens, par les charges énergiques qu'il fournit à la tête de seize compagnies de carabiniers et de grenadiers; à Torgau, il conquit, avec les mêmes troupes, neuf drapeaux prussiens. En 17C2, il obtint la propriété du régiment des pauca, ejusamore, hic referami ulmntris pulilicn damna levcm.575 AYASASA",
+      "start_char": 3356,
+      "end_char": 4064,
+      "sentences": [
+        "enfin, au combat de Trautenau, en 1745, qui fut défavorable aux armes autrichiennes.",
+        "Le colonel d'Ayasasa prit part également à la guerre de sept ans et se distingua d'une manière éclatante à la célèbre bataille de Collin (1757);",
+        "aussi obtint-il, en cette circonstance, la croix de chevalier de l'ordre de Marie-Thérèse.",
+        "L'année suivante, à Hbchkirch, il contribua à la victoire que remportèrent les Autrichiens, par les charges énergiques qu'il fournit à la tête de seize compagnies de carabiniers et de grenadiers;",
+        "à Torgau, il conquit, avec les mêmes troupes, neuf drapeaux prussiens.",
+        "En 17C2, il obtint la propriété du régiment des pauca, ejusamore, hic referami ulmntris pulilicn",
+        "damna levcm.575",
+        "AYASASA"
+      ],
+      "coherence_score": 0.6500061750411987,
+      "token_count": 232
+    },
+    {
+      "text": "En 17C2, il obtint la propriété du régiment des pauca, ejusamore, hic referami ulmntris pulilicn damna levcm.575 AYASASA - AYNSCOM 576 cuirassiers Serbellony, n° 10, el en 1767, il reçut, pour prix de ses nombreux ser vices, la croix de commandeur de l'ordre de Marie-Thérèse et le grade de général de cavalerie. La guerre terminée, le gé néral d'Ayasasa prit une part active à la réorganisation de la cavalerie autri chienne, fut nommé gouverneur d'Ostende, commandant général des troupes aux Pays-Bas, conseiller d'État intime et actuel, chambellan, etc., etc. Général Guillaume. Wurzbach, Lexikon des Kaisersthums OEsterreich. Hirtenfeld, Der Militar Theresien orden und seine mitgleiden. — Archives de famille, etc.",
+      "start_char": 3944,
+      "end_char": 4665,
+      "sentences": [
+        "En 17C2, il obtint la propriété du régiment des pauca, ejusamore, hic referami ulmntris pulilicn",
+        "damna levcm.575",
+        "AYASASA",
+        "- AYNSCOM 576 cuirassiers Serbellony, n° 10, el en 1767, il reçut, pour prix de ses nombreux ser vices, la croix de commandeur de l'ordre de Marie-Thérèse et le grade de général de cavalerie.",
+        "La guerre terminée, le gé néral d'Ayasasa prit une part active à la réorganisation de la cavalerie autri chienne, fut nommé gouverneur d'Ostende, commandant général des troupes aux Pays-Bas, conseiller d'État intime et actuel, chambellan, etc., etc. Général Guillaume.",
+        "Wurzbach, Lexikon des Kaisersthums OEsterreich.",
+        "Hirtenfeld, Der Militar Theresien orden und seine mitgleiden. —",
+        "Archives de famille, etc."
+      ],
+      "coherence_score": 0.56521075963974,
+      "token_count": 233
+    }
+  ]
+}

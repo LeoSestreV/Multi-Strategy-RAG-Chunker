@@ -1,0 +1,83 @@
+{
+  "source_file": "ANCOT (Louis).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:33:03.557357",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "ANCOT (Louis),pianiste et compositeur de musique. Frère du précédent, Louis Ancot naquit à Bruges le 3 juin 1803 et fut l'élève de son père, qui lui enseigna, comme à son frère, les principes de la musique, le violon et le piano. D'humeur voyageuse, le jeune artiste ne put résister au désir de faire apprécier son talent de pianiste hors de son pays. Après avoir visité en virtuose les principales capitales de l'Europe, Louis Ancot accepta, à Londres, la place de pianiste du duc de Sussex, position qu'il ne conserva que quelque temps. Établi ensuite à Bologne, il y donne des leçons de piano aux membres de l'aristocratie anglaise qui y résidaient. Son goût de voyager le pousse de nouveau et il va se fixer à Tours. Cependant sa santé devient chancelante et le désir de revoir son père le ramène à Bruges, où il meurt au mois de septembre 1836, âgé seulement de trente-trois ans. Doué de moins de facultés créatrices que son frère, Louis Ancot avait atteint comme exécutant un grand degré de perfection.",
+      "start_char": 0,
+      "end_char": 1007,
+      "sentences": [
+        "ANCOT (Louis),pianiste et compositeur de musique.",
+        "Frère du précédent, Louis Ancot naquit à Bruges le 3 juin 1803 et fut l'élève de son père, qui lui enseigna, comme à son frère, les principes de la musique, le violon et le piano.",
+        "D'humeur voyageuse, le jeune artiste ne put résister au désir de faire apprécier son talent de pianiste hors de son pays.",
+        "Après avoir visité en virtuose les principales capitales de l'Europe, Louis Ancot accepta, à Londres, la place de pianiste du duc de Sussex, position qu'il ne conserva que quelque temps.",
+        "Établi ensuite à Bologne, il y donne des leçons de piano aux membres de l'aristocratie anglaise qui y résidaient.",
+        "Son goût de voyager le pousse de nouveau et il va se fixer à Tours.",
+        "Cependant sa santé devient chancelante et le désir de revoir son père le ramène à Bruges, où il meurt au mois de septembre 1836, âgé seulement de trente-trois ans.",
+        "Doué de moins de facultés créatrices que son frère, Louis Ancot avait atteint comme exécutant un grand degré de perfection."
+      ],
+      "coherence_score": 0.7335502505302429,
+      "sentence_count": 8
+    },
+    {
+      "text": "Il a produit quelques ouvrages qui sont estimés des pianistes. Les quarante-sept morceaux qu'il a publiés ont paru à Edimbourg, Londres et Paris. La plus grande partie sont des compositions pour piano; les autres sont des ouvertures à grand orchestre et quelques morceaux de chant aune et deux voix. Chev. L. de Burburc. ANDON, dix-septième abbé de Stavelot. Son nom s'écrit aussi Handon, Hanton et Odon.",
+      "start_char": 1008,
+      "end_char": 1412,
+      "sentences": [
+        "Il a produit quelques ouvrages qui sont estimés des pianistes.",
+        "Les quarante-sept morceaux qu'il a publiés ont paru à Edimbourg, Londres et Paris.",
+        "La plus grande partie sont des compositions pour piano;",
+        "les autres sont des ouvertures à grand orchestre et quelques morceaux de chant aune et deux voix.",
+        "Chev.",
+        "L. de Burburc.",
+        "ANDON, dix-septième abbé de Stavelot.",
+        "Son nom s'écrit aussi Handon, Hanton et Odon."
+      ],
+      "coherence_score": 0.6766943335533142,
+      "sentence_count": 8
+    },
+    {
+      "text": "C'est à ce prélat, mort en 836, après un règne de dix-neuf ans,273 ANDON — ANDRÉ D'AUTRICHE 274 qu'on doit l'achèvement de la construc tion de l'église abbatiale de Malmédy, commencée par son prédécesseur. Il as sista aux conciles d'Aix-la-Chapelle en 817 et en 836. C'est dans le premier de ces conciles que Louis le Débonnaire, avant d'associer Lothaire à l'Empire, vint prendre conseil des membres du clergé. Andon est signalé dans les écrits du temps comme un savant et un bon administra teur. Il fut aussi appelé à diriger le mo nastère de Moutier-en-Der qu'il rétablit dans son ancienne splendeur. A. de Noue. * ANDRÉ D'AUTRICHE, gouverneur général des Pays-Bas, naquit à Prague, non le 12 décembre, comme le dit Moréri, ni le 15 juin, selon Ciacconius, mais, d'après son épitaphe, le 14 mai 1558. Il était fils de Ferdinand, archiduc d'Autriche, et de la belle Philippine Velser, d'Augsbourg, que ce prince avait épousée en 1550.",
+      "start_char": 1413,
+      "end_char": 2349,
+      "sentences": [
+        "C'est à ce prélat, mort en 836, après un règne de dix-neuf ans,273 ANDON — ANDRÉ D'AUTRICHE 274 qu'on doit l'achèvement de la construc tion de l'église abbatiale de Malmédy, commencée par son prédécesseur.",
+        "Il as sista aux conciles d'Aix-la-Chapelle en 817 et en 836.",
+        "C'est dans le premier de ces conciles que Louis le Débonnaire, avant d'associer Lothaire à l'Empire, vint prendre conseil des membres du clergé.",
+        "Andon est signalé dans les écrits du temps comme un savant et un bon administra teur.",
+        "Il fut aussi appelé à diriger le mo nastère de Moutier-en-Der qu'il rétablit dans son ancienne splendeur.",
+        "A. de Noue.",
+        "* ANDRÉ D'AUTRICHE, gouverneur général des Pays-Bas, naquit à Prague, non le 12 décembre, comme le dit Moréri, ni le 15 juin, selon Ciacconius, mais, d'après son épitaphe, le 14 mai 1558.",
+        "Il était fils de Ferdinand, archiduc d'Autriche, et de la belle Philippine Velser, d'Augsbourg, que ce prince avait épousée en 1550."
+      ],
+      "coherence_score": 0.7333818674087524,
+      "sentence_count": 8
+    },
+    {
+      "text": "C'était le premier fruit de leur union. Destiné de bonne heure à l'état ecclésiastique, — car le mariage que son père avait contracté lui interdi sait d'aspirer au titre et aux prérogatives d'archiduc — il fit les études sérieuses qu'exigeait cet état, sans négliger les exercices du corps auxquels se livraient les jeunes princes de son temps : il parlait le français, l'espagnol et l'italien. A l'âge de dix-huit ans, il partit pour Rome, où il reçut, des mains de Grégoire XIII, le chapeau de cardinal du titre de Santa Maria Nova (13 septembre 1576). Après y avoir fait un séjour de deux années, pendant lequel il s'acquit l'estime des membres du sacré collége, il revint dans le Tyrol, que, à la mort de l'empereur Ferdinand Ier , son père avait eu en partage. Il fut chargé du gouvernement de cette province, où il se fit aimer par sa prudence et sa justice. En 1580, Jean-Thomas, baron de Spaur, évêque de Brixen, le choisit pour son coadjuteur. A la mort de Grégoire XIII, en 1585, il retourna à Eome, où il prit part à l'élec",
+      "start_char": 2350,
+      "end_char": 3384,
+      "sentences": [
+        "C'était le premier fruit de leur union.",
+        "Destiné de bonne heure à l'état ecclésiastique, — car le mariage que son père avait contracté lui interdi sait d'aspirer au titre et aux prérogatives d'archiduc — il fit les études sérieuses qu'exigeait cet état, sans négliger les exercices du corps auxquels se livraient les jeunes princes de son temps : il parlait le français, l'espagnol et l'italien.",
+        "A l'âge de dix-huit ans, il partit pour Rome, où il reçut, des mains de Grégoire XIII, le chapeau de cardinal du titre de Santa Maria Nova (13 septembre 1576).",
+        "Après y avoir fait un séjour de deux années, pendant lequel il s'acquit l'estime des membres du sacré collége, il revint dans le Tyrol, que, à la mort de l'empereur Ferdinand Ier , son père avait eu en partage.",
+        "Il fut chargé du gouvernement de cette province, où il se fit aimer par sa prudence et sa justice.",
+        "En 1580, Jean-Thomas, baron de Spaur, évêque de Brixen, le choisit pour son coadjuteur.",
+        "A la mort de Grégoire XIII, en 1585, il retourna à Eome, où il prit part à l'élec"
+      ],
+      "coherence_score": 0.6756229996681213,
+      "sentence_count": 7
+    }
+  ]
+}

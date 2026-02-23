@@ -1,0 +1,87 @@
+{
+  "source_file": "AKEN (Guillaume VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:02:10.887471",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AKEN (Guillaume VAN) est historien du XIVe siècle. AKEN écrivit la vie de l'empereur Henri de Luxembourg. AKEN est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 308. AKEN est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 310. Spiegel est Uistoriael van Lodewyk van Velthem. AKEN est à AmSt. AmSt. est la résidence d'AKEN. L'année de la mort d'AKEN est 1717. 1717 est l'année de la mort d'AKEN. Après la mort d'AKEN, on le nommait plutôt niommierl.",
+      "start_char": 0,
+      "end_char": 270,
+      "sentences": [
+        "AKEN (Guillaume VAN), historien du XIVe siècle.",
+        "Il écrivit la vie de l'empereur Henri de Luxembourg et il est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 308 et 310.",
+        "{Spiegel",
+        "AmSt.",
+        ",1717.",
+        ") pl> niommierl."
+      ],
+      "coherence_score": 0.5664952993392944,
+      "atomic_facts": [
+        "AKEN (Guillaume VAN) est historien du XIVe siècle.",
+        "AKEN écrivit la vie de l'empereur Henri de Luxembourg.",
+        "AKEN est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 308.",
+        "AKEN est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 310.",
+        "Spiegel est Uistoriael van Lodewyk van Velthem.",
+        "AKEN est à AmSt.",
+        "AmSt. est la résidence d'AKEN.",
+        "L'année de la mort d'AKEN est 1717.",
+        "1717 est l'année de la mort d'AKEN.",
+        "Après la mort d'AKEN, on le nommait plutôt niommierl."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "On a donné le nom de niommierl à AKEN après sa mort. AKEN voit des yeux proches qui sont cohérents. AKEN perçoit une vision claire de la Lune. AKEN est situé à un endroit plat où il peut observer l'argonautique. L'observation de l'argonautique est possible pour AKEN qui est situé à un endroit perspicuitalement placé. Le nom d'AKEN est connu. AKEN s'accroche. AKEN peut respirer dans l'univers. AKEN peut suspires dans l'univers. AKEN est AKEN.",
+      "start_char": 254,
+      "end_char": 475,
+      "sentences": [
+        ") pl> niommierl.",
+        "prope modnm oculix cohœrentes videmiir intueri.",
+        "Plane ut argonuutain illum qui ob intuitus perspicuitalem Lunrei",
+        "engnomen",
+        "acrepit",
+        ", orbi rcstilutmn esse possis suspirari.143",
+        "AKEN"
+      ],
+      "coherence_score": 0.44854554533958435,
+      "atomic_facts": [
+        "On a donné le nom de niommierl à AKEN après sa mort.",
+        "AKEN voit des yeux proches qui sont cohérents.",
+        "AKEN perçoit une vision claire de la Lune.",
+        "AKEN est situé à un endroit plat où il peut observer l'argonautique.",
+        "L'observation de l'argonautique est possible pour AKEN qui est situé à un endroit perspicuitalement placé.",
+        "Le nom d'AKEN est connu.",
+        "AKEN s'accroche.",
+        "AKEN peut respirer dans l'univers.",
+        "AKEN peut suspires dans l'univers.",
+        "AKEN est AKEN."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les termes positifs sont ceux d'AKEN. Les termes positifs appartiennent à AKEN.",
+      "start_char": 271,
+      "end_char": 297,
+      "sentences": [
+        "terminas positas, ipsisque"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Les termes positifs sont ceux d'AKEN.",
+        "Les termes positifs appartiennent à AKEN."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

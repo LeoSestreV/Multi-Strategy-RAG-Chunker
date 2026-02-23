@@ -1,0 +1,127 @@
+{
+  "source_file": "ADRIAENSSENS (Renier).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:49:50.633651",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "ADRIAENSSENS mort en 1723. ADRIAENSSENS, peintre et graveur. Inconnus la date et le lieu de naissance d'ADRIAENSSENS. ADRIAENSSENS peignit l'histoire et le portrait sur verre à l'huile. En 1702, ADRIAENSSENS fut nommé doyen de la corpo ration de Saint-Luc, mais il se libéra de ce service. ADRIAENSSENS est connu aussi comme graveur. Jusqu'à présent, on ne cite pas au cun de ses ouvrages en peinture d'ADRIAENSSENS. ADRIAENSSENS est un peintre. Plusieurs autres ADRIAENSSENS ont été peintres. Certains de ces ADRIAENSSENS ont acquis plus ou moins de réputation.",
+      "start_char": 0,
+      "end_char": 494,
+      "sentences": [
+        "ADRIAENSSENS (Renier), peintre et graveur, mort en 1723.",
+        "Le lieu et la date de sa naissance sont inconnus.",
+        "Cet artiste peignit l'histoire et le portrait, le plus souvent sur verre, à l'huile.",
+        "En 1702, il fut nommé doyen de la corpo ration de Saint-Luc, mais il se libéra de ce service.",
+        "Il est aussi connu comme graveur.",
+        "Jusqu'à présent, on ne cite au cun de ses ouvrages en peinture.",
+        "ADRIAENSSENS.",
+        "Plusieurs autres peintres ont porté ce nom et ont acquis plus ou moins de réputation."
+      ],
+      "coherence_score": 0.6157951354980469,
+      "atomic_facts": [
+        "ADRIAENSSENS mort en 1723.",
+        "ADRIAENSSENS, peintre et graveur.",
+        "Inconnus la date et le lieu de naissance d'ADRIAENSSENS.",
+        "ADRIAENSSENS peignit l'histoire et le portrait sur verre à l'huile.",
+        "En 1702, ADRIAENSSENS fut nommé doyen de la corpo ration de Saint-Luc, mais il se libéra de ce service.",
+        "ADRIAENSSENS est connu aussi comme graveur.",
+        "Jusqu'à présent, on ne cite pas au cun de ses ouvrages en peinture d'ADRIAENSSENS.",
+        "ADRIAENSSENS est un peintre.",
+        "Plusieurs autres ADRIAENSSENS ont été peintres.",
+        "Certains de ces ADRIAENSSENS ont acquis plus ou moins de réputation."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il y a plusieurs ADRIAENSSENS dont on possède quelques renseignements.—Antoine, le vieux, vivait au XVIe siècle ; ADRIAENSSENS, le vieil, fut reçu dans l'atelier de Jean de Beer à Anvers en 1510. ADRIAENSSENS_le_jeune vivait au XVIIe siècle ADRIAENSSENS_le_jeune fut élève de Henri van Balen en 1606 ADRIAENSSENS_le_jeune fut reçu franc-maître de Saint-Luc à Anvers en 1615 Gaspard mourut à Anvers en 1632 Gaspard fut reçu franc-maître de Saint-Luc dans la même ville en 1620 ADRIAENSSENS le vieux vivait à Anvers au xvne siècle ADRIAENSSENS le vieux reçu franc-maître de Saint-Luc en 1622. ADRIAENSSENS le jeune vivait à Anvers au XVIIe siècle.",
+      "start_char": 495,
+      "end_char": 1081,
+      "sentences": [
+        "Voici ceux sur le compte desquels on possède quelques renseignements.—Antoine, le vieux, vivait au XVIe siècle ;",
+        "il fut reçu dans l'atelier de Jean de Beer, à Anvers, en 1510.",
+        "Antoine, le jeune, vivait au XVIIe siècle;",
+        "élève de Henri van Balen, en 1606 , et reçu franc-maître de Saint-Luc en 1615, à Anvers.",
+        "— Gaspard, mort à Anvers en 1632 ;",
+        "reçu franc-maître de Saint-Luc, dans la même ville, en 1620.",
+        "Jean, le vieux, vivait à Anvers au xvne siècle;",
+        "reçu franc-maître de Saint-Luc en 1622.",
+        "Jean, le jeune, vivait à Anvers au XVIIe siècle.—Nicolas vivait à Anvers au XVIe siècle;"
+      ],
+      "coherence_score": 0.660044252872467,
+      "atomic_facts": [
+        "Il y a plusieurs ADRIAENSSENS dont on possède quelques renseignements.—Antoine, le vieux, vivait au XVIe siècle ;",
+        "ADRIAENSSENS, le vieil, fut reçu dans l'atelier de Jean de Beer à Anvers en 1510.",
+        "ADRIAENSSENS_le_jeune vivait au XVIIe siècle",
+        "ADRIAENSSENS_le_jeune fut élève de Henri van Balen en 1606",
+        "ADRIAENSSENS_le_jeune fut reçu franc-maître de Saint-Luc à Anvers en 1615",
+        "Gaspard mourut à Anvers en 1632",
+        "Gaspard fut reçu franc-maître de Saint-Luc dans la même ville en 1620",
+        "ADRIAENSSENS le vieux vivait à Anvers au xvne siècle",
+        "ADRIAENSSENS le vieux reçu franc-maître de Saint-Luc en 1622.",
+        "ADRIAENSSENS le jeune vivait à Anvers au XVIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "NICOLAS vivait à Anvers au XVIe siècle ADRIAENSSENS le jeune reçu franc-maître de Saint- ADRIAENSSENS est appelé Dondari par Luc enl561.0n. On trouve beaucoup de tableaux portant le nom d'ADRIAENSSENS sans prénom ou avec des indications insuffisantes dans les ventes. Comme la plupart de ces tableaux représentent des sujets de nature morte, il se pourrait que tous les ADRIAENSSENS que nous venons de nommer soient les membres d'une même famille où ce genre de peinture était une tradition. ADRIAENSSENS est Siret. ADRIANI (Adr. ADRIAENSSENS) est écrivain ecclé siastique. ADRIAENSSENS est né à Anvers, en 1530. ADRIAENSSENS est mort en 1581. Voir ADRIAENSSENS.",
+      "start_char": 993,
+      "end_char": 1600,
+      "sentences": [
+        "Jean, le jeune, vivait à Anvers au XVIIe siècle.—Nicolas vivait à Anvers au XVIe siècle;",
+        "reçu franc-maître de Saint-",
+        "Luc enl561.0n le surnommait Dondari.",
+        "On rencontre dans les ventes beaucoup de tableaux portant le nom d'Adriaenssens, sans prenom ou avec des indications insuffisantes.",
+        "Comme la plupart de ces tableaux représentent des sujets de na ture morte, il se pourrait que tous les Adriaenssens que nous venons de nommer fussent les membres d'une même famille où ce genre de peinture était une tra dition.",
+        "Siret.",
+        "ADRIANI (Adr.",
+        ") , écrivain ecclé siastique, né à Anvers, en 1530, mort en 1581.",
+        "Voir"
+      ],
+      "coherence_score": 0.6728840470314026,
+      "atomic_facts": [
+        "NICOLAS vivait à Anvers au XVIe siècle",
+        "ADRIAENSSENS le jeune reçu franc-maître de Saint-",
+        "ADRIAENSSENS est appelé Dondari par Luc enl561.0n.",
+        "On trouve beaucoup de tableaux portant le nom d'ADRIAENSSENS sans prénom ou avec des indications insuffisantes dans les ventes.",
+        "Comme la plupart de ces tableaux représentent des sujets de nature morte, il se pourrait que tous les ADRIAENSSENS que nous venons de nommer soient les membres d'une même famille où ce genre de peinture était une tradition.",
+        "ADRIAENSSENS est Siret.",
+        "ADRIANI (Adr. ADRIAENSSENS) est écrivain ecclé siastique.",
+        "ADRIAENSSENS est né à Anvers, en 1530.",
+        "ADRIAENSSENS est mort en 1581.",
+        "Voir ADRIAENSSENS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIAENSSENS (Adr.) ADRIAENSSENS est né. ADRIANO, musicien, est né à Roulers vers 1490. Un musicien nommé ADRIANO est mort en 1563. ADRIAENSSENS est mort en 1563. Voir ADRIAENSSENS (Adr.) pour plus de détails.",
+      "start_char": 1601,
+      "end_char": 1683,
+      "sentences": [
+        "ADRIAENSSENS (Adr.",
+        "ADRIANO, musicien, né à Roulers vers 1490, mort en 1563.",
+        "Voir"
+      ],
+      "coherence_score": 0.5067505836486816,
+      "atomic_facts": [
+        "ADRIAENSSENS (Adr.)",
+        "ADRIAENSSENS est né.",
+        "ADRIANO, musicien, est né à Roulers vers 1490.",
+        "Un musicien nommé ADRIANO est mort en 1563.",
+        "ADRIAENSSENS est mort en 1563.",
+        "Voir ADRIAENSSENS (Adr.) pour plus de détails."
+      ],
+      "proposition_count": 6
+    }
+  ]
+}

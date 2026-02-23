@@ -1,0 +1,52 @@
+{
+  "source_file": "AVONT (Pierre VAN).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:55:03.467789",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur que l'on dit né à Anvers, vers 1619. Il est à remarquer qu'on doit se tromper sur son lieu de naissance, puisqu'il fut reçu bourgeois d'Anvers en 1631. La date fixée pour celle de sa naissance doit être également une erreur, puisqu'il n'a pu être reçu bourgeois à l'âge de douze ans. L'année de sa mort est inconnue. Le catalogue de la vente Bugges, à Copenhague (1837), renferme l'indication d'un tableau de P. Vanden Avont : Fuite en JÉgypte, fait en collaboration avec Jean Breughel. Vinckeboos s'est également servi de lui pour peindre des figures dans ses tableaux. Vanden Avont fut aussi marchand de tableaux, et on peut présumer qu'il fut un artiste d'une certaine valeur, puisque Hollar a gravé non-seulement d'après lui, mais encore son portrait entouré de petits génies.",
+      "start_char": 0,
+      "end_char": 868,
+      "sentences": [
+        "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur que l'on dit né à Anvers, vers 1619.",
+        "Il est à remarquer qu'on doit se tromper sur son lieu de naissance, puisqu'il fut reçu bourgeois d'Anvers en 1631.",
+        "La date fixée pour celle de sa naissance doit être également une erreur, puisqu'il n'a pu être reçu bourgeois à l'âge de douze ans.",
+        "L'année de sa mort est inconnue.",
+        "Le catalogue de la vente Bugges, à Copenhague (1837), renferme l'indication d'un tableau de P. Vanden Avont : Fuite en JÉgypte, fait en collaboration avec Jean Breughel.",
+        "Vinckeboos s'est également servi de lui pour peindre des figures dans ses tableaux.",
+        "Vanden",
+        "Avont fut aussi marchand de tableaux, et on peut présumer qu'il fut un artiste d'une certaine valeur, puisque Hollar a gravé non-seulement d'après lui, mais encore son portrait entouré de petits génies."
+      ],
+      "coherence_score": 0.6653806567192078,
+      "sentence_count": 8
+    },
+    {
+      "text": "Les principaux tableaux connus de Vanden Avont sont : un Paysage avec une sainte famille, au Musée du Belvédère à Vienne (signé). Au même Musée : Paysage boisé avec une sainte famille (signé).—Au même Musée : More entourée de génies dans un grand jardin (signé). L'ancien catalogue du Musée deBruxelles mentionne une Assomption de la Vierge, peinte sur écaille (hauteur 21 c, largeur 16 c). Le nouveau catalogue (1864) n'en fait plus mention. Comme graveur, Pierre Vanden Avont a laissé quelques planches qui prouvent, par leur signature, qu'il les a composées, gravées et éditées. Quelques historiographes d'art ont nié qu'il fût autre chose qu'éditeur d'estampes. Comme on le voit, la biographie de cepeintre, dont le talent a été associé à des artistes de mérite, est loin d'être certaine. Ad. Sirct.",
+      "start_char": 869,
+      "end_char": 1674,
+      "sentences": [
+        "Les principaux tableaux connus de Vanden Avont sont : un Paysage avec une sainte famille, au Musée du Belvédère à Vienne (signé).",
+        "Au même Musée : Paysage boisé avec une sainte famille (signé).—Au même Musée :",
+        "More entourée de génies dans un grand jardin (signé).",
+        "L'ancien catalogue du Musée deBruxelles mentionne une Assomption de la Vierge, peinte sur écaille (hauteur 21 c, largeur 16 c).",
+        "Le nouveau catalogue (1864) n'en fait plus mention.",
+        "Comme graveur, Pierre Vanden Avont a laissé quelques planches qui prouvent, par leur signature, qu'il les a composées, gravées et éditées.",
+        "Quelques historiographes d'art ont nié qu'il fût autre chose qu'éditeur d'estampes.",
+        "Comme on le voit, la biographie de cepeintre, dont le talent a été associé à des artistes de mérite, est loin d'être certaine.",
+        "Ad.",
+        "Sirct."
+      ],
+      "coherence_score": 0.7246888875961304,
+      "sentence_count": 10
+    }
+  ]
+}

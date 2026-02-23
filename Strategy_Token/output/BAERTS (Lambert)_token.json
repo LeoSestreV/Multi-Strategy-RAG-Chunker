@@ -1,0 +1,34 @@
+{
+  "source_file": "BAERTS (Lambert).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T11:04:13.098310",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAERTS (Lambert), licencié en théo logie de l'Université de Louvain, cha noine et curé de Saint-Jacques, de la même ville, puis pléban de Saint-Rombaut, à Malines (1685), né à Tirlemont, le 5 avril 1651, et y décédé, le 6 fé vrier 1715. Il n'est connu que par la publication d'un ouvrage de morale chré tienne intitulé : Christelycke Onderrichtingen weghens de hennisse van God, etc. Anvers, 1724, in-12 (5me édit. Eugènc Cocmans.",
+      "start_char": 0,
+      "end_char": 432,
+      "sentences": [
+        "BAERTS (Lambert), licencié en théo logie de l'Université de Louvain, cha noine et curé de Saint-Jacques, de la même ville, puis pléban de Saint-Rombaut, à Malines (1685),",
+        "né à Tirlemont, le 5 avril 1651, et y décédé, le 6 fé vrier 1715.",
+        "Il n'est connu que par la publication d'un ouvrage de morale chré tienne intitulé :",
+        "Christelycke Onderrichtingen weghens de hennisse van God, etc.",
+        "Anvers, 1724, in-12 (5me édit.",
+        "Eugènc",
+        "Cocmans."
+      ],
+      "coherence_score": 0.6548765301704407,
+      "token_count": 157
+    }
+  ]
+}

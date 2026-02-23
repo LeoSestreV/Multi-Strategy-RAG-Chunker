@@ -1,0 +1,121 @@
+{
+  "source_file": "BAINUS (Saint).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:10:55.794377",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "BAINUS est mort vers 729. Nous ne savons rien sur la naissance et les premières années de BAINUS. BAINUS était moine à l'abbaye de Fontenelle quand il fut appelé, vers 685, à succéder à Draucius ou Drancion. BAINUS FUT APPELÉ, VERS 685, À SUCCÉDER À DRAUCIUS OU DRANCION, EVÊQUE DE THÉROUANNE, ALORS QU'IL ÉTAIT MOINE À L'ABBAYE DE FONTENELLE. BAINUS gouverna son église pendant environ douze ans. BAINUS SE DIDEMIT DE SON SIÈGE, VERSES 697. BAINUS RETOURNA À SA SOLITUDE DE PONTENELLE, OÙ IL FUT ÉLU ABBÉ QUELQUES ANNÉES APRES. BAINUS renonça également bientôt à ces fonctions, autrefois importantes. BAINUS mourut simple moine. BAINUS était honoré à Eontenelle le 22 juin.",
+      "start_char": 0,
+      "end_char": 607,
+      "sentences": [
+        "BAINUS (Saint), évêque de Thérouanne, puis abbé de Fontenelle, mort vers 729.",
+        "La naissance et les premières années de saint Bain nous sont entièrement inconnues.",
+        "Il était moine à l'abbaye de Fontenelle, quand il fut appelé, vers 685, à succéder à Draucius ou Drancion, évêque de Thérouanne.",
+        "Après avoir gouverné son église pendant environ douze ans, il se démit de son siège, vers 697, et retourna à sa solitude de Pontenelle, où il fut élu abbé quelques années après;",
+        "mais il renonça également bientôt à ces fonctions, autrefois importantes, et mourut simple moine.",
+        "Il était honoré à Eontenelle le 22 juin."
+      ],
+      "coherence_score": 0.7108639478683472,
+      "atomic_facts": [
+        "BAINUS est mort vers 729.",
+        "Nous ne savons rien sur la naissance et les premières années de BAINUS.",
+        "BAINUS était moine à l'abbaye de Fontenelle quand il fut appelé, vers 685, à succéder à Draucius ou Drancion.",
+        "BAINUS FUT APPELÉ, VERS 685, À SUCCÉDER À DRAUCIUS OU DRANCION, EVÊQUE DE THÉROUANNE, ALORS QU'IL ÉTAIT MOINE À L'ABBAYE DE FONTENELLE.",
+        "BAINUS gouverna son église pendant environ douze ans.",
+        "BAINUS SE DIDEMIT DE SON SIÈGE, VERSES 697.",
+        "BAINUS RETOURNA À SA SOLITUDE DE PONTENELLE, OÙ IL FUT ÉLU ABBÉ QUELQUES ANNÉES APRES.",
+        "BAINUS renonça également bientôt à ces fonctions, autrefois importantes.",
+        "BAINUS mourut simple moine.",
+        "BAINUS était honoré à Eontenelle le 22 juin."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAINUS était évêque de Thérouanne. NASSANCE ET PREMIERES ANNEES DE BAINUS NOUS SONT ENTIEREMENT INCONNUES. Le nom de ce saint se retrouve encore dans ceux de deux villages de son ancien diocèse, Baingahem et Bainghem. Baingahem et Bainghem signifient tous deux demeure de BAINUS. Toute la chronologie de saint BAINUS est très-incertaine. BAINUS est bien plus facile de s'y perdre que de suivre le fil interrompu, comme le fait remarquer le savant Mabillon. Eugene Coemnns. est BAINUS. ActaSS. est BAINUS. t. IV, Junii, pp. 26-29. est à propos de BAINUS. BAINUS Mabillon Ann mourut à Paris.",
+      "start_char": 0,
+      "end_char": 1006,
+      "sentences": [
+        "BAINUS (Saint), évêque de Thérouanne, puis abbé de Fontenelle, mort vers 729.",
+        "La naissance et les premières années de saint Bain nous sont entièrement inconnues.",
+        "Le nom de ce saint se retrouve encore dans ceux de deux villages de son ancien diocèse, Baingahem et Bainghem, qui signifient tous deux demeure de Baimis.",
+        "Toute la chronologie de saint Bain est très-incertaine",
+        "et il est bien plus facile, comme le fait remarquer le savant Mabillon, de s'y perdre que d'en Suivre le fil interrompu.",
+        "Eugene Coemnns.",
+        "ActaSS.",
+        ", t. IV, Junii, pp. 26-29.",
+        "— Mabillon, Ann."
+      ],
+      "coherence_score": 0.7126349210739136,
+      "atomic_facts": [
+        "BAINUS était évêque de Thérouanne.",
+        "NASSANCE ET PREMIERES ANNEES DE BAINUS NOUS SONT ENTIEREMENT INCONNUES.",
+        "Le nom de ce saint se retrouve encore dans ceux de deux villages de son ancien diocèse, Baingahem et Bainghem.",
+        "Baingahem et Bainghem signifient tous deux demeure de BAINUS.",
+        "Toute la chronologie de saint BAINUS est très-incertaine.",
+        "BAINUS est bien plus facile de s'y perdre que de suivre le fil interrompu, comme le fait remarquer le savant Mabillon.",
+        "Eugene Coemnns. est BAINUS.",
+        "ActaSS. est BAINUS.",
+        "t. IV, Junii, pp. 26-29. est à propos de BAINUS.",
+        "BAINUS Mabillon Ann mourut à Paris."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAINUS Benedicl mort à Paris. BAINUS Idem mourut à Paris. BAINUS est Ada SS. BAINUS est ordin. BAINUS est membre d'un ordre BAINUS est S. Bcnedicl. BAINUS est nommé d'après Saint Benedict BAINUS se trouve dans le tome III. BAINUS est cité sur les pages 447-M9. BAINUS est discuté dans Mulbrancq, De âlorinis, tome I, livre.",
+      "start_char": 1007,
+      "end_char": 1125,
+      "sentences": [
+        "Bcnedicl.",
+        "Id.",
+        "Ada SS.",
+        "ordin.",
+        "S. Bcnedicl.",
+        ", t. III.",
+        "pp. 447-M9.",
+        "— Mulbrancq, De âlorinis, t. I, lib."
+      ],
+      "coherence_score": 0.6707944273948669,
+      "atomic_facts": [
+        "BAINUS Benedicl mort à Paris.",
+        "BAINUS Idem mourut à Paris.",
+        "BAINUS est Ada SS.",
+        "BAINUS est ordin.",
+        "BAINUS est membre d'un ordre",
+        "BAINUS est S. Bcnedicl.",
+        "BAINUS est nommé d'après Saint Benedict",
+        "BAINUS se trouve dans le tome III.",
+        "BAINUS est cité sur les pages 447-M9.",
+        "BAINUS est discuté dans Mulbrancq, De âlorinis, tome I, livre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAINUS pas similairement mourut à Paris. BAINUS est discuté dans Mulbrancq, De âlorinis, t. I BAINUS est abordé à travers tout le livre IV.",
+      "start_char": 1021,
+      "end_char": 1137,
+      "sentences": [
+        "Il, pas>sim.",
+        "— Mulbrancq, De âlorinis, t. I, lib.",
+        "IV, passim."
+      ],
+      "coherence_score": 0.5675011873245239,
+      "atomic_facts": [
+        "BAINUS pas similairement mourut à Paris.",
+        "BAINUS est discuté dans Mulbrancq, De âlorinis, t. I",
+        "BAINUS est abordé à travers tout le livre IV."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

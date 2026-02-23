@@ -1,0 +1,52 @@
+{
+  "source_file": "BAILLENCOURT (Franc╠ºois).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:05:18.134406",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAILLENCOURT (François), évêque de Bruges, né à Nivelles en 1611, mort le 3 novembre 1681. Il fit ses études de philosophie au collège du Lis, à Louvain, et fut proclamé docteur en droit canon et civil de cette université, le 23 novembre 1646. Successivement professeur, chanoine de la collégiale de Saint-Pierre de Louvain, de celle de Saint-Hermès à Renaix, recteur de l'université à trois différentes reprises, président pendant treize ans du collège Wenkelem , il fut appelé, en 1657, à siéger au grand conseil âe Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé; il devint enfin grand vicaire de l'archevêché de Malines. Ses qualités éminentes et sa piété attirèrent sur lui l'attention de la cour de Madrid.",
+      "start_char": 0,
+      "end_char": 783,
+      "sentences": [
+        "BAILLENCOURT (François), évêque de Bruges, né à Nivelles en 1611, mort le 3 novembre 1681.",
+        "Il fit ses études de philosophie au collège du Lis, à Louvain, et fut proclamé docteur en droit canon et civil de cette université, le 23 novembre 1646.",
+        "Successivement professeur, chanoine de la collégiale de Saint-Pierre de Louvain, de celle de Saint-Hermès à Renaix, recteur de l'université à trois différentes reprises, président pendant treize ans du collège Wenkelem , il fut appelé, en 1657, à siéger au grand conseil âe Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé;",
+        "il devint enfin grand vicaire de l'archevêché de Malines.",
+        "Ses qualités éminentes et sa piété attirèrent sur lui l'attention de la cour de Madrid.",
+        "Bruges"
+      ],
+      "coherence_score": 0.7080973386764526,
+      "char_count": 783
+    },
+    {
+      "text": "qualités éminentes et sa piété attirèrent sur lui l'attention de la cour de Madrid. Marie-Anne d'Autriche, régente d'Espagne, durant la minorité du roi Charles II, le désigna pour l'évêché de Bruges en 1670. Le pape Clément X confirma ce choix et il fut sacré à Malines639 BAILLENCOURT — BAILLET 640 par l'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, le 28 juin 1671. Il mourut après un épiscopat de dix ans, âgé de septante ans, laissant une partie de ses biens aux pauvres, et léguant au collège Wenkelem, qu'il avait dirigé à Louvain, sa riche bibliothèque formée à grands frais. Bon de Saint-Genois. Compendium Chronologicum episcoporum Brugensium Bruges , 1751, in-18.— Vande Putte, His toire de l'évêché de Bruges In- fol , p. 65.",
+      "start_char": 700,
+      "end_char": 1464,
+      "sentences": [
+        "Marie-Anne d'Autriche, régente d'Espagne, durant la minorité du roi Charles II, le désigna pour l'évêché de Bruges en 1670.",
+        "Le pape Clément X confirma ce choix et il fut sacré à Malines639 BAILLENCOURT —",
+        "BAILLET 640 par l'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, le 28 juin 1671.",
+        "Il mourut après un épiscopat de dix ans, âgé de septante ans, laissant une partie de ses biens aux pauvres, et léguant au collège Wenkelem, qu'il avait dirigé à Louvain, sa riche bibliothèque formée à grands frais.",
+        "Bon de Saint-Genois.",
+        "Compendium",
+        "Chronologicum",
+        "episcoporum Brugensium",
+        "Bruges",
+        ", 1751, in-18.— Vande Putte, His toire de l'évêché de Bruges",
+        "In-",
+        "fol",
+        ", p. 65."
+      ],
+      "coherence_score": 0.6121068000793457,
+      "char_count": 764
+    }
+  ]
+}

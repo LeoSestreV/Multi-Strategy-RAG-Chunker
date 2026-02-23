@@ -1,0 +1,1125 @@
+{
+  "source_file": "AMAND (Maximilien).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:32:13.018314",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 40,
+  "chunks": [
+    {
+      "text": "AMAND (Maximilien) est né à Ermeton-sur-Biert, près Dinant, le 29 novembre 1746. AMAND (Maximilien) est mort à Huy, le 25 avril 1835. AMAND est issu d'une famille respectable. AMAND se prépare par de fortes études au saint ministère. AMAND reçoit, en 1775, le grade de licencié en théologie à l'université de Louvain. AMAND est nommé, l'année suivante, à la cure d'Hcppignies. AMND s'y distingue par son zèle et sa chnrité. Une épidémie qui vient désoler le pays fait apprécier son dévouement. AMAND fut élu chanoine gradué par le chapitre de Namur en 1791. Le chapitre de Namur élut AMAND chanoine gradué en 1791.",
+      "start_char": 0,
+      "end_char": 514,
+      "sentences": [
+        "AMAND (Maximilien), écrivain ecclésiastique, né à Ermeton-sur-Biert, près Dinant, le 29 novembre 1746, mort à Huy, le 25 avril 1835.",
+        "Issu d'une famille respectable, il se prépara par de fortes études au saint ministère et reçut, en 1775, le grade de licencié en théologie à l'université de Louvain.",
+        "Nommé, l'année suivante, à la cure d'Hcppignies, il s'y distingua par son zèle et sa chnrité;",
+        "une épidémie qui vint désoler le pays fit apprécier son dévouement.",
+        "En 1791, le chapitre de Namur l'élut chanoine gradué;"
+      ],
+      "coherence_score": 0.6833997964859009,
+      "atomic_facts": [
+        "AMAND (Maximilien) est né à Ermeton-sur-Biert, près Dinant, le 29 novembre 1746.",
+        "AMAND (Maximilien) est mort à Huy, le 25 avril 1835.",
+        "AMAND est issu d'une famille respectable.",
+        "AMAND se prépare par de fortes études au saint ministère.",
+        "AMAND reçoit, en 1775, le grade de licencié en théologie à l'université de Louvain.",
+        "AMAND est nommé, l'année suivante, à la cure d'Hcppignies.",
+        "AMND s'y distingue par son zèle et sa chnrité.",
+        "Une épidémie qui vient désoler le pays fait apprécier son dévouement.",
+        "AMAND fut élu chanoine gradué par le chapitre de Namur en 1791.",
+        "Le chapitre de Namur élut AMAND chanoine gradué en 1791."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND fut emprisonné à Namur en 1794 pour refus de serment à la constitution civile du clergé. En 1794, AMAND fut emprisonné à Namur pour refus de serment à la constitution civile du clergé. Le directoire, irrité de la fermeté d'AMAND, le condamna à la déportation avec onze autres prêtres du diocèse. Le directoire, irrité par la fermeté d'AMAND, condamna AMAND à la déportation avec onze autres prêtres du diocèse. Il se réfugia en Allemagne et y resta jusqu'en 1802. AMAND se réfugia en Allemagne et y resta jusqu'en 1802. AMAND revint alors pour habiter Marche-les-Dames, puis alla se fixer à Huy en 1808. AMAND continua ses études dans les loisirs de ses fonctions volontaires à Huy. On lui doit ... AMAND doit Tractalns de cadbus in diescesi Leodietisi et quibusdam aliis.",
+      "start_char": 515,
+      "end_char": 1039,
+      "sentences": [
+        "il y fut emprisonné, en 1794, pour refus de serment à la constitution civile du clergé.",
+        "Deux ans après, il fut nommé examinateur synodal, mais le directoire, irrité de sa fermeté, le condamna à la déportation avec onze autres prêtres du diocèse;",
+        "il se réfugia en Allemagne, où il resta jusqu'en 1802.",
+        "Il revint alors habiter Marche-les-Dames, puis alla se fixer à Huy en 1808.",
+        "Il y continua ses études dans les loisirs de ses fonctions volontaires.",
+        "On lui doit :",
+        "Tractalns de cadbus in diescesi Leodietisi et quibusdam aliis"
+      ],
+      "coherence_score": 0.6661731600761414,
+      "atomic_facts": [
+        "AMAND fut emprisonné à Namur en 1794 pour refus de serment à la constitution civile du clergé.",
+        "En 1794, AMAND fut emprisonné à Namur pour refus de serment à la constitution civile du clergé.",
+        "Le directoire, irrité de la fermeté d'AMAND, le condamna à la déportation avec onze autres prêtres du diocèse.",
+        "Le directoire, irrité par la fermeté d'AMAND, condamna AMAND à la déportation avec onze autres prêtres du diocèse.",
+        "Il se réfugia en Allemagne et y resta jusqu'en 1802.",
+        "AMAND se réfugia en Allemagne et y resta jusqu'en 1802.",
+        "AMAND revint alors pour habiter Marche-les-Dames, puis alla se fixer à Huy en 1808.",
+        "AMAND continua ses études dans les loisirs de ses fonctions volontaires à Huy.",
+        "On lui doit ...",
+        "AMAND doit Tractalns de cadbus in diescesi Leodietisi et quibusdam aliis."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND jouissait des diœcesibus Belgii reservatis. Cet ouvrage a resté classique jusque aux dernières réformes disciplinaires qui ont considérablement diminué le nombre des cas AMAND reservés. AMAND jouissait de l'estime générale. AMAND est Dewalque. AMAND écrit le journal lii/t. et lin. Le journal est t. II. AMBIORIX, roi des Éburons, fut l'un des chefs de la coalition qui, l'an 54 avant Jésus-Christ, essaya d'affranchir AMAND des Belges du joug de la domination romaine. AMAND a conduit trois campagnes pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245. Ces campagnes ont suffi à AMAND pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245. AMBIORIX est originaire de Gaule Belgique.",
+      "start_char": 1040,
+      "end_char": 1653,
+      "sentences": [
+        "Belgii diœcesibusreservatis.",
+        "Cet ouvrage est resté classique jus m'aux dernières réformes disciplinaires, qui ont considérablement diminué le nombre des cas réservés.",
+        "Amand jouissait de l'estime générale.",
+        "Dewalque.",
+        "Journal lii/t. et lin.",
+        ", t. II.",
+        "AMBIORIX, roi des Éburons, fut l'un des chefs de la coalition qui, l'an 54 avant Jésus-Christ, essaya d'affranchir les Belges du joug de la domination romaine.",
+        "Trois campagnes avaient suffi à Jules César pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245",
+        "AMBIORIX 246 Gaule Belgique."
+      ],
+      "coherence_score": 0.6106640100479126,
+      "atomic_facts": [
+        "AMAND jouissait des diœcesibus Belgii reservatis.",
+        "Cet ouvrage a resté classique jusque aux dernières réformes disciplinaires qui ont considérablement diminué le nombre des cas AMAND reservés.",
+        "AMAND jouissait de l'estime générale.",
+        "AMAND est Dewalque.",
+        "AMAND écrit le journal lii/t. et lin.",
+        "Le journal est t. II.",
+        "AMBIORIX, roi des Éburons, fut l'un des chefs de la coalition qui, l'an 54 avant Jésus-Christ, essaya d'affranchir AMAND des Belges du joug de la domination romaine.",
+        "AMAND a conduit trois campagnes pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245.",
+        "Ces campagnes ont suffi à AMAND pour obtenir la soumission des races vaillantes qui peuplaient les vastes contrées connues sous la dénomination de245.",
+        "AMBIORIX est originaire de Gaule Belgique."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND est mort à Leodii, 1821. AMBIORIX est né en Gaule Belgique. AMAND a franchi les flots de l'Océan deux fois. Deux fois, AMAND a franchi les flots de l'Océan. AMAND a planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne deux fois. AMAND a traversé audacieusement le Rhin. AMAND a franchi audacieusement le Rhin. AMAND a répandu la terreur des armes romaines jusque chez les peuples les plus éloignés de la Germanie. AMAND mourut à Paris pendant l'été de l'an 54. César guerroyait pour la seconde fois sur le sol britanni que, un vaste complot fut organisé par les soins d'Indutiomare, l'un des rois des Tréviriens, et d'Ambiorix, l'un des deux rois éburons.",
+      "start_char": 1069,
+      "end_char": 2865,
+      "sentences": [
+        "Leodii, 1821.",
+        "AMBIORIX 246 Gaule Belgique.",
+        "Bravant les flots de l'Océan, il avait deux fois planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne.",
+        "Franchissant audacieusement le Rhin, il avait répandu la ter reur des armes romaines jusque chez les peuples les plus éloignés de la Germanie.",
+        "Pendant l'été de l'an 54, tandis que César guerroyait pour la seconde fois sur le sol britanni que, un vaste complot fut organisé par les soins d'Indutiomare, l'un des rois des Tréviriens, et d'Ambiorix, l'un des deux rois éburons."
+      ],
+      "coherence_score": 0.6072816252708435,
+      "atomic_facts": [
+        "AMAND est mort à Leodii, 1821.",
+        "AMBIORIX est né en Gaule Belgique.",
+        "AMAND a franchi les flots de l'Océan deux fois.",
+        "Deux fois, AMAND a franchi les flots de l'Océan.",
+        "AMAND a planté ses aigles sur le sol encore mystérieux de la Grande-Bretagne deux fois.",
+        "AMAND a traversé audacieusement le Rhin.",
+        "AMAND a franchi audacieusement le Rhin.",
+        "AMAND a répandu la terreur des armes romaines jusque chez les peuples les plus éloignés de la Germanie.",
+        "AMAND mourut à Paris pendant l'été de l'an 54.",
+        "César guerroyait pour la seconde fois sur le sol britanni que, un vaste complot fut organisé par les soins d'Indutiomare, l'un des rois des Tréviriens, et d'Ambiorix, l'un des deux rois éburons."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND's legions encountered only subjects and tributaries from one sea to another, from the Khin to the Pyrénées. Under the pompous title of allies of the Roman republic, defeated but not subdued, they provided trembling men, horses, and supplies that the invaders never ceased to demand to strengthen their tyranny or march to new conquests. Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes. En un clin d'œil, le rempart fut garni de soldats qui, luttant de ce poste élevé contre des adversaires mal armés, firent subir à ceux-ci des pertes considérables. AMAND est sorti vigoureusement exécuté par des cavaliers espagnols, qui ont complètement dégagé les abords du camp. Quelques Éburons reviennent sans armes et demandent qu'on leur envoie des députés pour terminer les différends à l'amiable. Les Komains chargent de cette tâche deux officiers, dont un Quintus Junius, Espagnol d'origine, avait déjà rempli près d'AMAND plusieurs missions de la part de César. AMAND se présente à leur rencontre, sous les yeux de la garnison pressée sur le rempart, et leur dit : » Je dois beaucoup à CÉSAR pour les bienfaits que j'en ai reçus. AMAND intervint et je fui du tribut aux Aduatiques, mes voisins. AMAND m'a délivré du tribut que je payais aux Aduatiques, mes voisins.",
+      "start_char": 1916,
+      "end_char": 8778,
+      "sentences": [
+        "De l'une à l'autre mer, depuis le Khin jusqu'aux Pyrénées, ses légions ne ren contraient plus que des sujets et des tri butaires;",
+        "Es claves sous le titre pompeux d'alliés de la république romaine, vaincus, mais non domptés, ils fournissaient en frémissant les hommes, les chevaux et les vivres que les envahisseurs ne cessaient de réclamer pour raffermir leur tyrannie ou marcher à de nouvelles conquêtes.",
+        "Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes.",
+        "En un clin d'œil, le rempart fut garni de soldats qui, luttant de ce poste élevé contre des adversaires mal armés, firent subir à ceux-ci des pertes considé rables.",
+        "Une sortie vigoureusement exé cutée par des cavaliers espagnols dégagea complétement les abords du camp.",
+        "Bientôt quelques Éburons reviennent sans armes et demandent qu'on leur envoie des députés pour terminer les différends à l'amiable.",
+        "Les Komains chargent de cette tâche deux officiers, dont l'un Quintus Junius, Espagnol d'origine, avait déjà rempli près d'Ambiorix plusieurs mis sions de la part de César.",
+        "Ambiorix s'a vance à leur rencontre, sous les yeux de la garnison pressée sur le rempart, et leur dit : » Je dois beaucoup à César pour les » bienfaits que j'en ai reçus.",
+        "C'est par » son intervention que j'ai été délivré du « tribut que je payais aux Aduatiques, « mes voisins."
+      ],
+      "coherence_score": 0.7244323492050171,
+      "atomic_facts": [
+        "AMAND's legions encountered only subjects and tributaries from one sea to another, from the Khin to the Pyrénées.",
+        "Under the pompous title of allies of the Roman republic, defeated but not subdued, they provided trembling men, horses, and supplies that the invaders never ceased to demand to strengthen their tyranny or march to new conquests.",
+        "Mal gré leur confiance dans l'amitié des Éburons, les commandants romains, fidèles aux traditions militaires de leurs pays, avaient placé une garde nombreuse aux portes.",
+        "En un clin d'œil, le rempart fut garni de soldats qui, luttant de ce poste élevé contre des adversaires mal armés, firent subir à ceux-ci des pertes considérables.",
+        "AMAND est sorti vigoureusement exécuté par des cavaliers espagnols, qui ont complètement dégagé les abords du camp.",
+        "Quelques Éburons reviennent sans armes et demandent qu'on leur envoie des députés pour terminer les différends à l'amiable.",
+        "Les Komains chargent de cette tâche deux officiers, dont un Quintus Junius, Espagnol d'origine, avait déjà rempli près d'AMAND plusieurs missions de la part de César.",
+        "AMAND se présente à leur rencontre, sous les yeux de la garnison pressée sur le rempart, et leur dit : » Je dois beaucoup à CÉSAR pour les bienfaits que j'en ai reçus.",
+        "AMAND intervint et je fui du tribut aux Aduatiques, mes voisins.",
+        "AMAND m'a délivré du tribut que je payais aux Aduatiques, mes voisins."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "No serious importance could be attached to the heroism of the Ménapiens, who, hidden behind their forests and marshes, continued alone to defy the orders of the conqueror of Gauls. All these victories did not suffice for removing from the Belges the hope of a nearby deliverance. AMAND was delivered by the neighboring tribes all the Eburons who had sought refuge on their territory AMAND divided his army into three corps and gave them permission to travel and ravage the land in all directions. Women, children, old people, everything that fell under the hands of the legionnaires was impiously massacred. The forest of Ardennes extended then from the banks of the Rhine and the land of the Treverians until the territory of the Nervians. AMAND mourut de faim et de misère, après le départ de l'armée. Les Romains durent mourir de faim et de misère, après le départ de l'armée. LES ÉBURONS purent seuls se soustraire à l'exécution de cet arrêt de mort prononcé contre tout un peuple. AMAND purement seul se soustrait à l'exécution de cet arrêt de mort prononcé contre tout un peuple.",
+      "start_char": 2046,
+      "end_char": 21722,
+      "sentences": [
+        "car aucune importance sérieuse ne pouvait être attachée à l'héroïsme des Ménapiens, qui, retirés derrière leurs forêts et leurs marécages, continuaient seuls à braver les ordres du conquérant des Gaules.",
+        "Mais toutes ces victoires n'a vaient pas suffi pour enlever aux Belges l'espoir d'une délivrance prochaine.",
+        "Il se fit livrer par les peuplades voisines tous les Éburons qui s'étaient réfugiés sur leur territoire;",
+        "puis, divisant son armée en trois corps, il leur donna l'or dre de parcourir et de ravager le pays dans toutes les directions.",
+        "Femmes, en fants, vieillards, tout ce qui tombait sous la main des légionnaires était impi toyablement massacré.",
+        "Ce n'est pas tout: (1) La forêt des Ardennes s'etendait alors de puis les rives du Rhin et le pays des Tréviriens jusqu'au territoire des Nerviens.",
+        "· Le petit nombre de ceux qui » nous échappèrent, dit Cesar, dut mou- » rir de faim et de misère, après le dé- « part de l'armée (4).",
+        "Les Éburons qui réussirent à passer le Rhin purent seuls se soustraire à l'exécution de cet arrêt de mort prononcé contre tout un peuple."
+      ],
+      "coherence_score": 0.7153223156929016,
+      "atomic_facts": [
+        "No serious importance could be attached to the heroism of the Ménapiens, who, hidden behind their forests and marshes, continued alone to defy the orders of the conqueror of Gauls.",
+        "All these victories did not suffice for removing from the Belges the hope of a nearby deliverance.",
+        "AMAND was delivered by the neighboring tribes all the Eburons who had sought refuge on their territory",
+        "AMAND divided his army into three corps and gave them permission to travel and ravage the land in all directions.",
+        "Women, children, old people, everything that fell under the hands of the legionnaires was impiously massacred.",
+        "The forest of Ardennes extended then from the banks of the Rhine and the land of the Treverians until the territory of the Nervians.",
+        "AMAND mourut de faim et de misère, après le départ de l'armée.",
+        "Les Romains durent mourir de faim et de misère, après le départ de l'armée.",
+        "LES ÉBURONS purent seuls se soustraire à l'exécution de cet arrêt de mort prononcé contre tout un peuple.",
+        "AMAND purement seul se soustrait à l'exécution de cet arrêt de mort prononcé contre tout un peuple."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Bien n'avait su dompter l'orgueil et abattre le courage de ces fiers enfants de la Gaule Belgique AMAND. ni l'extermination des Tencthères et des Usipètes, ni l'horrible défaite des Nerviens, ni l'épouvantable châtiment infligé aux Aduatiques. C'était en vain que le collège d'AMAND, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une énergie tellement irrésistible qu'il fut lui-même forcé de prendre une part active au complot. D'un avis unanime, on con fi. AMAND mourut à Paris par une sinonpulière coïncidence. AMAND rencontra chez son collègue Cingelorix les mêmes craintes et les mêmes résistances. Seul Cingelorix, moins scrupuleux que Calivulcus, appela l'attention de César sur les projets hostiles de son collègue AMAND. 2) César lui-même indique positivement la mauvaise récolte pour cause de l'éparpillement de troupes AMAND (Comm.) AMAND vint d'exterminer les légions romaines à la première occasion favorable. AMAND mourut à Paris.",
+      "start_char": 2866,
+      "end_char": 3966,
+      "sentences": [
+        "Bien n'avait su dompter l'orgueil et abattre le courage de ces fiers enfants de la Gaule Belgique : ni l'extermination des Tencthères et des Usipètes, ni l'horrible défaite des Nerviens, ni l'épouvantable châtiment infligé aux Aduatiques.",
+        "C'était en vain que le collégue d'Ambiorix, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une éner gie tellement irrésistible qu'il fut luimême forcé de prendre une part active au complot.",
+        "D'un avis unanime, on con fi)",
+        "Par unesinpulière coïncidence.",
+        "Indutiomare avait rencontré chez son collègue Cingelorix les mêmes craintes et les mêmes résistances.",
+        "Seule ment Cingelorix, moins scrupuleux que Calivulcus, avail appelé l'attention de César sur les projets hostiles de son collègue.",
+        "2) César lui-même indique positivement la mauvaise récolte pour cause de l'éparpillement de «es troupes (Comm.",
+        ", I. V, c. 2i ) vint d'exterminer les légions romaines à la première occasion favorable (1)."
+      ],
+      "coherence_score": 0.6863318681716919,
+      "atomic_facts": [
+        "Bien n'avait su dompter l'orgueil et abattre le courage de ces fiers enfants de la Gaule Belgique AMAND.",
+        "ni l'extermination des Tencthères et des Usipètes, ni l'horrible défaite des Nerviens, ni l'épouvantable châtiment infligé aux Aduatiques.",
+        "C'était en vain que le collège d'AMAND, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une énergie tellement irrésistible qu'il fut lui-même forcé de prendre une part active au complot.",
+        "D'un avis unanime, on con fi.",
+        "AMAND mourut à Paris par une sinonpulière coïncidence.",
+        "AMAND rencontra chez son collègue Cingelorix les mêmes craintes et les mêmes résistances.",
+        "Seul Cingelorix, moins scrupuleux que Calivulcus, appela l'attention de César sur les projets hostiles de son collègue AMAND.",
+        "2) César lui-même indique positivement la mauvaise récolte pour cause de l'éparpillement de troupes AMAND (Comm.)",
+        "AMAND vint d'exterminer les légions romaines à la première occasion favorable.",
+        "AMAND mourut à Paris."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND con fi. AMBIORIX était là. Sabinus et Cotta sont arrivés à leur destination. AMAND a donné un excellent accueil à la nation éburonne. AMAND a montré une bienveillance envers les Romains, ce qui leur paraissait toute naturel, car CESAR avait rendu à AMAND plus d'un service, acceptés par AMAND avec toutes les apparences d'une reconnaissance inaltérable. CESAR a renvoyé le fils et le neveu de AMAND, détenus comme otages chez les Aduatiques, et il avait affranchi les Éburons d'un tribut qu'ils payaient à cette nation rivale. On fut bientôt détrompé. Nous commencerons par rapporter succinctement les faits tels qu'ils sont exposés par CESAR dans ses Commentaires. AMAND est installé à Adua tuca depuis quinze jours, lorsqu'Ambiorix et Cativulcus tombèrent brusquement sur les soldats que Sabinus et Cotta avaient envoyés à quelque distance, pour faire des fascines et recueillir du combustible. Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp.",
+      "start_char": 3104,
+      "end_char": 7755,
+      "sentences": [
+        "C'était en vain que le collégue d'Ambiorix, Cativulcus, vieillard refroidi par l'âge et découragé par le malheur, s'était prononcé contre une entreprise dont il prévoyait l'issue funeste : le sen timent national, aigri par la haine de l'étranger, se manifesta avec une éner gie tellement irrésistible qu'il fut luimême forcé de prendre une part active au complot.",
+        "mais sachant dissi muler ses desseins, Ambiorix était venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca.",
+        "Sabinus et Cotta étaient arrivés à leur destination, en se félicitant hautement de l'excellent accueil de la nation éburonne.",
+        "Cette bienveillance en vers les Romains leur avait paru toute naturelle, parce que César avait rendu à Ambiorix plus d'un service, acceptés par celui-ci avec toutes les apparences d'une reconnaissance inaltérable.",
+        "Le général romain lui avait renvoyé son fils et son neveu, détenus comme otages chez les Aduatiques, et il avait affranchi les Éburons d'un tribut qu'ils payaient à cette nation rivale.",
+        "On fut bientôt détrompé.",
+        "Nous commencerons par rapporter suc cinctement les faits tels qu'ils sont expo sés par César dans ses Commentaires.",
+        "Les Romains étaient installés à Adua tuca depuis quinze jours, lorsqu'Ambiorix et Cativulcus, à la tête d'une armée réunie en secret, tombèrent brusquement sur les soldats que Sabinus et Cotta avaient envoyés à quelque distance, pour faire des fascines et recueillir du combustible.",
+        "Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp, où ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre."
+      ],
+      "coherence_score": 0.6769436597824097,
+      "atomic_facts": [
+        "AMAND con fi.",
+        "AMBIORIX était là.",
+        "Sabinus et Cotta sont arrivés à leur destination.",
+        "AMAND a donné un excellent accueil à la nation éburonne.",
+        "AMAND a montré une bienveillance envers les Romains, ce qui leur paraissait toute naturel, car CESAR avait rendu à AMAND plus d'un service, acceptés par AMAND avec toutes les apparences d'une reconnaissance inaltérable.",
+        "CESAR a renvoyé le fils et le neveu de AMAND, détenus comme otages chez les Aduatiques, et il avait affranchi les Éburons d'un tribut qu'ils payaient à cette nation rivale.",
+        "On fut bientôt détrompé.",
+        "Nous commencerons par rapporter succinctement les faits tels qu'ils sont exposés par CESAR dans ses Commentaires.",
+        "AMAND est installé à Adua tuca depuis quinze jours, lorsqu'Ambiorix et Cativulcus tombèrent brusquement sur les soldats que Sabinus et Cotta avaient envoyés à quelque distance, pour faire des fascines et recueillir du combustible.",
+        "Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "César ignorait pas qu'AMAND était sourd mécontent. César savait que AMAND était sourd mécontent. Il existait chez les Belges sept trionaux. AMAND existait chez les Belges sept trionaux. AMAND savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug. AMAND était loin de soupçonner l'étendue du mal et l'immi nence du péril : les dispositions qu'il prit à son retour sur le continent l'attestent à l'évidence. La récolte ayant à peu près manqué, par suite d'une sécheresse exces sive, AMAND se vit forcé de disséminer ses quartiers d'hiver sur une étendue consi dérable; mais AMAND eut soin de ne pas lais ser entre les divers camps une dislance de plus de cent mille pas, afin que les uns, en cas d'attaques isolées, pussent promptement accourir au secours des au tres (2). Une légion conduite par Fabius alla camper sur le territoire des Morins; AMAND envoya une seconde chez les Essuens",
+      "start_char": 3967,
+      "end_char": 4783,
+      "sentences": [
+        "Césavn'ignoraitpasqu'uh sourd mécon tentement",
+        "existait chez les Belges septen trionaux;",
+        "il savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug ;",
+        "mais il était loin de soupçonner l'étendue du mal et l'immi nence du péril : les dispositions qu'il prit à son retour sur le continent l'attestent à l'évidence.",
+        "La récolte ayant à peu près manqué, par suite d'une sécheresse exces sive, il se vit forcé de disséminer ses quartiers d'hiver sur une étendue consi dérable;",
+        "mais il eut soin de ne pas lais ser entre les divers camps une dislance de plus de cent mille pas, afin que les uns, en cas d'attaques isolées, pussent promptement accourir au secours des au tres (2).",
+        "Une légion conduite par Fabius alla camper sur le territoire des Morins;",
+        "une seconde fut envoyée chez les Essuens ;"
+      ],
+      "coherence_score": 0.7046934366226196,
+      "atomic_facts": [
+        "César ignorait pas qu'AMAND était sourd mécontent.",
+        "César savait que AMAND était sourd mécontent.",
+        "Il existait chez les Belges sept trionaux.",
+        "AMAND existait chez les Belges sept trionaux.",
+        "AMAND savait même qu'Indutiomare, roi des Tréviriens, cherchait les moyens de secouer le joug.",
+        "AMAND était loin de soupçonner l'étendue du mal et l'immi nence du péril : les dispositions qu'il prit à son retour sur le continent l'attestent à l'évidence.",
+        "La récolte ayant à peu près manqué, par suite d'une sécheresse exces sive, AMAND se vit forcé de disséminer ses quartiers d'hiver sur une étendue consi dérable;",
+        "mais AMAND eut soin de ne pas lais ser entre les divers camps une dislance de plus de cent mille pas, afin que les uns, en cas d'attaques isolées, pussent promptement accourir au secours des au tres (2).",
+        "Une légion conduite par Fabius alla camper sur le territoire des Morins;",
+        "AMAND envoya une seconde chez les Essuens"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Une troisième fut envoyée par T. Labienus chez les Bernois, près des frontières des Tréviriens Une quatrième, commandée par Q. Cicéron, le frère du grand orateur, s'établit chez les Nerviens, probablement sur l'emplacement aujourd'hui occupé par la ville de Mons. Quinze cohortes, c'est-à-dire une légion et demie, ayant à leur tête T. Sabinus et A. Colla, allèrent séjourner à Atuatuca, dans la patrie des Ebu rons AMAND ignorait les dispositions réelles de ses prétendus alliés. Trois légions complètes se fixèrent dans le Belgium proprement dit, correspondant aux contrées de la Picardie, de l'Artois et du Beauvoisis. Un homme de sa trempe n'aurait pas groupé le tiers de ses forces dans la Belgique. Il se fixa dans la Belgique méridionale On sait à combien) de controverses l'emplacement de ce camp a donné lieu en Belgique, en France et en Allemagne. Les partisans de l'emplacement de Tongres nous semblent très-loin encore d'avoir établi leur thèse sur des arguments irrélulables. AMAND est le principal foyer de la conspiration à 247.",
+      "start_char": 4784,
+      "end_char": 6073,
+      "sentences": [
+        "une troisième, sous les ordres de T. Labienus, s'installa chez les Bernois, près des frontières des Tréviriens ;",
+        "une quatrième, commandée par Q. Cicéron, le frère du grand orateur, s'établit chez les Nerviens, probablement sur l'empla cement aujourd'hui occupé par la ville de Mons.",
+        "Quinze cohortes, c'est-à-dire une légion et demie, ayant à leur tête T. Sabinus et A. Colla, allèrent séjour ner à Atuatuca, dans la patrie des Ebu rons (3).",
+        "Enfin, trois légions complètes, placées sous le commandement du ques teur Crassus et des lieutenants M. Plau eus et C. Tribonius, se fixèrent dans le Belgium proprement dit, correspon dant aux contrées de la Picardie, de l'Artois et du Beauvoisis : circonstance qui suffirait seule pour prouver que le général romain ignorait les disposi tions réelles de ses prétendus alliés.",
+        "Un homme de sa trempe n'aurait pas groupé le tiers de ses forces dans la Belgique méridionale, à plusieurs journées de mar- (5)",
+        "On sait à combien) de controverses l'em placement de ce camp a donné lieu en Belgique, en France et en Allemagne.",
+        "Non« nous contenterons de dire ici que les partisans de l'emplacement de Tongres nous semblent très-loin encore d'avoir établi leur thèse sur des arguments irrélulables.",
+        "247 AMBIORIX 248 che du principal foyer de la conspiration."
+      ],
+      "coherence_score": 0.7329249978065491,
+      "atomic_facts": [
+        "Une troisième fut envoyée par T. Labienus chez les Bernois, près des frontières des Tréviriens",
+        "Une quatrième, commandée par Q. Cicéron, le frère du grand orateur, s'établit chez les Nerviens, probablement sur l'emplacement aujourd'hui occupé par la ville de Mons.",
+        "Quinze cohortes, c'est-à-dire une légion et demie, ayant à leur tête T. Sabinus et A. Colla, allèrent séjourner à Atuatuca, dans la patrie des Ebu rons",
+        "AMAND ignorait les dispositions réelles de ses prétendus alliés.",
+        "Trois légions complètes se fixèrent dans le Belgium proprement dit, correspondant aux contrées de la Picardie, de l'Artois et du Beauvoisis.",
+        "Un homme de sa trempe n'aurait pas groupé le tiers de ses forces dans la Belgique.",
+        "Il se fixa dans la Belgique méridionale",
+        "On sait à combien) de controverses l'emplacement de ce camp a donné lieu en Belgique, en France et en Allemagne.",
+        "Les partisans de l'emplacement de Tongres nous semblent très-loin encore d'avoir établi leur thèse sur des arguments irrélulables.",
+        "AMAND est le principal foyer de la conspiration à 247."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "248 che du principal foyer de la conspiration est AMAND. CESAR compte prendre le chemin de l'Italie, aussitôt qu'on lui au rait transmis l'avis de l'installation définitive de ses troupes. AMAND comptait prendre le chemin de l'Italie. AMAND ne tarda pas à recevoir d'étranges nouvelles. AMAND est jeune et bouillant. AMAND sait dissi muler ses desseins. AMAND est venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca. AMAND a abondamment pourvu le camp de vivres et de fourrage avec tous les dehors d'une amitié sincère. AMAND avait pourvu le camp. ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre. AMAND m'a donné la liberté de mon fils et du fils de mon frère.",
+      "start_char": 6014,
+      "end_char": 8959,
+      "sentences": [
+        "247 AMBIORIX 248 che du principal foyer de la conspiration.",
+        "Il comptait prendre le chemin de l'Italie, aussitôt qu'on lui au rait transmis l'avis de l'installation défi nitive de ses troupes.",
+        "Il ne tarda pas a ' recevoir d'étranges nouvelles.",
+        "Jeune, bouillant,",
+        "mais sachant dissi muler ses desseins, Ambiorix était venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca.",
+        "Avec tous les dehors d'une amitié sincère, il avait abondamment pourvu le camp de vivres et de fourrage.",
+        "Ils les massacrèrent et, immédiatement après, ils s'élancèrent à l'assaut du camp, où ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre.",
+        "Je lui dois également la » liberté de mon fils et du fils de mon » frère, lesquels, envoyés comme otages « aux Aduatiques, avaient été retenus « dans la captivité et dans les fers."
+      ],
+      "coherence_score": 0.6851644515991211,
+      "atomic_facts": [
+        "248 che du principal foyer de la conspiration est AMAND.",
+        "CESAR compte prendre le chemin de l'Italie, aussitôt qu'on lui au rait transmis l'avis de l'installation définitive de ses troupes. AMAND comptait prendre le chemin de l'Italie.",
+        "AMAND ne tarda pas à recevoir d'étranges nouvelles.",
+        "AMAND est jeune et bouillant.",
+        "AMAND sait dissi muler ses desseins.",
+        "AMAND est venu recevoir à la frontière les quinze cohortes qui se rendaient à Atuatuca.",
+        "AMAND a abondamment pourvu le camp de vivres et de fourrage avec tous les dehors d'une amitié sincère.",
+        "AMAND avait pourvu le camp.",
+        "ils rencontrèrent une résistance à la quelle ils étaient loin de s'attendre.",
+        "AMAND m'a donné la liberté de mon fils et du fils de mon frère."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les légions se sentent installées et retranchées aux en droits désignés. CESAR se retire à Samarobriva (Amiens). AMAND a libéré mon fils et le fils de mon frère qui étaient retenus dans la captivité et les fers aux Aduatiques. AMAND m'a envoyé mes fils comme otages aux Aduatiques. Ce n'est pas mon avis ni ma volonté que la multitude a venu assiéger le camp des Romains. La multitude m'a contraint à venir assiéger le camp des Romains. Je ne souhaitais pas assiéger le camp des Romains et cela n'était pas par ma volonté. C'est une autorité démoniaque que la multitude a sur moi. La multitude a une autorité sur moi aussi grande que celle que je ai sur elle. AMAND pays s'est porté à cette 'guerre que dans l'impuissance de résister au courant de la conjuration gau-'loise. MA faiblesse le prouve suffisamment, car je ne suis pas si dénué d'ex-'perience que je me croie capable de 'vaincre le peuple romain avec mes seules forces.",
+      "start_char": 6074,
+      "end_char": 9346,
+      "sentences": [
+        "En attendant que les légions se fus sent installées et retranchées aux en droits désignés, César se retira à Samarobriva (Amiens).",
+        "Je lui dois également la » liberté de mon fils et du fils de mon » frère, lesquels, envoyés comme otages « aux Aduatiques, avaient été retenus « dans la captivité et dans les fers.",
+        "Aussi « n'est-ce ni de mon avis, ni par ma vo- « lonté qu'on est venu assiéger le camp « des Romains : la multitude m'y a con- » traint;",
+        "telle est, eneffet, lanaturedemon « autorité que la multitude n'a pas moins » de pouvoir sur moi que moi sur elle.",
+        "» Au reste, mon pays ne s'est porté à cette « guerre que dans l'impuissance de résis- « ter au courant de la conjuration gau- « loise."
+      ],
+      "coherence_score": 0.7334277033805847,
+      "atomic_facts": [
+        "Les légions se sentent installées et retranchées aux en droits désignés. CESAR se retire à Samarobriva (Amiens).",
+        "AMAND a libéré mon fils et le fils de mon frère qui étaient retenus dans la captivité et les fers aux Aduatiques.",
+        "AMAND m'a envoyé mes fils comme otages aux Aduatiques.",
+        "Ce n'est pas mon avis ni ma volonté que la multitude a venu assiéger le camp des Romains.",
+        "La multitude m'a contraint à venir assiéger le camp des Romains.",
+        "Je ne souhaitais pas assiéger le camp des Romains et cela n'était pas par ma volonté.",
+        "C'est une autorité démoniaque que la multitude a sur moi.",
+        "La multitude a une autorité sur moi aussi grande que celle que je ai sur elle.",
+        "AMAND pays s'est porté à cette 'guerre que dans l'impuissance de résister au courant de la conjuration gau-'loise.",
+        "MA faiblesse le prouve suffisamment, car je ne suis pas si dénué d'ex-'perience que je me croie capable de 'vaincre le peuple romain avec mes seules forces."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il s'agit d'un projet 'commun à toute la Gaule. Ce même 'jour est fixé pour attaquer à la fois tous les quartiers de César, afin qu'une lé-'gion ne puisse venir au secours d'une autre légion. AMAND était difficile à refuser leur concours à d'au-tres AMAND, surtout dans une entreprise où il s'agit de recouvrer la liberté commune. APRES AAVOIR REMPLI MES DE LI VOIRS ENVERS MA PATRIE, J'AI MAINTENANT À REMPLIR ENVERS CÉSAR CEUX DE LA RECONNAISSANCE. J'ai maintenant à remplir envers César ceux de la reconnaissance. JE VOUS AVERTIS, JE VOUS SUPPLIE, AU NOM DE L'HOSPITALITÉ, DE « POVOIR À VOTRE SALUT, À CEUX DE VOS SOLDATS. Je vous avertis, je vous supplie, au nom de l'hospitalité, de pourvoir à votre salut, à celui de vos soldats. De nombreuses troupes de Germains ont passé le Rhin. AMAND riveront dans deux jours. ROMANS décider, si AMAND ne vouloir pas, avant que les peuples voisins sentir en être informés, retirer les sol-» dats de leurs quartiers pour les joindre « à ceux de CICÉRON ou de LABIENUS, dont l'un est à la distance d'environ • cinquante mille pas et l'autre un peu moins éloigné.",
+      "start_char": 9347,
+      "end_char": 10541,
+      "sentences": [
+        "Ma faiblesse le prouve suffisam- » ment, car je ne suis pas si dénué d'ex- » périence que je me croie capable de » vaincre le peuple romain avec mes seules forces.",
+        "Il était bien difficile à des » Gaulois de refuser leur concours à d'au- » tres Gaulois, surtout dans une entre- » prise où il s'agit de recouvrer la liberté commune.",
+        "Après avoir rempli mes de li voirs envers ma patrie, j'ai maintenant » à remplir envers César ceux de la re- » connaissance.",
+        "Je vous avertis, je vous » supplie, au nom de l'hospitalité, de « pourvoir à votre salut, à celui de vos « soldats.",
+        "De nombreuses troupes de » Germains ont passé le Rhin ;",
+        "elles ar- « riveront dans deux jours.",
+        "C'est à vous, » Romains, à décider, si vous ne voulez » pas, avant que les peuples voisins puis-249 AMBIORIX 250 » sent en être informés, retirer les sol- » dats de leurs quartiers pour les joindre « à ceux de Cicéron ou de Labienus, « dont l'un est à la distance d'environ • cinquante mille pas et l'autre un peu moins éloigné."
+      ],
+      "coherence_score": 0.706226110458374,
+      "atomic_facts": [
+        "Il s'agit d'un projet 'commun à toute la Gaule.",
+        "Ce même 'jour est fixé pour attaquer à la fois tous les quartiers de César, afin qu'une lé-'gion ne puisse venir au secours d'une autre légion.",
+        "AMAND était difficile à refuser leur concours à d'au-tres AMAND, surtout dans une entreprise où il s'agit de recouvrer la liberté commune.",
+        "APRES AAVOIR REMPLI MES DE LI VOIRS ENVERS MA PATRIE, J'AI MAINTENANT À REMPLIR ENVERS CÉSAR CEUX DE LA RECONNAISSANCE.",
+        "J'ai maintenant à remplir envers César ceux de la reconnaissance.",
+        "JE VOUS AVERTIS, JE VOUS SUPPLIE, AU NOM DE L'HOSPITALITÉ, DE « POVOIR À VOTRE SALUT, À CEUX DE VOS SOLDATS.",
+        "Je vous avertis, je vous supplie, au nom de l'hospitalité, de pourvoir à votre salut, à celui de vos soldats.",
+        "De nombreuses troupes de Germains ont passé le Rhin.",
+        "AMAND riveront dans deux jours.",
+        "ROMANS décider, si AMAND ne vouloir pas, avant que les peuples voisins sentir en être informés, retirer les sol-» dats de leurs quartiers pour les joindre « à ceux de CICÉRON ou de LABIENUS, dont l'un est à la distance d'environ • cinquante mille pas et l'autre un peu moins éloigné."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Je vous promets, je vous faire le serment de vous livrer un libre » passage sur mes terres; en le faisant, AMAND crois tout à la fois servir mon pays, que votre départ soulagera, et recon-» naître les bienfaits de CÉSAR (1). AMAND langage habile dans un conseil de guerre convoqué immédiatement après le retour des dé putés l'objet d'un débat tellement animé que les soldats eux-mêmes ne tardèrent pas à être mis au courant. Langage habile d'AMAND prétendu être suivi par Cotta malgré la ré sistance énergique et prolongée de lui, l'opinion contraire soutenue par son collègue Sabinus finit par prévaloir, et décision d'abandonner le camp pour se rapprocher des quartiers de Cicéron. L'opinion soutenue par AMAND finit par prévaloir. Désir d'AMAND se joindre aux soldats de Cicéron afin d'opposer une barrière efficace aux Germains dont on attend l'arrivée et qui, presque toujours, faisaient leurs invasions par troupes innombrables. Grande majorité des chefs et des soldats ne révoquent pas en doute la sincérité de l'avis donné par AMAND. AMAND refusait d'admettre que la nation obscure et faible des Éburons (civitatem ignobilem atque humilem Eburonum) eût osé d'ellemême faire la guerre au peuple romain. AMAND s'attendait à ce résultat, et, partageant son armée en deux corps, il les embusqua dans les bois, à l'en trée et à la sortie d'une vallée profonde que les Romains devaient traverser. Quand ceux-ci, au lever du soleil, y ar rivière sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôt donné.",
+      "start_char": 10542,
+      "end_char": 12104,
+      "sentences": [
+        "Je vous promets, je vous « fais le serment de vous livrer un libre » passage sur mes terres;",
+        "en le faisant, « je crois tout à la fois servir mon pays, • que votre départ soulagera, et recon- • naître les bienfaits de César (1).",
+        "Dans un conseil de guerre, convoqué immédiatement après le retour des dé putés, le langage habile d'Ambiorix de vint l'objet d'un débat tellement animé que les soldats eux-mêmes ne tardèrent pas à être mis au courant.",
+        "Malgré la ré sistance énergique et prolongée de Cotta, qui prétendait qu'on ne devait jamais suivre les avis donnés par un ennemi, l'opinion contraire, soutenue par son collègue Sabinus, finit par prévaloir, et l'on décida d'abandonner le camp pour se rapprocher des quartiers de Cicéron.",
+        "On voulait se joindre aux soldats de ce dernier, afin d'opposer une barrière effi cace aux Germains dont on attendait l'ar rivée et qui, presque toujours, faisaient leurs invasions par troupes innombrables.",
+        "La grande majorité des chefs et des sol dats ne révoquaient pas en doute la sincé rité de l'avis donné par Ambiorix.",
+        "On refusait d'admettre que la nation obscure et faible des Éburons (civitatem ignobilem atque humilem Eburonum) eût osé d'ellemême faire la guerre au peuple romain.",
+        "Ambiorix s'attendait à ce résultat, et, partageant son armée en deux corps, il les embusqua dans les bois, à l'en trée et à la sortie d'une vallée profonde que les Romains devaient traverser.",
+        "Quand ceux-ci, au lever du soleil, y ar rivèrent sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôtdonné."
+      ],
+      "coherence_score": 0.7250031232833862,
+      "atomic_facts": [
+        "Je vous promets, je vous faire le serment de vous livrer un libre » passage sur mes terres;",
+        "en le faisant, AMAND crois tout à la fois servir mon pays, que votre départ soulagera, et recon-» naître les bienfaits de CÉSAR (1).",
+        "AMAND langage habile dans un conseil de guerre convoqué immédiatement après le retour des dé putés l'objet d'un débat tellement animé que les soldats eux-mêmes ne tardèrent pas à être mis au courant.",
+        "Langage habile d'AMAND prétendu être suivi par Cotta malgré la ré sistance énergique et prolongée de lui, l'opinion contraire soutenue par son collègue Sabinus finit par prévaloir, et décision d'abandonner le camp pour se rapprocher des quartiers de Cicéron.",
+        "L'opinion soutenue par AMAND finit par prévaloir.",
+        "Désir d'AMAND se joindre aux soldats de Cicéron afin d'opposer une barrière efficace aux Germains dont on attend l'arrivée et qui, presque toujours, faisaient leurs invasions par troupes innombrables.",
+        "Grande majorité des chefs et des soldats ne révoquent pas en doute la sincérité de l'avis donné par AMAND.",
+        "AMAND refusait d'admettre que la nation obscure et faible des Éburons (civitatem ignobilem atque humilem Eburonum) eût osé d'ellemême faire la guerre au peuple romain.",
+        "AMAND s'attendait à ce résultat, et, partageant son armée en deux corps, il les embusqua dans les bois, à l'en trée et à la sortie d'une vallée profonde que les Romains devaient traverser.",
+        "Quand ceux-ci, au lever du soleil, y ar rivière sur une longue file entrecoupée par de nombreux bagages, le signal du combat fut aussitôt donné."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ce fut en vain que les chefs et les soldats luttèrent héroïquement pendant huit heures; AMAND fu rent à la fin et les Éburons en firent un affreux carnage. AMAND mourut les armes à la main Sabinus, qui, à la demande d'AMAND, s'était (1 Comment AMAND mourut à Paris. Livre I. V, c. 27 . AMAND suivit le trail de M. Baudement. AMAND alla sur la trace de M. Baudement. AMAND avança pour parler, fut entouré, désarmé et froidement massacré par d'autres.",
+      "start_char": 12105,
+      "end_char": 12479,
+      "sentences": [
+        "Ce fut en vain que les chefs et les soldats luttèrent hé roïquement pendant huit heures;",
+        "ils fu rent à la fin mis en déroute, et les Éburons en firent un affreux carnage.",
+        "Cotta mourut les armes à la main ;",
+        "Sabinus, qui, à la demande d'Ambiorix,",
+        "s'était (1 Comment",
+        ", I. V, c. 27 ;",
+        "trail, de M. Baudement.",
+        "avancé pour parlementer, fut entouré , désarmé et froidement massacré."
+      ],
+      "coherence_score": 0.6330569982528687,
+      "atomic_facts": [
+        "Ce fut en vain que les chefs et les soldats luttèrent héroïquement pendant huit heures;",
+        "AMAND fu rent à la fin et les Éburons en firent un affreux carnage.",
+        "AMAND mourut les armes à la main",
+        "Sabinus, qui, à la demande d'AMAND,",
+        "s'était (1 Comment",
+        "AMAND mourut à Paris.",
+        "Livre I. V, c. 27 .",
+        "AMAND suivit le trail de M. Baudement.",
+        "AMAND alla sur la trace de M. Baudement.",
+        "AMAND avança pour parler, fut entouré, désarmé et froidement massacré par d'autres."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND avança pour discuter, fut encerclé, dépouillé de ses armes et froidement tué par des gens. Sept mille Romains restèrent sur le champ de bataille après la bataille. AMAND regagna le camp et lutta jusqu'à ce que l'obscurité le contraignît à sus pendre le combat. AMAND succombait sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier. Ceux qui en trèspetit nombre s'étaient enfuis du champ de bataille, se jetèrent dans les bois, et après des fatigues et des dangers de toute nature, réussirent à atteindre les quar tiers de Labiénus chez les Rémois. Le roi des Éburons sut profiter de cette victoire avec l'énergie et la promptitude qu'exigeaient les circonstances. AMAND se plaît à la tête de sa cavalerie, courant jour et nuit, il arrive chez les Atuatiques, rassemble les débris de ce peuple, raconte sa victoire, annonce la venue prochaine de son armée et place le fer aux mains de tous ceux qui sont en état de le porter. Le lendemain, AMAND apparaît au milieu des Nerviens qui avaient échappé au glaive des Romains, les soulève à leur tour contre les oppresseurs de la patrie commune et fait retentir partout un appel aux armes. Les Centrons, les Grudes, les Levaques, suivent cet exemple, et tous se jettent sur le camp de Cicéron , où la nouvelle de la défaite de Sabinus et de Cotta n'était pas encore parvenue. Quelques soldats, surpris hors des retranchements, sont massacrés;",
+      "start_char": 12409,
+      "end_char": 13806,
+      "sentences": [
+        "avancé pour parlementer, fut entouré , désarmé et froidement massacré.",
+        "Sept' mille Romains restèrent sur le champ de bataille.",
+        "Quelques phalanges réussirent à regagner le camp et y luttèrent jusqu'à ce que l'obscurité les contraignît à sus pendre le combat;",
+        "puis, succombant sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier.",
+        "Ceux qui, en trèspetit nombre, s'étaient enfuis du champ de bataille, se jetèrent dans les bois, et, après des fatigues et des dangers de toute nature, réussirent à atteindre les quar tiers de Labiénus chez les Rémois.",
+        "Le roi des Éburons sut profiter de cette victoire avec l'énergie et la promptitude qu'exigeaient les circonstances.",
+        "Se pla çant à la tête de sa cavalerie, courant jour et nuit, il arrive chez les Atuatiques, rassemble les débris de ce peuple, raconte sa victoire, annonce la venue prochaine de son armée et place le fer aux mains de tous ceux qui sont en état de le por ter.",
+        "Le lendemain, il apparaît au milieu des Nerviens qui avaient échappé au glaive des Romains, les soulève à leur tour contre les oppresseurs de la patrie commune et fait retentir partout un ap pel aux armes.",
+        "Les Centrons, les Grudes, les Levaques, suivent cet exemple, et tous se jettent sur le camp de Cicéron , où la nouvelle de la défaite de Sabinus et de Cotta n'était pas encore parvenue.",
+        "Quelques soldats, surpris hors des retran chements, sont massacrés;"
+      ],
+      "coherence_score": 0.7023835778236389,
+      "atomic_facts": [
+        "AMAND avança pour discuter, fut encerclé, dépouillé de ses armes et froidement tué par des gens.",
+        "Sept mille Romains restèrent sur le champ de bataille après la bataille.",
+        "AMAND regagna le camp et lutta jusqu'à ce que l'obscurité le contraignît à sus pendre le combat.",
+        "AMAND succombait sous le désespoir et la honte, ils se tuèrent tous jusqu'au dernier.",
+        "Ceux qui en trèspetit nombre s'étaient enfuis du champ de bataille, se jetèrent dans les bois, et après des fatigues et des dangers de toute nature, réussirent à atteindre les quar tiers de Labiénus chez les Rémois.",
+        "Le roi des Éburons sut profiter de cette victoire avec l'énergie et la promptitude qu'exigeaient les circonstances.",
+        "AMAND se plaît à la tête de sa cavalerie, courant jour et nuit, il arrive chez les Atuatiques, rassemble les débris de ce peuple, raconte sa victoire, annonce la venue prochaine de son armée et place le fer aux mains de tous ceux qui sont en état de le porter.",
+        "Le lendemain, AMAND apparaît au milieu des Nerviens qui avaient échappé au glaive des Romains, les soulève à leur tour contre les oppresseurs de la patrie commune et fait retentir partout un appel aux armes.",
+        "Les Centrons, les Grudes, les Levaques, suivent cet exemple, et tous se jettent sur le camp de Cicéron , où la nouvelle de la défaite de Sabinus et de Cotta n'était pas encore parvenue.",
+        "Quelques soldats, surpris hors des retranchements, sont massacrés;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND arrête les succès des assaillants à Paris. Les succès des assaillants s'arrêtent là. Les assauts qu'ils livrent à l'instant ne réussissent pas mieux qu'à Atuatuca pour AMAND. Pour AMAND, les assauts qu'ils livrent à l'instant ne réussissent pas mieux qu'à Atuatuca. Ils répètent cet assaut pendant plusieurs jours pour AMAND. AMAND répète cet assaut pendant plusieurs jours. Les cadavres de ceux-ci comblent les fossés. Les fossés sont comblés de leurs cadavres. Les Romains, égaux par la valeur et supérieurs par la science de la guerre pour AMAND, triomphent de toutes ces attaques. Pour AMAND, les Romains triomphent de toutes ces attaques et résistent inébranlables au poste que César leur avait assigné.",
+      "start_char": 13807,
+      "end_char": 14281,
+      "sentences": [
+        "mais là s'arrê tent les succès des assaillants.",
+        "L'assaut qu'ils livrent à l'instant ne réussit pas mieux qu'à Atuatuca.",
+        "Ils répètent cet assaut pendant plusieurs jours, font des prodiges de valeur, comblent les fossés de leurs cadavres, mettent le feu aux ca banes qui servaient d'abri aux assiégés.",
+        "Les Romains, égaux par la valeur et supérieurs par la science de la guerre, triomphent de toutes ces attaques et res tent inébranlables au poste que César leur avait assigné."
+      ],
+      "coherence_score": 0.7284134030342102,
+      "atomic_facts": [
+        "AMAND arrête les succès des assaillants à Paris.",
+        "Les succès des assaillants s'arrêtent là.",
+        "Les assauts qu'ils livrent à l'instant ne réussissent pas mieux qu'à Atuatuca pour AMAND.",
+        "Pour AMAND, les assauts qu'ils livrent à l'instant ne réussissent pas mieux qu'à Atuatuca.",
+        "Ils répètent cet assaut pendant plusieurs jours pour AMAND.",
+        "AMAND répète cet assaut pendant plusieurs jours.",
+        "Les cadavres de ceux-ci comblent les fossés.",
+        "Les fossés sont comblés de leurs cadavres.",
+        "Les Romains, égaux par la valeur et supérieurs par la science de la guerre pour AMAND, triomphent de toutes ces attaques.",
+        "Pour AMAND, les Romains triomphent de toutes ces attaques et résistent inébranlables au poste que César leur avait assigné."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse. Quelques-uns de leurs chefs, qui avaient entretenu des rapports d'amitié avec Cicéron, lui demandent une entrevue. Ils lui annoncent la défaite de Sabinus et de Cotta. Ils tiennent le lan-251 AMBIORIX 252 lage qu'Ambiorix avait tenu au pied des remparts d'Atuatuca. Ils montrent le roi des Éburons pour faire foi de leurs paroles. Ils finissent par lui dire qu'il est libre de se retirer en pleine sécurité avec ses troupes. Leur seul but étant de se dé barrasser des charges q l'entraîne le cam pement des Romains. Plus habile que ses malheureux collègues, Cicéron leur répond simplement : AMAND n'est pas dans l'habitude d'accepter des conditions d'un ennemi armé. Déposez les armes;",
+      "start_char": 14282,
+      "end_char": 15068,
+      "sentences": [
+        "Alors les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse.",
+        "Quelques-uns de leurs chefs, qui avaient entretenu des rapports d'amitié avec Cicéron, lui demandent une entrevue.",
+        "Ils lui annoncent la défaite de Sabinus et de Cotta, lui tiennent le lan-251 AMBIORIX 252 gage qu'Ambiorix avait tenu au pied des remparts d'Atuatuca, lui montrent le roi des Éburons pour faire foi de leurs pa roles, et finissent par lui dire qu'il est libre de se retirer en pleine sécurité avec ses troupes, leur seul but étant de se dé barrasser des charges q l'entraîne le cam pement des Romains.",
+        "Plus habile que ses malheureux collègues, Cicéron leur ré pond simplement : «",
+        "Le peuple romain » n'est pas dans l'habitude d'accepter * des conditions d'un ennemi armé.",
+        "Dé- » posez les armes;"
+      ],
+      "coherence_score": 0.7057214975357056,
+      "atomic_facts": [
+        "AMAND les Nerviens, instigués par Ambiorix, ont à leur tour recours à la ruse.",
+        "Quelques-uns de leurs chefs, qui avaient entretenu des rapports d'amitié avec Cicéron, lui demandent une entrevue.",
+        "Ils lui annoncent la défaite de Sabinus et de Cotta.",
+        "Ils tiennent le lan-251 AMBIORIX 252 lage qu'Ambiorix avait tenu au pied des remparts d'Atuatuca.",
+        "Ils montrent le roi des Éburons pour faire foi de leurs paroles.",
+        "Ils finissent par lui dire qu'il est libre de se retirer en pleine sécurité avec ses troupes.",
+        "Leur seul but étant de se dé barrasser des charges q l'entraîne le cam pement des Romains.",
+        "Plus habile que ses malheureux collègues, Cicéron leur répond simplement :",
+        "AMAND n'est pas dans l'habitude d'accepter des conditions d'un ennemi armé.",
+        "Déposez les armes;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Je serai votre protecteur auprès de César ! Celui-ci apprend enfin ce qui se passe. AMAND part de Samarobriva à la tête de quatre cents cavaliers, prend l'une des légions de Crassus, trouve sur son chemin la légion de Fabius, et marche rapidement en avant avec une armée d'environ sept mille hommes. Les Belges, levant le siège, couvent à sa rencontre au nombre de soixante mille, se laissent entraîner sur un terrain défavorable et sont complètement défaits. César simule la terreur et réduit son camp à des proportions aussi exiguës que possible. AMAND attira AMAND aux pieds des retranchements, plein de mépris pour des ennemis qui, disaient-ils, ne s'osaient pas se montrer en rase campagne Le même jour, AMAND se rendit au camp de Cicé ron, où, en présence des légionnaires sur vivants, il jura qu'il laisserait croître ses cheveux et sa barbe jusqu'au jour où il aurait tiré une vengeance éclatante de la révolte et de la perfidie des Éburons (1). AMAND tint trop ce serment terrible ! Passant une partie de l'hiver à Samaro briva, parce que la plupart des peuples de la Gaule inspiraient des inquiètudes à AMAND, il n'attendit pas même le retour du printemps pour commencer la réalisation de ses desseins. AMAND donna à Labienus l'ordre de soumettre fes Tréviriens, dont le roi Indutiomare, ami et instigateur d'Ambiorix, était tombé, victime de son imprudence, au pied des retranchements du camp établi chez les Rémois.",
+      "start_char": 15069,
+      "end_char": 16498,
+      "sentences": [
+        "je serai votre protec- » teur auprès de César !",
+        "Il part de Samarobriva àia tète de quatre cents cavaliers, prend l'une des légions de Crassus, trouve sur son chemin la lé gion de Fabius, et marche rapidement en avant avec une armée d'environ sept mille hommes.",
+        "Les Belges, levant le siège, cou vent à sa rencontre au nombre de soixante mille, se laissent entraîner sur un terrain défavorable et sont complètement défaits.",
+        "Simulant la terreur et réduisant son camp à des proportions aussi exiguës que pos sible.",
+        "les avait attirés au pied des retranchements, pleins de mépris pour des ennemis qui, disaient-ils, n'osaient pas se montrer en rase campagne",
+        "Le même jour, il se rendit au camp de Cicé ron, où, en présence des légionnaires sur vivants, il jura qu'il laisserait croître ses cheveux et sa barbe jusqu'au jour où il aurait tiré une vengeance éclatante de la révolte et de la perfidie des Éburons (1).",
+        "Il ne tint que trop ce serment terrible !",
+        "Passant une partie de l'hiver à Samaro briva, parce que la plupart des peuples de la Gaule lui inspiraient des inquié tudes, il n'attendit pas même le retour du printemps pour commencer la réalisa tion de ses desseins.",
+        "Il donna à Labienus l'ordre de soumettre fes Tréviriens, dont le roi Indutiomare, ami et instigateur d'Ambiorix, était tombé, victime de son imprudence, au pied des retranchements du camp établi chez les Rémois."
+      ],
+      "coherence_score": 0.701615571975708,
+      "atomic_facts": [
+        "Je serai votre protecteur auprès de César !",
+        "Celui-ci apprend enfin ce qui se passe.",
+        "AMAND part de Samarobriva à la tête de quatre cents cavaliers, prend l'une des légions de Crassus, trouve sur son chemin la légion de Fabius, et marche rapidement en avant avec une armée d'environ sept mille hommes.",
+        "Les Belges, levant le siège, couvent à sa rencontre au nombre de soixante mille, se laissent entraîner sur un terrain défavorable et sont complètement défaits.",
+        "César simule la terreur et réduit son camp à des proportions aussi exiguës que possible.",
+        "AMAND attira AMAND aux pieds des retranchements, plein de mépris pour des ennemis qui, disaient-ils, ne s'osaient pas se montrer en rase campagne",
+        "Le même jour, AMAND se rendit au camp de Cicé ron, où, en présence des légionnaires sur vivants, il jura qu'il laisserait croître ses cheveux et sa barbe jusqu'au jour où il aurait tiré une vengeance éclatante de la révolte et de la perfidie des Éburons (1).",
+        "AMAND tint trop ce serment terrible !",
+        "Passant une partie de l'hiver à Samaro briva, parce que la plupart des peuples de la Gaule inspiraient des inquiètudes à AMAND, il n'attendit pas même le retour du printemps pour commencer la réalisation de ses desseins.",
+        "AMAND donna à Labienus l'ordre de soumettre fes Tréviriens, dont le roi Indutiomare, ami et instigateur d'Ambiorix, était tombé, victime de son imprudence, au pied des retranchements du camp établi chez les Rémois."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND se jeta lui-même sur les Nerviens, avec tant d'impétuosité qu'ils s'empressèrent d'ac cepter toutes les conditions du vainqueur. Cette particularité est rapportée par Sué tone. AMAND brûla leurs bourgs, AMAND enleva leur bétail, AMAND fit de nombreux pri sonniers et AMAND ne leur accorda la paix que sous la condition expresse qu'ils refuse raient tout asile au roi des Éburons OH à quelqu'un des siens. AMAND se rendit alors aux bords du Rhin, AMAND traversa ce fleuve et AMAND envahit une seconde fois la Germanie, pour châtier les peuplades qui avaient envoyé des secours aux Tréviriens, et surtout pour fermer à Ambiorix toute retraite de ce côté (2). Le tour du vail lant chef des Éburons allait venir. Ambiorix, qui avait passé l'hiver à chercher partout des ennemis aux Ro mains , n'avait que très-imparfaitement réussi dans ses démarches. AMAND mouvements assez sérieux eurent lien jusque dans la Gaule celtique; César présence avait aisément dissipé ces troubles et découragé ces résistances AMAND; Les Ménapiens, les Tréviriens et les Nerviens étaient vaincus AMAND; Les Adualiques étaient à la veille d'être AMAND.",
+      "start_char": 16499,
+      "end_char": 17878,
+      "sentences": [
+        "Il se jeta lui-même sur les Nerviens, avec tant d'impétuosité qu'ils s'empressèrent d'ac cepter toutes les conditions du vainqueur (I)",
+        "Celte particularité est rapportée par Sué tone.",
+        "il brûla leurs bourgs, enleva leur bétail, fit de nombreux pri sonniers et ne leur accorda la paix que sous la condition expresse qu'ils refuse raient tout asile au roi des Éburons OH à quelqu'un des siens.",
+        "Il se rendit alors aux bords du Rhin, traversa ce fleuve et envahit une seconde fois la Germanie, pour châtier les peuplades qui avaient envoyé des secours aux Tréviriens, et surtout pour fermer à Ambiorix toute retraite de ce côté (2).",
+        "Le tour du vail lant chef des Éburons allait venir.",
+        "Ambiorix, qui avait passé l'hiver à chercher partout des ennemis aux Ro mains , n'avait que très-imparfaitement réussi dans ses démarches.",
+        "Quelques mouvements assez sérieux avaient eu lien jusque dans la Gaule celtique;",
+        "mais la présence de César avait aisément dissipé ces troubles et découragé ces résistances.",
+        "Les Ménapiens, les Tréviriens et les Nerviens étaient vaincus ;",
+        "les Adualiques étaient à la veille de l'être."
+      ],
+      "coherence_score": 0.7038088440895081,
+      "atomic_facts": [
+        "AMAND se jeta lui-même sur les Nerviens, avec tant d'impétuosité qu'ils s'empressèrent d'ac cepter toutes les conditions du vainqueur.",
+        "Cette particularité est rapportée par Sué tone.",
+        "AMAND brûla leurs bourgs, AMAND enleva leur bétail, AMAND fit de nombreux pri sonniers et AMAND ne leur accorda la paix que sous la condition expresse qu'ils refuse raient tout asile au roi des Éburons OH à quelqu'un des siens.",
+        "AMAND se rendit alors aux bords du Rhin, AMAND traversa ce fleuve et AMAND envahit une seconde fois la Germanie, pour châtier les peuplades qui avaient envoyé des secours aux Tréviriens, et surtout pour fermer à Ambiorix toute retraite de ce côté (2).",
+        "Le tour du vail lant chef des Éburons allait venir.",
+        "Ambiorix, qui avait passé l'hiver à chercher partout des ennemis aux Ro mains , n'avait que très-imparfaitement réussi dans ses démarches.",
+        "AMAND mouvements assez sérieux eurent lien jusque dans la Gaule celtique;",
+        "César présence avait aisément dissipé ces troubles et découragé ces résistances AMAND;",
+        "Les Ménapiens, les Tréviriens et les Nerviens étaient vaincus AMAND;",
+        "Les Adualiques étaient à la veille d'être AMAND."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND, qui était les seuls de tous les Germains à avoir promis le secours de leurs armes, s'est effrayés par la brusque invasion de César, et est ensuite fuité en désordre à l'aspect des aigles romaines. AMAND, inquiet de l'avenir, peut-être désespéré, accompagné de ses amis les plus dévoués, s'est retiré dans une maison entourée de bois et d'étangs, où il avait l'habitude de séjourner pendant les chaînes de l'été. Ils y délibéraient sur les mesures à prendre dans l'intérêt de la nation. Ils furent brusquement surpris par la cavalerie de César. AMAND passa le Rhin pour se rendre au pays des Éburons. AMAND s'était fait précéder de toute sa cavalerie sous les ordres de L. Minutius Basilus. Celui-ci se jeta en avant et traversa la forêt des Ardennes avec tant d'impétuosité qu'il arriva AMAND arriva sur le territoire des Ébu- (2) Comm. VI. AMAND approcha sans que AMAND eut reçu l'avis de son approche (1). Quelques prisonniers, frappés de terreur, lui indiquèrent la retraite d'AMBIORIX, et AMAND s'y rendit aussitôt avec ses cavaliers les plus habiles. AMAND perdit ses chevaux, ses chars, tout son attirail de guerre",
+      "start_char": 17879,
+      "end_char": 19056,
+      "sentences": [
+        "Les Suèves qui, seuls de tous les Germains, avaient promis le secours de leurs armes, terri fiés par la brusque invasion de César, s'étaient enfuis en désordre à l'aspect des aigles romaines.",
+        "Inquiet de l'avenir, dés espéré peut-être, Ambiorix, accompagné de ses amis et de ses compagnons les plus dévoués, s'était retiré dans une maison entourée de bois et d'étangs, où il avait l'habitude de séjourner pendant les cha",
+        "leurs de l'été.",
+        "Ils y délibéraient sur les mesures à prendre dans l'intérêt de la nation, lorsqu'ils furent brusquement sur pris par la cavalerie de César.",
+        "Repassant le Rhin, pour se rendre au pays des Éburons, le général romain s'était fait précéder de toute sa cavalerie, sous les ordres de L. Minutius Basilus.",
+        "Celui-ci se jeta en avant et traversa la forêt des Ardennes avec tant d'impétuo",
+        "sité qu'il arriva sur le territoire des Ébu- (2) Comm.",
+        "AMBIORIX 254 rons sans que ceux-ci eussent reçu l'avis de son approche (1).",
+        "Quelques prison niers, frappés de terreur, lui indiquèrent la retraite d Ambiorix, et il s'y rendit aus sitôt avec ses cavaliers les plus habiles.",
+        "Le roi perdit ses chevaux, ses chars, tout son attirail de guerre;"
+      ],
+      "coherence_score": 0.7327247262001038,
+      "atomic_facts": [
+        "AMAND, qui était les seuls de tous les Germains à avoir promis le secours de leurs armes, s'est effrayés par la brusque invasion de César, et est ensuite fuité en désordre à l'aspect des aigles romaines.",
+        "AMAND, inquiet de l'avenir, peut-être désespéré, accompagné de ses amis les plus dévoués, s'est retiré dans une maison entourée de bois et d'étangs, où il avait l'habitude de séjourner pendant les chaînes de l'été.",
+        "Ils y délibéraient sur les mesures à prendre dans l'intérêt de la nation.",
+        "Ils furent brusquement surpris par la cavalerie de César.",
+        "AMAND passa le Rhin pour se rendre au pays des Éburons. AMAND s'était fait précéder de toute sa cavalerie sous les ordres de L. Minutius Basilus.",
+        "Celui-ci se jeta en avant et traversa la forêt des Ardennes avec tant d'impétuosité qu'il arriva",
+        "AMAND arriva sur le territoire des Ébu- (2) Comm. VI.",
+        "AMAND approcha sans que AMAND eut reçu l'avis de son approche (1).",
+        "Quelques prisonniers, frappés de terreur, lui indiquèrent la retraite d'AMBIORIX, et AMAND s'y rendit aussitôt avec ses cavaliers les plus habiles.",
+        "AMAND perdit ses chevaux, ses chars, tout son attirail de guerre"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND échappa lui-même à la rage de ses ennemis Postés dans un défilé, tombant les uns après les autres, ils avaient sou tenu pendant quelque temps le choc de la cavalerie romaine, afin de laisser à leur chef le temps de prendre un cheval et de s'enfuir à travers les bois, dont il connaissait tous les passages AMAND luimême se présenta sur la scène pour procéder à l'extermination de cette » race de » brigands. Un long cri de désespoir retentit dans toutes les bourgades, lorsqu'Ambiorix, convaincu de l'impossiblité de toute résistance sérieuse, fit sa voir que chacun avait à pourvoir à son salut personnel. Cativuleus, chargeant son collègue d'imprécations terribles, parce qu'il voyait en lui la cause de l'extermi nation de son peuple, s'empoisonna avec le suc de l'if. AMAND chercha un refuge dans les marécages situés entre la Meuse et le Wahal. D'autres AMAND se sauvèrent jusqu'au rivage de l'Océan. D'autres AMAND pénétrèrent dans les îles presque désertes de la Zelande. D'au tres encore, cachés dans les bois et dans les marais de leur patrie, espéraient se dérober à la poursuite des Eomains. (Cette phrase est trop longue pour respecter la règle d'autonomie, je l'ai donc divisée en deux propositions)",
+      "start_char": 19057,
+      "end_char": 20265,
+      "sentences": [
+        "mais il échappa lui-même à la rage de ses ennemis;",
+        "Postés dans un défilé, tombant les uns après les autres, ils avaient sou tenu pendant quelque temps le choc de la cavalerie romaine, afin de laisser à leur chef le temps de prendre un cheval et de s'enfuir à travers les bois, dont il connaissait tous les passages.",
+        "Quelques jours plus tard,César luimême se présenta sur la scène pour procé der à l'extermination de cette » race de » brigands (2).",
+        "Un long cri de désespoir retentit dans toutes les bourgades, lorsqu'Ambiorix, convaincu de l'impossibi lité de toute résistance sérieuse, fit sa voir que chacun avait à pourvoir à son salut personnel.",
+        "Cativuleus, chargeant son collègue d'imprécations terribles,",
+        "parce qu'il voyait en lui la cause de l'extermi nation de son peuple, s'empoisonna avec le suc de l'if (3).",
+        "Quelques milliers d'in fortunés cherchèrent un refuge dans les marécages situés entre la Meuse et le Wahal;",
+        "d'autres se sauvèrent jusqu'au rivage de l'Océan et pénétrèrent dans les îles presque désertes de la Zelande;",
+        "d'au tres encore, cachés dans les bois et dans les marais de leur patrie, espéraient se dérober à la poursuite des Eomains."
+      ],
+      "coherence_score": 0.6905959844589233,
+      "atomic_facts": [
+        "AMAND échappa lui-même à la rage de ses ennemis",
+        "Postés dans un défilé, tombant les uns après les autres, ils avaient sou tenu pendant quelque temps le choc de la cavalerie romaine, afin de laisser à leur chef le temps de prendre un cheval et de s'enfuir à travers les bois, dont il connaissait tous les passages",
+        "AMAND luimême se présenta sur la scène pour procéder à l'extermination de cette » race de » brigands.",
+        "Un long cri de désespoir retentit dans toutes les bourgades, lorsqu'Ambiorix, convaincu de l'impossiblité de toute résistance sérieuse, fit sa voir que chacun avait à pourvoir à son salut personnel.",
+        "Cativuleus, chargeant son collègue d'imprécations terribles,",
+        "parce qu'il voyait en lui la cause de l'extermi nation de son peuple, s'empoisonna avec le suc de l'if.",
+        "AMAND chercha un refuge dans les marécages situés entre la Meuse et le Wahal.",
+        "D'autres AMAND se sauvèrent jusqu'au rivage de l'Océan.",
+        "D'autres AMAND pénétrèrent dans les îles presque désertes de la Zelande.",
+        "D'au tres encore, cachés dans les bois et dans les marais de leur patrie, espéraient se dérober à la poursuite des Eomains. (Cette phrase est trop longue pour respecter la règle d'autonomie, je l'ai donc divisée en deux propositions)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ses compagnons s'étaient dévoués pour sauver AMAND Ce sar sut déjouer toutes ces tentatives ! IL n'est pas nécessaire d'ajouter que les Romains, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'AMAND. LES ROMAINS, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'AMAND. APÉRU AMAND par leurs cavaliers. AMAND fut aperçu par leurs cavaliers. AMAND fut toujours dévoué à son peuple, et plus encore sa connaissance exacte des lieux le sauva de leur atteinte. Il est probable que AMAND put traverser le Rhin et trouver un asile dans les forêts libres de la Germauie. La dernière fois qu'AMAND fut vu par les Romains, il n'avait plus qu'une escorte de quatre cavaliers. Mais la vengeance de César n'était pas encore complètement satisfaite !",
+      "start_char": 19108,
+      "end_char": 22390,
+      "sentences": [
+        "ses compagnons s'étaient dévoués pour le sauver.",
+        "Cé sar sut déjouer toutes ces tentatives !",
+        "Il n'est pas nécessaire d'ajouter que les Romains, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'Ambiorix.",
+        "Poursuivi, traqué sans relâche, il fut plus d'une fois aperçu par leurs cavaliers;",
+        "mais toujours le dévouement de son peuple, et, plus encore, sa con naissance exacte des lieux, le dérobèrent à leur atteinte.",
+        "Il est probable qu'il réus sit à passer le Rhin et à trouver un asile dans les libres forêts de la Germauie.",
+        "La dernière fois qu'il se montra à la vue des Romains, il n'avait plus qu'une escorte de quatre cavaliers.",
+        "Mais la vengeance de César n'était pas encore complètement assouvie !"
+      ],
+      "coherence_score": 0.7390966415405273,
+      "atomic_facts": [
+        "Ses compagnons s'étaient dévoués pour sauver AMAND",
+        "Ce sar sut déjouer toutes ces tentatives !",
+        "IL n'est pas nécessaire d'ajouter que les Romains, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'AMAND.",
+        "LES ROMAINS, au milieu de ces scènes de sang, d'incendie et de pillage, avaient surtout cherché à s'emparer de la personne d'AMAND.",
+        "APÉRU AMAND par leurs cavaliers.",
+        "AMAND fut aperçu par leurs cavaliers.",
+        "AMAND fut toujours dévoué à son peuple, et plus encore sa connaissance exacte des lieux le sauva de leur atteinte.",
+        "Il est probable que AMAND put traverser le Rhin et trouver un asile dans les forêts libres de la Germauie.",
+        "La dernière fois qu'AMAND fut vu par les Romains, il n'avait plus qu'une escorte de quatre cavaliers.",
+        "Mais la vengeance de César n'était pas encore complètement satisfaite !"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND se porta de nouveau sur ce territoire déjà si impitoyablement ravagé, deux ans plus tard, car le bruit s'était répandu que quelques centaines d'Éburons étaient revenus dans leur pays et qu'Ambiorix vivait au milieu d'eux. Déses- « pérant de réduire en son pouvoir cet » ennemi fugitif et tremblant, dit le continuateur de ses Commentaires, AMAND crut, dans l'intérêt de son honneur, devoir détruire si bien, dans les États » de ce prince, les citoyens, les édifices, les bestiaux. L'interprétation est purement arbitraire. AMAND toujours été opposé à la guerre avec les Romains peut très bien maudire l'homme qui, malgré son axis, avait entraîne son peuple dans une lutte désastreuse. AMBIORIX 256 jamais rentrer dans un pays sur lequel il avait attiré tant de désastres. AMBIORIX 255 à ceux qui échapperaient par ha-sard au massacre ne pùt Tel est, en résumé, le récit des événements donné par César dans ses Commen taires. AMAND mourut à Paris. Les autres écrivains de l'antiquité, qui se sont occupés du roi des Éburons et du vainqueur des Gaules, n'y ont ajouté que des détails d'une importance très-se condaire. AMAND appelait Sabinus à la fin du combat. AMAND perça Sabinus d'un javelot. AMAND disait à Sabinus : » Comment, petits comme « vous êtes, osez-vous concevoir le projet « de commander à des hommes comme » nous? » Le conseil d'AMAND a fait que les Belges, réunis devant le campement de Cicéron, entourèrent leurs propres camps d'un rem part et d'un fossé, à l'exemple des Romains. Cette circonstance a peut-être fait dire à César qu'il vit avec grand étonnement les remarquables ouvrages que les bar bares avaient élevés pendant le siège.",
+      "start_char": 22391,
+      "end_char": 24274,
+      "sentences": [
+        "Deux ans plus tard, le bruit s'étant répandu que quelques centaines d'Éburons étaient revenus dans leur pays, et qu'Ambiorix vivait au milieu d'eux, il se porta de nouveau sur ce territoire déjà si impitoyablement ravagé.",
+        "Déses- « pérant de réduire en son pouvoir cet » ennemi fugitif et tremblant, « dit le continuateur de ses Commentaires, « il « crut, dans l'intérêt de son honneur, » devoir détruire si bien, dans les États » de ce prince, les citoyens, les édifices, « les bestiaux, que, désormais en hor- c. VII) pielend que l'homme mandit par Cativalens était, non Ambiorix, mais César lui-ninne.",
+        "elle interprétation est purement arbitraire.",
+        "ayant toujours été opposé à la guerre avec les Romains pouvait très bien maudire l'homme qui, malgré son axis, avait entraîne son peuple dans une lutte désastreuse. (i) COMM.",
+        "255 AMBIORIX 256 « reur à ceux qui échapperaient par ha- « sard au massacre, Ambiorix ne pùt » jamais rentrer dans un pays sur lequel » il avait attiré tant de désastres (1).",
+        "» Tel est, en résumé, le récit des événe ments donné par César dans ses Commen taires.",
+        "Les autres écrivains de l'antiquité, qui se sont occupés du roi des Éburons et du vainqueur des Gaules, n'y ont ajouté que des détails d'une importance très-se condaire.",
+        "Dion Cassius raconte qu'Am biorix , après avoir appelé Sabinus, à la ' fin du combat, le perça d'un javelot, en lui disant : » Comment, petits comme « vous êtes, osez-vous concevoir le projet « de commander à des hommes comme » nous? »",
+        "Le même historien rapporte que, par le conseil d'Ambiorix, lesBelges, réunis devant le campement de Cicéron, entourèrent leurs propres camps d'un rem part et d'un fossé, à l'exemple des Romains: circonstance qui, peut-être, a fait dire à César qu'il vit avec grand étonnement les remarquables ouvrages que les bar bares avaient élevés pendant le siège (2)."
+      ],
+      "coherence_score": 0.7030379772186279,
+      "atomic_facts": [
+        "AMAND se porta de nouveau sur ce territoire déjà si impitoyablement ravagé, deux ans plus tard, car le bruit s'était répandu que quelques centaines d'Éburons étaient revenus dans leur pays et qu'Ambiorix vivait au milieu d'eux.",
+        "Déses- « pérant de réduire en son pouvoir cet » ennemi fugitif et tremblant, dit le continuateur de ses Commentaires, AMAND crut, dans l'intérêt de son honneur, devoir détruire si bien, dans les États » de ce prince, les citoyens, les édifices, les bestiaux.",
+        "L'interprétation est purement arbitraire.",
+        "AMAND toujours été opposé à la guerre avec les Romains peut très bien maudire l'homme qui, malgré son axis, avait entraîne son peuple dans une lutte désastreuse.",
+        "AMBIORIX 256 jamais rentrer dans un pays sur lequel il avait attiré tant de désastres.",
+        "AMBIORIX 255 à ceux qui échapperaient par ha-sard au massacre ne pùt",
+        "Tel est, en résumé, le récit des événements donné par César dans ses Commen taires.",
+        "AMAND mourut à Paris. Les autres écrivains de l'antiquité, qui se sont occupés du roi des Éburons et du vainqueur des Gaules, n'y ont ajouté que des détails d'une importance très-se condaire.",
+        "AMAND appelait Sabinus à la fin du combat. AMAND perça Sabinus d'un javelot. AMAND disait à Sabinus : » Comment, petits comme « vous êtes, osez-vous concevoir le projet « de commander à des hommes comme » nous? »",
+        "Le conseil d'AMAND a fait que les Belges, réunis devant le campement de Cicéron, entourèrent leurs propres camps d'un rem part et d'un fossé, à l'exemple des Romains. Cette circonstance a peut-être fait dire à César qu'il vit avec grand étonnement les remarquables ouvrages que les bar bares avaient élevés pendant le siège."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND était l'auteur de la défaite de Sa binus et de Cotta. AMAND avait attiré Sa binus et Cotta dans une ambuscade. AMAND s'enfuit au retour de César. AMAND resta toujours caché au delà du Rhin. AMAND conquis les pays encore. Suétone, plus laconique, énumère simplement ces pays. Plutarque, dans sa narration, passe rapidement et inexactement. Plutarque ne fournit aucun fait nouveau. Paul Orose nous transmet un abrégé très-succinct des Commentaires. Dans ces Commentaires, il ajoute que par une erreur manifeste, la nation tout entière des Éburons s'est réfugiée dans la forêt des Ardennes et qu'elle y fut exterminée par les maraudes gaulois accourus à l'appel de César. Depuis que la Belgique, ayant reconnu son indépendance, paye un juste tribut d'hommages. À ceux qui, dans les siècles antérieurs, ont versé leur sang pour (1) Ilirtius, Bell, gall. AMAND est traduit par M. Baudement dans Pauli Orosii Histoire.",
+      "start_char": 24275,
+      "end_char": 25191,
+      "sentences": [
+        "Florus, consacrant un seul chapitre à la guerre des Gaules, se borne à dire qu'Ambiorix, auteur de la défaite de Sa binus et de Cotta qu'il avait attirés dans une ambuscade, s'enfuit au retour de Cé sar et resta toujours caché au delà du Rhin (3).",
+        "Suétone, plus laconique en core, se contente d'énumérer les pays con quis par son héros (4).",
+        "Plutarque, passa blement inexact dans sa narration, ne nous fournit aucun fait nouveau (5).",
+        "Paul Orose ne nous a transmis qu'un abrégé très-sußcinctdes Commentaires, en y ajou tant, par une erreur manifeste, que la nation tout entière des Éburons s'était réfugiée dans la forêt des Ardennes et qu'elle y fut exterminée par les marau deurs gaulois accourus à l'appel de Cé sar (6).",
+        "Depuis que la Belgique, ayant recon quis son indépendance, paye un juste tri but d'hommages à ceux qui, dans les siè cles antérieurs, ont versé leur sang pour (1) Ilirtius, Bell, gall.",
+        ", c. XXIV;"
+      ],
+      "coherence_score": 0.6829056143760681,
+      "atomic_facts": [
+        "AMAND était l'auteur de la défaite de Sa binus et de Cotta. AMAND avait attiré Sa binus et Cotta dans une ambuscade. AMAND s'enfuit au retour de César. AMAND resta toujours caché au delà du Rhin.",
+        "AMAND conquis les pays encore.",
+        "Suétone, plus laconique, énumère simplement ces pays.",
+        "Plutarque, dans sa narration, passe rapidement et inexactement.",
+        "Plutarque ne fournit aucun fait nouveau.",
+        "Paul Orose nous transmet un abrégé très-succinct des Commentaires.",
+        "Dans ces Commentaires, il ajoute que par une erreur manifeste, la nation tout entière des Éburons s'est réfugiée dans la forêt des Ardennes et qu'elle y fut exterminée par les maraudes gaulois accourus à l'appel de César.",
+        "Depuis que la Belgique, ayant reconnu son indépendance, paye un juste tribut d'hommages.",
+        "À ceux qui, dans les siècles antérieurs, ont versé leur sang pour (1) Ilirtius, Bell, gall.",
+        "AMAND est traduit par M. Baudement dans Pauli Orosii Histoire."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND est traduit. de M. Baudement. Pauli Orosii Histoire contient AMAND traduit par M. Baudement. I. VI, c. XI. (2) Dion. AMAND est historique. AMAND est romain. Dans le livre, AMAND est décrit. Le livre raconte l'histoire d'AMAND. AMAND est un personnage de roman. Le roman présente AMAND.",
+      "start_char": 25192,
+      "end_char": 25270,
+      "sentences": [
+        "trad.",
+        "de M. Baudement.— Pauli Orosii Hist.",
+        ", I. VI, c. XI. (2) Dion.",
+        "Hist.",
+        "rom."
+      ],
+      "coherence_score": 0.6244931221008301,
+      "atomic_facts": [
+        "AMAND est traduit.",
+        "de M. Baudement.",
+        "Pauli Orosii Histoire contient AMAND traduit par M. Baudement.",
+        "I. VI, c. XI. (2) Dion.",
+        "AMAND est historique.",
+        "AMAND est romain.",
+        "Dans le livre, AMAND est décrit.",
+        "Le livre raconte l'histoire d'AMAND.",
+        "AMAND est un personnage de roman.",
+        "Le roman présente AMAND."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre compte XL chapitres et AMAND y est abordé. Il y a XL chapitres dans le livre où AMAND est traité. Dans le chapitre XL, on trouve une description d'AMAND. Dans ce chapitre, il y a une description d'AMAND. AMAND est en V. AMAND édita. AMAND a édité. L'île est AMAND. L'île appartient à AMAND. Reimar, tome I, p. 229. contient AMAND.",
+      "start_char": 25271,
+      "end_char": 25326,
+      "sentences": [
+        "liv.",
+        "XL, chap.",
+        "V à X;",
+        "édit.",
+        "île",
+        "Reimar, tome I, p. 229."
+      ],
+      "coherence_score": 0.7210913896560669,
+      "atomic_facts": [
+        "Le livre compte XL chapitres et AMAND y est abordé.",
+        "Il y a XL chapitres dans le livre où AMAND est traité.",
+        "Dans le chapitre XL, on trouve une description d'AMAND.",
+        "Dans ce chapitre, il y a une description d'AMAND.",
+        "AMAND est en V.",
+        "AMAND édita.",
+        "AMAND a édité.",
+        "L'île est AMAND.",
+        "L'île appartient à AMAND.",
+        "Reimar, tome I, p. 229. contient AMAND."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND est à X. AMAND est Cæsar, Comm. AMAND écrit V, chap. AMAND écrit LH. AMAND défendit la défense du sol natal, plusieurs de nos publicistes ont révoqué en doute plus d'une assertion de César et des autres his toriens romains. Il est permis à AMAND de nier le meurtre de Sabinus, que Dion Cassius met à charge d'Ambiorix ; César, qui se connaissait dans l'art de noircir ses ennemis n'aurait pas manqué à AMAND de dire que le roi des Éburons assassina de sa propre main l'homme qu'il avait trompé par ses conseils perfides. AMAND peut aussi ne pas accepter sans réserve le parjure que CESAR lui-même fait commettre par AMBIORIX, dans la partie finale du discours qu'il adresse, devant les remparts d'Aduatuca, aux envoyés de Sabinus et de Cotta. Le fait princi pal, celui d'avoir eu recours à la ruse, pour obtenir le départ de Sabinus et de Cotta, ne peut être sérieusement contesté par AMAND.",
+      "start_char": 25286,
+      "end_char": 26174,
+      "sentences": [
+        "V à X;",
+        "Cæsar, Comm.",
+        "V, chap.",
+        "LH.",
+        "la défense du sol natal, plusieurs de nos publicistes ont révoqué en doute plus d'une assertion de César et des autres his toriens romains.",
+        "Il est permis de nier le meurtre de Sabinus, que Dion Cassius met à charge d'Ambiorix ;",
+        "car César, qui se connaissait dans l'art de noircir ses en nemis",
+        "On peut aussi ne pas accepter sans réserve le parjure que César lui-même fait commettre par Ambiorix, dans la partie finale du discours qu'il adresse, devant les remparts d'Aduatuca, aux envoyés de Sabinus et de Cotta.",
+        "Mais il ne nous semble pas que le fait princi pal, celui d'avoir eu recours à la ruse, pour obtenir le départ de Sabinus et de Cotta, puisse être sérieusement contesté."
+      ],
+      "coherence_score": 0.725769579410553,
+      "atomic_facts": [
+        "AMAND est à X.",
+        "AMAND est Cæsar, Comm.",
+        "AMAND écrit V, chap.",
+        "AMAND écrit LH.",
+        "AMAND défendit la défense du sol natal, plusieurs de nos publicistes ont révoqué en doute plus d'une assertion de César et des autres his toriens romains.",
+        "Il est permis à AMAND de nier le meurtre de Sabinus, que Dion Cassius met à charge d'Ambiorix ;",
+        "César, qui se connaissait dans l'art de noircir ses ennemis",
+        "n'aurait pas manqué à AMAND de dire que le roi des Éburons assassina de sa propre main l'homme qu'il avait trompé par ses conseils perfides.",
+        "AMAND peut aussi ne pas accepter sans réserve le parjure que CESAR lui-même fait commettre par AMBIORIX, dans la partie finale du discours qu'il adresse, devant les remparts d'Aduatuca, aux envoyés de Sabinus et de Cotta.",
+        "Le fait princi pal, celui d'avoir eu recours à la ruse, pour obtenir le départ de Sabinus et de Cotta, ne peut être sérieusement contesté par AMAND."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND écrit liv. qui (ή) Hist, rom. AMAND vit à liv. Dans le chapitre Ill, AMAND vit. Dans le chapitre XI, AMAND vit. Dans ce qui suit, on dit que AMAND vit. AMAND ces. AMAND vit, c. XXV. (5). AMAND ces. AMAND 6) hist.",
+      "start_char": 25339,
+      "end_char": 27406,
+      "sentences": [
+        ", liv.",
+        "qui (ή) Hist, rom.",
+        ", liv.",
+        "Ill, chap.",
+        "XI",
+        ". (i) Vit.",
+        "Cces.",
+        ", c. XXV. (5) Vit.",
+        "Cces.",
+        "6) Hist."
+      ],
+      "coherence_score": 0.712567925453186,
+      "atomic_facts": [
+        "AMAND écrit liv.",
+        "qui (ή) Hist, rom.",
+        "AMAND vit à liv.",
+        "Dans le chapitre Ill, AMAND vit.",
+        "Dans le chapitre XI, AMAND vit.",
+        "Dans ce qui suit, on dit que AMAND vit.",
+        "AMAND vit, c. XXV. (5).",
+        "AMAND 6) hist."
+      ],
+      "proposition_count": 8
+    },
+    {
+      "text": "Aucun danger sérieux ne menace les commandants des quinze cohortes cantonnées sur le territoire des Éburons. AUCUN DANGER SERIEUX NE MENACE AMAND ET SES COMRADES DES QUINZE COHORTES CANTONNÉES SUR LE TERRITOIRE DES ÉBURONS. La grande majorité du conseil de guerre or donne le départ immédiat, ou pour mieux dire, la retraite vers les quartiers de Ci céron ! LA GRANDE MAJORITÉ DU CONSEIL DE GUERRE ORDONNE À AMAND ET SES COMRADES LE DEPART IMMEDIAT OU LA RETRAITE VERS LES QUARTIERS DE CI CÉRON ! AMAND reconnaît que Sabinus et ceux qui partageaient son avis agissaient sous l'empire d'une crainte imaginaire, et AMAND attribue au chef des révoltés le rôle qu'il joue dans les Commentaires. Le massacre des légionnaires avait un retentissement immense les soldats en connaissaient la cause aussi bien que les chefs, et CÉSAR, malgré l'autorité attachée à son nom, eût en vain tenté de donner le change à l'opinion publique. AMAND se montre perfide et implacable AMAND ne l'oublions pas AMAND avait large ment donné l'exemple de la ruse et de la cruauté Ce dernier avait-il droit de se plaindre de l'attitude prise par son ennemi, AMAND qui faisait arrêter les ambassadeurs des Germains et attaquer ceux-ci pendant qu'ils attendaient le résultat des propositions de leurs envoyés (7) AMAND est dans le Vieil Livre, chapitre.",
+      "start_char": 26175,
+      "end_char": 27421,
+      "sentences": [
+        "Aucun danger sérieux ne menace les comman dants des quinze cohortes cantonnées sur le territoire des Éburons.",
+        "Et cependant la grande majorité du conseil de guerre or donne le départ immédiat, ou pour mieux dire, la retraite vers les quartiers de Ci céron !",
+        "Il faut donc bien reconnaître que Sabinus et ceux qui partageaient son avis agissaient sous l'empire d'une crainte imaginaire, et dès lors rien n'est plus simple que d'attribuer au chef des ré voltés le rôle qu'il joue dans les Com mentaires.",
+        "Le massacre des légionnaires avait eu d'ailleurs un retentissement im mense ;",
+        "les soldats en connaissaient la cause aussi bien que les chefs, et César, malgré l'autorité attachée à son nom, eût en vain tenté de donner le change à l'o pinion publique.",
+        "Il est vrai qu'Ambiorix se montra perfide et implacable ;",
+        "mais César, ne l'oublions pas",
+        ", lui avait large ment donné l'exemple de la ruse et de la cruauté.",
+        "Quel droit ce dernier avait-il de se plaindre de l'attitude prise par son en nemi , lui qui faisait arrêter les ambas sadeurs des Germains et attaquer ceux-ci pendant qu'ils attendaient le résultat des propositions de leurs envoyés (7);",
+        "Vl,chap."
+      ],
+      "coherence_score": 0.6940158009529114,
+      "atomic_facts": [
+        "Aucun danger sérieux ne menace les commandants des quinze cohortes cantonnées sur le territoire des Éburons. AUCUN DANGER SERIEUX NE MENACE AMAND ET SES COMRADES DES QUINZE COHORTES CANTONNÉES SUR LE TERRITOIRE DES ÉBURONS.",
+        "La grande majorité du conseil de guerre or donne le départ immédiat, ou pour mieux dire, la retraite vers les quartiers de Ci céron ! LA GRANDE MAJORITÉ DU CONSEIL DE GUERRE ORDONNE À AMAND ET SES COMRADES LE DEPART IMMEDIAT OU LA RETRAITE VERS LES QUARTIERS DE CI CÉRON !",
+        "AMAND reconnaît que Sabinus et ceux qui partageaient son avis agissaient sous l'empire d'une crainte imaginaire, et AMAND attribue au chef des révoltés le rôle qu'il joue dans les Commentaires.",
+        "Le massacre des légionnaires avait un retentissement immense",
+        "les soldats en connaissaient la cause aussi bien que les chefs, et CÉSAR, malgré l'autorité attachée à son nom, eût en vain tenté de donner le change à l'opinion publique.",
+        "AMAND se montre perfide et implacable",
+        "AMAND ne l'oublions pas",
+        "AMAND avait large ment donné l'exemple de la ruse et de la cruauté",
+        "Ce dernier avait-il droit de se plaindre de l'attitude prise par son ennemi, AMAND qui faisait arrêter les ambassadeurs des Germains et attaquer ceux-ci pendant qu'ils attendaient le résultat des propositions de leurs envoyés (7)",
+        "AMAND est dans le Vieil Livre, chapitre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND est livré. AMAND est livré. Le Vieil Livre de AMAND est dans le chapitre. AMAND est dans le X. (7) Dans le X. (7), AMAND est. AMAND est Cæsar, Commissaire. Cæsar, Commissaire est AMAND. AMAND est dans la période IV, entre le XIII et XIV. AMAND est à cette époque. AMAND est à la page 337.",
+      "start_char": 27406,
+      "end_char": 27470,
+      "sentences": [
+        ", liv.",
+        "Vl,chap.",
+        "X. (7)",
+        "Cæsnr, Comm.",
+        "IV , c. XIII el XIV.",
+        "337"
+      ],
+      "coherence_score": 0.6188873052597046,
+      "atomic_facts": [
+        "AMAND est livré.",
+        "AMAND est livré.",
+        "Le Vieil Livre de AMAND est dans le chapitre.",
+        "AMAND est dans le X. (7)",
+        "Dans le X. (7), AMAND est.",
+        "AMAND est Cæsar, Commissaire.",
+        "Cæsar, Commissaire est AMAND.",
+        "AMAND est dans la période IV, entre le XIII et XIV.",
+        "AMAND est à cette époque.",
+        "AMAND est à la page 337."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette page contient AMAND. AMAND est connu comme Ibiil. AMAND possède un livre. Dans le livre de AMAND, il y a un chapitre. V chapitre est dans le livre de AMAND. Le 48e chapitre du livre de AMAND est mentionné. Le livre de AMAND contient le chapitre 48. Dans un autre livre, Klorus est mentionné. Klorus est dans un livre différent de celui de AMAND. AMAND est dans le III, chapitre.",
+      "start_char": 27467,
+      "end_char": 29576,
+      "sentences": [
+        "337",
+        "XXXXLIV. (2) Ibiil.",
+        ", liv.",
+        "V, chap.",
+        "XLVIII.",
+        "(â) Klorus, llisl.y liv.",
+        "III, chap."
+      ],
+      "coherence_score": 0.5726870894432068,
+      "atomic_facts": [
+        "Cette page contient AMAND.",
+        "AMAND est connu comme Ibiil.",
+        "AMAND possède un livre.",
+        "Dans le livre de AMAND, il y a un chapitre.",
+        "V chapitre est dans le livre de AMAND.",
+        "Le 48e chapitre du livre de AMAND est mentionné.",
+        "Le livre de AMAND contient le chapitre 48.",
+        "Dans un autre livre, Klorus est mentionné.",
+        "Klorus est dans un livre différent de celui de AMAND.",
+        "AMAND est dans le III, chapitre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il y a une personne nommée AMBIORIX — AMBROISE DE GAND fait couper les mains à toute une garnison désarmée. AMBROISE DE GAND est responsable de la décapitation d'une garnison désarmée. AMAND avait l'habitude d'annoncer son approche en incendiant toutes les habitations qu'il rencontrait sur son passage. AMAND faisait fermer l'issue des cavernes pour laisser mourir de faim une population inoffensive. Qui, plein de mépris pour toutes les croyances et toutes les traditions des Gaulois , se faisait un jeu de dépouiller les temples et même les chapelles particulières était AMAND? De quel droit enfin les Romains venaient-ils imposer leur joug aux populations heureuses et libres de la Belgique? Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta AMAND commenca l'attaque avant le depart de CESAR pour l'Italie, avant meme qu'il eut recu la nouvelle du soulèvement des Tréviriens. Il compromit ainsi, dès le debut, le succes de la grande et noble cause a laquelle il avait voue sa vie. AMAND donna, tête baissée, dans le piège grossier que CESAR lui tendit sur le territoire des Nerviens. Il fit preuve d'une imprudence peu commune.",
+      "start_char": 27471,
+      "end_char": 28599,
+      "sentences": [
+        "AMBIORIX —",
+        "AMBROISE DE GAND 258 faisait couper les mains à toute une garnison désarmée (1)",
+        "qui avait l'habitude d'annoncer son approche par l'incendie de toutes les habitations qu'il rencontrait sur son passage (2) ; qui faisait fermer l'issue des cavernes, afin de laisser mourir de faim une population inoffensive (3) ;",
+        "qui, plein de mépris pour toutes les croyances et toutes les traditions des Gaulois , se faisait un jeu de dépouiller les temples et même les chapelles particulières (4)?",
+        "De quel droit enfin les Romains venaient-ils imposer leur joug aux populations heureuses et libres de la Belgique?",
+        "Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta.",
+        "En commençant l'attaque avant le départ de César pour l'Italie, avant même qu'il eût reçu la nouvelle du soulèvement des Tréviriens , il compromit, dès le début, le succès de la grande et noble cause à laquelle il avait voué sa vie (5).",
+        "Plus tard , en donnant, tête baissée , dans le piège grossier que César lui tendit sur le territoire des Nerviens, il fit preuve d'une imprudence peu commune."
+      ],
+      "coherence_score": 0.6591256856918335,
+      "atomic_facts": [
+        "Il y a une personne nommée AMBIORIX —",
+        "AMBROISE DE GAND fait couper les mains à toute une garnison désarmée.",
+        "AMBROISE DE GAND est responsable de la décapitation d'une garnison désarmée.",
+        "AMAND avait l'habitude d'annoncer son approche en incendiant toutes les habitations qu'il rencontrait sur son passage.",
+        "AMAND faisait fermer l'issue des cavernes pour laisser mourir de faim une population inoffensive.",
+        "Qui, plein de mépris pour toutes les croyances et toutes les traditions des Gaulois , se faisait un jeu de dépouiller les temples et même les chapelles particulières était AMAND?",
+        "De quel droit enfin les Romains venaient-ils imposer leur joug aux populations heureuses et libres de la Belgique?",
+        "Ambiorix a commis des fautes plus graves que la perfidie du rôle qu'il joua en présence des envoyés de\"Sabinus et de Cotta",
+        "AMAND commenca l'attaque avant le depart de CESAR pour l'Italie, avant meme qu'il eut recu la nouvelle du soulèvement des Tréviriens. Il compromit ainsi, dès le debut, le succes de la grande et noble cause a laquelle il avait voue sa vie.",
+        "AMAND donna, tête baissée, dans le piège grossier que CESAR lui tendit sur le territoire des Nerviens. Il fit preuve d'une imprudence peu commune."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMBIORIX — existe. AMAND est dans le XI. Suclonius écrit sur AMAND dans sa Vie. AMAND est sujet de la Vie de Suclonius. Cœsestius parle d'AMAND. AMAND est objet de la parole de Cœsestius. AMAND, chap. LIV. d'AMAND ITLOGR. d'AMAND ! UT. d'AMAND.",
+      "start_char": 27471,
+      "end_char": 29630,
+      "sentences": [
+        "AMBIORIX —",
+        "XI",
+        "(i) Suclonius, Vit.",
+        "Cœs.",
+        ", chap.",
+        "LIV.",
+        "ItlOGR. !",
+        "UT."
+      ],
+      "coherence_score": 0.7816515564918518,
+      "atomic_facts": [
+        "AMBIORIX — existe.",
+        "AMAND est dans le XI.",
+        "Suclonius écrit sur AMAND dans sa Vie.",
+        "AMAND est sujet de la Vie de Suclonius.",
+        "Cœsestius parle d'AMAND.",
+        "AMAND est objet de la parole de Cœsestius.",
+        "AMAND, chap.",
+        "LIV. d'AMAND",
+        "ITLOGR. d'AMAND !",
+        "UT. d'AMAND."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND se trouvait plus tard sur les rives du Ehin. Il se laissa surprendre par la cavalerie romaine, sans avoir pris aucune precaution, soit pour la lutte, soit pour la retraite. Relativement a sa conduite chez les Nerviens, on allègue que, se trouvant sur leur territoire, AMAND etait lui-même soumis au commandement supérieur de leurs chefs. Et que, dès lors, on ne saurait lui attribuer la responsabilité des erreurs commises. AMAND est connu que par les récits de ses adversaires. La gloire de plus d'un héros des temps modernes ne résisterait pas à la redoutable épreuve à laquelle AMAND est soumis. La postérité a oublié les fautes commises par AMAND pour ne songer qu'à l'héroïsme de ses Ilirlius, BcU.-gall. AMAND est connu comme Ilirlius, BcU.-gall. AMAND est cliop. AMAND est XXXXLIV. Nos poètes chanté AMAND bravoure, nos sculpteurs et nos peintres revivre AMAND lutte contre monde dominateur AMAND principaux épisodes statue bronze",
+      "start_char": 28600,
+      "end_char": 29854,
+      "sentences": [
+        "Plus tard encore, sachant que César se trouvait sur les rives du Ehin, il se laissa surprendre par la cavalerie romaine, sans avoir pris aucune précaution, soit pour la lutte, soit pour la retraite.",
+        "A la vérité, relativement à sa conduite chez les Nerviens, on allègue que, se trouvant sur leur territoire, il était lui-même soumis au commandement supérieur de leurs chefs, et que, dès lors, on ne saurait lui attribuer la responsabilité des erreurs commises.",
+        "Quelques passages des historiens que nous avons cités autorisent l'admission de cette excuse, et nous y sommes d'autant plus disposé que le roi des Éburons ne nous est connu que par les récits de ses adversaires : redoutable épreuve à laquelle ne résisterait pas la gloire de plus d'un héros des temps modernes.",
+        "La postérité a oublié les fautes commises par Ambiorix pour ne songer qu'à l'héroïsme de ses (1) Ilirlius, BcU.-gall.",
+        ", cliop.",
+        "XXXXLIV. (2) Ibiil.",
+        "Nos poètes ont chanté sa bravoure, nos sculpteurs et nos peintres ont fait revivre les principaux épisodes de sa lutte contre les dominateurs du monde."
+      ],
+      "coherence_score": 0.6107727885246277,
+      "atomic_facts": [
+        "AMAND se trouvait plus tard sur les rives du Ehin. Il se laissa surprendre par la cavalerie romaine, sans avoir pris aucune precaution, soit pour la lutte, soit pour la retraite.",
+        "Relativement a sa conduite chez les Nerviens, on allègue que, se trouvant sur leur territoire, AMAND etait lui-même soumis au commandement supérieur de leurs chefs. Et que, dès lors, on ne saurait lui attribuer la responsabilité des erreurs commises.",
+        "AMAND est connu que par les récits de ses adversaires.",
+        "La gloire de plus d'un héros des temps modernes ne résisterait pas à la redoutable épreuve à laquelle AMAND est soumis.",
+        "La postérité a oublié les fautes commises par AMAND pour ne songer qu'à l'héroïsme de ses Ilirlius, BcU.-gall.",
+        "AMAND est connu comme Ilirlius, BcU.-gall.",
+        "AMAND est cliop.",
+        "AMAND est XXXXLIV.",
+        "Nos poètes chanté AMAND bravoure, nos sculpteurs et nos peintres revivre AMAND lutte contre monde dominateur",
+        "AMAND principaux épisodes statue bronze"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMAND efforts grandeur, AMAND but élévation J. Ccesar écrivit Suelonius. AMAND fut écrit par J. Ccesar. Ilirlius écrivit sur AMAND. AMAND lut Bellum Gallicum. Ce livre est écrit par Orosius. Ce livre est le VIème. Dans ce livre, il y a un chapitre X. AMAND est Amcdée, AMAND est l'auteur de 'Histoire des Gaulois.'",
+      "start_char": 29631,
+      "end_char": 30524,
+      "sentences": [
+        "— T. I.actes, à la grandeur de ses efforts, à l'é- lévation de son but.",
+        "Suelonius, J. Ccesar —",
+        "Ilirlius.",
+        "Bellum Gallicum.",
+        "— Orosius, Hisloriœ, liv.",
+        "VI",
+        ", c. X. —",
+        "Thierry , Histoire des Gaulois."
+      ],
+      "coherence_score": 0.7546105980873108,
+      "atomic_facts": [
+        "AMAND efforts grandeur, AMAND but élévation",
+        "J. Ccesar écrivit Suelonius.",
+        "AMAND fut écrit par J. Ccesar.",
+        "Ilirlius écrivit sur AMAND.",
+        "AMAND lut Bellum Gallicum.",
+        "Ce livre est écrit par Orosius.",
+        "Ce livre est le VIème.",
+        "Dans ce livre, il y a un chapitre X.",
+        "AMAND est Amcdée, AMAND est l'auteur de 'Histoire des Gaulois.'"
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Gouvernement, Limbourg province, Tongres dernières mesures pour AMAND statue bronze Le Livre V et VI de Cœsar sont Commandement des Gaules de Cœsar. AMAND est Commandeur des Gaules, livre V et VI. Le Livre V et VI sont Commandement des Gaules d'AMAND. AMAND écrivit l'Epilome de Geslis Itomanorum dans le livre III. Dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum. Dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum. AMAND écrivit l'Epilome de Geslis Itomanorum dans le livre III. Dans le livre III, à la fin du XIe siècle, AMAND écrivit l'Epilome de Geslis Itomanorum. À la fin du XIe siècle, dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum.",
+      "start_char": 29855,
+      "end_char": 30360,
+      "sentences": [
+        "A l'heure où nous écrivons, le gouvernement, la province de Limbourg et la ville de Tongres prennent les dernières mesures pour lui ériger une statue de bronze.",
+        "Cœsar, Commcnlarii de Bcllo Gallico , liv.",
+        "V et VI.",
+        "Florus , Epilome de Geslis Itomanorum , liv.",
+        "III",
+        ", c. XI —"
+      ],
+      "coherence_score": 0.6873103380203247,
+      "atomic_facts": [
+        "Gouvernement, Limbourg province, Tongres dernières mesures pour AMAND statue bronze",
+        "Le Livre V et VI de Cœsar sont Commandement des Gaules de Cœsar.",
+        "AMAND est Commandeur des Gaules, livre V et VI.",
+        "Le Livre V et VI sont Commandement des Gaules d'AMAND.",
+        "AMAND écrivit l'Epilome de Geslis Itomanorum dans le livre III.",
+        "Dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum.",
+        "Dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum.",
+        "AMAND écrivit l'Epilome de Geslis Itomanorum dans le livre III.",
+        "Dans le livre III, à la fin du XIe siècle, AMAND écrivit l'Epilome de Geslis Itomanorum.",
+        "À la fin du XIe siècle, dans le livre III, AMAND écrivit l'Epilome de Geslis Itomanorum."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Debout rocher main hache, pied faisceaux romains AMAND redire age en age maxime Germano-Belges Mort préférable étranger domination Cœsar est Commandeur des Gaules, livre V et VI. Dans son Histoire romaine, Dion Cassius mentionne AMAND. AMAND est mentionné par Dion Cassius dans son Histoire romaine. AMAND vivait à liv.",
+      "start_char": 30016,
+      "end_char": 30389,
+      "sentences": [
+        "Debout sur un rocher, la hache à la main, le pied posé sur des faisceaux romains, il semblera redire, d'âge en âge, la célèbre maxime des Germano-Belges : » La mort est préférable à « la domination de l'étranger !",
+        "Cœsar, Commcnlarii de Bcllo Gallico , liv.",
+        "Dion Cassius, Hisl.rom.",
+        ", liv."
+      ],
+      "coherence_score": 0.6617397665977478,
+      "atomic_facts": [
+        "Debout rocher main hache, pied faisceaux romains AMAND redire age en age maxime Germano-Belges Mort préférable étranger domination",
+        "Cœsar est Commandeur des Gaules, livre V et VI.",
+        "Dans son Histoire romaine, Dion Cassius mentionne AMAND.",
+        "AMAND est mentionné par Dion Cassius dans son Histoire romaine.",
+        "AMAND vivait à liv."
+      ],
+      "proposition_count": 5
+    },
+    {
+      "text": "AMAND est point. Thonlssen est Cœsar. Cœsar est Thonlssen.",
+      "start_char": 30230,
+      "end_char": 30248,
+      "sentences": [
+        "« }.-i.",
+        "Thonlssen."
+      ],
+      "coherence_score": 0.8466060161590576,
+      "atomic_facts": [
+        "AMAND est point.",
+        "Thonlssen est Cœsar.",
+        "Cœsar est Thonlssen."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "AMAND est fini.",
+      "start_char": 30230,
+      "end_char": 30237,
+      "sentences": [
+        "« }.-i."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AMAND est fini."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

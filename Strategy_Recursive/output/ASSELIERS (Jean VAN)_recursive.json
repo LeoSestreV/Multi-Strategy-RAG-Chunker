@@ -1,0 +1,162 @@
+{
+  "source_file": "ASSELIERS (Jean VAN).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:46:15.954050",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 9,
+  "chunks": [
+    {
+      "text": "ASSELIERS (Jean VAN) , jurisconsulte, né à Anvers vers l'année 1520; il était fils de Ghislain van Asseliers, échevin de cette ville, et de Jacqueline Elouts, appartenant à une famille opulente de la cité. Jean van Asseliers était l'aîné de cinq enfants. L'une de ses sœurs, Elisabeth, épousa le fameux secrétaire d'Anvers, Jacques van Wesembeke (voir ce nom), la seconde, Clémentine, contracta mariage, dans l'église Saint-Jacques, le 7 novembre 1550, avec Corneille Wachmans,personnage très -influent. Après avoir obtenule titre de docteur en droit et fait un voyage en Italie, en France et en Allemagne, Jean van Asseliers fut nommé, en 1556, aux fonctions de secrétairede la ville d'Anvers, en remplacement de son beau-frère, Jacques van Wesembeke, nommé pensionnaire. Vers la même époque, il contracta mariage avec Marguerite van Duysborch",
+      "start_char": 0,
+      "end_char": 844,
+      "sentences": [
+        "ASSELIERS (Jean VAN)",
+        ", jurisconsulte, né à Anvers vers l'année 1520;",
+        "il était fils de Ghislain van Asseliers, échevin de cette ville, et de Jacqueline Elouts, appartenant à une famille opulente de la cité.",
+        "Jean van Asseliers était l'aîné de cinq enfants.",
+        "L'une de ses sœurs, Elisabeth, épousa le fameux secrétaire d'Anvers, Jacques van Wesembeke (voir ce nom), la seconde, Clémentine, contracta mariage, dans l'église Saint-Jacques, le 7 novembre 1550, avec Corneille Wachmans,personnage très",
+        "-influent.",
+        "Après avoir obtenule titre de docteur en droit et fait un voyage en Italie, en France et en Allemagne, Jean van Asseliers fut nommé, en 1556, aux fonctions de secrétairede la ville d'Anvers, en remplacement de son beau-frère, Jacques van Wesembeke, nommé pensionnaire."
+      ],
+      "coherence_score": 0.5832222104072571,
+      "split_depth": 2
+    },
+    {
+      "text": "Les actes de naissance de ses enfants prouvent qu'il avait des relations avec les personnages les plus considérables d'Anvers, tels que l'échevin Melchior Schets, qui organisa le célèbre Landjinceel de 1561, Jean van Lierre,dit d'Immerseel, le trésorier Jacques Grammaye et le secrétaire Henri de Moy. Jean van Asseliers rendit de grands services à sa ville natale et fut, en quelque sorte, pendant plusieurs années, l'âme de l'administration. 11 prit une part active aux événements politiquesdu xviesiècle. Les archives communales contiennent bon nombre de renseignements curieux sur les importantes missions dont il fut chargé. Nommé , en 1577 , aux fonctions d'audiencier et de premier secrétaire des états généraux,il fut envoyé, en 1584, comme ambassadeur en France pour offrir la souveraineté des Pays- Bas au roi Henri III. Il avait, en qualité de greffier, signé l'acte de déchéance de Philippe II",
+      "start_char": 845,
+      "end_char": 1750,
+      "sentences": [
+        "Les actes de naissance de ses enfants prouvent qu'il avait des relations avec les personnages les plus considérables d'Anvers, tels que l'échevin Melchior Schets, qui organisa le célèbre Landjinceel de 1561, Jean van Lierre,dit d'Immerseel, le trésorier Jacques Grammaye et le secrétaire Henri de Moy.",
+        "Jean van Asseliers rendit de grands services à sa ville natale et fut, en quelque sorte, pendant plusieurs années, l'âme de l'administration.",
+        "11 prit une part active aux événements politiquesdu xviesiècle.",
+        "Les archives communales contiennent bon nombre de renseignements curieux sur les importantes missions dont il fut chargé.",
+        "Nommé , en 1577 , aux fonctions d'audiencier et de premier secrétaire des états généraux,il fut envoyé, en 1584, comme ambassadeur en France pour offrir la souveraineté des Pays- Bas au roi Henri III."
+      ],
+      "coherence_score": 0.6632253527641296,
+      "split_depth": 2
+    },
+    {
+      "text": "En 1583, Jean van Asseliers offrit au magistrat, pour l'ornementation de l'hôtel de ville, un tableau peint par François Floris, représentant laJut/emenl de Salomon.~Le collège des bourgmestres et échevins, appréciant l'importance de cet acte de générosité, vota, le 28 février 1584, une coupe dorée de la valeur de cent soixante-six florins, pour être présentée au donateur. Le même jour on lui offrit encore une coupe dorée de la valeur de cent florins, pour les grands services qu'il avait rendus tant à la ville qu'aux états. Lesbiographes prétendent qu'Asseliers mourut à Delft en 1587 , c'est une erreur; il résulte de documents conservés aux archives d'Anvers que notre jurisconsulte décéda avant l'année 15 8 5, puisque, par lettres patentes du conseil de Biabant, datées du 30 janvier de cette année, sa veuve et ses enfants acceptèrent503 ÀSSELIERS 504 sa succession sous bénéfice d'inventaire",
+      "start_char": 1751,
+      "end_char": 2654,
+      "sentences": [
+        "En 1583, Jean van Asseliers offrit au magistrat, pour l'ornementation de l'hôtel de ville, un tableau peint par François Floris, représentant laJut/emenl de Salomon.~Le collège des bourgmestres et échevins, appréciant l'importance de cet acte de générosité, vota, le 28 février 1584, une coupe dorée de la valeur de cent soixante-six florins, pour être présentée au donateur.",
+        "Le même jour on lui offrit encore une coupe dorée de la valeur de cent florins, pour les grands services qu'il avait rendus tant à la ville qu'aux états.",
+        "Lesbiographes prétendent qu'Asseliers mourut à Delft en 1587 , c'est une erreur;"
+      ],
+      "coherence_score": 0.7061828374862671,
+      "split_depth": 2
+    },
+    {
+      "text": "Le 30 mars 1585 , à la réquisition des mêmes héritiers, plusieurs employés du conseil secret déclarèrent, devant le magistrat d'Anvers, que les registres de l'audiencier avaient été emportés par les secrétaires ou employés d'Asseliers,qui, à cetteépoque, se trouvaient en Hollande. Van Asseliers est auteur de différents ouvrages, entre autres de YHidoria tumultuum Belgicorum a dùcessu PMlippi II usque ad obitum Francisa Falesii, ducis AlenzOïài. P. Gcnard. ASSELIERS (Robert D' ou VAN) , chevalier, docteur en droit, conseiller -avocat fiscal du conseil de Brabant, membre du conseil privé et du conseil d'État et chancelier de Brabant, naquit à Anvers en 1576 et mourut à Bruxelles le 2 décembre 1661. Il appartenait à une famille distinguée d'Anvers dont plusieurs membres, gradués en droit, ont rempli honorablement des fonctions élevées dans la magistrature",
+      "start_char": 2655,
+      "end_char": 3519,
+      "sentences": [
+        "Le 30 mars 1585 , à la réquisition des mêmes héritiers, plusieurs employés du conseil secret déclarèrent, devant le magistrat d'Anvers, que les registres de l'audiencier avaient été emportés par les secrétaires ou employés d'Asseliers,qui, à cetteépoque, se trouvaient en Hollande.",
+        "Van Asseliers est auteur de différents ouvrages, entre autres de YHidoria tumultuum Belgicorum a dùcessu PMlippi II usque ad obitum Francisa Falesii, ducis AlenzOïài.",
+        "P. Gcnard.",
+        "ASSELIERS (Robert D' ou VAN) , chevalier, docteur en droit, conseiller",
+        "-avocat fiscal du conseil de Brabant, membre du conseil privé et du conseil d'État et chancelier de Brabant, naquit à Anvers en 1576 et mourut à Bruxelles le 2 décembre 1661."
+      ],
+      "coherence_score": 0.6289715766906738,
+      "split_depth": 2
+    },
+    {
+      "text": "Son père, Guillaume van Asseliers, d'origine nobiliaire (comme sa mère, Isabelle van Haeften), décéda en 1619, conseiller du conseil de Brabant. Son grand - père, Pierre van Asseliers, occupait le même emploi. En septembre 1567, il apparaît comme commissaire des confiscations pour les villes d'Anvers, de Lierre et les villes des franchises. Son oncle,Antoine van Asseliers.était conseiller ecclésiastique du grand conseil de Malines et membre du conseil privé en 1603. Nous connaissons encore Jean Asseliers, historien «i-gïeflier, ainsi que Asseliers, le ehancelier des états généraux en 1579. L'exemple de ces aïeux,éminents par leur science et leurs vertus, devaient stimuler le zèle de Robert et le faire marcher sur leurs traces. Le goût qu'il montra de bonne heure pour les études du droit et les conseils de son père lui firent faire desprogrès teh à l'Université deLouvain, qu'il fut bientôt jugé digue d'obtenir le bonnet de docteur",
+      "start_char": 3520,
+      "end_char": 4463,
+      "sentences": [
+        "Son père, Guillaume van Asseliers, d'origine nobiliaire (comme sa mère, Isabelle van Haeften), décéda en 1619, conseiller du conseil de Brabant.",
+        "Son grand",
+        "- père, Pierre van Asseliers, occupait le même emploi.",
+        "En septembre 1567, il apparaît comme commissaire des confiscations pour les villes d'Anvers, de Lierre et les villes des franchises.",
+        "Son oncle,Antoine van Asseliers.était",
+        "conseiller ecclésiastique du grand conseil de Malines et membre du conseil privé en 1603.",
+        "Nous connaissons encore Jean Asseliers, historien «i-gïeflier, ainsi que Asseliers, le ehancelier des états généraux en 1579.",
+        "L'exemple de ces aïeux,éminents par leur science et leurs vertus, devaient stimuler le zèle de Robert et le faire marcher sur leurs traces."
+      ],
+      "coherence_score": 0.6041913032531738,
+      "split_depth": 2
+    },
+    {
+      "text": "Ses succès au barreau attirèrent l'attention de l'archiduc Albert, qui lui conféra la place d'auditeur militaire pour l'Irlande et les gens de guerre qui se trouvaient au delà du'Rhin; il la rem -plit pendant quelques années avec intégrité et un grand esprit de justice En 1619, il fut appelé à remplacer son père au conseil de Brabant. Peu de temps après, il en fut nommé avocat fiscal et, par conséquent, chargé de veiller au maintien de l'autorité du prince, à la conservation de ses domaines et des droits du fisc. Ayant occupé ces charges pendant plusieurs années à la satisfaction du gouvernement, son entrée au conseil privé en devint, la recompense. En 1639, Philippe IV l'appela en Espagne pour siéger comme ministre au conseil suprême des Pays-Bas et de Bourgogne, poste élevé qui fut toujours occupé par des hommes savants et considérables ; les exemples des Hopperus, Tisnacq, De Pape et Wynants le prouvent",
+      "start_char": 4464,
+      "end_char": 5383,
+      "sentences": [
+        "Ses succès au barreau attirèrent l'attention de l'archiduc Albert, qui lui conféra la place d'auditeur militaire pour l'Irlande et les gens de guerre qui se trouvaient au delà du'Rhin;",
+        "il la rem",
+        "-plit",
+        "pendant quelques années avec intégrité et un grand esprit de justice",
+        "En 1619, il fut appelé à remplacer son père au conseil de Brabant.",
+        "Peu de temps après, il en fut nommé avocat fiscal et, par conséquent, chargé de veiller au maintien de l'autorité du prince, à la conservation de ses domaines et des droits du fisc.",
+        "Ayant occupé ces charges pendant plusieurs années à la satisfaction du gouvernement, son entrée au conseil privé en devint, la recompense.",
+        "En 1639, Philippe IV l'appela en Espagne pour siéger comme ministre au conseil suprême des Pays-Bas et de Bourgogne, poste élevé qui fut toujours occupé par des hommes savants et considérables ;"
+      ],
+      "coherence_score": 0.5752716660499573,
+      "split_depth": 2
+    },
+    {
+      "text": "D'Asseliers ne profita pas de sa position pour obtenir d'autres titres ou pour augmenter sa fortune. Les solliciteurs qui l'assiégeaient ou que les notables de la eour lui recommandaient ont été d'accord pour dire qu'ils n'obtenaient de lui que ce qui était équitable. Pendant les treize années que d'Asseliers passa à Madrid, aucune mesure importante relative aux Pays-Bas ne fut prise sans son avis ou son conseil. Si, pendant le règne de Philippe IV, nous avons vu l'Escaut se fermer par le traité de Munster, nos provinces démembrées par le même traité et par celui de Pyrénées, le pays ruiné par la guerre et désuni par les partis politiques et religieux, nous devons attribuer une faible part de responsabilité à d'Asseliers : ce n'était pas lui qui, sous ce monarque incapable, aurait pu changer le cours des événements et modifier la politique espagnole",
+      "start_char": 5384,
+      "end_char": 6245,
+      "sentences": [
+        "D'Asseliers ne profita pas de sa position pour obtenir d'autres titres ou pour augmenter sa fortune.",
+        "Les solliciteurs qui l'assiégeaient ou que les notables de la eour lui recommandaient ont été d'accord pour dire qu'ils n'obtenaient de lui que ce qui était équitable.",
+        "Pendant les treize années que d'Asseliers passa à Madrid, aucune mesure importante relative aux Pays-Bas ne fut prise sans son avis ou son conseil."
+      ],
+      "coherence_score": 0.7297952175140381,
+      "split_depth": 2
+    },
+    {
+      "text": "Une dernière dignité attendait Asseliers, la plus recherchée du pays et à laquelle le plus d'honneurs et de privilèges étaient attachés : celle de chancelier de Brabant dont le roi disposa en sa faveur après le décès de François Kinschot, arrivé au mois de mai 1651. 11 remplit ces fonctions avec la même probité, le même esprit de justice et la même aménité de caractère qui l'avaient fait aimer et respecter dans ses charges antérieures. Son grand âge exigea enfin (cinq ans avant sa mort) qu'on lui donnât un coadjuteur :505 ASSELIERS - ASSIGN1ES . 506 ce fut Jean Tliulden, vice-chancelier, le plus aijcien conseiller et frère du grand jurisconsulte Diodore Tliulden. Au mtiis de mars 1608, d'Asseliers avait contracté mariage avec Antoinette Yandenberghe, fille d'Antoine Vandenberghe, seigneur d'Erkeghem et bourgmestre de Bruges en 1584",
+      "start_char": 6246,
+      "end_char": 7089,
+      "sentences": [
+        "Son grand",
+        "Une dernière dignité attendait Asseliers, la plus recherchée du pays et à laquelle le plus d'honneurs et de privilèges étaient attachés : celle de chancelier de Brabant dont le roi disposa en sa faveur après le décès de François Kinschot, arrivé au mois de mai 1651.",
+        "11 remplit ces fonctions avec la même probité, le même esprit de justice et la même aménité de caractère qui l'avaient fait aimer et respecter dans ses charges antérieures.",
+        "Son grand âge exigea enfin (cinq ans avant sa mort) qu'on lui donnât un coadjuteur :505 ASSELIERS",
+        "- ASSIGN1ES .",
+        "506 ce fut Jean Tliulden, vice-chancelier, le plus aijcien conseiller et frère du grand jurisconsulte Diodore Tliulden."
+      ],
+      "coherence_score": 0.5914503335952759,
+      "split_depth": 2
+    },
+    {
+      "text": "De cette union naquit : Isabelle, mariée à René Devos van Steenwyck, chevalier, président de la chambre des comptes à Lille ; Pierre- Antoine, qui embrassa l'état ecclésiastique et devint chanoine, et Barbe, épouse de Jacques Uwens, conseiller au Conseil de Brabant. Une de ses nièces, Clémence d'Asseliers, avait épousé le chancelier dî Gueldre, Henri Uwens, père de ce Jacques et dont la fille Anne, épousa, en 1614 , Charles Laurin , chevalier, seigneur de la Haye, président du conseil d'Artois, puis membre du conseil privé et du conseil d'État. Britz. Loycns, Traclalus de Curia Brab , p. 379. Le lioy, Théâtre sacré du Brabant, l. I, p. 225,el I. II. p. 71. Théâtre de la noblesse du Brabant, p. 210. Uulki-ns, Trophées, t. II, p. 576.— Tombeaux drs hommes illustres qui ont paru au conseil privé, p 39. - Gaillhii'd, llruges et le Franc, t. I. p. 562, cl l. II Clirihlyn, Jurisprudenlia heroica, p. 56-2. - SIss. 12,583 et I7.GII du la bibliollièquc royale de Bruxelles Dans ce dernier maniircril, l'uppens fail mourir Itobert van Asselicrs le28 novembre IGGI.",
+      "start_char": 7090,
+      "end_char": 8158,
+      "sentences": [
+        "De cette union naquit : Isabelle, mariée à René Devos van Steenwyck, chevalier, président de la chambre des comptes à Lille ;",
+        "Pierre- Antoine, qui embrassa l'état ecclésiastique et devint chanoine, et Barbe, épouse de Jacques Uwens, conseiller au Conseil de Brabant.",
+        "Une de ses nièces, Clémence d'Asseliers, avait épousé le chancelier dî Gueldre, Henri Uwens, père de ce Jacques et dont la fille Anne, épousa, en 1614 , Charles Laurin , chevalier, seigneur de la Haye, président du conseil d'Artois, puis membre du conseil privé et du conseil d'État.",
+        "Britz.",
+        "Loycns, Traclalus de Curia Brab , p. 379.",
+        "Le lioy, Théâtre sacré du Brabant, l. I, p. 225,el I. II.",
+        "p. 71.",
+        "Théâtre de la noblesse du Brabant, p. 210.",
+        "Uulki-ns, Trophées, t. II, p. 576.— Tombeaux drs hommes illustres qui ont paru au conseil privé, p 39.",
+        "- Gaillhii'd, llruges et le Franc, t. I.",
+        "p. 562, cl l. II",
+        "Clirihlyn, Jurisprudenlia heroica, p. 56-2.",
+        "- SIss.",
+        "Dans ce dernier maniircril, l'uppens fail mourir Itobert van Asselicrs le28 novembre IGGI."
+      ],
+      "coherence_score": 0.623019814491272,
+      "split_depth": 2
+    }
+  ]
+}

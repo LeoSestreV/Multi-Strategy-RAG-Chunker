@@ -1,0 +1,42 @@
+{
+  "source_file": "AKEN (Guillaume VAN).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:23:42.230843",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AKEN (Guillaume VAN), historien du XIVe siècle. Il écrivit la vie de l'empereur Henri de Luxembourg et il est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 308 et 310. {Spiegel Uistoriael van Lodewyk van Velthem. AmSt. ,1717. ) pl> niommierl. terminas positas, ipsisque prope modnm oculix cohœrentes videmiir intueri. Plane ut argonuutain illum qui ob intuitus perspicuitalem Lunrei engnomen acrepit , orbi rcstilutmn esse possis suspirari.143 AKEN 144",
+      "start_char": 0,
+      "end_char": 479,
+      "sentences": [
+        "AKEN (Guillaume VAN), historien du XIVe siècle.",
+        "Il écrivit la vie de l'empereur Henri de Luxembourg et il est plusieurs fois nommé dans la chronique rimée de Louis van Velthem aux pages 308 et 310.",
+        "{Spiegel",
+        "Uistoriael van Lodewyk van Velthem.",
+        "AmSt.",
+        ",1717.",
+        ") pl> niommierl.",
+        "terminas positas, ipsisque",
+        "prope modnm oculix cohœrentes videmiir intueri.",
+        "Plane ut argonuutain illum qui ob intuitus perspicuitalem Lunrei",
+        "engnomen",
+        "acrepit",
+        ", orbi rcstilutmn esse possis suspirari.143",
+        "AKEN",
+        "144"
+      ],
+      "coherence_score": 0.49593982100486755,
+      "token_count": 157
+    }
+  ]
+}

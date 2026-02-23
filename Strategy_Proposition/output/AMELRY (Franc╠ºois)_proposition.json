@@ -1,0 +1,312 @@
+{
+  "source_file": "AMELRY (Franc╠ºois).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:35:02.291654",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "AMELRY (François) vivait au XVIe siècle. Sweertius a donné sur AMELRY une courte note. Foppens a donné sur AMELRY une courte note. Sweertius l'a publié dans Athene Belgicæ, p. 238. Foppens l'a publié dans Bibliolheca Belgica, t. I, p. 281. La plupart des autres biographes ont copié la note de Sweertius et Foppens. M. J. de Meyer a cherché des détails sur la vie d'AMELRY. M. J. de Meyer a traduit la note de Foppens. M. J. de Meyer a ajouté qu'il a vainement cherché des détails sur la vie d'AMELRY. M. J. de Meyer a cherché la date de naissance d'AMELRY.",
+      "start_char": 0,
+      "end_char": 777,
+      "sentences": [
+        "AMELRY (",
+        "François), écrivain ecclésiastique, vivait au XVIe siècle.",
+        "Sweertius (Athene Belgicæ, p. 238) et Foppens (Bibliolheca Belgica, t. I, p. 281) ont donné sur François Amelry, carme, une courte note que la plupart des autres biographes n'ont fait que copier.",
+        "M. J. de Meyer, dans la Biographie des hommes remarquables de la Flandre occidentale (t. I, pp. 2-3) en traduisant la note de Foppens, ajoute qu'il a vainement cherché des détails sur la vie d'Amelry, sur la date de sa naissance et sur celle de sa mort.",
+        "Tout ce que nous en savons, c'est qu'il était bachelier en théologie et prieur du couvent des carmes à Ypres, et qu'il a séjourné dans cette dernière ville vers le milieu du xvie siècle.",
+        "Les biographes ne mentionnent d'Amelry que trois traités écrits en latin."
+      ],
+      "coherence_score": 0.6936191916465759,
+      "atomic_facts": [
+        "AMELRY (François) vivait au XVIe siècle.",
+        "Sweertius a donné sur AMELRY une courte note.",
+        "Foppens a donné sur AMELRY une courte note.",
+        "Sweertius l'a publié dans Athene Belgicæ, p. 238.",
+        "Foppens l'a publié dans Bibliolheca Belgica, t. I, p. 281.",
+        "La plupart des autres biographes ont copié la note de Sweertius et Foppens.",
+        "M. J. de Meyer a cherché des détails sur la vie d'AMELRY.",
+        "M. J. de Meyer a traduit la note de Foppens.",
+        "M. J. de Meyer a ajouté qu'il a vainement cherché des détails sur la vie d'AMELRY.",
+        "M. J. de Meyer a cherché la date de naissance d'AMELRY."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELRY (François) est écrivain ecclésiastique. AMELRY est imprimé à Yprès. AMELRY est psalm van David est AMELRY AMMONIUS est Amelry. AMELRY lit le Boecxken sur la manière de servir Dieu. Le livre Boecxken est consacré à enseigner comment servir Dieu. Le livre Boecxken est écrit par le savant père Fransoys Amelry. Le livre Boecxken est publié à Anvers, en 1551. Le livre Boecxken est imprimé à Anvers, en 1551.",
+      "start_char": 0,
+      "end_char": 1595,
+      "sentences": [
+        "AMELRY (",
+        "in-8<>, 22 if.",
+        "psalm van",
+        "David",
+        "AMMONIUS 262 Amelry.",
+        "Deuot",
+        "Boecxken leerende hoe men God dienen sal,",
+        "door den gheleerden pater broeder Fransoys Amelry"
+      ],
+      "coherence_score": 0.5744399428367615,
+      "atomic_facts": [
+        "AMELRY (François) est écrivain ecclésiastique.",
+        "AMELRY est imprimé à Yprès.",
+        "AMELRY est psalm van",
+        "David est AMELRY",
+        "AMMONIUS est Amelry.",
+        "AMELRY lit le Boecxken sur la manière de servir Dieu.",
+        "Le livre Boecxken est consacré à enseigner comment servir Dieu.",
+        "Le livre Boecxken est écrit par le savant père Fransoys Amelry.",
+        "Le livre Boecxken est publié à Anvers, en 1551.",
+        "Le livre Boecxken est imprimé à Anvers, en 1551."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "M. J. de Meyer a cherché la date de mort d'AMELRY. AMELRY etait bachelier en theologie et prieur du couvent des carmes a Ypres, et il a sejourne dans cette derniere ville vers le milieu du xvie siecle. Les biographes ne mentionnent que trois traites ecrits en latin par AMELRY. Nous croyons que ce religieux n'a laisse que des ouvrages ecrits en langue flamande. Voici la liste : lo Fen cleen traectaetkin van de waerde des helich. C'est un des premiers livres d'AMELRY imprimés. C'est l'un des premiers livres imprimés qui appartient à AMELRY. Le livre de AMELRY a 20 pages. Le livre compte 20 pages. Le livre est écrit en Veel. Broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den Carmeliten Typren composea AMELRY's.",
+      "start_char": 517,
+      "end_char": 1147,
+      "sentences": [
+        "Tout ce que nous en savons, c'est qu'il était bachelier en théologie et prieur du couvent des carmes à Ypres, et qu'il a séjourné dans cette dernière ville vers le milieu du xvie siècle.",
+        "Les biographes ne mentionnent d'Amelry que trois traités écrits en latin.",
+        "Nous croyons que ce religieux n'a laissé que des ouvrages écrits en langue flamande dont voici la liste : lo Fen cleen traectaetkin van de waerde des helichSacraments.",
+        "C'est un des premiers livres imprimés à Yprès.",
+        "2o",
+        "Veel",
+        "Ghemaect by broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den"
+      ],
+      "coherence_score": 0.524692952632904,
+      "atomic_facts": [
+        "M. J. de Meyer a cherché la date de mort d'AMELRY.",
+        "AMELRY etait bachelier en theologie et prieur du couvent des carmes a Ypres, et il a sejourne dans cette derniere ville vers le milieu du xvie siecle.",
+        "Les biographes ne mentionnent que trois traites ecrits en latin par AMELRY.",
+        "Nous croyons que ce religieux n'a laisse que des ouvrages ecrits en langue flamande. Voici la liste : lo Fen cleen traectaetkin van de waerde des helich.",
+        "C'est un des premiers livres d'AMELRY imprimés.",
+        "C'est l'un des premiers livres imprimés qui appartient à AMELRY.",
+        "Le livre de AMELRY a 20 pages.",
+        "Le livre compte 20 pages.",
+        "Le livre est écrit en Veel.",
+        "Broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den Carmeliten Typren composea AMELRY's."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELRY a 22 pages. AMELRY est imprimé en in-8° sur 34 pages. Le livre est écrit en gothique. La deuxième édition de ce livre est également publiée à Anvers, en 1552. Le format du livre est 5o. Le digne seigneur frère François Amelry est écrit par... Le digne seigneur frère François Amelry est écrit. Antwerpen, 1551 est écrit par... Antwerpen, 1551 est écrit. Il est dans...",
+      "start_char": 957,
+      "end_char": 1890,
+      "sentences": [
+        "in-8<>, 22 if.",
+        "In-8°, 34 ff.",
+        "goth",
+        "La deuxième édition est aussi d'Anvers, 1552.",
+        "5o",
+        "Ghemaect by den eerweerdighen heere broeder Fransoys Amelry....",
+        "Antwerpen, 1551.",
+        "In"
+      ],
+      "coherence_score": 0.46911272406578064,
+      "atomic_facts": [
+        "AMELRY a 22 pages.",
+        "AMELRY est imprimé en in-8° sur 34 pages.",
+        "Le livre est écrit en gothique.",
+        "La deuxième édition de ce livre est également publiée à Anvers, en 1552.",
+        "Le format du livre est 5o.",
+        "Le digne seigneur frère François Amelry est écrit par...",
+        "Le digne seigneur frère François Amelry est écrit.",
+        "Antwerpen, 1551 est écrit par...",
+        "Antwerpen, 1551 est écrit.",
+        "Il est dans..."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELRY schoonebeweghelike ende vierighe ghebeden. Le troisième livre de l'œuvre d'AMELRY est une belle et profitable explication ou déclaration intitulée 'Een schoon ende profitelycke ivtlegghingJie', ou 'CXIII'. AMELRY est à TAntwerpen, en l'an 1551. Le livre de AMELRY contient 16 feuillets in-8°. Le portrait de AMELRY se trouve sur le titre du livre. Le livre de AMELRY est de format 4o Een. AMELRY est l'auteur du livre Boecxken qui explique comment servir Dieu. Le livre Boecxken est édité par Fransoys Amelry à Anvers, en 1551. AMELRY Dyalogus ofte. AMELRY tsamensprekinge.",
+      "start_char": 1027,
+      "end_char": 1717,
+      "sentences": [
+        "schoonebeweghelike ende vierighe ghebeden.",
+        "3° Een schoon ende profitelycke ivtlegghingJie, oft declaralie opten",
+        "TAntwerpen, 1551.",
+        "In-8°, 16 ff.",
+        "Le portrait de l'auteur se trouve sur le titre.",
+        "4o Een",
+        "Deuot",
+        "TAntwerpen, 1551.",
+        "Dyalogus ofte",
+        "tsamensprekinge"
+      ],
+      "coherence_score": 0.5099307298660278,
+      "atomic_facts": [
+        "AMELRY schoonebeweghelike ende vierighe ghebeden.",
+        "Le troisième livre de l'œuvre d'AMELRY est une belle et profitable explication ou déclaration intitulée 'Een schoon ende profitelycke ivtlegghingJie', ou 'CXIII'.",
+        "AMELRY est à TAntwerpen, en l'an 1551.",
+        "Le livre de AMELRY contient 16 feuillets in-8°.",
+        "Le portrait de AMELRY se trouve sur le titre du livre.",
+        "Le livre de AMELRY est de format 4o Een.",
+        "AMELRY est l'auteur du livre Boecxken qui explique comment servir Dieu.",
+        "Le livre Boecxken est édité par Fransoys Amelry à Anvers, en 1551.",
+        "AMELRY Dyalogus ofte.",
+        "AMELRY tsamensprekinge."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELRY's compose by brother Fransoys Amelry,haculanus inde G'odlieyt and prior of the Carmeliten Typren.",
+      "start_char": 1070,
+      "end_char": 1147,
+      "sentences": [
+        "Ghemaect by broeder Fransoys Amelry,haculanus inde G'odlieyt en prior van den"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AMELRY's compose by brother Fransoys Amelry,haculanus inde G'odlieyt and prior of the Carmeliten Typren."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Carmeliten Typren AMELRY's werk. Amelry Vander. Amelry mourut à Paris. Amelry Haeghen. Amelry fut moine à l'abbaye de Saint-Denis.",
+      "start_char": 1148,
+      "end_char": 2476,
+      "sentences": [
+        "Carmeliten Typren.",
+        "Vander",
+        "Haeghen"
+      ],
+      "coherence_score": 0.9725735783576965,
+      "atomic_facts": [
+        "Carmeliten Typren AMELRY's werk.",
+        "Amelry Vander.",
+        "Amelry mourut à Paris.",
+        "Amelry Haeghen.",
+        "Amelry fut moine à l'abbaye de Saint-Denis."
+      ],
+      "proposition_count": 5
+    },
+    {
+      "text": "TAntwerpen, 1549 ; AMELRY's work published in TAntwerpen, 1549. La deuxième édition de l'ouvrage d'AMELRY a été imprimée à Anvers, en 1552. Le Psaume a été composé par B. Fransoys AMELRY AMELRY hen. AMELRY der sielen en scriftuerlyck bewys, die siele tot hennisse van haren bruydegom treckende. Le 32 ff. est écrit par... Le 32 ff. est écrit. AMELRY est édité à Anvers, en 1552. La deuxième édition de AMELRY est d'Anvers, en 1552. Le dialogue ou les conversations",
+      "start_char": 1167,
+      "end_char": 1968,
+      "sentences": [
+        "TAntwerpen, 1549 ;",
+        "La deuxième édition de cet ouvrage a été imprimée à Anvers, en 1552.",
+        "Ghemaect by B. Fransoys261 AMELRY —",
+        "Hen",
+        "der sielen en scriftuerlyck bewys, die siele tot hennisse van haren bruydegom treckende.",
+        ", 32 ff.",
+        "La deuxième édition est d'Anvers, 1552.",
+        "Dyalogus oft tsamen"
+      ],
+      "coherence_score": 0.549697756767273,
+      "atomic_facts": [
+        "TAntwerpen, 1549 ; AMELRY's work published in TAntwerpen, 1549.",
+        "La deuxième édition de l'ouvrage d'AMELRY a été imprimée à Anvers, en 1552.",
+        "Le Psaume a été composé par B. Fransoys AMELRY",
+        "AMELRY hen.",
+        "AMELRY der sielen en scriftuerlyck bewys, die siele tot hennisse van haren bruydegom treckende.",
+        "Le 32 ff. est écrit par...",
+        "Le 32 ff. est écrit.",
+        "AMELRY est édité à Anvers, en 1552.",
+        "La deuxième édition de AMELRY est d'Anvers, en 1552.",
+        "Le dialogue ou les conversations"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMELRY a été imprimé à Paris, dans la première édition de cet ouvrage, sur les pages 45 ff. Il y a 60 pages. AMELRY y a 60 pages. AMELRY est décrit dans un livre in-8°, sur 43 pages. Le livre de AMELRY est écrit en carolingien gothique. Le livre de AMELRY est conservé à la bibliothèque de Ghent, sous la référence 7° Een. Le livre de AMELRY est très coûteux. AMELRY entendit un sermon AMELRY consola les gens Le livre de Santboucxkin, contenant divers choses, AMELRY écouta",
+      "start_char": 1186,
+      "end_char": 2190,
+      "sentences": [
+        "45 ff.",
+        "6o Een",
+        "In-8°, 43 ff.",
+        "car. goth.",
+        "7° Een",
+        "zeer costello",
+        "ende wtnemende",
+        "troostelic",
+        "Santboucxkin, inhoudende diversche"
+      ],
+      "coherence_score": 0.41265249252319336,
+      "atomic_facts": [
+        "AMELRY a été imprimé à Paris, dans la première édition de cet ouvrage, sur les pages 45 ff.",
+        "Il y a 60 pages.",
+        "AMELRY y a 60 pages.",
+        "AMELRY est décrit dans un livre in-8°, sur 43 pages.",
+        "Le livre de AMELRY est écrit en carolingien gothique.",
+        "Le livre de AMELRY est conservé à la bibliothèque de Ghent, sous la référence 7° Een.",
+        "Le livre de AMELRY est très coûteux.",
+        "AMELRY entendit un sermon",
+        "AMELRY consola les gens",
+        "Le livre de Santboucxkin, contenant divers choses, AMELRY écouta"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dyalogus ouf tsamen sprekinge van die kersten siele sont. Amelry est prior van den Carmeliten Typren. Antwerpen, 1551. Amelry y est mort. AMELRY prononça des sermons et des discours AMELRY est écrit par frère Franchoys Amelry Le portrait de l'auteur est fait par frère Franchoys Amelry Yper, en 1552, est la ville où l'auteur a été représenté Livre in-8°, avec 54 pages, contient l'œuvre de AMELRY Une édition antérieure de l'ouvrage d'AMELRY a été imprimée à Anvers, par S. Cock, en 1551. Les diverses éditions des ouvrages d'AMELRY sont extrêmement rares.",
+      "start_char": 1949,
+      "end_char": 2316,
+      "sentences": [
+        "Dyalogus oft tsamen",
+        "prior van den Carmeliten Typren.",
+        "Antwerpen, 1551.",
+        "sermoenen ende bedynghen",
+        "Ghemaect",
+        "by broeder Franchoys Amelry",
+        "< (Portrait de l'auteur.) Yper, 1552.",
+        "In-8°, 54 ff.",
+        "car.",
+        "goth."
+      ],
+      "coherence_score": 0.49011972546577454,
+      "atomic_facts": [
+        "Dyalogus ouf tsamen sprekinge van die kersten siele sont.",
+        "Amelry est prior van den Carmeliten Typren.",
+        "Antwerpen, 1551. Amelry y est mort.",
+        "AMELRY prononça des sermons et des discours",
+        "AMELRY est écrit par frère Franchoys Amelry",
+        "Le portrait de l'auteur est fait par frère Franchoys Amelry",
+        "Yper, en 1552, est la ville où l'auteur a été représenté",
+        "Livre in-8°, avec 54 pages, contient l'œuvre de AMELRY",
+        "Une édition antérieure de l'ouvrage d'AMELRY a été imprimée à Anvers, par S. Cock, en 1551.",
+        "Les diverses éditions des ouvrages d'AMELRY sont extrêmement rares."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ces conversations sont de celles des âmes chrétiennes.",
+      "start_char": 1969,
+      "end_char": 2001,
+      "sentences": [
+        "sprekinge van die kersten siele."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ces conversations sont de celles des âmes chrétiennes."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Ghemaeclby est B. Fran est Amelry,",
+      "start_char": 2002,
+      "end_char": 2033,
+      "sentences": [
+        "Ghemaeclby Β.",
+        "Fran soys Amelry,"
+      ],
+      "coherence_score": 0.7068689465522766,
+      "atomic_facts": [
+        "Ghemaeclby est B.",
+        "Fran est Amelry,"
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "source_file": "ANGENOT (Thomas-Joseph).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:36:31.344735",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 13,
+  "chunks": [
+    {
+      "text": "ANGENOT (Thomas-Joseph), poëte, né à Verviers, le 30 novembre 1773, mort à Hodimont, le 9 février 1855. Angenot embrassa avec enthousiasme les principes de la révolution française. Condamne au bannissement après la retraite de Dumouriez, il se réfugia en France, s'enrôla dans les armées républicaines et ne quitta le service qu'en 1802. De retour à Verviers, il y ouvrit une école qu'il dirigea pendant plus de quarante ans. Il cumulait les fonctions d'instituteur avec celles de traducteur juré près le tribunal de première instance. Angenot avait une aptitude particulière pour l'étude des langues : il ne manquait ni de verve ni d'o- riginalité. Il a laissé les écrits suivants : 1°",
+      "start_char": 0,
+      "end_char": 686,
+      "sentences": [
+        "ANGENOT (Thomas-Joseph), poëte,",
+        "né à Verviers, le 30 novembre 1773, mort à Hodimont, le 9 février 1855.",
+        "Angenot embrassa avec enthousiasme les principes de la révolution française.",
+        "Condamne au bannissement après la retraite de Dumouriez, il se réfugia en France, s'enrôla dans les armées républicaines et ne quitta le service qu'en 1802.",
+        "De retour à Verviers, il y ouvrit une école qu'il dirigea pendant plus de quarante ans.",
+        "Il cumulait les fonctions d'instituteur avec celles de traducteur juré près le tribunal de première instance.",
+        "Angenot avait une aptitude particulière pour l'étude des langues : il ne manquait ni de verve ni d'o- riginalité.",
+        "Il a laissé les écrits suivants : 1°"
+      ],
+      "coherence_score": 0.6605173349380493,
+      "sentence_count": 8
+    },
+    {
+      "text": "Nouveau recueil de cantiques de Noël . Se vend à Verviers, chez l'auteur (1810). 2° Amusemens poétiques ou recueil de pièces de poésie amusantes. Verviers, Loxhay, 1815 .. 3o Bertholde à la cour de Vérone ou le philosophe rustique, poème en six chants, traduit de l'italien de Jules-César Croce. Première partie (unique et complète). Verviers, Loxhay, 1816. 4o",
+      "start_char": 687,
+      "end_char": 1045,
+      "sentences": [
+        "Nouveau recueil de cantiques de Noël",
+        ". Se vend à Verviers, chez l'auteur (1810). 2°",
+        "Amusemens poétiques ou recueil de pièces de poésie amusantes.",
+        "Verviers, Loxhay, 1815",
+        ".. 3o Bertholde à la cour de Vérone ou le philosophe rustique, poème en six chants, traduit de l'italien de Jules-César Croce.",
+        "Première partie (unique et complète).",
+        "Verviers, Loxhay, 1816.",
+        "4o"
+      ],
+      "coherence_score": 0.5300493836402893,
+      "sentence_count": 8
+    },
+    {
+      "text": "Oraison funèbre de mademoiselle Pellenera, morte à Quiercia, le 5 avril 1804. Imitée de Vitalien de Monsieur Nessuno (nom supposé). Verviers, Loxhay, 1816. 5\" Grammaire élémentaire de la langue française. Verviers, Charles, 1823.ÜÜ7 . ANGENOT — ANGLIN 29S 60Mélange poétique. Xeïvievs, Loxhay, 1825.",
+      "start_char": 1046,
+      "end_char": 1344,
+      "sentences": [
+        "Oraison funèbre de mademoiselle Pellenera, morte à Quiercia, le 5 avril 1804.",
+        "Imitée de Vitalien de Monsieur Nessuno (nom supposé).",
+        "Verviers, Loxhay, 1816.",
+        "5\" Grammaire élémentaire de la langue française.",
+        "Verviers, Charles, 1823.ÜÜ7 .",
+        "ANGENOT —",
+        "ANGLIN 29S 60Mélange poétique.",
+        "Xeïvievs, Loxhay, 1825."
+      ],
+      "coherence_score": 0.5888676047325134,
+      "sentence_count": 8
+    },
+    {
+      "text": "7° Chansonnier verviétois ou recueil de chansons nouvelles. Verviers , Loxhay , 1826. Eecueil de chansons et de poésies légères,politiques, bachiques, etc. , d'une valeur plus que médiocre- : quelquesunes d'entre elles ont cependant acquis, à Verviers, une certaine popularité. 80 Notes grammaticales et exercices propres à faciliter l'analyse. Verviers, Loxhay, 1827. Ce volume, annoncé dès 1823, sert de complément à la grammaire citée no 5.",
+      "start_char": 1345,
+      "end_char": 1787,
+      "sentences": [
+        "7°",
+        "Chansonnier verviétois ou recueil de chansons nouvelles.",
+        "Verviers , Loxhay , 1826.",
+        "Eecueil de chansons et de poésies légères,politiques, bachiques, etc.",
+        ", d'une valeur plus que médiocre- : quelquesunes d'entre elles ont cependant acquis, à Verviers, une certaine popularité.",
+        "80 Notes grammaticales et exercices propres à faciliter l'analyse.",
+        "Verviers, Loxhay, 1827.",
+        "Ce volume, annoncé dès 1823, sert de complément à la grammaire citée no 5."
+      ],
+      "coherence_score": 0.5346390604972839,
+      "sentence_count": 8
+    },
+    {
+      "text": "9o Le quiproquo ou le char à battes autrement voyage de Verviers à Liège. Verviers, Loxhay, 1828. 10° Conseils d'un père sur le mariage. Verviers (Liège, Dessain), 1833.",
+      "start_char": 1788,
+      "end_char": 1959,
+      "sentences": [
+        "9o",
+        "Le quiproquo",
+        "ou le char à battes",
+        "autrement voyage de Verviers à Liège.",
+        "Verviers, Loxhay, 1828.",
+        "10°",
+        "Conseils d'un père sur le mariage.",
+        "Verviers (Liège, Dessain), 1833."
+      ],
+      "coherence_score": 0.4559911787509918,
+      "sentence_count": 8
+    },
+    {
+      "text": "11° Journée du poè~te chrétien, sanctifiée par la prière et la méditation. Verviers, Remacle, 1835. Même édition avec un nouveau titre. Verviers, 1850. 12o jSlrennes spirituelles ou cantiques an Sacre",
+      "start_char": 1960,
+      "end_char": 2160,
+      "sentences": [
+        "11°",
+        "Journée du poè~te chrétien, sanctifiée par la prière et la méditation.",
+        "Verviers, Remacle, 1835.",
+        "Même édition avec un nouveau titre.",
+        "Verviers, 1850.",
+        "12o jSlrennes",
+        "spirituelles ou cantiques",
+        "an Sacre"
+      ],
+      "coherence_score": 0.41682788729667664,
+      "sentence_count": 8
+    },
+    {
+      "text": "Cœur de Jésus et à Notre-Dame Auxïliatrice. Verviers, Remacle, 1836. 13o Extraits du journal, le Franehimoniois, à la mémoire de M. Pierre David, bourgmestre de Verviers. Verviers , Angenot fils, 1S39. 14o Vous attendez , Messieurs, la Lyre [verriéloise ; ] ITé bien, console:-vous : la voici, la sonr- [noise~]. C'est l'œuvre du loùird'unvieil instituteur, Dont l'âge et les revers ont assombri l'ku- [",
+      "start_char": 2161,
+      "end_char": 2563,
+      "sentences": [
+        "Cœur de Jésus et à Notre-Dame Auxïliatrice.",
+        "Verviers, Remacle, 1836.",
+        "13o",
+        "Extraits du journal, le Franehimoniois, à la mémoire de M. Pierre David, bourgmestre de Verviers.",
+        "Verviers , Angenot fils, 1S39.",
+        "14o Vous attendez , Messieurs, la Lyre [verriéloise ;",
+        "] ITé bien, console:-vous : la voici, la sonr- [noise~].",
+        "C'est l'œuvre du loùird'unvieil instituteur, Dont l'âge et les revers ont assombri l'ku- ["
+      ],
+      "coherence_score": 0.5008223652839661,
+      "sentence_count": 8
+    },
+    {
+      "text": "meur]. Ut son nom, quel est-il Thomas Angenol père. Fort bien, mais dites-nous : que chanle-l-il? Misère! Il fut jadis poète, assez bon citoyen ; Mais, à présent, qu'esl-il?",
+      "start_char": 2563,
+      "end_char": 2737,
+      "sentences": [
+        "meur].",
+        "Ut",
+        "son nom, quel est-il",
+        "Thomas Angenol père.",
+        "Fort bien, mais dites-nous : que chanle-l-il?",
+        "Misère!",
+        "Il fut jadis poète, assez bon citoyen ;",
+        "Mais, à présent, qu'esl-il?"
+      ],
+      "coherence_score": 0.5484791398048401,
+      "sentence_count": 8
+    },
+    {
+      "text": "Hélas! Il n'est plus rien. Verviers, Angenot fils, 1841. 15\"ie Chat volant delà ville de Verviers, histoire véritable, arrivée en 1641, par Monsieur Willem Crac, suivi de la Queuedu Chat ou les Cousins, poeme inédit. Verviers, Àngenotfils, 1841.",
+      "start_char": 2738,
+      "end_char": 2983,
+      "sentences": [
+        "Hélas!",
+        "Il n'est plus rien.",
+        "Verviers, Angenot",
+        "fils, 1841.",
+        "15\"ie",
+        "Chat volant delà ville de Verviers, histoire véritable, arrivée en 1641,",
+        "par Monsieur Willem Crac, suivi de la Queuedu Chat ou les Cousins, poeme inédit.",
+        "Verviers, Àngenotfils, 1841."
+      ],
+      "coherence_score": 0.469331830739975,
+      "sentence_count": 8
+    },
+    {
+      "text": "Réimpression d'un poëme satirique qui parut à Liésje, en 1730, sousce titre : Le Chat volant de la ville de Verviers , histoire véritable parMonsieur Willem Crap (sic). A Amsterdam (Liège ), chez Jacques Le Franc , à l'enseigne du Chat bottez. Pièce pseudonyme d'une excessive rareté. Angelot la fit réimprimer sans commentaire, se bornant à ajouter un correctif, suivi d'une chanson de la fin du xviue siècle, intitulée : La Queue du Chat volant de la ville de Verviers. I60 Chansons wallonnes. Complaittd'onn amm akii",
+      "start_char": 2984,
+      "end_char": 3503,
+      "sentences": [
+        "Réimpression d'un poëme satirique qui parut à Liésje, en 1730, sousce titre :",
+        "Le Chat volant de la ville de Verviers , histoire véritable parMonsieur Willem Crap (sic).",
+        "A Amsterdam (Liège ), chez Jacques Le Franc , à l'enseigne du Chat bottez.",
+        "Pièce pseudonyme d'une excessive rareté.",
+        "Angelot la fit réimprimer sans commentaire, se bornant à ajouter un correctif, suivi d'une chanson de la fin du xviue siècle, intitulée : La Queue du Chat volant de la ville de Verviers.",
+        "I60",
+        "Chansons wallonnes.",
+        "Complaittd'onn amm akii"
+      ],
+      "coherence_score": 0.6220783591270447,
+      "sentence_count": 8
+    },
+    {
+      "text": "limankrin. Fe' l'troi danse. Lupauttnosse(anonyme). Verviers, sans date (184...);in-12. 17° Œuvres poétiques et choisies. Vevviers, Crouqu et Sagniez, 1851';",
+      "start_char": 3504,
+      "end_char": 3663,
+      "sentences": [
+        "limankrin.",
+        "Fe' l'troi danse.",
+        "Lupauttnosse(anonyme).",
+        "Verviers, sans date (184...);in-12.",
+        "17°",
+        "Œuvres poétiques et choisies.",
+        "Vevviers, Crouqu et Sagniez,",
+        "1851';"
+      ],
+      "coherence_score": 0.5140921473503113,
+      "sentence_count": 8
+    },
+    {
+      "text": "in-8\" de 180 pp. Reproduction des principaux morceaux insérés dans les Amnsemens, le Mélange poétique et le Cliamonnier verviétois. 18\" Principes de Grammaire Française. Verviers, 28 janvier 1831. Manuscrit in-4o de 757 pp. 19\" Les Veilles de saint Augustin, évuque d'Hippone, par l'abbé de J.-D. Giulio. Traduit de l'italien. Manuscrit in-12 de 417 pp. ' 20° Le Vrai Cosmopolite, poëme en 23 chants.",
+      "start_char": 3664,
+      "end_char": 4064,
+      "sentences": [
+        "in-8\" de 180 pp. Reproduction des principaux morceaux insérés dans les Amnsemens, le Mélange poétique et le Cliamonnier verviétois.",
+        "18\" Principes de Grammaire Française.",
+        "Verviers, 28 janvier 1831.",
+        "Manuscrit in-4o de 757 pp. 19\"",
+        "Les Veilles de saint Augustin, évuque d'Hippone, par l'abbé de J.-D. Giulio.",
+        "Traduit de l'italien.",
+        "Manuscrit in-12 de 417 pp. ' 20°",
+        "Le Vrai Cosmopolite, poëme en 23 chants."
+      ],
+      "coherence_score": 0.5691308379173279,
+      "sentence_count": 8
+    },
+    {
+      "text": "Manuscrit in-4<> de 414 pp. (1846). Mélange de toute espèce de choses , rimées en 12,000 vers. 21\" Le Triomphe de Thomme juste aux prises avec l'infortune. Poëme eu plusieurs chants, commencé en 1843 et resté inachevé. Àngenot a encore laissé en manuscrit une Grammaire toallonne, un recueil de chansons inédites et àesmémoires qui seront prochainement publics, ui. Capitaine.",
+      "start_char": 4065,
+      "end_char": 4441,
+      "sentences": [
+        "Manuscrit in-4<> de 414 pp. (1846).",
+        "Mélange de toute espèce de choses , rimées en 12,000 vers.",
+        "21\"",
+        "Le Triomphe de Thomme juste aux prises avec l'infortune.",
+        "Poëme eu plusieurs chants, commencé en 1843 et resté inachevé.",
+        "Àngenot a encore laissé en manuscrit une Grammaire toallonne, un recueil de chansons inédites et àesmémoires qui seront prochainement publics, ui.",
+        "Capitaine."
+      ],
+      "coherence_score": 0.5124439597129822,
+      "sentence_count": 7
+    }
+  ]
+}

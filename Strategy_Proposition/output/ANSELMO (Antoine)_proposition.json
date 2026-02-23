@@ -1,0 +1,346 @@
+{
+  "source_file": "ANSELMO (Antoine).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:10:47.201231",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 13,
+  "chunks": [
+    {
+      "text": "ANSELMO (Antoine) naquit accidentellement à Hambourg en 1589. La mention du lieu de naissance d'ANSELMO dans les productions littéraires anciennes est incertaine. Dans son commentaire de l'Édil Perpétuel, ANSELMO se réfère à sa famille pour prouver que les Limbourgeois étaient exceptions à la règle qui disait que seuls les Brabançons pouvaient remplir des fonctions municipales. Il cite comme exemple son père, son aïeul paternel et son aïeul maternel qui, bien que Limbourgeois, y ont également participé. ANSELMO lui-même est l'un des trois échevins d'Anvers. ANSELMO est accidentellement mort à Hambourg. Nous croyons pouvoir conclure cela. ANSELMO est originaire du Limbourg. ANSELMO mourut le 16 novembre 1668. ANSELMO s'appliqua de bonne heure à l'étude du droit. ANSELMO se fixa comme avocat à Anvers. ANVERS obtint, en 1616, le droit de bourgeoisie pour ANSELMO.",
+      "start_char": 0,
+      "end_char": 1036,
+      "sentences": [
+        "ANSELMO (Antoine), jurisconsulte et magistrat, naquit accidentellement à Hambourg (1) en 1589, d'une famille",
+        "Cette mention du lieu de naissance qui se Taisait sur laproducliondepièccsaulhenliques.nous pariiildenalureà fnirLcli-^parailrf lnule-s les incertitudes.",
+        "Qiianlù la famille cl'Aiisrlmo, clic était origiiiaircdu Limboui'K. Il nou< l'appmid lui même, dans son commentaire de l'Ëdil Perpétuel (Introduction, p. 10, § 2, deuxième cdilion), pour prouver que l'on faisait pour les Limbourgcois exception ä la règle que les Brabançons seuls pouvaient remplir m liraliant des fonctions municipales, licite, comme exemple, son père, son aïeul paternel et son aïeul maternel qui, bien que Limbourgeois, oui élé",
+        "De lous ce-, faits nous croyons pouvoir conclure qiTAnselmo est ué accidentellement il Hambourg.",
+        ",331 ANSELMO 332 originaire du Limbourg et mourut le 16 novembre 1668.",
+        "Il s'appliqua de bonne heure à l'étude du droit et se fixa comme avocat à Anvers.où il obtint, en 1616, le droit de bourgeoisie."
+      ],
+      "coherence_score": 0.6861695647239685,
+      "atomic_facts": [
+        "ANSELMO (Antoine) naquit accidentellement à Hambourg en 1589.",
+        "La mention du lieu de naissance d'ANSELMO dans les productions littéraires anciennes est incertaine.",
+        "Dans son commentaire de l'Édil Perpétuel, ANSELMO se réfère à sa famille pour prouver que les Limbourgeois étaient exceptions à la règle qui disait que seuls les Brabançons pouvaient remplir des fonctions municipales. Il cite comme exemple son père, son aïeul paternel et son aïeul maternel qui, bien que Limbourgeois, y ont également participé.",
+        "ANSELMO lui-même est l'un des trois échevins d'Anvers.",
+        "ANSELMO est accidentellement mort à Hambourg. Nous croyons pouvoir conclure cela.",
+        "ANSELMO est originaire du Limbourg.",
+        "ANSELMO mourut le 16 novembre 1668.",
+        "ANSELMO s'appliqua de bonne heure à l'étude du droit.",
+        "ANSELMO se fixa comme avocat à Anvers.",
+        "ANVERS obtint, en 1616, le droit de bourgeoisie pour ANSELMO."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans sa famille, ANSELMO était originaire du Limbourg. En 1645, ANSELMO fut nommé échevin de cette ville. ANSELMO resta jusqu'à sa mort investi de fonctions importantes. D'après les coutumes d'Anver3, on ne pouvait exercer qu'en qualité d'ancien échevin que les fonctions importantes que ANSELMO avait. ANSELMO fut plusieurs fois revêtu de cette fonction, ANSELMO fut chef de section, ANSELMO fut chef de police, ANSELMO fut juge de paix et ANSELMO fut membre de la chambre des pupilles, institution que nous ne connaissons plus aujourd'hui. ANSELMO épousa Adrienne Voets le 22 mars 1617, ANSELMO eut trois fils et quatre filles. ANSELMO est enterré à Hoboken. Ses descendants par les femmes existent encore et appartiennent aux familles bien connues à Anvers, des Dellafaille, Van Havre et Vanderhaagen d'Eesbeke. Anselmo est incontestablement le plus fécond parmi tous nos anciens jurisconsultes. Anselmo a laissé des travaux considérables auxquels il a dû consacrer sa vie tout entière.",
+      "start_char": 0,
+      "end_char": 1859,
+      "sentences": [
+        "ANSELMO (Antoine), jurisconsulte et magistrat, naquit accidentellement à Hambourg (1) en 1589, d'une famille",
+        "En 1645, il fut nommé échevin de cette ville et resta jusqu'à sa mort investi de fonctions importantes que, d'après les coutumesd'Anver3, on ne pouvait exercer qu'en qualité d'ancien échevin.",
+        "Revêtu plusieurs fois de cette fonction, il fut aussi chef de section, chef de police, juge de paix et membre de la chambre des pupilles, institution que nous ne connaissons plus aujourd'hui.",
+        "Anselmo épousa, le 22 mars 1617, Adrienne Voets, dont il eut trois fils et quatre filles.",
+        "Il est enterré à Hoboken.",
+        "Ses descendants par les femmes existent encore et appartiennent aux familles bien connues à Anvers, des Dellafaille, Van Havre et Vanderhaegen d'Eesbeke.",
+        "De tous nos anciens jurisconsultes, Anselmo est incontestablement le plus fécond ;",
+        "il a laissé des travaux considérables auxquels il a dû consacrer sa vie tout entière."
+      ],
+      "coherence_score": 0.6241621375083923,
+      "atomic_facts": [
+        "Dans sa famille, ANSELMO était originaire du Limbourg.",
+        "En 1645, ANSELMO fut nommé échevin de cette ville.",
+        "ANSELMO resta jusqu'à sa mort investi de fonctions importantes.",
+        "D'après les coutumes d'Anver3, on ne pouvait exercer qu'en qualité d'ancien échevin que les fonctions importantes que ANSELMO avait.",
+        "ANSELMO fut plusieurs fois revêtu de cette fonction, ANSELMO fut chef de section, ANSELMO fut chef de police, ANSELMO fut juge de paix et ANSELMO fut membre de la chambre des pupilles, institution que nous ne connaissons plus aujourd'hui.",
+        "ANSELMO épousa Adrienne Voets le 22 mars 1617, ANSELMO eut trois fils et quatre filles.",
+        "ANSELMO est enterré à Hoboken.",
+        "Ses descendants par les femmes existent encore et appartiennent aux familles bien connues à Anvers, des Dellafaille, Van Havre et Vanderhaagen d'Eesbeke.",
+        "Anselmo est incontestablement le plus fécond parmi tous nos anciens jurisconsultes.",
+        "Anselmo a laissé des travaux considérables auxquels il a dû consacrer sa vie tout entière."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "331 ANSELMO est 332. Antonium Anselmo est ANSELMO. ANSELMO est Ben. ANSELMO est la deuxième impression. ANSELMO est publié à Anvers par Petrus Bellerus en 1661. ANSELMO est dans un Codex qui contient 287 pages et 4 feuillets de table. Dans ce Codex, il y a 287 pages et 4 feuillets de table. Il y a des documents supplémentaires : Placcaeten, edicten, ende ordonnantien, qui sont mentionnés dans ce Codex et dans les quatre premiers volumes de placcaetboecken à Gand et Anvers, mais ils ne sont pas connus. ANSELMO est présent. Il y a ANSELMO.",
+      "start_char": 837,
+      "end_char": 4312,
+      "sentences": [
+        ",331 ANSELMO 332 originaire du Limbourg et mourut le 16 novembre 1668.",
+        "Antonium Anselmo.",
+        "Ben",
+        "tweede druck.",
+        "T'Antwerpen, by Petrus Bellerus, MDCLXI ;",
+        "in-fo 287 pages et 4 feuillets de table.",
+        "A la suite se trouvent : Placcaeten, edicten, ende ordonnantien, daer van in desen Codex mentie icordt ghemaekt ende in de voorgaende vier placcaetboecken tot Gendt ende Antwerpen uytghegeven nietbekent",
+        "en zyn"
+      ],
+      "coherence_score": 0.5381303429603577,
+      "atomic_facts": [
+        "331 ANSELMO est 332.",
+        "Antonium Anselmo est ANSELMO.",
+        "ANSELMO est Ben.",
+        "ANSELMO est la deuxième impression.",
+        "ANSELMO est publié à Anvers par Petrus Bellerus en 1661.",
+        "ANSELMO est dans un Codex qui contient 287 pages et 4 feuillets de table.",
+        "Dans ce Codex, il y a 287 pages et 4 feuillets de table.",
+        "Il y a des documents supplémentaires : Placcaeten, edicten, ende ordonnantien, qui sont mentionnés dans ce Codex et dans les quatre premiers volumes de placcaetboecken à Gand et Anvers, mais ils ne sont pas connus.",
+        "ANSELMO est présent.",
+        "Il y a ANSELMO."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans le siècle dernier, Anselmo fut l'objet de critiques amères, surtout de la part de Christyn. Pour juger la valeur scientifique d'un homme, il faut avoir soin de ne pas l'isoler du temps où il vivait. ANSELMO jouissait bien d'un peu de repos après le commencement du XVIIe siècle, dans nos provinces, après l'effroyable cataclysme qui avait marqué la seconde moitié du siècle précédent; Un grand désordre régnait encore dans la législation. ANSELMO connaissait peu le droit édictal de leur pays et empruntait le plus souvent au droit étranger les motifs de ses décisions. Anselmo entreprit de rassembler les placards, édits et ordonnances, de les expliquer et de les commenter. ANSELMO's works are not perfect, without a doubt, ANSELMO's works do not satisfy in several aspects, but their utility at the time of their publication is undeniable, and the best proof that can be reported is that the commentary on the Perpetual Edict, the most important one, had three editions, and the Tribonianus Belgicus had two. ANSELMO is often cited as an authority by jurisconsults who, after him, have undertaken to comment on our edictal law. Anselmo commença par la publication d'un recueil de placards sous le titre : 'Placcaeten, ordonnantien, landtehartres , blyde-Incomsten, Privilegien, ende instruction by de princen van dese Nederîenden, aen de inghesetenen van Brabant, Viaenderen ende andere provinden, t'sedert 't jaer MCCXX'.",
+      "start_char": 1860,
+      "end_char": 3483,
+      "sentences": [
+        "Au siècle dernier, il fut l'objet de critiques amères, surtout de la part de Christyn ;",
+        "mais pour juger la valeur scientifique d'un homme, il faut avoir soin de ne pas l'isoler du temps où il vivait.",
+        "Ainsi, au commencement du XVIIe siècle, nos provinces jouissaient bien d'un peu de repos après l'effroyable cataclysme qui avait marqué la seconde moitié du siècle précédent;",
+        "mais un grand désordre régnait encore dans la législation ;",
+        "nos praticiens connaissaient peu le droit édictal de leur pays et empruntaient le plus souvent au droit étranger les motifs de leurs décisions.",
+        "Anselmo entreprit de rassembler les placards, édits et ordonnances, de les expliquer et de les commenter.",
+        "Ces travaux ne sont pas parfaits , sans doute;",
+        "ils laissent même à désirer sous plusieurs rapports, mais leur utilité à l'é- poque de leur publication n'en est pas moinsincontestable, etla meilleurepreuve que l'on puisse en rapporter, c'est que le commentaire sur l'Édit Perpétuel, le plusimportant de tous, a eu trois éditions, et le Tribonianus bélgicus en a eu deux.",
+        "Anselmo est d'ailleurs cité très-fréquemment comme autorité par les jurisconsultes qui, après lui, ont entrepris de commenter notre droit édictal.",
+        "D'après le cadre qu'il s'était tracé, Anselmo commença par la publication d'un recueil de placards sous le titre : 1« Placcaeten, ordonnantien, landtehartres , blyde-Incomsten, Privilegien, ende instruction by de princen van dese Nederîanden, aen de inghesetenen van Brabant, Viaenderen ende andere provinden, t'sedert 't jaer MCCXX"
+      ],
+      "coherence_score": 0.686899721622467,
+      "atomic_facts": [
+        "Dans le siècle dernier, Anselmo fut l'objet de critiques amères, surtout de la part de Christyn.",
+        "Pour juger la valeur scientifique d'un homme, il faut avoir soin de ne pas l'isoler du temps où il vivait.",
+        "ANSELMO jouissait bien d'un peu de repos après le commencement du XVIIe siècle, dans nos provinces, après l'effroyable cataclysme qui avait marqué la seconde moitié du siècle précédent;",
+        "Un grand désordre régnait encore dans la législation.",
+        "ANSELMO connaissait peu le droit édictal de leur pays et empruntait le plus souvent au droit étranger les motifs de ses décisions.",
+        "Anselmo entreprit de rassembler les placards, édits et ordonnances, de les expliquer et de les commenter.",
+        "ANSELMO's works are not perfect, without a doubt,",
+        "ANSELMO's works do not satisfy in several aspects, but their utility at the time of their publication is undeniable, and the best proof that can be reported is that the commentary on the Perpetual Edict, the most important one, had three editions, and the Tribonianus Belgicus had two.",
+        "ANSELMO is often cited as an authority by jurisconsults who, after him, have undertaken to comment on our edictal law.",
+        "Anselmo commença par la publication d'un recueil de placards sous le titre : 'Placcaeten, ordonnantien, landtehartres , blyde-Incomsten, Privilegien, ende instruction by de princen van dese Nederîenden, aen de inghesetenen van Brabant, Viaenderen ende andere provinden, t'sedert 't jaer MCCXX'."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANSELMO's enterprise was vast and required much science and persistence.",
+      "start_char": 2545,
+      "end_char": 2633,
+      "sentences": [
+        "C'était certes une vaste entreprise qui exigeait beaucoup de science et de persévérance."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ANSELMO's enterprise was vast and required much science and persistence."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Anselmo publia ce recueil jusqu'au jaere MBCXL. Ce recueil fut donné, Anselmo donna ce recueil, géaccordeert et verleent, etc., etc. ANSELMO est publié à Antwerpen, par Henri Aertssens, en 1648. ANSELMO est un ouvrage de deux volumes. ANSELMO recueil comprend les années 1220 à 1640. Ce recueil fut plus tard continué par Christyn et Wouters. ANSELMO est contenu dans le Codex Bélgicus, soit des droits édictaux des princes Belges, soit de règles néerlandaises, soit de règles mondiales, extrait du livre des quatre placcaet-boecken à Gand et Anvers publié. Dans ce Codex, il y a 349 pages.",
+      "start_char": 3484,
+      "end_char": 4333,
+      "sentences": [
+        "tot den jaere",
+        "MBCXL, wtghegeven,",
+        "gheaccordeert ende verleent, etc., etc.",
+        "Antwerpen, Henri Aertssens, 1648 ;",
+        "in-",
+        "fo",
+        "2» Codex Bélgicus , seu jus edictale a principibusBelgarumsancitutn, ofte de nederlandtsche , nieuice soo glieestelycke als wereltlycke reckten, ghetrocken uyt de vier placcaet-boecken tot Gendt ende Antwerpen uytghegeven.",
+        "in-f° de 349 pages."
+      ],
+      "coherence_score": 0.48395946621894836,
+      "atomic_facts": [
+        "Anselmo publia ce recueil jusqu'au jaere MBCXL.",
+        "Ce recueil fut donné,",
+        "Anselmo donna ce recueil,",
+        "géaccordeert et verleent, etc., etc.",
+        "ANSELMO est publié à Antwerpen, par Henri Aertssens, en 1648.",
+        "ANSELMO est un ouvrage de deux volumes.",
+        "ANSELMO recueil comprend les années 1220 à 1640.",
+        "Ce recueil fut plus tard continué par Christyn et Wouters.",
+        "ANSELMO est contenu dans le Codex Bélgicus, soit des droits édictaux des princes Belges, soit de règles néerlandaises, soit de règles mondiales, extrait du livre des quatre placcaet-boecken à Gand et Anvers publié.",
+        "Dans ce Codex, il y a 349 pages."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANSELMO vergaderde en onder bequamen titulen in order ghestelt door",
+      "start_char": 3557,
+      "end_char": 3617,
+      "sentences": [
+        "Vergadert ende onder bequamen titulen in order ghestelt door"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ANSELMO vergaderde en onder bequamen titulen in order ghestelt door"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ANSELMO écrivit un codex entierement en flamand qui est un répertoire de la législation belge à cette époque, organisé alphabétiquement par matière et renvoyant aux articles des édits. Ce codex est écrit par ANSELMO. Le commentaire sur le Perpetuum Edictum des princes les plus sérieux de Belgique est écrit par ANSELMO. Le livre Alberti et Isabellœ a été publié par ANSELMO. Le 12 juillet MBCXI, etc., etc. est l'édition seconde du codex écrit par ANSELMO. ANSELMO a écrit un ouvrage plus complet, avec plus de lieux, d'un index plus riche, plus riche, plus concis et plus correct. ANSELMO a écrit un ouvrage qui est apprécié par beaucoup. Le travail d'ANSELMO est apprécié dans les deux forums, de sorte qu'il sera très apprécié pour les générations futures. Les générations futures trouveront le travail d'ANSELMO très agréable et accepté. Le travail d'ANSELMO est publié à Anvers, chez Pierre Bellerun en 1601.",
+      "start_char": 4334,
+      "end_char": 4906,
+      "sentences": [
+        "Ce codex, écrit tout entier en flamand, est un répertoire de la législation belge à cette époque, fait par ordre alphabétique des matières, avec renvoi aux articles des édits.",
+        "3« Commentaria ad Perpetuum Edictum serenissimorum Bélgii principum",
+        "Alberti et Isabellœ evulgatum",
+        "12 julii MBCXI, etc. , etc.. editio secunda.",
+        "Bimidia plus parte, plurimis in locis auciior et indice copiosiore, locupletior, tersior et casligatior opus, uli",
+        "Iwdiernis utriusque fori praticis gratum, ita posteris futurum gratissimum et acceptissimum.",
+        "Antverpise, apud Petrum Bellerun , MDCLI ;"
+      ],
+      "coherence_score": 0.5630736351013184,
+      "atomic_facts": [
+        "ANSELMO écrivit un codex entierement en flamand qui est un répertoire de la législation belge à cette époque, organisé alphabétiquement par matière et renvoyant aux articles des édits.",
+        "Ce codex est écrit par ANSELMO.",
+        "Le commentaire sur le Perpetuum Edictum des princes les plus sérieux de Belgique est écrit par ANSELMO.",
+        "Le livre Alberti et Isabellœ a été publié par ANSELMO.",
+        "Le 12 juillet MBCXI, etc., etc. est l'édition seconde du codex écrit par ANSELMO.",
+        "ANSELMO a écrit un ouvrage plus complet, avec plus de lieux, d'un index plus riche, plus riche, plus concis et plus correct.",
+        "ANSELMO a écrit un ouvrage qui est apprécié par beaucoup.",
+        "Le travail d'ANSELMO est apprécié dans les deux forums, de sorte qu'il sera très apprécié pour les générations futures.",
+        "Les générations futures trouveront le travail d'ANSELMO très agréable et accepté.",
+        "Le travail d'ANSELMO est publié à Anvers, chez Pierre Bellerun en 1601."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANSELMO écrivit 3 Commentaria ad Perpetuum Edictum serenissimorum Bélgii principum. ANSELMO publia Alberti et Isabellœ evulgatum. ANSELMO a été publié à Anvers par Pierre Bellerun en 1601. ANSELMO est représenté dans un médaillon avec Albert et Isabelle sur le livre Ansfride de la page 334. ANSELMO est accompagné d'une vignette sur le livre Ansfride à la page 334. La troisième édition du titre porte le même nom, mais elle est imprimée par Uenricum et Cornelium Verdussen en l'année 1601. Le titre de la troisième édition est imprimé à Uenricum et Cornelium Verdessen en l'année 1601, mais il porte le même nom. ANSELMO est dans ANSELMO se trouve dans Le livre Ansfride contient 332 pages sans la table sans compter la page de la table.",
+      "start_char": 4510,
+      "end_char": 5142,
+      "sentences": [
+        "3« Commentaria ad Perpetuum Edictum serenissimorum Bélgii principum",
+        "Alberti et Isabellœ evulgatum",
+        "Antverpise, apud Petrum Bellerun , MDCLI ;",
+        "ANSFRIDE 334 folio, avec une vignette représentant Albert et Isabelle dans un médaillon.",
+        "La troisième édition porte le même titre, mais apud Uenricum et Cornelium Verdussen,anno MDCCI;",
+        "in",
+        "-fo de 332 pages sans la table."
+      ],
+      "coherence_score": 0.5105672478675842,
+      "atomic_facts": [
+        "ANSELMO écrivit 3 Commentaria ad Perpetuum Edictum serenissimorum Bélgii principum.",
+        "ANSELMO publia Alberti et Isabellœ evulgatum.",
+        "ANSELMO a été publié à Anvers par Pierre Bellerun en 1601.",
+        "ANSELMO est représenté dans un médaillon avec Albert et Isabelle sur le livre Ansfride de la page 334.",
+        "ANSELMO est accompagné d'une vignette sur le livre Ansfride à la page 334.",
+        "La troisième édition du titre porte le même nom, mais elle est imprimée par Uenricum et Cornelium Verdussen en l'année 1601.",
+        "Le titre de la troisième édition est imprimé à Uenricum et Cornelium Verdessen en l'année 1601, mais il porte le même nom.",
+        "ANSELMO est dans",
+        "ANSELMO se trouve dans",
+        "Le livre Ansfride contient 332 pages sans la table sans compter la page de la table."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "En-333 ANSELMO — ANSELMO écrivit Edicti Perpetui. ANSELMO se trouvait à Antverpiœ, près d'Henricum et Cornelium Verdussen, en l'an MDCXCII; ANSELMO était dans. ANSELMO se trouvait dans. ANSELMO écrivit -fo de 424 pages. ANSELMO's dissertation comprises thirty-six pages. ANSELMO's dissertation is a commentary in Latin on the edictal law. ANSELMO's dissertation is the 5o ConsultissimidominiAntonii. ANSELMO consulte ou résout des questions ou donne des conseils.",
+      "start_char": 4907,
+      "end_char": 6693,
+      "sentences": [
+        "in-333 ANSELMO —",
+        "Edicti Perpetui.",
+        "Antverpiœ, apud Henricum et CorneliumVerdussen, MDCXCII;",
+        "in",
+        "-fo de 424 pages.",
+        "elle comprend trente-six pages.",
+        "C'est un commentaire en latin du droit édictal.",
+        "5o ConsultissimidominiAntonii",
+        "Anselmo, consullationes seu resolutiones et advisa"
+      ],
+      "coherence_score": 0.521629810333252,
+      "atomic_facts": [
+        "En-333 ANSELMO —",
+        "ANSELMO écrivit Edicti Perpetui.",
+        "ANSELMO se trouvait à Antverpiœ, près d'Henricum et Cornelium Verdussen, en l'an MDCXCII;",
+        "ANSELMO était dans.",
+        "ANSELMO se trouvait dans.",
+        "ANSELMO écrivit -fo de 424 pages.",
+        "ANSELMO's dissertation comprises thirty-six pages.",
+        "ANSELMO's dissertation is a commentary in Latin on the edictal law.",
+        "ANSELMO's dissertation is the 5o ConsultissimidominiAntonii.",
+        "ANSELMO consulte ou résout des questions ou donne des conseils."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La table n'est pas incluse dans les 332 pages du livre Ansfride. ANSELMO, cités dans le commentaire; ANSELMO livre a été tout spécialement attaqué par Christyn et compte 216 pages in-fo. Cet ouvrage d'ANSELMO a été tout spécialement attaqué par Christyn. ANSELMO eut aussi ses panégyristes, notamment Raparlier et De Ghewiet. Ce dernier conseille aux avocats d'apprendre presque par cœur ANSELMO. Ce commentaire, écrit en latin, est excessivement détaillé sur ANSELMO. ANSELMO Tribonianus Belgiens, sive dissertaiiones foreuses, ad Belgarum principum ANSELMO edicta, qitœ potissimum in utroqueforo, tant ecclesiaslico, quant sœculari, allegantur et usitaniur additee sont res judicalœ in supremis et provincialibus belgicis conciliis, nec nonaliarum curiarumsententiœ. ANSELMO est imprimé à Bruxellis par Balthasaris Vivien en MDCLXIII",
+      "start_char": 5111,
+      "end_char": 6101,
+      "sentences": [
+        "-fo de 332 pages sans la table.",
+        ", cités dans le commentaire;",
+        "216 pp. in-fo.",
+        "C'est cet ouvrage d'Anselmo qui a été tout spécialement attaqué par Christyn;",
+        "mais il eut aussi ses panégyristes, notamment Raparlier et De Ghewiet.",
+        "Ce dernier conseille même aux avocats de l'apprendre presque par cœur.",
+        "Ce commentaire, écrit en latin, est excessivement détaillé.",
+        "Tribonianus Belgiens, sive dissertaiiones foreuses, ad Belgarum principum",
+        "edicta, qitœ potissimum in utroqueforo, tant ecclesiaslico, quant sœculari, allegantur et usitaniur additee sunt res judicalœ in supremis et provincialibus belgicis conciliis, nec nonaliarum curiarumsententiœ.",
+        "Bruxellis, typis Balthasaris Vivien, MDCLXIII ;"
+      ],
+      "coherence_score": 0.5632081031799316,
+      "atomic_facts": [
+        "La table n'est pas incluse dans les 332 pages du livre Ansfride.",
+        "ANSELMO, cités dans le commentaire;",
+        "ANSELMO livre a été tout spécialement attaqué par Christyn et compte 216 pages in-fo.",
+        "Cet ouvrage d'ANSELMO a été tout spécialement attaqué par Christyn.",
+        "ANSELMO eut aussi ses panégyristes, notamment Raparlier et De Ghewiet.",
+        "Ce dernier conseille aux avocats d'apprendre presque par cœur ANSELMO.",
+        "Ce commentaire, écrit en latin, est excessivement détaillé sur ANSELMO.",
+        "ANSELMO Tribonianus Belgiens, sive dissertaiiones foreuses, ad Belgarum principum",
+        "ANSELMO edicta, qitœ potissimum in utroqueforo, tant ecclesiaslico, quant sœculari, allegantur et usitaniur additee sont res judicalœ in supremis et provincialibus belgicis conciliis, nec nonaliarum curiarumsententiœ.",
+        "ANSELMO est imprimé à Bruxellis par Balthasaris Vivien en MDCLXIII"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANSELMO's first edition is likely quite rare, as we were unable to find a copy of it. The date of the censoring suggests that the edition should be from 1652. -entrées, edits, ordonnances, treatises, ANSELMO etc. ANSELMO est imprimé en- ANSELMO seconde édition porte après le titre : Editio nova, cui in fine additur Joannis ANSELMO Rovimelii Bissertalio ad art. XIX ANSELMO's dissertation by Jean Rommelius, jurisconsulte brugeois, was reprinted due to its rarity, but it is not mentioned on the title;",
+      "start_char": 5143,
+      "end_char": 6532,
+      "sentences": [
+        "La première édition est sans doute assez rare, car nous n'avons pu parvenir à en retrouver un exemplaire.",
+        "D'après la date de la censure, elle doit être de 1652.",
+        "A la suite, mais avec une pagination différente, se trouvent les articles des placards, joyeuses",
+        "etc.",
+        "in-",
+        "La seconde édition porte après le titre : Editio nova, cui in fine additur Joannis",
+        "Rovimelii Bissertalio ad art.",
+        "La dissertation de Jean Rommelius, jurisconsulte brugeois, réimprimée à cause de sa rareté, existe également à la suite de la première édition du Tribonianus Belgiens, mais elle n'est pas mentionnée sur le titre;"
+      ],
+      "coherence_score": 0.5095711350440979,
+      "atomic_facts": [
+        "ANSELMO's first edition is likely quite rare, as we were unable to find a copy of it.",
+        "The date of the censoring suggests that the edition should be from 1652.",
+        "-entrées, edits, ordonnances, treatises,",
+        "ANSELMO etc.",
+        "ANSELMO est imprimé en-",
+        "ANSELMO seconde édition porte après le titre : Editio nova, cui in fine additur Joannis",
+        "ANSELMO Rovimelii Bissertalio ad art. XIX",
+        "ANSELMO's dissertation by Jean Rommelius, jurisconsulte brugeois, was reprinted due to its rarity, but it is not mentioned on the title;"
+      ],
+      "proposition_count": 8
+    },
+    {
+      "text": "Following, but with different pagination, are found the articles of the placards, joyous",
+      "start_char": 5304,
+      "end_char": 5400,
+      "sentences": [
+        "A la suite, mais avec une pagination différente, se trouvent les articles des placards, joyeuses"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Following, but with different pagination, are found the articles of the placards, joyous"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

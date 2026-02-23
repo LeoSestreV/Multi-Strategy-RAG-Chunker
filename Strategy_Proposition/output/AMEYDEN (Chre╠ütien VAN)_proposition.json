@@ -1,0 +1,102 @@
+{
+  "source_file": "AMEYDEN (Chre╠ütien VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:35:44.838045",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AMEYDEN composita musica sextime sieculi. Peu de morceaux de musique composés par AMEYDEN sont parvenus jusqu'à nous. M. Fétis, dans la deuxième édition de sa Biographie universelle des Musiciens, indique des madrigaux de ce maître, imprimés à Venise, en 1570, chez Ant. AMEYDEN est dans le troisième livre des madrigaux à cinq voix de Ro land de LasSUS. L. de Burbure est AMEYDEN. AMINGÈRE, dixième abbé de Stavelot n'est pas AMEYDEN. AMEYDEN est connu que par les diptyques des abbayes de Stavelot et de Malmédy. Son nom se trouve mentionné dans la suite des abbés de ce monastère. AMEYDEN est A. de Noue.",
+      "start_char": 0,
+      "end_char": 1811,
+      "sentences": [
+        "AMEYDEN (Chrétien VAN), composi",
+        "Peu de morceaux de musique composés par Chrétien van Ameyden sont parvenus jusqu'à nous.",
+        "M. Fétis, dans la deuxième édition de sa Biographie universelle des Musiciens, indique des madrigaux de ce maître, imprimés à Venise, en 1570, chez Ant.",
+        "Gardane, dans le troisième livre des madrigaux à cinq voix de Ro land de LasSUS.",
+        "L. de Burbure.",
+        "AMINGÈRE, dixième abbé de Stavelot.",
+        "Ce prélat, qui vivait au VIIIe siècle, n'est connu que par les diptyques des ab bayes de Stavelot et de Malmédy où son nom se trouve mentionné dans la suite des abbés de ce monastère.",
+        "A. de Noue."
+      ],
+      "coherence_score": 0.6886860132217407,
+      "atomic_facts": [
+        "AMEYDEN composita musica sextime sieculi.",
+        "Peu de morceaux de musique composés par AMEYDEN sont parvenus jusqu'à nous.",
+        "M. Fétis, dans la deuxième édition de sa Biographie universelle des Musiciens, indique des madrigaux de ce maître, imprimés à Venise, en 1570, chez Ant.",
+        "AMEYDEN est dans le troisième livre des madrigaux à cinq voix de Ro land de LasSUS.",
+        "L. de Burbure est AMEYDEN.",
+        "AMINGÈRE, dixième abbé de Stavelot n'est pas AMEYDEN.",
+        "AMEYDEN est connu que par les diptyques des abbayes de Stavelot et de Malmédy.",
+        "Son nom se trouve mentionné dans la suite des abbés de ce monastère.",
+        "AMEYDEN est A. de Noue."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Le nom de AMEYDEN a ete erroneement ecrit Christophe par la plupart des biographes. La plupart des biographes ont ete trompes par l'abreviation CHR. Cette abreviation est applicable a Chrétien comme a Christophe. AMEYDEN est né non pas à Aerschot, mais à Oirschot, village du Brabant septentrional. AMEYDEN a été d'abord instruit dans l'art musical par les soins de son oncle. Chrétien van Ameyden s'est rendu en Italie et s'est fixé à Rome. La bienfaisance et l'élévation de caractère d'AMEYDEN, joints à son talent musical, lui ont fait de nombreux amis et lui ont concilié la faveur du pape Pie IV et de ses successeurs. AMEYDEN s'est dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto. AMEYDEN était un des administrateurs de cet hospice. AMEYDEN, dans son testament, a fondé une messe matinale à l'intention des pèlerins et un anniversaire pour le repos de son âme.",
+      "start_char": 0,
+      "end_char": 1095,
+      "sentences": [
+        "AMEYDEN (Chrétien VAN), composi",
+        "teur de musique du XVIe siècle.",
+        "On s'est encore trompé dans l'indication du lieu de nais sance de Van Ameyden, qui est né non pas à Aerschot, mais à Oirschot, village du Brabant septentrional.",
+        "Instruit d'abord dans l'art musical par les soins de son oncle, qui était, en 1545, un des nombreux chanteurs",
+        "-cha pelains du chœur renommé de l'église de Notre-Dame à Anvers, Chrétien van Ameyden se rendit en Italie, et il se fixa à Rome.",
+        "Sa bienfaisance et l'élévation de son caractère, jointes à son talent musical, lui firent de nombreux amis et lui conci lièrent la faveur du pape Pie IV et de ses successeurs.",
+        "Après s'ètre dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto, dont il était un des administrateurs, il y fonda, par son testament, une messe matinale à l'intention des pèlerins et un anniver saire pour le repos de son âme."
+      ],
+      "coherence_score": 0.6395995616912842,
+      "atomic_facts": [
+        "Le nom de AMEYDEN a ete erroneement ecrit Christophe par la plupart des biographes.",
+        "La plupart des biographes ont ete trompes par l'abreviation CHR.",
+        "Cette abreviation est applicable a Chrétien comme a Christophe.",
+        "AMEYDEN est né non pas à Aerschot, mais à Oirschot, village du Brabant septentrional.",
+        "AMEYDEN a été d'abord instruit dans l'art musical par les soins de son oncle.",
+        "Chrétien van Ameyden s'est rendu en Italie et s'est fixé à Rome.",
+        "La bienfaisance et l'élévation de caractère d'AMEYDEN, joints à son talent musical, lui ont fait de nombreux amis et lui ont concilié la faveur du pape Pie IV et de ses successeurs.",
+        "AMEYDEN s'est dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto.",
+        "AMEYDEN était un des administrateurs de cet hospice.",
+        "AMEYDEN, dans son testament, a fondé une messe matinale à l'intention des pèlerins et un anniversaire pour le repos de son âme."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les autres administrateurs de l'église et de l'hospice ont érigé une épitaphe à la mémoire de AMEYDEN. Ces faits sont attestés par l'épitaphe érigée à la mémoire de AMEYDEN par ses confrères, les autres administrateurs de l'église et de l'hospice.",
+      "start_char": 827,
+      "end_char": 1235,
+      "sentences": [
+        "Après s'ètre dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto, dont il était un des administrateurs, il y fonda, par son testament, une messe matinale à l'intention des pèlerins et un anniver saire pour le repos de son âme.",
+        "Ces faits nous sont attestés par l'épitaphe érigée à sa mémoire par ses confrères, les autres administrateurs de l'église et de l'hos pice."
+      ],
+      "coherence_score": 0.7519503831863403,
+      "atomic_facts": [
+        "Les autres administrateurs de l'église et de l'hospice ont érigé une épitaphe à la mémoire de AMEYDEN.",
+        "Ces faits sont attestés par l'épitaphe érigée à la mémoire de AMEYDEN par ses confrères, les autres administrateurs de l'église et de l'hospice."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "Chev. est AMEYDEN.",
+      "start_char": 1559,
+      "end_char": 1564,
+      "sentences": [
+        "Chev."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Chev. est AMEYDEN."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

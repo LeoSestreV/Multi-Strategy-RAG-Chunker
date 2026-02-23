@@ -1,0 +1,49 @@
+{
+  "source_file": "BACKEREEL (Gilles).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:00:10.854406",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BACKEREEL (Gilles), peintre d'his toire, naquit à Anvers en 1572, d'après la plupart des biographes. On neconnaît ni son maître ni les particularités de sa vie; tout ce qu'on sait de lui c'est qu'il visita l'Italie et qu'ensuite il résida pres que toujours dans sa ville natale. Il dut être fort actif, car la plupart des églises flamandes possédaient autrefois de ses ta bleaux. D'après Sandrart, il appartenait à une famille où le talent était hérédi taire. Cet auteur prétend avoir connu sept ou huit artistes de ce nom à Home. On ignore l'année de la mort de Gilles Backereel. L'orthographe de ce nom a été défigurée deplusieurs manières On l'écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell.",
+      "start_char": 0,
+      "end_char": 723,
+      "sentences": [
+        "BACKEREEL (Gilles), peintre d'his toire, naquit à Anvers en 1572, d'après la plupart des biographes.",
+        "On neconnaît ni son maître ni les particularités de sa vie;",
+        "tout ce qu'on sait de lui c'est qu'il visita l'Italie et qu'ensuite il résida pres que toujours dans sa ville natale.",
+        "Il dut être fort actif, car la plupart des églises flamandes possédaient autrefois de ses ta bleaux.",
+        "D'après Sandrart, il appartenait à une famille où le talent était hérédi taire.",
+        "Cet auteur prétend avoir connu sept ou huit artistes de ce nom à Home.",
+        "On ignore l'année de la mort de Gilles Backereel.",
+        "L'orthographe de ce nom a été défigurée deplusieurs manières",
+        "On l'écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell."
+      ],
+      "coherence_score": 0.6562492847442627,
+      "char_count": 723
+    },
+    {
+      "text": "On l'écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell. Le dessin chez cet artiste laisse beaucoup à dé sirer, mais il est un des vigoureux co loristes de l'école. Le Musée de Bruxel les possède de lui deux grands tableaux d'histoire : l'Apparition de la Vierge à saint Félix et une Adoration des bergers. Le premier provient de l'église des Capu cins, à Anvers, et fut, avec tant d'autres de nos trésors d'art, transporté en France, puis rendu à la Belgique et enfin donné à l'église de Dixmude ; mais n'étant pas assez grand pour l'autel auquel on le des tinait, il vint prendre place au Musée de Bruxelles. Ad. Siret.",
+      "start_char": 642,
+      "end_char": 1288,
+      "sentences": [
+        "On l'écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell.",
+        "Le dessin chez cet artiste laisse beaucoup à dé sirer, mais il est un des vigoureux co loristes de l'école.",
+        "Le Musée de Bruxel les possède de lui deux grands tableaux d'histoire : l'Apparition de la Vierge à saint Félix et une Adoration des bergers.",
+        "Le premier provient de l'église des Capu cins, à Anvers, et fut, avec tant d'autres de nos trésors d'art, transporté en France, puis rendu à la Belgique et enfin donné à l'église de Dixmude ;",
+        "mais n'étant pas assez grand pour l'autel auquel on le des tinait, il vint prendre place au Musée de Bruxelles.",
+        "Ad.",
+        "Siret."
+      ],
+      "coherence_score": 0.7276738286018372,
+      "char_count": 646
+    }
+  ]
+}

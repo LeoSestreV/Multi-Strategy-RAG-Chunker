@@ -1,0 +1,60 @@
+{
+  "source_file": "AMEYDEN (Chre╠ütien VAN).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:31:41.761856",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AMEYDEN (Chrétien VAN), composi teur de musique du XVIe siècle. Le nom de ce contemporain de Roland de Lassus a été erronément écrit Christophe par la plupart des biographes, trompés par l'a bréviation CHR. , applicable à Chrétien comme à Christophe. On s'est encore trompé dans l'indication du lieu de nais sance de Van Ameyden, qui est né non pas à Aerschot, mais à Oirschot, village du Brabant septentrional. Instruit d'abord dans l'art musical par les soins de son oncle, qui était, en 1545, un des nombreux chanteurs -cha pelains du chœur renommé de l'église de Notre-Dame à Anvers, Chrétien van Ameyden se rendit en Italie, et il se fixa à Rome.",
+      "start_char": 0,
+      "end_char": 651,
+      "sentences": [
+        "AMEYDEN (Chrétien VAN), composi",
+        "teur de musique du XVIe siècle.",
+        "Le nom de ce contemporain de Roland de Lassus a été erronément écrit Christophe par la plupart des biographes, trompés par l'a bréviation CHR.",
+        ", applicable à Chrétien comme à Christophe.",
+        "On s'est encore trompé dans l'indication du lieu de nais sance de Van Ameyden, qui est né non pas à Aerschot, mais à Oirschot, village du Brabant septentrional.",
+        "Instruit d'abord dans l'art musical par les soins de son oncle, qui était, en 1545, un des nombreux chanteurs",
+        "-cha pelains du chœur renommé de l'église de Notre-Dame à Anvers, Chrétien van Ameyden se rendit en Italie, et il se fixa à Rome."
+      ],
+      "coherence_score": 0.6006203293800354,
+      "char_count": 651
+    },
+    {
+      "text": "Notre-Dame à Anvers, Chrétien van Ameyden se rendit en Italie, et il se fixa à Rome. Sa bienfaisance et l'élévation de son caractère, jointes à son talent musical, lui firent de nombreux amis et lui conci lièrent la faveur du pape Pie IV et de ses successeurs. Après s'ètre dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto, dont il était un des administrateurs, il y fonda, par son testament, une messe matinale à l'intention des pèlerins et un anniver saire pour le repos de son âme. Ces faits nous sont attestés par l'épitaphe érigée à sa mémoire par ses confrères, les autres administrateurs de l'église et de l'hos pice. Peu de morceaux de musique composés par Chrétien van Ameyden sont parvenus jusqu'à nous. M.",
+      "start_char": 567,
+      "end_char": 1328,
+      "sentences": [
+        "Sa bienfaisance et l'élévation de son caractère, jointes à son talent musical, lui firent de nombreux amis et lui conci lièrent la faveur du pape Pie IV et de ses successeurs.",
+        "Après s'ètre dévoué pendant sa vie à faire prospérer l'hospice de l'église de Sainte-Marie in Campo Sancto, dont il était un des administrateurs, il y fonda, par son testament, une messe matinale à l'intention des pèlerins et un anniver saire pour le repos de son âme.",
+        "Ces faits nous sont attestés par l'épitaphe érigée à sa mémoire par ses confrères, les autres administrateurs de l'église et de l'hos pice.",
+        "Peu de morceaux de musique composés par Chrétien van Ameyden sont parvenus jusqu'à nous."
+      ],
+      "coherence_score": 0.7126637101173401,
+      "char_count": 761
+    },
+    {
+      "text": "morceaux de musique composés par Chrétien van Ameyden sont parvenus jusqu'à nous. M. Fétis, dans la deuxième édition de sa Biographie universelle des Musiciens, indique des madrigaux de ce maître, imprimés à Venise, en 1570, chez Ant. Gardane, dans le troisième livre des madrigaux à cinq voix de Ro land de LasSUS. Chev. L. de Burbure. AMINGÈRE, dixième abbé de Stavelot. Ce prélat, qui vivait au VIIIe siècle, n'est connu que par les diptyques des ab bayes de Stavelot et de Malmédy où son nom se trouve mentionné dans la suite des abbés de ce monastère. A. de Noue.",
+      "start_char": 1244,
+      "end_char": 1812,
+      "sentences": [
+        "M. Fétis, dans la deuxième édition de sa Biographie universelle des Musiciens, indique des madrigaux de ce maître, imprimés à Venise, en 1570, chez Ant.",
+        "Gardane, dans le troisième livre des madrigaux à cinq voix de Ro land de LasSUS.",
+        "Chev.",
+        "L. de Burbure.",
+        "AMINGÈRE, dixième abbé de Stavelot.",
+        "Ce prélat, qui vivait au VIIIe siècle, n'est connu que par les diptyques des ab bayes de Stavelot et de Malmédy où son nom se trouve mentionné dans la suite des abbés de ce monastère.",
+        "A. de Noue."
+      ],
+      "coherence_score": 0.7090640068054199,
+      "char_count": 568
+    }
+  ]
+}

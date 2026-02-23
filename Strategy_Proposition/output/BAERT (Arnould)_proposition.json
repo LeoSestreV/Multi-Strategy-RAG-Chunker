@@ -1,0 +1,157 @@
+{
+  "source_file": "BAERT (Arnould).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:00:17.836049",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "BAERT est professeur de droit. BAERT est échevin de Bruxelles. BAERT est juriscon sulte. BAERT est conseiller au grand conseil de Malines. BAERT naquit à Bruxelles en 1554. BAERT mourut à Malines le 29 mai 1629. BAERT descendait d'une famille noble du Bra bant. Le père de BAERT, Nicolas Bacrt, fut rece veur général des finances de 1572 à 1578. BAERT's mother, Anne Vanden Heetvelt or Van den Eetvelde, belonged to the patrician families of Louvain and Bruxelles. BAERT completed his humanities at the University of Louvain and his law courses at Douai.",
+      "start_char": 0,
+      "end_char": 504,
+      "sentences": [
+        "BAERT (Arnould), professeur de droit, échevin de Bruxelles, juriscon sulte et conseiller au grand conseil de Malines",
+        ", naquit à Bruxelles en 1554, et mourut à Malines le 29 mai 1629.",
+        "Il descendait d'une famille noble du Bra bant.",
+        "Son père, Nicolas Bacrt, fut rece veur général des finances de 1572 à 1578.",
+        "Sa mère, Anne Vanden Heetvelt ou Van den Eetvelde, appartenait aux familles patriciennes de Louvain et de Bruxelles.",
+        "Arnould fit ses humanités à l'Université de Louvain et ses cours de droit à Douai."
+      ],
+      "coherence_score": 0.6635133624076843,
+      "atomic_facts": [
+        "BAERT est professeur de droit.",
+        "BAERT est échevin de Bruxelles.",
+        "BAERT est juriscon sulte.",
+        "BAERT est conseiller au grand conseil de Malines.",
+        "BAERT naquit à Bruxelles en 1554.",
+        "BAERT mourut à Malines le 29 mai 1629.",
+        "BAERT descendait d'une famille noble du Bra bant.",
+        "Le père de BAERT, Nicolas Bacrt, fut rece veur général des finances de 1572 à 1578.",
+        "BAERT's mother, Anne Vanden Heetvelt or Van den Eetvelde, belonged to the patrician families of Louvain and Bruxelles.",
+        "BAERT completed his humanities at the University of Louvain and his law courses at Douai."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Nominated, barely aged twenty years old, BAERT was made a doctor in law in the university of that distant city on the 20th November 1576. He gave lessons on the Digeste and the Code, replacing the prized professor. Called to the University of Cologne, as BAERT himself says in the preface of his Commentaries, dated from this city in the month of August 1579, he taught law there publicly, particularly feudal law. BAERT publie à Cologne, en 1580 et 1582, deux autres ouvrages sur le droit criminel et le droit féodal. Ces ouvrages sont également aujourd'hui des raretés bibliographiques. Ils consistent en deux nouvelles éditions, enrichies de ses notes, des livres de Jacobus de Belvixo. La Pratique criminelle de Damhouder, mise au jour en 1555, a pu être consultée avec fruit jusqu'à l'introduction de nos Codes. La Pratique criminale de Belvixo, annotée par Baert, vingt-cinq ans après, devait avoir également de la valeur, lorsqu'on considère que notre auteur avait sous les yeux le Traité criminel d'André Perneder, traduit en flamand, les ordonnances criminelles de nos souverains de 1570 et la réforma tion de Groesbeek, du 3 juillet 1572. BAERT interpréta les Usas feudorum (2). L'édition de l'autre ouvrage de BAERT avait déjà été faite en 1551. (implicite) BAERT devait avoir du mérite. BAERT était de retour à Bruxelles en 1585. En vertu de l'acte de réconcilia tion, du 10 mars de cette année, cette ville rentra sous l'obéissance de Phi lippe II. BAERT fut nommé échevin après les nouvelles élections du magistrat par le prince de Parme. Le prince de Parme fit procéder aux nouvelles élections du magistrat.",
+      "start_char": 505,
+      "end_char": 2812,
+      "sentences": [
+        "Nommé, à peine âgé de vingt ans, docteur en droit dans l'université de cette der nière ville, le 20 novembre 1576, il donnait des leçons sur le Digeste et le Code, en remplacement du professeur pri maire.",
+        "Appelé à l'Université de Cologne, comme il le dit lui-même, dans la préface de ses Commentaires, datée de cette ville du mois d'août 1579, il y enseigna pu bliquement le droit et notamment le droit féodal.",
+        "Il publia à Cologne, en 1580 et 1582, deux autres ouvrages sur le droit crimi nel et le droit féodal, qui sont également aujourd'hui des raretés bibliographiques: ils consistent en deux nouvelles édi tions, enrichies de ses notes, des livres de Jacobus de Belvixo, un des derniers et des meilleurs glossateurs d'Italie, mort en 1335.",
+        "Si la Pratique criminelle de Dam houder, mise au jour en 1555, a pu être consultée avec fruit jusqu'à l'intro duction de nos Codes, la Pratique crimi- 33 631 BAERT 632 nelle de Belvixo, annotée par Baert (1), vingt-cinq ans après, devait avoir égale ment de la valeur, lorsqu'on considère que notre auteur avait sous les yeux le Traité criminel d'André Perneder, traduit en flamand, les ordonnances criminelles de nos souverains de 1570 et la réforma tion de Groesbeek, du 3 juillet 1572.",
+        "L'autre ouvrage de Baert, portant un titre assez bizarre, consiste dans une in terprétation des Usas feudorum (2);",
+        "il devait avoir eu du mérite, même sans les notes de Baert, à en juger par l'édi tion qu'on en avait déjà faite en 1551.",
+        "Baert était de retour à Bruxelles en 1585.",
+        "En vertu de l'acte de réconcilia tion, du 10 mars de cette année, cette ville rentra sous l'obéissance de Phi lippe II.",
+        "Le prince de Parme fit alors procéder aux nouvelles élections du ma gistrat, et Baert fut nommé échevin."
+      ],
+      "coherence_score": 0.7188660502433777,
+      "atomic_facts": [
+        "Nominated, barely aged twenty years old, BAERT was made a doctor in law in the university of that distant city on the 20th November 1576. He gave lessons on the Digeste and the Code, replacing the prized professor.",
+        "Called to the University of Cologne, as BAERT himself says in the preface of his Commentaries, dated from this city in the month of August 1579, he taught law there publicly, particularly feudal law.",
+        "BAERT publie à Cologne, en 1580 et 1582, deux autres ouvrages sur le droit criminel et le droit féodal. Ces ouvrages sont également aujourd'hui des raretés bibliographiques. Ils consistent en deux nouvelles éditions, enrichies de ses notes, des livres de Jacobus de Belvixo.",
+        "La Pratique criminelle de Damhouder, mise au jour en 1555, a pu être consultée avec fruit jusqu'à l'introduction de nos Codes. La Pratique criminale de Belvixo, annotée par Baert, vingt-cinq ans après, devait avoir également de la valeur, lorsqu'on considère que notre auteur avait sous les yeux le Traité criminel d'André Perneder, traduit en flamand, les ordonnances criminelles de nos souverains de 1570 et la réforma tion de Groesbeek, du 3 juillet 1572.",
+        "BAERT interpréta les Usas feudorum (2).",
+        "L'édition de l'autre ouvrage de BAERT avait déjà été faite en 1551. (implicite) BAERT devait avoir du mérite.",
+        "BAERT était de retour à Bruxelles en 1585.",
+        "En vertu de l'acte de réconcilia tion, du 10 mars de cette année, cette ville rentra sous l'obéissance de Phi lippe II.",
+        "BAERT fut nommé échevin après les nouvelles élections du magistrat par le prince de Parme.",
+        "Le prince de Parme fit procéder aux nouvelles élections du magistrat."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAERT apporta de Douai plusieurs dissertations qui avaient fait l'objet de ses leçons, BAERT publia cette même année. BAERT publia les trois suivantes : 1o Ad L. unicam de sententiis qua pro eo quod interest. BAERT publia également cette même année : 2o Ad L. vinum. BAERT fut certains demandés. BAERT fut certainement demandé. D. de BAERT à ce qui D. de BAERT sur ce qui BAERT est certain d'un lieu particulier. BAERT est sûr d'un lieu particulier. — 3o Ad tit. est un endroit certain.",
+      "start_char": 916,
+      "end_char": 1193,
+      "sentences": [
+        "Ayant apporté de Douai plusieurs dissertations qui avaient fait l'objet de ses leçons, il publia, cette même année, les trois suivantes : 1o Ad L. unicam",
+        "de sententiis qua pro eo quod interest ;",
+        "2o Ad",
+        "si certuni petatur ;",
+        "— 3o Ad tit.",
+        "D. de eo quod",
+        "certo loco."
+      ],
+      "coherence_score": 0.47090044617652893,
+      "atomic_facts": [
+        "BAERT apporta de Douai plusieurs dissertations qui avaient fait l'objet de ses leçons, BAERT publia cette même année.",
+        "BAERT publia les trois suivantes : 1o Ad L. unicam de sententiis qua pro eo quod interest.",
+        "BAERT publia également cette même année : 2o Ad L. vinum.",
+        "BAERT fut certains demandés.",
+        "BAERT fut certainement demandé.",
+        "D. de BAERT à ce qui",
+        "D. de BAERT sur ce qui",
+        "BAERT est certain d'un lieu particulier.",
+        "BAERT est sûr d'un lieu particulier.",
+        "— 3o Ad tit. est un endroit certain."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "— 3o Ad tit. est un lieu certain. BAERT est publié à Paris, en 1579, en format in-8o. C'est un commentaire oublié aujourd'hui, de 300 pages, sur trois passages du Digeste et du Code. BAERT a ajouté repetitiones ex thesibus et hypothesibus, usitées aux Universités de Cologne, de Louvain, de Douai, de Bourges, d'Orléans et d'autres villes. BAERT remplit honorablement ces fonctions jusqu'à son entrée, à la fin de l'année 1588, au grand conseil de Malines. BAERT entra, à la fin de l'année 1588, au grand conseil de Malines. BAERT obtint ce poste bien plus à sa réputation de grand jurisconsulte, qu'à la bienveillance dont l'honorait le cardinal André d'Au triche. Le poste de BAERT fut obtenu bien plus à sa réputation de grand jurisconsulte, qu'à la bienveillance dont l'honorait le cardinal André d'Au triche. L'arrêtiste Dulaury mentionne encore l'exemple du conseiller BAERT. L'arrêtiste Dulaury mentionne encore l'exemple de BAERT. BAERT avait une mémoire si heureuse qu'il pouvait citer, par cœur et dans leur ordre, les Pandectes et plusieurs lois.",
+      "start_char": 1182,
+      "end_char": 3321,
+      "sentences": [
+        "certo loco.",
+        "Co lonise, 1579, in-8o.",
+        "C'est un commentaire oublié aujourd'hui, de 300 pages, de trois passages du Digeste et du Code, au quel il a ajouté, dit-il, repetitiones ex thesibus et hypothesibus, usitées aux Univer sités de Cologne, de Louvain, de Douai, de Bourges, d'Orléans et d'autres villes.",
+        "Il remplit honorablement ces fonctions jusqu'à son entrée, à la fin de l'année 1588, au grand conseil de Malines.",
+        "Il dut ce poste bien plus à sa réputation de grand jurisconsulte, qu'à la bienveillance dont l'honorait le cardinal André d'Au triche.",
+        "Son autorité y était si grande que l'arrêtiste Dulaury mentionne encore l'exemple du conseiller Baert.",
+        "D'après le témoignage des contemporains, il avait une mémoire si heureuse qu'il pouvait citer, par cœur et dans leur ordre, les Pandectes et plusieurs lois."
+      ],
+      "coherence_score": 0.6495861411094666,
+      "atomic_facts": [
+        "— 3o Ad tit. est un lieu certain.",
+        "BAERT est publié à Paris, en 1579, en format in-8o.",
+        "C'est un commentaire oublié aujourd'hui, de 300 pages, sur trois passages du Digeste et du Code. BAERT a ajouté repetitiones ex thesibus et hypothesibus, usitées aux Universités de Cologne, de Louvain, de Douai, de Bourges, d'Orléans et d'autres villes.",
+        "BAERT remplit honorablement ces fonctions jusqu'à son entrée, à la fin de l'année 1588, au grand conseil de Malines.",
+        "BAERT entra, à la fin de l'année 1588, au grand conseil de Malines.",
+        "BAERT obtint ce poste bien plus à sa réputation de grand jurisconsulte, qu'à la bienveillance dont l'honorait le cardinal André d'Au triche.",
+        "Le poste de BAERT fut obtenu bien plus à sa réputation de grand jurisconsulte, qu'à la bienveillance dont l'honorait le cardinal André d'Au triche.",
+        "L'arrêtiste Dulaury mentionne encore l'exemple du conseiller BAERT.",
+        "L'arrêtiste Dulaury mentionne encore l'exemple de BAERT.",
+        "BAERT avait une mémoire si heureuse qu'il pouvait citer, par cœur et dans leur ordre, les Pandectes et plusieurs lois."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAERT mourut à Malines en 1629, dit Foppens. BAERT mourut à Malines en 1627, selon le Théâtre sacré du Brabant. Foppens a écrit cela dans sa Bibliotheca belgica, tome I, page 95. BAERT mourut à Paris. (Sweertius, Atltcnæ Belgicæ, p. 140.) BAERT est né à Anvers. (Valere An dré, Bibliotheca belgica, p. 77.) Le théâtre sacré du Brabant est divisé en plusieurs parties. (I, p. Gl.) BAERT est dans MS. 9959, p. 150 (Foppens) de la Bibliothèque royale. M. Carton attribue, par erreur, à BAERT de Bruges ce qui concerne notre personnage.",
+      "start_char": 3322,
+      "end_char": 3919,
+      "sentences": [
+        "La pierre qui couvre son tombeau dans l'église de Saint-Jean, à Malines, porte le millésime de 1629, comme date de son décès, dit Foppens, tandis que le Théâtre sacré du Brabant indique celle de 1627.",
+        "Foppens, Bibliotheca belgica, t. I, p. 95.",
+        "Sweertius, Atltcnæ Belgicæ, p. 140.",
+        "Valere An dré, Bibliotheca belgica, p. 77.",
+        "Théâtre sacré du Brabant, t. I, part.",
+        "— MS. 9959, p. 150 (Foppens) de la Bibliothèque royale.",
+        "M. Carton, dans Les hommes illustres de la Flan dre occidentale, t. IV, p. 57, attribue, par erreur, à Bartius de Bruges ce qui concerne notre person nage."
+      ],
+      "coherence_score": 0.6079868674278259,
+      "atomic_facts": [
+        "BAERT mourut à Malines en 1629, dit Foppens.",
+        "BAERT mourut à Malines en 1627, selon le Théâtre sacré du Brabant.",
+        "Foppens a écrit cela dans sa Bibliotheca belgica, tome I, page 95.",
+        "BAERT mourut à Paris. (Sweertius, Atltcnæ Belgicæ, p. 140.)",
+        "BAERT est né à Anvers. (Valere An dré, Bibliotheca belgica, p. 77.)",
+        "Le théâtre sacré du Brabant est divisé en plusieurs parties. (I, p. Gl.)",
+        "BAERT est dans MS. 9959, p. 150 (Foppens) de la Bibliothèque royale.",
+        "M. Carton attribue, par erreur, à BAERT de Bruges ce qui concerne notre personnage."
+      ],
+      "proposition_count": 8
+    }
+  ]
+}

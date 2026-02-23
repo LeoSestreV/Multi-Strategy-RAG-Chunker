@@ -1,0 +1,51 @@
+{
+  "source_file": "ANDREAS (Laurent).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:33:14.217785",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ANDREAS (Laurent), Belge de naissance, enseigna la philosophie à Vienne vers le milieu du XVIe siècle. Il était membre de la compagnie de Jésus et compta au nombre de ses élèves le père Georges Scherer. Il a publié un ouvrage ayant pour titre : Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur. Andrea, artium et plâlosoplaœ magüiro in ecclesia Cas. collegii S. J. circa festum 00",
+      "start_char": 0,
+      "end_char": 428,
+      "sentences": [
+        "ANDREAS (Laurent), Belge de naissance, enseigna la philosophie à Vienne vers le milieu du XVIe siècle.",
+        "Il était membre de la compagnie de Jésus et compta au nombre de ses élèves le père Georges Scherer.",
+        "Il a publié un ouvrage ayant pour titre : Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur.",
+        "Andrea, artium et plâlosoplaœ magüiro in ecclesia",
+        "Cas.",
+        "collegii",
+        "S. J.",
+        "circa festum 00"
+      ],
+      "coherence_score": 0.5680056214332581,
+      "sentence_count": 8
+    },
+    {
+      "text": "SS. ante studiorum restaurationem pro more defensa. Typis data? in œdibus Collegii, 1560; in-4«. J. Liagre. Aug. et Al.de liacker, Bibliothèque des écrivains de la Compagnie de Jésus.",
+      "start_char": 430,
+      "end_char": 613,
+      "sentences": [
+        "SS.",
+        "ante",
+        "studiorum restaurationem pro more defensa.",
+        "Typis data?",
+        "in œdibus Collegii, 1560;",
+        "in-4«.",
+        "J. Liagre.",
+        "Aug.",
+        "et Al.de liacker, Bibliothèque des écrivains de la Compagnie de Jésus."
+      ],
+      "coherence_score": 0.563390851020813,
+      "sentence_count": 9
+    }
+  ]
+}

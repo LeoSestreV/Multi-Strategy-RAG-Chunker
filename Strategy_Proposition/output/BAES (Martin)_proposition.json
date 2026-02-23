@@ -1,0 +1,324 @@
+{
+  "source_file": "BAES (Martin).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:04:29.756523",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "BAES vivait aux XVIe et XVIIe siècles. BAES est latinisé BASSIUS. BAES est mentionné par Strutt, Bryon, Hei necken et Nagler. BAES travaillait pour les imprimeurs ou les libraires-éditeurs. Marti η Baes gravait dans le genre de Jérôme Wiericx et de Jean Valdor. En 1602, BAES exécuta une partie des planches du Triomphe de Louis le Juste. Le burin de BAES est net. La netteté du burin de BAES n'est pas exempte de sécheresse. Les titres de la plupart des portraits et de beaucoup d'autres gravures de BAES sont en latin. Le monogramme de cette nature est le monogramme M. B.",
+      "start_char": 0,
+      "end_char": 781,
+      "sentences": [
+        "BAES (Martin), latinisé BASSIUS, dessinateur et graveur au burin, de l'école d'Anvers, vivait aux XVIe et XVIIe siècles.",
+        "Il est mentionné par Strutt, Bryon, Hei necken et Nagler, dans leurs nomencla tures de graveurs, comme ayant travaillé pour les imprimeurs ou les libraires-édi-635 BAES 636 teurs, et, en dernier lieu, avec plus de dé veloppement, par Charles Le Blanc, dans son Manuel de l'amateur d'estampes.",
+        "Marti η Baes gravait dans le genre de Jérôme Wiericx et de Jean Valdor, qui, en 1602, exécuta une partie des planches du Triomphe de Louis le Juste.",
+        "Le burin de Baes est net, mais cette netteté n'est pas exempte de sécheresse.",
+        "Les titres de la plupart de ses portraits et de beaucoup d'autres de ses gravures sont en latin;",
+        "la si gnature en est le monogramme M. B. ƒ."
+      ],
+      "coherence_score": 0.6230800151824951,
+      "atomic_facts": [
+        "BAES vivait aux XVIe et XVIIe siècles.",
+        "BAES est latinisé BASSIUS.",
+        "BAES est mentionné par Strutt, Bryon, Hei necken et Nagler.",
+        "BAES travaillait pour les imprimeurs ou les libraires-éditeurs.",
+        "Marti η Baes gravait dans le genre de Jérôme Wiericx et de Jean Valdor.",
+        "En 1602, BAES exécuta une partie des planches du Triomphe de Louis le Juste.",
+        "Le burin de BAES est net.",
+        "La netteté du burin de BAES n'est pas exempte de sécheresse.",
+        "Les titres de la plupart des portraits et de beaucoup d'autres gravures de BAES sont en latin.",
+        "Le monogramme de cette nature est le monogramme M. B."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ou le nom abrégé de BAES est M. BASS, et MART. BASS./. (Martinus Bassius fecit). BAES signe MAKT. BAES est M. BAES. BAES et BAES sont ensemble. OU BAES est MAKT. MAKT peut être BAES. BAST. est BAES. BAES est cité par Felippo Bosquieri, avec le trait MAKTIN BASSÉ fecit. Alexandre constate que BAES fut employé par des éditeurs de Saint-Omer en 1614; de Tournai en 1617; d'Arras en 1623; de Douai en 1618-1623.",
+      "start_char": 782,
+      "end_char": 1268,
+      "sentences": [
+        "ou le nom abrégé M. BASS, et MART.",
+        "BASS./. (Martinus Bassius fecit).",
+        "Quelquefois il signe MAKT.",
+        "BAES et M. BAES",
+        "OU même MAKT",
+        "BAST.",
+        "Heinecken cite le por trait de Felippo Bosquieri, signé : MAKTIN BASSÉ fecit.",
+        "Pinchart constate que Martin Baes fut employé par des éditeurs de Saint-Omer, en 1614; de Tournai, en 1617; d'Arras, en 1623; de Douai, en 1618-1623."
+      ],
+      "coherence_score": 0.6750968098640442,
+      "atomic_facts": [
+        "ou le nom abrégé de BAES est M. BASS, et MART.",
+        "BASS./. (Martinus Bassius fecit).",
+        "BAES signe MAKT.",
+        "BAES est M. BAES.",
+        "BAES et BAES sont ensemble.",
+        "OU BAES est MAKT.",
+        "MAKT peut être BAES.",
+        "BAST. est BAES.",
+        "BAES est cité par Felippo Bosquieri, avec le trait MAKTIN BASSÉ fecit.",
+        "Alexandre constate que BAES fut employé par des éditeurs de Saint-Omer en 1614; de Tournai en 1617; d'Arras en 1623; de Douai en 1618-1623."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Alexandre cite les Archives des Arts de BAES, insérées dans le Messager des sciences historiques et des arts de Belgique, année 1859. Ce livre de BAES est imprimé chez Ch. Martin imprime à Tournai, en 1617., BAES's book is printed by Martin in Tournai in 1617. Ce petit livre de BAES a un frontispice et une planche qui représentent Sainte Madelaine portée au Ciel par deux anges. This small book of BAES has a frontispiece and a plate showing Saint Madeleine being taken to Heaven by two angels. Il est d'une grande rareté aujourd'hui. This book is very rare today. BAES est le titre de l'ouvrage. Le titre de l'ouvrage est '3o Sancti'. BAES est chez Balth. en Belgii ordinis Prædicatorum. Balth. en Belgii ordinis Prædicatorum est le lieu où se trouve BAES.",
+      "start_char": 994,
+      "end_char": 2163,
+      "sentences": [
+        "Dans ses Archives des Arts, insérées dans le Messager des sciences historiques et des arts de Belgique, année 1859, M. Alex.",
+        "La Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, in-8o, imprimé chez Ch.",
+        "Martin, à Tournai, en 1617.",
+        "Ce petit livre, en vers fran çais, a un frontispice et une planche re présentant Sainte Madelaine portée au Ciel par deux anges;",
+        "il est d'une grande rareté aujourd'hui.",
+        "3o Sancti",
+        "Belgii ordinis Prædicatorum, chez Balth."
+      ],
+      "coherence_score": 0.5620008111000061,
+      "atomic_facts": [
+        "Alexandre cite les Archives des Arts de BAES, insérées dans le Messager des sciences historiques et des arts de Belgique, année 1859.",
+        "Ce livre de BAES est imprimé chez Ch.",
+        "Martin imprime à Tournai, en 1617., BAES's book is printed by Martin in Tournai in 1617.",
+        "Ce petit livre de BAES a un frontispice et une planche qui représentent Sainte Madelaine portée au Ciel par deux anges.",
+        "This small book of BAES has a frontispiece and a plate showing Saint Madeleine being taken to Heaven by two angels.",
+        "Il est d'une grande rareté aujourd'hui. This book is very rare today.",
+        "BAES est le titre de l'ouvrage.",
+        "Le titre de l'ouvrage est '3o Sancti'.",
+        "BAES est chez Balth. en Belgii ordinis Prædicatorum.",
+        "Balth. en Belgii ordinis Prædicatorum est le lieu où se trouve BAES."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAES a orné les ouvrages suivants de frontispices, de portraits et de gravures historiées ou épisodiques: 1° BAES life is in-4°, imprimé à Douai, chez Ch. Ce volume has BAES portrait on top. Bogaert printed BAES in 1614. Ce volume portrait shows jésuite martyrisé à Londres, en 1591. BAES is depicted on this plate. This plate, pulled separately, is the rarest piece of the work of the engraver. BAES est signée : MART. Dans l'ouvrage, il y a un titre gravé et BAES y est présent, en outre, onze planches reproduisant des épisodes de la vie et de la mort du martyr anglais. 2° est un numéro.",
+      "start_char": 1269,
+      "end_char": 1815,
+      "sentences": [
+        "Voici les ouvrages qu'il a ornés de frontispices, de portraits et de gravures historiées ou épisodiques: 1°",
+        "The life and death of Mr Edmund Geninges, in-4°, imprimé à Douai, chez Ch.",
+        "Bogaert, en 1614.",
+        "Ce volume porte en tête le portrait d'Edmond Geninges, jésuite martyrisé à Londres, en 1591.",
+        "Cette planche, tirée séparément, est la pièce la plus rare de l'œuvre du graveur.",
+        "Elle est signée : MART.",
+        "Il y a, en outre, dans l'ouvrage, un titre gravé et onze planches reproduisant des épisodes de la vie et de la mort du martyr anglais.",
+        "2°"
+      ],
+      "coherence_score": 0.5541130304336548,
+      "atomic_facts": [
+        "BAES a orné les ouvrages suivants de frontispices, de portraits et de gravures historiées ou épisodiques: 1°",
+        "BAES life is in-4°, imprimé à Douai, chez Ch.",
+        "Ce volume has BAES portrait on top.",
+        "Bogaert printed BAES in 1614.",
+        "Ce volume portrait shows jésuite martyrisé à Londres, en 1591.",
+        "BAES is depicted on this plate.",
+        "This plate, pulled separately, is the rarest piece of the work of the engraver.",
+        "BAES est signée : MART.",
+        "Dans l'ouvrage, il y a un titre gravé et BAES y est présent, en outre, onze planches reproduisant des épisodes de la vie et de la mort du martyr anglais.",
+        "2° est un numéro."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAES de Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, est imprimé en in-8o. BAES est à Douai, en 1618. En 1618, BAES est à Douai. In-8° est la taille de l'ouvrage. Orné d'un titre gravé est une description de l'ouvrage. Sur le titre gravé figurent saint Thomas d'Aquin et le bienheureux Albert le Grand. BAES est illustré de dix-sept portraits de saints. Dix-sept portraits de saints sont présents dans BAES. En quinze planches, marquées du monogramme ou du nom de l'artiste sont les portraits de saints. BAES a été rééditées en 1629, par le même imprimeur douaisicn, avec un texte français :",
+      "start_char": 1816,
+      "end_char": 2517,
+      "sentences": [
+        "La Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, in-8o, imprimé chez Ch.",
+        "Bellère, à Douai, en 1618, in-8°, orné d'un titre gravé, sur lequel figurent saint Thomas d'Aquin et le bienheureux Albert le Grand.",
+        "L'ouvrage est illustré de dix-sept portraits de saints, en quinze planches, marquées du monogramme ou du nom de l'artiste.",
+        "Ces planches ont été rééditées en 1629, pal le même imprimeur douaisicn, avec un texte français :"
+      ],
+      "coherence_score": 0.7245561480522156,
+      "atomic_facts": [
+        "BAES de Madeleine de F. Remi de Beauvais, capucin de la province des Pays-Bas, est imprimé en in-8o.",
+        "BAES est à Douai, en 1618.",
+        "En 1618, BAES est à Douai.",
+        "In-8° est la taille de l'ouvrage.",
+        "Orné d'un titre gravé est une description de l'ouvrage.",
+        "Sur le titre gravé figurent saint Thomas d'Aquin et le bienheureux Albert le Grand.",
+        "BAES est illustré de dix-sept portraits de saints.",
+        "Dix-sept portraits de saints sont présents dans BAES.",
+        "En quinze planches, marquées du monogramme ou du nom de l'artiste sont les portraits de saints.",
+        "BAES a été rééditées en 1629, par le même imprimeur douaisicn, avec un texte français :"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Actions mémorables des PP. Dominicains qui ont fleuri aux Pays- Bas. BAES histoire est de Tournay BAES est chez Marc Wyon à Douai en 1619 et 1620 BAES deux volumes in-8° sont ornés de vingt-cinq plans ches de personnages reproduits en pied 5o histoire est de la vie de BAES, de sa mort et des miracles de sainte Aldegonde chez Guill BAES est de la Rivière, à Arras, en 1623. Le livre est in-8°, avec frontispice où sont représentés Walbert et Bertille. BAES a le livre in-8°, avec frontispice où sont représentés Walbert et Bertille. La Vie de Théodoric est à Monasterio, gardien de Lovaniensis e sinu latibrarum, extraite par Arn.",
+      "start_char": 2518,
+      "end_char": 3014,
+      "sentences": [
+        "Actions mémorables des PP.",
+        "Dominicains qui ont fleuri aux Pays- Bas.—",
+        "Histoire de Tournay,",
+        "chez Marc Wyon, à Douai, en 1619 et 1620;",
+        "deux volumes in-8°, ornés de vingt-cinq plan ches de personnages reproduits en pied.",
+        "5o Histoire de la vie, de la mort et des miracles de sainte Aldegonde, chez Guill.",
+        "de la Rivière, à Arras, en 1623 ;",
+        "in-8°, avec frontispice où sont représen tés Walbert et Bertille.",
+        "— 6o Vita Theodorici a Monasterio, guardiani Lovaniensis e sinu latibrarum eruta, par Arn."
+      ],
+      "coherence_score": 0.5909894108772278,
+      "atomic_facts": [
+        "Actions mémorables des PP.",
+        "Dominicains qui ont fleuri aux Pays- Bas.",
+        "BAES histoire est de Tournay",
+        "BAES est chez Marc Wyon à Douai en 1619 et 1620",
+        "BAES deux volumes in-8° sont ornés de vingt-cinq plans ches de personnages reproduits en pied",
+        "5o histoire est de la vie de BAES, de sa mort et des miracles de sainte Aldegonde chez Guill",
+        "BAES est de la Rivière, à Arras, en 1623.",
+        "Le livre est in-8°, avec frontispice où sont représentés Walbert et Bertille.",
+        "BAES a le livre in-8°, avec frontispice où sont représentés Walbert et Bertille.",
+        "La Vie de Théodoric est à Monasterio, gardien de Lovaniensis e sinu latibrarum, extraite par Arn."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAES a la Vie de Théodoric à Monasterio, gardien de Lovaniensis e sinu latibrarum, extraite par Arn. Raissius est chez Pierre Auroy, en 1631, à Douai, in-4o. BAES a Raissius chez Pierre Auroy, en 1631, à Douai, in-4o. BAES frontispice offre le portrait de Thierri de Munster, mort à Louvain en 1515. Recherche des antiquitez BAES Noblesse de Flandres, conte nant l'histoire généalogique des comtes, BAES est imprimée chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio. Ce volume renferme cinq grandes planches : 1° le frontispice du livre I, représentant la Flandre, personnifiée sous la figure d'une vigoureuse jeune femme, placée dans un portique et accostée de deux guerriers cuirassés, brandissant leur glaive. Elle tient de la main droite son écu blasonné au lion de sable en champ d'or; 2° en face de la dédicace, les Armoiries de l'Infante d'Espagne Isabelle-Claire-Eugénie, sous un dais, accostées de deux anges avec leurs pennons armoriés; BAES assis sur son trône, au milieu des hauts dignitaires ecclésiastiques, civils et militaires de sa comté.",
+      "start_char": 2924,
+      "end_char": 4033,
+      "sentences": [
+        "— 6o Vita Theodorici a Monasterio, guardiani Lovaniensis e sinu latibrarum eruta, par Arn.",
+        "Raissius, chez Pierre Auroy, en 1631, à Douai, in-4o.",
+        "Le frontispice offre le portrait de Thierri de Munster, mort à Louvain en 1515.",
+        "Recherche des antiquitez et noblesse de Flandres, conte nant l'histoire généalogique des comtes,",
+        ", par Philippe de l'Espinoy, imprimée chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio.",
+        "Ce volume renferme cinq grandes planches : 1° le frontispice du livre I, représentant la Flandre, personnifiée sous la figure d'une vigoureuse jeune femme, placée dans un portique et accostée de deux guer riers cuirassés, brandissant leur glaive.",
+        "Elle tient de la main droite son écu blasonné au lion de sable en champ d'or;",
+        "2° en face de la dédicace, les Armoiries de l'Infante d'Espagne Isabelle-Claire- Eugénie, sous un dais, accostées de deux anges avec leurs pennons armoriés;",
+        "3° le premier comte de Flandre, Baudouin Bras de Fer, assis sur son trône, au mi lieu des hauts dignitaires ecclésiastiques, civils et militaires de sa comté, planche double, in"
+      ],
+      "coherence_score": 0.6727353930473328,
+      "atomic_facts": [
+        "BAES a la Vie de Théodoric à Monasterio, gardien de Lovaniensis e sinu latibrarum, extraite par Arn.",
+        "Raissius est chez Pierre Auroy, en 1631, à Douai, in-4o.",
+        "BAES a Raissius chez Pierre Auroy, en 1631, à Douai, in-4o.",
+        "BAES frontispice offre le portrait de Thierri de Munster, mort à Louvain en 1515.",
+        "Recherche des antiquitez BAES Noblesse de Flandres, conte nant l'histoire généalogique des comtes,",
+        "BAES est imprimée chez la veuve de Marc Wyon, à l'enseigne du Phoenix, à Douai, en 1631, in-folio.",
+        "Ce volume renferme cinq grandes planches : 1° le frontispice du livre I, représentant la Flandre, personnifiée sous la figure d'une vigoureuse jeune femme, placée dans un portique et accostée de deux guerriers cuirassés, brandissant leur glaive.",
+        "Elle tient de la main droite son écu blasonné au lion de sable en champ d'or;",
+        "2° en face de la dédicace, les Armoiries de l'Infante d'Espagne Isabelle-Claire-Eugénie, sous un dais, accostées de deux anges avec leurs pennons armoriés;",
+        "BAES assis sur son trône, au milieu des hauts dignitaires ecclésiastiques, civils et militaires de sa comté."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre II a un portique moins historié que celui du livre I. Le frontispice du livre II est en travers. Sur le revers du livre II, la Pucelle de Gand est dans son enceinte palissadée et avec ses attributs traditionnels. BAES 1, BAES 2 et BAES 4 ne sont pas si gnés, mais BAES 1, BAES 2 et BAES 4 sont évidemment de la même main que BAES 3 et BAES 5, qui portent la signature : MART. BAES est mort. Ces grandes planches ont moins de mérite que les petites gravures éditées antérieurement. La collection de gravures de la Biblio-fi37 RATLLF.HAÏ1S — RAILLENROTIRT 638 thèque royale de Bruxelles possède quatre des publications enrichies de planches par Martin Baes : The Life and Death Mr Edm. Oeninges; BAES appartient à l'ordre des Prédicateurs de Saint-Benoît. Les actions mémorables sont attribuées aux PP. Les Dominicains ont accompli des actions mémorables.",
+      "start_char": 4033,
+      "end_char": 4742,
+      "sentences": [
+        "-folio",
+        "en travers;",
+        "4° et 5o le frontispice du livre II, un portique moins historié que celui du livre I, et au re vers la Pucelle de Gand dans son enceinte palissadée et avec ses attributs tradition nels.",
+        "Les nos 1, 2 et 4 ne sont pas si gnés, mais ils sont évidemment de la même main que les n08 3 et 5, qui portent la signature : MART.",
+        "BAES/.",
+        "Ces grandes planches ont moins de mérite que les pe tites gravures éditées antérieurement.",
+        "La collection de gravures de la Biblio-fi37 RATLLF.HAÏ1S — RAILLENROTIRT 638 thèque royale de Bruxelles possède quatre des publications enrichies de planches par Martin Baes : The Life andDeathMr Edm. Oeninges;",
+        "Sancti Belgii ordinis Prœdicatorum;",
+        "Actions mémorables des PP."
+      ],
+      "coherence_score": 0.5672057271003723,
+      "atomic_facts": [
+        "Le livre II a un portique moins historié que celui du livre I.",
+        "Le frontispice du livre II est en travers.",
+        "Sur le revers du livre II, la Pucelle de Gand est dans son enceinte palissadée et avec ses attributs traditionnels.",
+        "BAES 1, BAES 2 et BAES 4 ne sont pas si gnés, mais BAES 1, BAES 2 et BAES 4 sont évidemment de la même main que BAES 3 et BAES 5, qui portent la signature : MART.",
+        "BAES est mort.",
+        "Ces grandes planches ont moins de mérite que les petites gravures éditées antérieurement.",
+        "La collection de gravures de la Biblio-fi37 RATLLF.HAÏ1S — RAILLENROTIRT 638 thèque royale de Bruxelles possède quatre des publications enrichies de planches par Martin Baes : The Life and Death Mr Edm. Oeninges;",
+        "BAES appartient à l'ordre des Prédicateurs de Saint-Benoît.",
+        "Les actions mémorables sont attribuées aux PP.",
+        "Les Dominicains ont accompli des actions mémorables."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les Dominicains sont connus. Un grand médaillon flanqué d'écussons et signé: MART est présent. Un ouvrage intitulé : La Sacrée Vierge Marie au pied de la croix, imprimé à Arras, sans date, par Guillaume de la Rivière est présent. Deux pièces à médaillons sont présentes avec les monogrammes de Jésus et de Marie. Ces pièces sont gravures signées M. BASS. BAES a créé une vignette d'un livre ascétique inconnu, montrant un Cœur avec la Sainte- Trinité au milieu. Cette vignette est signée BAES. Tout le monde se prosterne. Il y a une inscription : Omne genujlectur. Saint Piwre et saint Paul ont été gravés en 1622 pour servir de frontispice. Il y a une gravure de Saint Piwre et saint Paul datée de 1622.",
+      "start_char": 4743,
+      "end_char": 5495,
+      "sentences": [
+        "Dominicains;",
+        "Histoire de la vie, de la mort et des miracles de sainte Aldegonde, et de plus, un grand médaillon flanqué d'écussons et signé: MART.",
+        "un titre-frontispice d'un ouvrage intitulé : La Sacrée Vierge Marie au pied de la croix, imprimé à Arras, sans date, par Guillaume de la Rivière;",
+        "deux pièces à médaillons, avec les monogrammes de Jésus et de Marie, ainsi que leurs noms en chinois, gravures signées M. BASS.",
+        "une vignette provenant d'un livre ascétique inconnu : Un Cœur avec la Sainte- Trinité au milieu, signé : M. BAES, /. Charles Le Blanc mentionne encore les gravures suivantes : L'Adoration du saint nom de Jésus, avec l'inscription :",
+        "Omne genujlectur ;",
+        "Saint Piwre et saint Paul, frontispice gravé en 1622;"
+      ],
+      "coherence_score": 0.6317400932312012,
+      "atomic_facts": [
+        "Les Dominicains sont connus.",
+        "Un grand médaillon flanqué d'écussons et signé: MART est présent.",
+        "Un ouvrage intitulé : La Sacrée Vierge Marie au pied de la croix, imprimé à Arras, sans date, par Guillaume de la Rivière est présent.",
+        "Deux pièces à médaillons sont présentes avec les monogrammes de Jésus et de Marie. Ces pièces sont gravures signées M. BASS.",
+        "BAES a créé une vignette d'un livre ascétique inconnu, montrant un Cœur avec la Sainte- Trinité au milieu.",
+        "Cette vignette est signée BAES.",
+        "Tout le monde se prosterne.",
+        "Il y a une inscription : Omne genujlectur.",
+        "Saint Piwre et saint Paul ont été gravés en 1622 pour servir de frontispice.",
+        "Il y a une gravure de Saint Piwre et saint Paul datée de 1622."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Histoire de la vie, de la mort et des miracles de BAES, sainte Aldegonde est décrite. Il y a des armoiries d'un cardinal. Cette armoirie est accompagnée de la devise : Aperitnatura Deusque. BAES sont des portraits de saint François-Xavier, d'Ouïllanme Ustius (deux différents) et de Ira Paolo Sarpi. Ce dernier est attribué par Strutt et Heinecken à un graveur signant N. BA.ES, ce qui n'est autre que la signature fautive, défigurée ou ignorée, quant au nom propre, de Martin BAES. Edra est... De Bussclicr est...",
+      "start_char": 4756,
+      "end_char": 5879,
+      "sentences": [
+        "Histoire de la vie, de la mort et des miracles de sainte Aldegonde, et de plus, un grand médaillon flanqué d'écussons et signé: MART.",
+        "les Armoiries d'un cardinal, avec cette devise : Aperitnatura Deusque;",
+        "et enfin les portraits de saint François-Xavier, de Ouïllanme Ustius (deux différents) et de Ira Paolo Sarpi.",
+        "Ce dernier est attribué par Strutt et Heinecken à un graveur signant N. BA.ES, ce qui n'est autre que la signature fautive, défigurée ou ignorée, quant au nom propre, de Martin BAES.",
+        "Edra.",
+        "De Bussclicr."
+      ],
+      "coherence_score": 0.7333130836486816,
+      "atomic_facts": [
+        "Histoire de la vie, de la mort et des miracles de BAES, sainte Aldegonde est décrite.",
+        "Il y a des armoiries d'un cardinal.",
+        "Cette armoirie est accompagnée de la devise : Aperitnatura Deusque.",
+        "BAES sont des portraits de saint François-Xavier, d'Ouïllanme Ustius (deux différents) et de Ira Paolo Sarpi.",
+        "Ce dernier est attribué par Strutt et Heinecken à un graveur signant N. BA.ES, ce qui n'est autre que la signature fautive, défigurée ou ignorée, quant au nom propre, de Martin BAES.",
+        "Edra est...",
+        "De Bussclicr est..."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "BAES scnlp.",
+      "start_char": 4890,
+      "end_char": 4901,
+      "sentences": [
+        "BAES scnlp."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAES scnlp."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "BAES a° 1610;",
+      "start_char": 4902,
+      "end_char": 4910,
+      "sentences": [
+        "a° 1610;"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAES a° 1610;"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

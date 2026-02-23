@@ -1,0 +1,108 @@
+{
+  "source_file": "AUDEJAN (Hubert).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:06:31.358969",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AUDEJAN (Hubert), AUDEJANS ou OUDEJANS, poëte latin, est né à Bruges en 1574. AUDEJANS ou OUDEJANS décédé dans la même ville. Issu d'une famille qui avait figuré dignement dans la magistrature communale, AUDEJAN fait ses études de philosophie à Louvain. AUDEJAN remplit ensuite les fonctions de secrétaire de Juste Lipse. Bientôt AUDEJAN prit le degré de licencié en théologie et devint d'abord chanoine de Saint-Donat à Bruges, puis pénitencier de cette cathédrale. Ses productions littéraires consistent en un nombre considérable de pièces de vers latins où AUDEJAN faisait l'éloge des amis et des savants avec lesquels il était en relation. Selon l'usage du temps, ces pièces figurent en tête de la plupart des écrits des personnages dont elles chantent les louanges. AUDEJAN cite parmi ses meilleurs vers ceux sur la mort de Juste Lipsc et d'Abraham Ortclius, le géographe. AUDEJAN avait aussi composé des notes sur les œuvres de Prudence, poëte chrétien fort renommé",
+      "start_char": 0,
+      "end_char": 1005,
+      "sentences": [
+        "AUDEJAN (Hubert),",
+        "AUDEJANS ou OUDEJANS, poëte latin, né à Bruges en 1574, décédé,",
+        "dans la même ville, le 14 septembre 1615.",
+        "Issu d'une famille qui avait figuré dignement dans la magistrature communale, il fit ses études de philosophie à Louvain, où il obtint, au concours de 1598, la cinquième place d'honneur.",
+        "Il remplit ^ensuite les fonctions de secrétaire de Juste Lipse.",
+        "Bientôt il prit le degré de licencié en théologie et devint d'abord chanoine de Saint-Donat à Bruges, puis pénitencier de cette cathédrale.",
+        "Ses productions littéraires consistent en un nombre considérable de pièces de vers latins où il faisait l'éloge des amis et des savants avec lesquels il était en relation.",
+        "Selon l'usage du temps, ces pièces figurent en tête de la plupart des écrits des personnages dont elles chantent les louanges.",
+        "On cite parmi ses meilleurs vers ceux sui^la mort de Juste Lipsc et d'Abraham Ortclius, le géographe.",
+        "Il avait aussi composé des notes sur les œuvres de Prudence, poëte chrétien fort renommé ;"
+      ],
+      "coherence_score": 0.6945672035217285,
+      "atomic_facts": [
+        "AUDEJAN (Hubert),",
+        "AUDEJANS ou OUDEJANS, poëte latin, est né à Bruges en 1574.",
+        "AUDEJANS ou OUDEJANS décédé dans la même ville.",
+        "Issu d'une famille qui avait figuré dignement dans la magistrature communale, AUDEJAN fait ses études de philosophie à Louvain.",
+        "AUDEJAN remplit ensuite les fonctions de secrétaire de Juste Lipse.",
+        "Bientôt AUDEJAN prit le degré de licencié en théologie et devint d'abord chanoine de Saint-Donat à Bruges, puis pénitencier de cette cathédrale.",
+        "Ses productions littéraires consistent en un nombre considérable de pièces de vers latins où AUDEJAN faisait l'éloge des amis et des savants avec lesquels il était en relation.",
+        "Selon l'usage du temps, ces pièces figurent en tête de la plupart des écrits des personnages dont elles chantent les louanges.",
+        "AUDEJAN cite parmi ses meilleurs vers ceux sur la mort de Juste Lipsc et d'Abraham Ortclius, le géographe.",
+        "AUDEJAN avait aussi composé des notes sur les œuvres de Prudence, poëte chrétien fort renommé"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "SA mort prématurée l'empêcha d'achever ce travail. AUDEJAN est à l'île Sainl AUDEJAN est Genois. Les Mémoires de Paquol, l. V., traitent de AUDEJAN. AUDEJAN est discuté dans les Mémoires de Paquol, l. V. La Biographie de la flandre occidentale traite d'AUDEJAN. AUDEJAN est traité dans la Biographie de la flandre occidentale. Foppeus, Bibliotheca lielgita, 1.1., traite d'AUDEJAN. AUDEJAN est discuté dans Foppeus, Bibliotheca lielgita, 1.1. AUDEJAN est cité par Hofnian sur la page i83.",
+      "start_char": 1006,
+      "end_char": 1192,
+      "sentences": [
+        "mais sa mort prématurée l'empêcha d'achever ce travail.",
+        "Il»\" île Sainl",
+        "Genois",
+        "Paquol, Mémoires, l. V. —",
+        "Biographie de la flandre occidentale",
+        "Foppeus, Bibliotheca lielgita, 1.1.",
+        "p. i83"
+      ],
+      "coherence_score": 0.5732283592224121,
+      "atomic_facts": [
+        "SA mort prématurée l'empêcha d'achever ce travail.",
+        "AUDEJAN est à l'île Sainl",
+        "AUDEJAN est Genois.",
+        "Les Mémoires de Paquol, l. V., traitent de AUDEJAN.",
+        "AUDEJAN est discuté dans les Mémoires de Paquol, l. V.",
+        "La Biographie de la flandre occidentale traite d'AUDEJAN.",
+        "AUDEJAN est traité dans la Biographie de la flandre occidentale.",
+        "Foppeus, Bibliotheca lielgita, 1.1., traite d'AUDEJAN.",
+        "AUDEJAN est discuté dans Foppeus, Bibliotheca lielgita, 1.1.",
+        "AUDEJAN est cité par Hofnian sur la page i83."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Hofnian est l'auteur. Peei'lkamp, est cité en collaboration avec De, Vila et doclrina h'eerlandorum, etc. De, Vila et doclrina h'eerlandorum, etc., sont cités sur la page 217.",
+      "start_char": 1196,
+      "end_char": 1265,
+      "sentences": [
+        "Hofnian",
+        "-Peei'lkamp,",
+        "De, Vila et doclrina h'eerlandorum, etc., p. 2i7."
+      ],
+      "coherence_score": 0.6332269906997681,
+      "atomic_facts": [
+        "Hofnian est l'auteur.",
+        "Peei'lkamp, est cité en collaboration avec De, Vila et doclrina h'eerlandorum, etc.",
+        "De, Vila et doclrina h'eerlandorum, etc., sont cités sur la page 217."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "AUDEJAN est Sweerlius. AUDEJAN est Alhenœ Bclgicœ.",
+      "start_char": 1268,
+      "end_char": 1294,
+      "sentences": [
+        "Sweerlius, Alhenœ Bclgicœ."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUDEJAN est Sweerlius.",
+        "AUDEJAN est Alhenœ Bclgicœ."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

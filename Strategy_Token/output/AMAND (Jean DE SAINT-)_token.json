@@ -1,0 +1,29 @@
+{
+  "source_file": "AMAND (Jean DE SAINT-).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:28:00.103837",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AMAND (Jean DE SAINT-), cinquante-troisième abbé de Saint-Bavon à Gand, prédicateur, écrivain ascétique. Voir JEAN DE SAINT-AMAND.",
+      "start_char": 0,
+      "end_char": 130,
+      "sentences": [
+        "AMAND (Jean DE SAINT-), cinquante-troisième abbé de Saint-Bavon à Gand, prédicateur, écrivain ascétique.",
+        "Voir JEAN DE SAINT-AMAND."
+      ],
+      "coherence_score": 0.7327857613563538,
+      "token_count": 49
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source_file": "BACKEREEL (Guillaume).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T11:00:18.220528",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BACKEREEL (Guillaume), peintre de paysage, frère du précédent, né à An vers en 1570, mort à Rome en 1600. Cet artiste fit sou pèlerinage d'Italie, comme son frère; mais ne revit plus sa patrie. Sandrart le cite parmi les autres Backereel. On raconte que le faste qu'il dé ployait, l'aurait perdu, si son frère n'était venu à son secours. Le Musée d'Anvers possède de lui un Saint Félix; celui de Bruxelles, une Vision du même saint, ainsi qu'un Saint Antoine de Padoue portant l'enfant Jésus. AD. Siret.",
+      "start_char": 0,
+      "end_char": 503,
+      "sentences": [
+        "BACKEREEL (Guillaume), peintre de paysage, frère du précédent, né à An vers en 1570, mort à Rome en 1600.",
+        "Cet artiste fit sou pèlerinage d'Italie, comme son frère;",
+        "mais ne revit plus sa patrie.",
+        "Sandrart le cite parmi les autres Backereel.",
+        "On raconte que le faste qu'il dé ployait, l'aurait perdu, si son frère n'était venu à son secours.",
+        "Le Musée d'Anvers possède de lui un Saint Félix;",
+        "celui de Bruxelles, une Vision du même saint, ainsi qu'un Saint Antoine de Padoue portant l'enfant Jésus.",
+        "AD.",
+        "Siret."
+      ],
+      "coherence_score": 0.7127342224121094
+    }
+  ]
+}

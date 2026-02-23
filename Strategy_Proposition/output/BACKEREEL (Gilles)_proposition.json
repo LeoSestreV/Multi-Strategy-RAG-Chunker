@@ -1,0 +1,89 @@
+{
+  "source_file": "BACKEREEL (Gilles).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:40:07.915723",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BACKEREEL (Gilles) naquit à Anvers en 1572. La plupart des biographes affirment que BACKEREEL (Gilles) naquit à Anvers en 1572. On ne connaît pas son maître. On ne connait pas le maître de BACKEREEL. Il visita l'Italie. BACKEREEL (Gilles) visita l'Italie. Il résida presque toujours dans sa ville natale. BACKEREEL (Gilles) résida presque toujours dans sa ville natale. Il dut être fort actif. BACKEREEL (Gilles) dut être fort actif.",
+      "start_char": 0,
+      "end_char": 459,
+      "sentences": [
+        "BACKEREEL (Gilles), peintre d'his toire, naquit à Anvers en 1572, d'après la plupart des biographes.",
+        "On neconnaît ni son maître ni les particularités de sa vie;",
+        "tout ce qu'on sait de lui c'est qu'il visita l'Italie et qu'ensuite il résida pres que toujours dans sa ville natale.",
+        "Il dut être fort actif, car la plupart des églises flamandes possédaient autrefois de ses ta bleaux.",
+        "D'après Sandrart, il appartenait à une famille où le talent était hérédi taire."
+      ],
+      "coherence_score": 0.6518901586532593,
+      "atomic_facts": [
+        "BACKEREEL (Gilles) naquit à Anvers en 1572.",
+        "La plupart des biographes affirment que BACKEREEL (Gilles) naquit à Anvers en 1572.",
+        "On ne connaît pas son maître.",
+        "On ne connait pas le maître de BACKEREEL.",
+        "Il visita l'Italie.",
+        "BACKEREEL (Gilles) visita l'Italie.",
+        "Il résida presque toujours dans sa ville natale.",
+        "BACKEREEL (Gilles) résida presque toujours dans sa ville natale.",
+        "Il dut être fort actif.",
+        "BACKEREEL (Gilles) dut être fort actif."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La plupart des églises flamandes possédaient autrefois de ses tableaux. Les églises flamandes possédaient autrefois de nombreux tableaux de BACKEREEL (Gilles). BACKEREEL appartenait à une famille où le talent était héréditaire. Le talent était héréditaire dans la famille de BACKEREEL. Cet auteur a connu sept ou huit artistes du nom de BACKEREEL à Home. Il y avait sept ou huit artistes du nom de BACKEREEL que cet auteur a connus à Home. On ignore l'année de la mort de Gilles BACKEREEL. La mort de Gilles BACKEREEL est datée inconnue. L'orthographe du nom de BACKEREEL a été défigurée de plusieurs manières. BACKEREEL est écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell.",
+      "start_char": 380,
+      "end_char": 724,
+      "sentences": [
+        "D'après Sandrart, il appartenait à une famille où le talent était hérédi taire.",
+        "Cet auteur prétend avoir connu sept ou huit artistes de ce nom à Home.",
+        "On ignore l'année de la mort de Gilles Backereel.",
+        "L'orthographe de ce nom a été défigurée deplusieurs manières",
+        "On l'écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell."
+      ],
+      "coherence_score": 0.6606084108352661,
+      "atomic_facts": [
+        "La plupart des églises flamandes possédaient autrefois de ses tableaux.",
+        "Les églises flamandes possédaient autrefois de nombreux tableaux de BACKEREEL (Gilles).",
+        "BACKEREEL appartenait à une famille où le talent était héréditaire.",
+        "Le talent était héréditaire dans la famille de BACKEREEL.",
+        "Cet auteur a connu sept ou huit artistes du nom de BACKEREEL à Home.",
+        "Il y avait sept ou huit artistes du nom de BACKEREEL que cet auteur a connus à Home.",
+        "On ignore l'année de la mort de Gilles BACKEREEL.",
+        "La mort de Gilles BACKEREEL est datée inconnue.",
+        "L'orthographe du nom de BACKEREEL a été défigurée de plusieurs manières.",
+        "BACKEREEL est écrit tour à tour : Baccarelles, Bakanel, Baccarelli, Bacarecl et Bakkarell."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le dessin chez cet artiste laisse beaucoup à dé sirer, mais il est un des vigoureux co loristes de l'école. Le Musée de Bruxel les possède de lui deux grands tableaux d'histoire : l'Apparition de la Vierge à saint Félix et une Adoration des bergers. Le premier provient de l'église des Capu cins, à Anvers, et fut, avec tant d'autres de nos trésors d'art, transporté en France, puis rendu à la Belgique et enfin donné à l'église de Dixmude ; BACKEREEL vint prendre place au Musée de Bruxelles. mais n'étant pas assez grand pour l'autel auquel on le des tinait.",
+      "start_char": 725,
+      "end_char": 1278,
+      "sentences": [
+        "Le dessin chez cet artiste laisse beaucoup à dé sirer, mais il est un des vigoureux co loristes de l'école.",
+        "Le Musée de Bruxel les possède de lui deux grands tableaux d'histoire : l'Apparition de la Vierge à saint Félix et une Adoration des bergers.",
+        "Le premier provient de l'église des Capu cins, à Anvers, et fut, avec tant d'autres de nos trésors d'art, transporté en France, puis rendu à la Belgique et enfin donné à l'église de Dixmude ;",
+        "mais n'étant pas assez grand pour l'autel auquel on le des tinait, il vint prendre place au Musée de Bruxelles."
+      ],
+      "coherence_score": 0.7131981253623962,
+      "atomic_facts": [
+        "Le dessin chez cet artiste laisse beaucoup à dé sirer, mais il est un des vigoureux co loristes de l'école.",
+        "Le Musée de Bruxel les possède de lui deux grands tableaux d'histoire : l'Apparition de la Vierge à saint Félix et une Adoration des bergers.",
+        "Le premier provient de l'église des Capu cins, à Anvers, et fut, avec tant d'autres de nos trésors d'art, transporté en France, puis rendu à la Belgique et enfin donné à l'église de Dixmude ;",
+        "BACKEREEL vint prendre place au Musée de Bruxelles. mais n'étant pas assez grand pour l'autel auquel on le des tinait."
+      ],
+      "proposition_count": 4
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "source_file": "AVONT (Pierre VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:16:51.269164",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur est né à Anvers, vers 1619. AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur est reçu bourgeois d'Anvers en 1631. On doit se tromper sur le lieu de naissance d'AVONT (Pierre VAN)ou VANDEN AVONT, puisqu'il fut reçu bourgeois d'Anvers en 1631. Il est à remarquer que l'on doit se tromper sur son lieu de naissance. La date fixée pour celle de la naissance d'AVONT (Pierre VAN)ou VANDEN AVONT doit être également une erreur. Il n'a pu être reçu bourgeois à l'âge de douze ans. L'année de la mort d'AVONT (Pierre VAN)ou VANDEN AVONT est inconnue. AVONT est indique dans le catalogue de la vente Bugges, à Copenhague (1837). AVONT est mentionné pour un tableau intitulé : Fuite en JÉgypte. Vinckeboos a utilisé AVONT pour peindre des figures dans ses tableaux.",
+      "start_char": 0,
+      "end_char": 658,
+      "sentences": [
+        "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur que l'on dit né à Anvers, vers 1619.",
+        "Il est à remarquer qu'on doit se tromper sur son lieu de naissance, puisqu'il fut reçu bourgeois d'Anvers en 1631.",
+        "La date fixée pour celle de sa naissance doit être également une erreur, puisqu'il n'a pu être reçu bourgeois à l'âge de douze ans.",
+        "L'année de sa mort est inconnue.",
+        "Le catalogue de la vente Bugges, à Copenhague (1837), renferme l'indication d'un tableau de P. Vanden Avont : Fuite en JÉgypte, fait en collaboration avec Jean Breughel.",
+        "Vinckeboos s'est également servi de lui pour peindre des figures dans ses tableaux."
+      ],
+      "coherence_score": 0.7011896967887878,
+      "atomic_facts": [
+        "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur est né à Anvers, vers 1619.",
+        "AVONT (Pierre VAN)ou VANDEN AVONT, peintre de paysages et de petites figures et graveur est reçu bourgeois d'Anvers en 1631.",
+        "On doit se tromper sur le lieu de naissance d'AVONT (Pierre VAN)ou VANDEN AVONT, puisqu'il fut reçu bourgeois d'Anvers en 1631.",
+        "Il est à remarquer que l'on doit se tromper sur son lieu de naissance.",
+        "La date fixée pour celle de la naissance d'AVONT (Pierre VAN)ou VANDEN AVONT doit être également une erreur.",
+        "Il n'a pu être reçu bourgeois à l'âge de douze ans.",
+        "L'année de la mort d'AVONT (Pierre VAN)ou VANDEN AVONT est inconnue.",
+        "AVONT est indique dans le catalogue de la vente Bugges, à Copenhague (1837).",
+        "AVONT est mentionné pour un tableau intitulé : Fuite en JÉgypte.",
+        "Vinckeboos a utilisé AVONT pour peindre des figures dans ses tableaux."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Vinckeboos s'est servi de AVONT. AVONT fut aussi marchand de tableaux. AVONT était un marchand de tableaux. On peut présumer qu'AVONT était d'une certaine valeur, puisque Hollar a gravé non-seulement d'après lui. Hollar a gravé d'après AVONT. On peut présumer qu'AVONT était d'une certaine valeur, puisque Hollar a gravé son portrait entouré de petits génies. AVONT sont connus principalement des tableaux dans Vonden Avont : un Paysage avec une sainte famille, au Musée du Belvédère à Vienne (signé). Au même Musée : AVONT Paysage boisé avec une sainte famille (signé).—Au même Musée : Au même Musée : More entourée de génies dans un grand jardin (signé). L'ancien catalogue du Musée de Bruxelles mentionne une Assomption de la Vierge, peinte sur écaille (hauteur 21 c, largeur 16 c).",
+      "start_char": 575,
+      "end_char": 1261,
+      "sentences": [
+        "Vinckeboos s'est également servi de lui pour peindre des figures dans ses tableaux.",
+        "Vanden",
+        "Avont fut aussi marchand de tableaux, et on peut présumer qu'il fut un artiste d'une certaine valeur, puisque Hollar a gravé non-seulement d'après lui, mais encore son portrait entouré de petits génies.",
+        "Les principaux tableaux connus de Vanden Avont sont : un Paysage avec une sainte famille, au Musée du Belvédère à Vienne (signé).",
+        "Au même Musée : Paysage boisé avec une sainte famille (signé).—Au même Musée :",
+        "More entourée de génies dans un grand jardin (signé).",
+        "L'ancien catalogue du Musée deBruxelles mentionne une Assomption de la Vierge, peinte sur écaille (hauteur 21 c, largeur 16 c)."
+      ],
+      "coherence_score": 0.7003586292266846,
+      "atomic_facts": [
+        "Vinckeboos s'est servi de AVONT.",
+        "AVONT fut aussi marchand de tableaux.",
+        "AVONT était un marchand de tableaux.",
+        "On peut présumer qu'AVONT était d'une certaine valeur, puisque Hollar a gravé non-seulement d'après lui.",
+        "Hollar a gravé d'après AVONT.",
+        "On peut présumer qu'AVONT était d'une certaine valeur, puisque Hollar a gravé son portrait entouré de petits génies.",
+        "AVONT sont connus principalement des tableaux dans Vonden Avont : un Paysage avec une sainte famille, au Musée du Belvédère à Vienne (signé).",
+        "Au même Musée : AVONT Paysage boisé avec une sainte famille (signé).—Au même Musée :",
+        "Au même Musée : More entourée de génies dans un grand jardin (signé).",
+        "L'ancien catalogue du Musée de Bruxelles mentionne une Assomption de la Vierge, peinte sur écaille (hauteur 21 c, largeur 16 c)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AVONT n'en fit plus mention dans le nouveau catalogue (1864). AVONT a laissé quelques planches qui prouvent, par leur signature, qu'il les a composées, gravées et éditées en tant que graveur. Quelques historiographes d'art ont nié qu'AVONT fût autre chose qu'éditeur d'estampes. On le voit que la biographie de ce peintre, dont le talent a été associé à des artistes de mérite, est loin d'être certaine. AVONT Ad. était. AVONT Sirct. fut. AVONT Sirct. était.",
+      "start_char": 1262,
+      "end_char": 1674,
+      "sentences": [
+        "Le nouveau catalogue (1864) n'en fait plus mention.",
+        "Comme graveur, Pierre Vanden Avont a laissé quelques planches qui prouvent, par leur signature, qu'il les a composées, gravées et éditées.",
+        "Quelques historiographes d'art ont nié qu'il fût autre chose qu'éditeur d'estampes.",
+        "Comme on le voit, la biographie de cepeintre, dont le talent a été associé à des artistes de mérite, est loin d'être certaine.",
+        "Ad.",
+        "Sirct."
+      ],
+      "coherence_score": 0.6979968547821045,
+      "atomic_facts": [
+        "AVONT n'en fit plus mention dans le nouveau catalogue (1864).",
+        "AVONT a laissé quelques planches qui prouvent, par leur signature, qu'il les a composées, gravées et éditées en tant que graveur.",
+        "Quelques historiographes d'art ont nié qu'AVONT fût autre chose qu'éditeur d'estampes.",
+        "On le voit que la biographie de ce peintre, dont le talent a été associé à des artistes de mérite, est loin d'être certaine.",
+        "AVONT Ad. était.",
+        "AVONT Sirct. fut.",
+        "AVONT Sirct. était."
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "AVONT Ad. fut.",
+      "start_char": 1664,
+      "end_char": 1667,
+      "sentences": [
+        "Ad."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AVONT Ad. fut."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

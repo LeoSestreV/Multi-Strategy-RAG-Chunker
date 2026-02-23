@@ -1,0 +1,28 @@
+{
+  "source_file": "BACHERIUS (Andre╠ü-E╠üloi).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:59:57.642236",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BACHERIUS (André-Éloi) , jurisconsulte, professeur, né à Poperinghe, vivait aux XVIe -XVIIe siècles. Voir",
+      "start_char": 0,
+      "end_char": 105,
+      "sentences": [
+        "BACHERIUS (André-Éloi)",
+        ", jurisconsulte, professeur, né à Poperinghe, vivait aux XVIe",
+        "-XVIIe siècles.",
+        "Voir"
+      ],
+      "coherence_score": 0.6900860667228699,
+      "char_count": 105
+    }
+  ]
+}

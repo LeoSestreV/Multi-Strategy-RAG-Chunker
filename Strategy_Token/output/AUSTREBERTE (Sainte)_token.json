@@ -1,0 +1,57 @@
+{
+  "source_file": "AUSTREBERTE (Sainte).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:53:58.576228",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AUSTREBERTE (Sainte), première abbesse de Pavilly, née à Macronne près d'Hesdin, vers 630, morte en 703 ou 704. Cette sainte, qui porte encore le nom d'Austrodeberte, Austroverte, Eustreudeberte et Euslreberte, n'appartient à la Belgique que par sa naissance et les premières années de sa vie. Son père, Badefrai, habitait l'ancien château de Macronne, près deTérouanne; il était attaché, commeofficier.à la cour duroiDagobertl, et sa mère, Frainechilde ou Frameuse, appartenait à la familleprincière allemande. Après avoir vécu assez longtemps en vierge chrétienne dans la maison de son père, Austreberte entra au monastère de Pont, sur la Somme, près d'Abbeville, et en devint prieure.",
+      "start_char": 0,
+      "end_char": 687,
+      "sentences": [
+        "AUSTREBERTE (Sainte), première abbesse de Pavilly, née à Macronne près d'Hesdin, vers 630, morte en 703 ou 704.",
+        "Cette sainte, qui porte encore le nom d'Austrodeberte, Austroverte, Eustreudeberte et Euslreberte, n'appartient à la Belgique que par sa naissance et les premières années de sa vie.",
+        "Son père, Badefrai, habitait l'ancien château de Macronne, près deTérouanne;",
+        "il était attaché, commeofficier.à la cour duroiDagobertl, et sa mère, Frainechilde ou Frameuse, appartenait à la familleprincière allemande.",
+        "Après avoir vécu assez longtemps en vierge chrétienne dans la maison de son père, Austreberte entra au monastère de Pont, sur la Somme, près d'Abbeville, et en devint prieure."
+      ],
+      "coherence_score": 0.7473453283309937,
+      "token_count": 228
+    },
+    {
+      "text": "Saint-Philibert, abbé de Jumiéges, l'appela ensuite à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen, et elle conserva cette charge jusqu'à sa mort, arrivée probablement en 704. Eugène Cocmnns. Acta SS. Februarii, t. Il, p. 417. Gliesquierius, Ada SS. Belgii. , t. V, p. 422. — Mulbrancq, DeMorinis, t. I, pp. 539 et seq. passim.— Jlabillon , Aela ordin. Èenedict. , t. III, p. 25.— Mabil- IOD, Ann. Bencdict. ,p.469.",
+      "start_char": 688,
+      "end_char": 1123,
+      "sentences": [
+        "Saint-Philibert, abbé de Jumiéges, l'appela ensuite à gouverner l'abbaye de Pavilly, dans le pays de Caux, près de Rouen, et elle conserva cette charge jusqu'à sa mort, arrivée probablement en 704.",
+        "Eugène Cocmnns.",
+        "Acta SS.",
+        "Februarii, t.",
+        "Il, p. 417.",
+        "Gliesquierius, Ada SS.",
+        "Belgii.",
+        ", t. V, p. 422.",
+        "— Mulbrancq, DeMorinis, t. I, pp. 539 et seq.",
+        "passim.—",
+        "Jlabillon",
+        ", Aela ordin.",
+        "Èenedict.",
+        ", t. III, p. 25.— Mabil- IOD, Ann.",
+        "Bencdict.",
+        ",p.469."
+      ],
+      "coherence_score": 0.6991585493087769,
+      "token_count": 169
+    }
+  ]
+}

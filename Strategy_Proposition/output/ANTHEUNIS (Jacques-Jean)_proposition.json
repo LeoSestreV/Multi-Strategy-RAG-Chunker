@@ -1,0 +1,64 @@
+{
+  "source_file": "ANTHEUNIS (Jacques-Jean).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:11:44.094928",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ANTHEUNIS (Jacques-Jean), ANTHEUNIS est écrivain polémiste, ANTHEUNIS naît à Gand, en 1758. APRÈS la défaite des Français à Neerwinden, sous Dumouriez, le 18 mars 1793, ANTHEUNIS se réfugie en France et réside quelque temps à Paris, à Maubeuge et à Lille. ANTHEUNIS approuvait de tout cœur les réformes introduites par le gouvernement de la république française ANTHEUNIS, homme droit et loyal, ne put souffrir les exactions commises par les commissaires et agents du pouvoir exécutif DANS LE BUT DE LE FLETRIR ET D'ARRÊTER LE MAL, ANTHEUNIS prit la plume et publia la légende des Concussionnaires Belges (Legende der Nederlandsche roßanen en stroopers) ANTHEUNIS publia cette légende dans un ouvrage périodique qui parut par ses soins et sous sa direction, intitulé : De Protocole Jacobs, sone Johans, sone Balthasars, die de vryheid der Gäulen ende de goede vytvoering 7mnner teetten lief Iweft ANTHEUNIS est à Tot Gend, par Emm. ANTHEUNIS est Servrancx ANTHEUNIS ouvrage parut apres la chute du directoire en 1799, en trois volumes respectivement de 211, 212 et 184 pages. Ce livre est pli.",
+      "start_char": 0,
+      "end_char": 1291,
+      "sentences": [
+        "ANTHEUNIS (Jacques-Jean), écrivain polémiste, né à Gand, en 1758.",
+        "' Après la défaite des Français à Neerwinden, sous Dumouriez, le 18 mars 1793, Antheunis se réfugia en France et résida quelque temps à Paris, à Maubeuge et à Lille.",
+        "Il approuvait de tout cœur les réformes introduites par le gouvernement de la république française;",
+        "mais, homme droit et loyal, il ne put souffrir les exactions commises par les commissaires et agents du pouvoir exécutif, et ce fut dans le but de les flétrir et d'arrêter le mal qu'il prit la plume et publia la légende des Concussionnaires Belges (Legende der Nederlandsche roßanen en stroopers), dans un ouvrage périodique qui parut par ses soins et sous sa direction, intitulé : De Protocole Jacobs, sone Johans, sone Balthasars, die de vryheid der Gäulen ende de goede vytvoering 7mnner teetten lief Iweft.",
+        "Tot Gend, by Emm.",
+        "Servrancx;",
+        "in-8°.",
+        "' Pli."
+      ],
+      "coherence_score": 0.6006343960762024,
+      "atomic_facts": [
+        "ANTHEUNIS (Jacques-Jean), ANTHEUNIS est écrivain polémiste, ANTHEUNIS naît à Gand, en 1758.",
+        "APRÈS la défaite des Français à Neerwinden, sous Dumouriez, le 18 mars 1793, ANTHEUNIS se réfugie en France et réside quelque temps à Paris, à Maubeuge et à Lille.",
+        "ANTHEUNIS approuvait de tout cœur les réformes introduites par le gouvernement de la république française",
+        "ANTHEUNIS, homme droit et loyal, ne put souffrir les exactions commises par les commissaires et agents du pouvoir exécutif",
+        "DANS LE BUT DE LE FLETRIR ET D'ARRÊTER LE MAL, ANTHEUNIS prit la plume et publia la légende des Concussionnaires Belges (Legende der Nederlandsche roßanen en stroopers)",
+        "ANTHEUNIS publia cette légende dans un ouvrage périodique qui parut par ses soins et sous sa direction, intitulé : De Protocole Jacobs, sone Johans, sone Balthasars, die de vryheid der Gäulen ende de goede vytvoering 7mnner teetten lief Iweft",
+        "ANTHEUNIS est à Tot Gend, par Emm.",
+        "ANTHEUNIS est Servrancx",
+        "ANTHEUNIS ouvrage parut apres la chute du directoire en 1799, en trois volumes respectivement de 211, 212 et 184 pages.",
+        "Ce livre est pli."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANTHEUNIS termine ses études à l'université de Douai, quand la révolution Brabançonne éclate. ANTHEUNIS suit les principes de l'avocat Vonck et est opposé au parti dominant de Vander Noot et de Van Eupen, ANTHEUNIS prend une part active au mouvement populaire, dirigé contre les tendances absolutistes de Joseph II. Cet ouvrage fut publie par Fllommaerl.",
+      "start_char": 66,
+      "end_char": 1303,
+      "sentences": [
+        "Il achevait ses études à l'université de Douai, quand la révolution Brabançonne éclata.",
+        "Partisan des principes de l'avocat Vonck et opposé au parti dominant de Vander Noot et de Van Eupen, il prit une part active au mouvement populaire, dirigé contre les tendances absolutistes de Joseph II.",
+        "Fllommaerl."
+      ],
+      "coherence_score": 0.6594973802566528,
+      "atomic_facts": [
+        "ANTHEUNIS termine ses études à l'université de Douai, quand la révolution Brabançonne éclate.",
+        "ANTHEUNIS suit les principes de l'avocat Vonck et est opposé au parti dominant de Vander Noot et de Van Eupen, ANTHEUNIS prend une part active au mouvement populaire, dirigé contre les tendances absolutistes de Joseph II.",
+        "Cet ouvrage fut publie par Fllommaerl."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

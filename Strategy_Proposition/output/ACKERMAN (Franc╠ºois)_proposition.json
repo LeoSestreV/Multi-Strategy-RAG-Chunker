@@ -1,0 +1,268 @@
+{
+  "source_file": "ACKERMAN (Franc╠ºois).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:16:09.756373",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 11,
+  "chunks": [
+    {
+      "text": "ACKERMAN (François) est un homme de guerre. ACKERMAN (François) est mort en 1387. ACKERMAN (François) est issu d'une famille noble. ACKERMAN (François), sous la plume de De Meyere, est appelé Franciscus Agricola. ACKERMAN (François) est né dans une ville qui s'appelle Gand. Il y a une guerre. Daus la guerre, ACKERMAN (François) se trouve en Flandre. Les excès du comte Louis de Maie et de sa cour excitent ci vile qu'excitèrent, en Flandre. ACKERMAN (François), dans cette guerre, ne s'hésite pas à se ranger sous la peau de sa ville natale. ACKERMAN (François) est digne, par ses exploits, d'être compté parmi les capitaines les plus habiles et les plus valeureux de sa ville natale.",
+      "start_char": 0,
+      "end_char": 453,
+      "sentences": [
+        "ACKERMAN (François), homme de guerre, né à Gand vers 1330, mort en 1387.",
+        "Il était issu d'une famille noble et devint, sous la plume de De Meyere, Franciscus Agricola.",
+        "Daus la guerre",
+        "ci vile qu'excitèrent, en Flandre, les excès du comte Louis de Maie et de sa cour, il n'hésita pas à se ranger sous le dra peau de sa ville natale, et il se montra bientôt digne, par ses exploits, d'être compté parmi ses capitaines les plus habiles et les plus valeureux."
+      ],
+      "coherence_score": 0.6625734567642212,
+      "atomic_facts": [
+        "ACKERMAN (François) est un homme de guerre.",
+        "ACKERMAN (François) est mort en 1387.",
+        "ACKERMAN (François) est issu d'une famille noble.",
+        "ACKERMAN (François), sous la plume de De Meyere, est appelé Franciscus Agricola.",
+        "ACKERMAN (François) est né dans une ville qui s'appelle Gand.",
+        "Il y a une guerre.",
+        "Daus la guerre, ACKERMAN (François) se trouve en Flandre.",
+        "Les excès du comte Louis de Maie et de sa cour excitent ci vile qu'excitèrent, en Flandre.",
+        "ACKERMAN (François), dans cette guerre, ne s'hésite pas à se ranger sous la peau de sa ville natale.",
+        "ACKERMAN (François) est digne, par ses exploits, d'être compté parmi les capitaines les plus habiles et les plus valeureux de sa ville natale."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ACKERMAN (François) est né à Gand vers 1330.",
+      "start_char": 0,
+      "end_char": 72,
+      "sentences": [
+        "ACKERMAN (François), homme de guerre, né à Gand vers 1330, mort en 1387."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ACKERMAN (François) est né à Gand vers 1330."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ACKERMAN fut nommé chef du corps des Reisers par Philippe van Artevelde après avoir pris le pouvoir suprême dans la commune. ACKERMAN fut nommé chef du corps des Reisers. ACKERMAN avait trois mille hommes des plus intrépides sous son commandement. De Meyere et Olivier de Dixmude ont accusé ACKERMAN, bien à tort, de brigandage. Cette colonne mobile de partisans qu'ACKERMAN commandait fallut porter bientôt à douze mille geus d'armes. ACKERMAN devait porter cette colonne mobile dans la Hesbaye et le Brabant pour escorter les vivres. Cette colonne mobile de partisans qu'ACKERMAN commandait devait être amenée dans la Hesbaye et le Brabant pour secourir la ville. ACKERMAN amena plus de six cents voitures de farine et de froment. ACKERMAN obtint, chemin fai sant, de la duchesse de Brabant, une promesse d'intervention près de son beaufrère. le comte ne voulait accorder la paix qu'à des conditions telles qu'au cun homme d'honneur ne pouvait y sou scrire.",
+      "start_char": 454,
+      "end_char": 1402,
+      "sentences": [
+        "Aussi Philippe van Artevelde, à peine investi du pouvoir suprême dans la commune, nomma-t-il Ackerman chef du corps des Reisers;",
+        "fort de trois mille hommes des plus intrépides, que De Meyere et Olivier de Dixmude ont accusés, bien à tort, de brigandage.",
+        "C'était une colonne mobile de partisans qu'il fallut porter bientôt 15 ACKERMAN 16 à douze mille geus d'armes et qui devait se porter dans la Hesbaye et le Brabant, .pour escorter les vivres que les bourgeois de Liége, de Bruxelles, et surtout de Louvain, tous favorables aux insurgés de Gand, tenaient en réserve pour secourir la ville.",
+        "L'heureux commandant amena plus de six cents voitures de farine et de froment;",
+        "et, diplomate intelligent autant que brave général, il obtint, chemin fai sant, de la duchesse de Brabant, une promesse d'intervention près de son beaufrère.",
+        "Mais le comte ne voulait accorder la paix qu'à des conditions telles qu'au cun homme d'honneur ne pouvait y sou scrire."
+      ],
+      "coherence_score": 0.7010184526443481,
+      "atomic_facts": [
+        "ACKERMAN fut nommé chef du corps des Reisers par Philippe van Artevelde après avoir pris le pouvoir suprême dans la commune.",
+        "ACKERMAN fut nommé chef du corps des Reisers.",
+        "ACKERMAN avait trois mille hommes des plus intrépides sous son commandement.",
+        "De Meyere et Olivier de Dixmude ont accusé ACKERMAN, bien à tort, de brigandage.",
+        "Cette colonne mobile de partisans qu'ACKERMAN commandait fallut porter bientôt à douze mille geus d'armes.",
+        "ACKERMAN devait porter cette colonne mobile dans la Hesbaye et le Brabant pour escorter les vivres.",
+        "Cette colonne mobile de partisans qu'ACKERMAN commandait devait être amenée dans la Hesbaye et le Brabant pour secourir la ville.",
+        "ACKERMAN amena plus de six cents voitures de farine et de froment.",
+        "ACKERMAN obtint, chemin fai sant, de la duchesse de Brabant, une promesse d'intervention près de son beaufrère.",
+        "le comte ne voulait accorder la paix qu'à des conditions telles qu'au cun homme d'honneur ne pouvait y sou scrire."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ACKERMAN en fut cruellement puni peu après par la honteuse défaite de son ar mée, à Beverholt et par la prise de Bruges, qui en fut la suite. ACKERMAN rendit en core d'éminents services à cette occasion et peu s'en fallut lue Louis de Maie luimême ne tombât entre ses mains. ACKERMAN et le doyen Pierre Vanden Bossche n'estimaient pas le moment favorable pour négocier et comptaient encore sur l'alliance anglaise. Ce n'était pas l'opinion d'ACKERMAN et du doyen Pierre Vanden Bossche. Le parti de la résistance l'emporta parce que ACKERMAN conservait tout son ascendant sur la multitude. Parce que ACKERMAN conservait tout son ascendant sur la multitude, le parti de la résistance l'emporta. ACKERMAN fut appelé à la succession de Philippe van Artevelde. ACKERMAN fut appelé à succéder à Philippe van Artevelde.",
+      "start_char": 1403,
+      "end_char": 2931,
+      "sentences": [
+        "Il en fut cruellement puni peu après par la honteuse défaite de son ar mée, à Beverholt,et par la prise deBruges, qui en fut la suite.",
+        "Ackerman rendit en core d'éminents services à cette occasion, et peu s'en fallut lue Louis de Maie luimême ne tombât entre ses mains.",
+        "Ce n'était pas l'opi nion d'Ackerman et du doyen Pierre Vanden Bossche, qui ne jugeaient pas le moment favorable pour négocier et qui comptaient encore sur l'alliance anglaise;",
+        "et comme ils conservaient tout leur ascen dant sur la multitude, le parti de la ré sistance l'emporta.",
+        "Ackerman, appelé à la succession de Philippe van Artevelde, se hâta de prouver que les ressources de la commune étaient loin d'être épuisées."
+      ],
+      "coherence_score": 0.697665810585022,
+      "atomic_facts": [
+        "ACKERMAN en fut cruellement puni peu après par la honteuse défaite de son ar mée, à Beverholt",
+        "et par la prise de Bruges, qui en fut la suite.",
+        "ACKERMAN rendit en core d'éminents services à cette occasion",
+        "et peu s'en fallut lue Louis de Maie luimême ne tombât entre ses mains.",
+        "ACKERMAN et le doyen Pierre Vanden Bossche n'estimaient pas le moment favorable pour négocier et comptaient encore sur l'alliance anglaise.",
+        "Ce n'était pas l'opinion d'ACKERMAN et du doyen Pierre Vanden Bossche.",
+        "Le parti de la résistance l'emporta parce que ACKERMAN conservait tout son ascendant sur la multitude.",
+        "Parce que ACKERMAN conservait tout son ascendant sur la multitude, le parti de la résistance l'emporta.",
+        "ACKERMAN fut appelé à la succession de Philippe van Artevelde.",
+        "ACKERMAN fut appelé à succéder à Philippe van Artevelde."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ACKERMAN fut appelé à la succession de Philippe van Artevelde et il se hâta de prouver que les ressources de la commune étaient loin d'être épuisées. Malgré une défense opiniâtre de la garison française, ACKERMAN prit d'assaut la place forte d'Ardenbourg. ACKERMAN prit d'assaut la place forte d'Ardenbourg malgré une défense opiniâtre de la garison française. ACKERMAN prit d'assaut la place forte d'Ardenbourg, la saccagea entièrement et fit conduire à Gand un butin immense. ACKERMAN était moins heureux devant Bruges, que la noblesse défendit avec succès. À la bataille de Dunkerque, les forces réunies à celles des Anglais de ACKERMAN firent essuyer une grande défaite à l'armée des princes. ACKERMAN se rendit encore maître, par stratagème, de l'importante ville d'Audenarde. Cette action fut funeste aux Gantois. Ces succès, mêlés de revers, semblaient devoir perpétuer la guerre civile. Le comte Louis de Maie mourut à Saint-Bertin, poignardé, dit-on, par le duc de Berry, le 9 janvier 1384 (n. s.).",
+      "start_char": 2790,
+      "end_char": 3668,
+      "sentences": [
+        "Ackerman, appelé à la succession de Philippe van Artevelde, se hâta de prouver que les ressources de la commune étaient loin d'être épuisées.",
+        "Malgré une défense opiniâtre de la gar nison française, il prit d'assaut la place forte d'Ardenbourg, la saccagea entière ment et fit conduire à Gand un butin immense.",
+        "Moins heureux devant Bruges, que la noblesse défendit avec succès, il prit sa revanche à la bataille de Dunkerque, où ses forces réunies à celles des Anglais firent essuyer une grande défaite à l'armée des princes.",
+        "Peu après, il se rendit encore maître, par stratagème, de l'importante ville d'Audenarde, si sou vent funeste aux Gantois.",
+        "Ces succès, mêlés de revers, semblaient devoir perpétuer la guerre civile, quand le comte Louis de Maie, cause première de tant de malheurs, mourut à Saint-Bertin, poignardé, dit-on, par le duc de Berry, le 9 janvier 1384 (n. s.)."
+      ],
+      "coherence_score": 0.6779037714004517,
+      "atomic_facts": [
+        "ACKERMAN fut appelé à la succession de Philippe van Artevelde et il se hâta de prouver que les ressources de la commune étaient loin d'être épuisées.",
+        "Malgré une défense opiniâtre de la garison française, ACKERMAN prit d'assaut la place forte d'Ardenbourg.",
+        "ACKERMAN prit d'assaut la place forte d'Ardenbourg malgré une défense opiniâtre de la garison française.",
+        "ACKERMAN prit d'assaut la place forte d'Ardenbourg, la saccagea entièrement et fit conduire à Gand un butin immense.",
+        "ACKERMAN était moins heureux devant Bruges, que la noblesse défendit avec succès.",
+        "À la bataille de Dunkerque, les forces réunies à celles des Anglais de ACKERMAN firent essuyer une grande défaite à l'armée des princes.",
+        "ACKERMAN se rendit encore maître, par stratagème, de l'importante ville d'Audenarde.",
+        "Cette action fut funeste aux Gantois.",
+        "Ces succès, mêlés de revers, semblaient devoir perpétuer la guerre civile.",
+        "Le comte Louis de Maie mourut à Saint-Bertin, poignardé, dit-on, par le duc de Berry, le 9 janvier 1384 (n. s.)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette mort en levait un principal obstacle à la paix. On espérait d'autant plus que une trêve venait de se conclure. ACKERMAN surprit Audenarde, dont la garnison était affaiblie et moins sur ses gardes par suite même de l'armistice. ACKERMAN prit une vengeance éclatante. ACKERMAN marcha précipitamment sur la première de ces villes et s'en empara de nuit par escalade. ACKERMAN y trouva sept dames de haut rang, venues pour rendre visite à l'épouse du comman dant absent le vainqueur les invita à un festin somptueux le voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il il leur dit : « Je fais la guerre » aux hommes, mais jamais » aux femmes et bien que vos chevaliers » aient indignement traité les nôtres",
+      "start_char": 3669,
+      "end_char": 4653,
+      "sentences": [
+        "Cette mort en levait un principal obstacle à la paix, qu'on espérait d'autant plus qu'une trêve venait de se conclure.",
+        "Mais les hostilités recommencèrent par le fait du seigneur d'Escornaix, qui surprit Audenarde, dont la garnison était affaiblie et moins sur ses gardes par suite même de l'armistice.",
+        ", profondément irrité de cet af front, prit une vengeance éclatante.",
+        "Ayant appris que le gouverneur de Damme et ses principaux officiers s'étaient rendus à Bruges, le chef gantois marcha préci pitamment sur la première de ces villes et s'en empara de nuit par escalade.",
+        "Il y trouva sept dames de haut rang, venues pour rendre visite à l'épouse du comman dant absent ;",
+        "le vainqueur les invita à un festin somptueux, et les voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il, mais jamais » aux femmes, et bien que vos chevaliers » aient indignement traité les nôtres, » j'aurai autant d'égards pour vous que « si vous étiez mes propres filles."
+      ],
+      "coherence_score": 0.7021443843841553,
+      "atomic_facts": [
+        "Cette mort en levait un principal obstacle à la paix.",
+        "On espérait d'autant plus que une trêve venait de se conclure.",
+        "ACKERMAN surprit Audenarde, dont la garnison était affaiblie et moins sur ses gardes par suite même de l'armistice.",
+        "ACKERMAN prit une vengeance éclatante.",
+        "ACKERMAN marcha précipitamment sur la première de ces villes et s'en empara de nuit par escalade.",
+        "ACKERMAN y trouva sept dames de haut rang, venues pour rendre visite à l'épouse du comman dant absent",
+        "le vainqueur les invita à un festin somptueux",
+        "le voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il",
+        "il leur dit : « Je fais la guerre » aux hommes, mais jamais » aux femmes",
+        "et bien que vos chevaliers » aient indignement traité les nôtres"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "« j'aurai autant d'égards pour vous que » si vous étiez mes propres filles. Il s'y était enfermé avec quinze cents hommes d'élite il se vit bientôt assié gé par une armée de cent mille hommes commandés par Charles VI ACKERMAN subit pendant six semaines des attaques multiples. Durant seize jours et nuits, ADALBAUD agit avec une violence toujours plus grande. Les assiégeants ne parviennent pas à briser la résistance des Gantois. Les pertes des assiégeants sont importantes. Le secours promis par les Anglais n'est pas visible. Les munitions de guerre se raréfient chez ACKERMAN. Il manque dans la place des vivres et de l'eau potable.",
+      "start_char": 4347,
+      "end_char": 5222,
+      "sentences": [
+        "le vainqueur les invita à un festin somptueux, et les voyant encore en proie à la crainte : » Je fais la guerre » aux hommes, leur dit-il, mais jamais » aux femmes, et bien que vos chevaliers » aient indignement traité les nôtres, » j'aurai autant d'égards pour vous que « si vous étiez mes propres filles.",
+        "Cependant la prise d'une ville aussi importante que Damme avait porté le trouble dans le camp ennemi, et Ac kerman, qui s'y était enfermé avec quinze cents hommes d'élite, se vit bientôt assié gé par une armée de cent mille hommes commandés par Charles VI.",
+        "Pendant six semaines, les attaques se multiplièrent 17 ACKERMAN —",
+        "ADALBAUD 18 jour et nuit avec*une violence toujours croissante,",
+        "sans ébranler la fermeté des Gantois et non sans grandes pertes pour les assiégeants."
+      ],
+      "coherence_score": 0.6788982152938843,
+      "atomic_facts": [
+        "« j'aurai autant d'égards pour vous que » si vous étiez mes propres filles.",
+        "Il s'y était enfermé avec quinze cents hommes d'élite",
+        "il se vit bientôt assié gé par une armée de cent mille hommes commandés par Charles VI",
+        "ACKERMAN subit pendant six semaines des attaques multiples.",
+        "Durant seize jours et nuits, ADALBAUD agit avec une violence toujours plus grande.",
+        "Les assiégeants ne parviennent pas à briser la résistance des Gantois.",
+        "Les pertes des assiégeants sont importantes.",
+        "Le secours promis par les Anglais n'est pas visible.",
+        "Les munitions de guerre se raréfient chez ACKERMAN.",
+        "Il manque dans la place des vivres et de l'eau potable."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il tint parole",
+      "start_char": 4656,
+      "end_char": 4749,
+      "sentences": [
+        "Il tint parole, et par ce procédé, si rare alors, il se fit beaucoup d'amis dans la noblesse."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Il tint parole"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ACKERMAN dut songer à faire sa retraite et l'effectua si heureusement qu'il ramena, presque sans perte, sa troupe à Gand. ACKERMAN fut reçu avec les plus vives acclamations à Gand. L'armée royale dévasta, par le fer et le feu, les cantons paisibles des Quatre-Métiers. L'armée royale reprit en suite le chemin de la Prance. Le duc de Bourgogne commença, dès lors, à comprendre que ce n'était pas la force qui pouvait soumettre la puis sante commune. Le duc de Bourgogne prêta plus volontiers l'oreille aux conseils du chevalier de Heyle. Suivant le désir du duc lui-même, le chevalier se rendit d'abord près d'ACKERMAN. ACKERMAN se tenait au château de Gavre et sous le sceau du secret, il communiqua son projet de pacification à lui. ACKERMAN se recueillit un instant. L'illustre guerrier répondit : '",
+      "start_char": 5390,
+      "end_char": 6366,
+      "sentences": [
+        "Le vail lant capitaine dut songer à faire sa retraite et l'effectua si heureusement qu'il ramena, presque sans perte, sa troupe à Gand, où il fut reçu avec les plus vives acclamations.",
+        "L'armée royale se vengea comme se vengent les lâches : elle dévasta, par le fer et le feu, les cantons paisibles des Quatre-Métiers, et reprit en suite le chemin de la Prance, sans même oser paraître sous les murs de Gand.",
+        "Le duc de Bourgogne commença, dès lors, à comprendre que ce n'était pas la force qui pouvait soumettre la puis sante commune, et prêta plus volontiers l'oreille aux conseils du chevalier de Heyle, homme généralement considéré à Gand et qui n'avait rien tant à cœur que de procurer une paix durable à sa patrie.",
+        "Suivant le désir du duc lui-même, le chevalier se rendit d'abord près d'Ackerman, qui se tenait au château de Gavre et sous le sceau du secret, il lui communiqua son projet de pacification.",
+        "Après s'être recueilli un instant, l'illustre guerrier répondit : »"
+      ],
+      "coherence_score": 0.748653769493103,
+      "atomic_facts": [
+        "ACKERMAN dut songer à faire sa retraite et l'effectua si heureusement qu'il ramena, presque sans perte, sa troupe à Gand.",
+        "ACKERMAN fut reçu avec les plus vives acclamations à Gand.",
+        "L'armée royale dévasta, par le fer et le feu, les cantons paisibles des Quatre-Métiers.",
+        "L'armée royale reprit en suite le chemin de la Prance.",
+        "Le duc de Bourgogne commença, dès lors, à comprendre que ce n'était pas la force qui pouvait soumettre la puis sante commune.",
+        "Le duc de Bourgogne prêta plus volontiers l'oreille aux conseils du chevalier de Heyle.",
+        "Suivant le désir du duc lui-même, le chevalier se rendit d'abord près d'ACKERMAN.",
+        "ACKERMAN se tenait au château de Gavre et sous le sceau du secret, il communiqua son projet de pacification à lui.",
+        "ACKERMAN se recueillit un instant.",
+        "L'illustre guerrier répondit : '"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Monseigneur de Bour-gogne voudra tout pardonner et la bonne ville de Gand tenir en ses franchises, ACKERMAN ne seroi jà rebelle. ACKERMAN diligent grande-ment de venir à paix. ACKERMAN fut un membre influent de la deputation qui se rendit à Tournai et y négocia le traité de paix signé le 18 décembre 1385, aux conditions les plus honorables pour les Gantois. ACKERMAN revint à Gand sans crainte. ACKERMAN refusa une place à la cour ou un emploi à l'armée que lui offrit Phi lippe le Hardi. ACKERMAN se rendait le 22 juillet à l'abbaye de Saint-Pierre, ACKERMAN fut assassiné par un fils naturel du sire d'IIerzeele. ACKERMAN imputa la mort de son père. ACKERMAN tomba sous la dague d'un vil meurtrier. Historiens attachés au parti du comte proclament ACKERMAN un homme de bien, chaste et humain. ACKERMAN était aussi sage au conseil que redoutable à la guerre.",
+      "start_char": 6367,
+      "end_char": 7342,
+      "sentences": [
+        "Là où Monseigneur de Bour- » gogne voudra tout pardonner et la bonne » ville de Gand tenir en ses franchises, je » ne seroi jà rebelle, mais diligent grande- » ment de venir à paix. »",
+        "Il fut en effet un membre influent de la deputation qui se rendit à Tournai et y négocia le traité de paix signé le 18 décembre 1385, aux conditions les plus honorables pour les Gantois.",
+        "Ackerman revint à Gand sans crainte, mais il refusa une place à la cour ou un emploi à l'armée que lui offrit Phi lippe le Hardi, résolu qu'il était de passer le reste de ses jours dans le calme de la vie privée.",
+        "Deux ans après, comme il se rendait, le 22 juillet, à l'abbaye de Saint-Pierre, il fut assassiné par un fils naturel du sire d'IIerzeele, qui lui impu tait la mort de son père.",
+        "Ainsi tomba sous la dague d'un vil meurtrier ce grand citoyen, que les historiens attachés au parti du comte proclament eux-mêmes un homme de bien, chaste et humain, aussi sage au conseil que redoutable à la guerre."
+      ],
+      "coherence_score": 0.7285522222518921,
+      "atomic_facts": [
+        "Monseigneur de Bour-gogne voudra tout pardonner et la bonne ville de Gand tenir en ses franchises, ACKERMAN ne seroi jà rebelle.",
+        "ACKERMAN diligent grande-ment de venir à paix.",
+        "ACKERMAN fut un membre influent de la deputation qui se rendit à Tournai et y négocia le traité de paix signé le 18 décembre 1385, aux conditions les plus honorables pour les Gantois.",
+        "ACKERMAN revint à Gand sans crainte.",
+        "ACKERMAN refusa une place à la cour ou un emploi à l'armée que lui offrit Phi lippe le Hardi.",
+        "ACKERMAN se rendait le 22 juillet à l'abbaye de Saint-Pierre, ACKERMAN fut assassiné par un fils naturel du sire d'IIerzeele.",
+        "ACKERMAN imputa la mort de son père.",
+        "ACKERMAN tomba sous la dague d'un vil meurtrier.",
+        "Historiens attachés au parti du comte proclament ACKERMAN un homme de bien, chaste et humain.",
+        "ACKERMAN était aussi sage au conseil que redoutable à la guerre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "J.-J. est une proposition incomplète et ne peut être décomposée en propositions atomiques indépendantes. De Smet est un nom de famille, il n'est pas possible de le transformer en proposition atomique.",
+      "start_char": 7343,
+      "end_char": 7356,
+      "sentences": [
+        "J.-J.",
+        "De Smet"
+      ],
+      "coherence_score": 0.8559924960136414,
+      "atomic_facts": [
+        "J.-J. est une proposition incomplète et ne peut être décomposée en propositions atomiques indépendantes.",
+        "De Smet est un nom de famille, il n'est pas possible de le transformer en proposition atomique."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

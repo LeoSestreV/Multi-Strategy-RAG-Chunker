@@ -1,0 +1,34 @@
+{
+  "source_file": "BAER (Henri DE).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T11:03:23.456668",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAER (Henri DE), imprimeur, ma thématicien, né à Louvain au XVIe siècle. Voir",
+      "start_char": 0,
+      "end_char": 77,
+      "sentences": [
+        "BAER (Henri DE), imprimeur, ma thématicien,",
+        "né à Louvain au XVIe siècle.",
+        "Voir"
+      ],
+      "coherence_score": 0.619094967842102,
+      "split_depth": 0
+    }
+  ]
+}

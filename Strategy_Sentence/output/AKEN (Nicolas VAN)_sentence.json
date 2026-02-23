@@ -1,0 +1,36 @@
+{
+  "source_file": "AKEN (Nicolas VAN).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:23:48.438381",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AKEN (Nicolas VAN). Il est cité dans une biographie des poëtes néerlandais, par A.-J. Vander Aa (Nieuw biographisch Woordenboek van nederlandsche dichters), comme l'auteur du second li-151 AKEN - ALAERS 152 vre du Renard flimand ; mais Willems a démontré qu'il n'élait que le copiste du manuscrit du Renard provenant de la bibliothèque de William Heber , et actuellement déposé à la Bibliothèque royale à Bruxelles. (Voyez pp. 353- 371 de la seconde édition du Reinaert deVos. Gent, 1850. ) rh. niommoen.",
+      "start_char": 0,
+      "end_char": 503,
+      "sentences": [
+        "AKEN (Nicolas VAN).",
+        "Il est cité dans une biographie des poëtes néerlandais, par A.-J. Vander Aa (Nieuw biographisch",
+        "Woordenboek van nederlandsche dichters), comme l'auteur du second li-151",
+        "AKEN",
+        "- ALAERS 152 vre du Renard flimand ;",
+        "mais Willems a démontré qu'il n'élait que le copiste du manuscrit du Renard provenant de la bibliothèque de William Heber , et actuellement déposé à la Bibliothèque royale à Bruxelles.",
+        "(Voyez pp. 353-",
+        "371 de la seconde édition du Reinaert deVos.",
+        "Gent, 1850.",
+        ") rh.",
+        "niommoen."
+      ],
+      "coherence_score": 0.4892677366733551,
+      "sentence_count": 11
+    }
+  ]
+}

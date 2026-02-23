@@ -1,0 +1,195 @@
+{
+  "source_file": "ALEN (Andre╠ü).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:26:53.710714",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "ALEN (André)ou ALENUS, poëte, né à Herck-la-Ville, au commencement du XVIe siècle, mort à Hasselt le 30 juil let 1578 Après avoir dirigé, pendant plusieurs années, l'école latine de sa ville natale, il obtint, jeune encore, l'emploi de rec-teur d'un collége public qu'on venait de fonder au chef-lieu actuel du Limbourg belge. Il remplit ces fonctions avec tant de succès que plusieurs familles notables et influentes des Pays-Bas le chargèrent de l'éducation de leurs enfants. Il con naissait très-bien le latin et le grec, et de nombreux passages de ses Héroïdes sacrées révèlent une érudition biblique peu commune. Jouissant · d'appointe ments honnêtes « (honesto honorario) , il parcourut et termina sa paisible carrière entouré du respect et de la reconnaissance de ses concitoyens",
+      "start_char": 0,
+      "end_char": 786,
+      "sentences": [
+        "ALEN (André)ou",
+        "ALENUS, poëte, né à Herck-la-Ville, au commencement du XVIe siècle, mort à Hasselt",
+        "le 30 juil let 1578",
+        "Après avoir dirigé, pendant plusieurs années, l'école latine de sa ville natale, il obtint, jeune encore, l'emploi de rec-teur d'un collége public qu'on venait de fonder au chef-lieu actuel du Limbourg belge.",
+        "Il remplit ces fonctions avec tant de succès que plusieurs familles notables et influentes des Pays-Bas le chargèrent de l'éducation de leurs enfants.",
+        "Il con naissait très-bien le latin et le grec, et de nombreux passages de ses Héroïdes sacrées révèlent une érudition biblique peu commune.",
+        "Jouissant · d'appointe",
+        "ments honnêtes « (honesto honorario)"
+      ],
+      "coherence_score": 0.6083359718322754,
+      "split_depth": 2
+    },
+    {
+      "text": "Il y a quelques an nées, on lisait encore, à l'église parois siale de Saint-Quentin de Hasselt, lieu de sa sépulture, l'épitaphe qu'il avait lui-même composée et qui ne brillait pas précisément par une modestie exces sive : HIC CUBAT ANDREAS MUSARUM CULTOR ALENUS, QUI DOCUIT PUEROS NON SINE LAUDE DIU . UT REQUIES ANIMÆ COELESTI DETUR IH ARCE, EXOPTAT, ROGITES, LECTOR AMICE, DEUM. Alen a laissé un recueil de poésies la tines intitulé : Sacrarum Heroidum libri tres : in quibus prater alia plurima, qua ad intelligendas Veteris et Novi Testamen ti historias et pietatis incrementum conferunt, studiosa juventuti utilia scituque dignissima continentur. Auctore Andrea Aleno, Eburone. Lovanii, Rutg. Velpius, 1574; in-8°. Paquot dit au sujet de ce livre : » Ce sont des lettres en vers élé- » giaques sous le nom de la plupart des « saints et des saintes de l'Ancien et du » Nouveau-Testament..",
+      "start_char": 787,
+      "end_char": 1681,
+      "sentences": [
+        "Il y a quelques an nées, on lisait encore, à l'église parois siale de Saint-Quentin de Hasselt, lieu de sa sépulture, l'épitaphe qu'il avait lui-même composée et qui ne brillait pas précisément par une modestie exces sive : HIC CUBAT",
+        "ANDREAS MUSARUM",
+        "CULTOR",
+        "ALENUS, QUI DOCUIT PUEROS",
+        "NON SINE",
+        "LAUDE",
+        "DIU",
+        ". UT REQUIES",
+        "ANIMÆ",
+        "COELESTI",
+        "DETUR IH ARCE, EXOPTAT, ROGITES,",
+        "LECTOR AMICE, DEUM.",
+        "Alen a laissé un recueil de poésies la tines intitulé : Sacrarum Heroidum libri tres : in quibus prater alia plurima, qua ad intelligendas Veteris et Novi Testamen ti historias et pietatis incrementum conferunt, studiosa juventuti utilia scituque dignissima continentur.",
+        "Auctore",
+        "Andrea Aleno, Eburone.",
+        "Lovanii, Rutg.",
+        "Velpius, 1574;",
+        "in-8°.",
+        "Paquot dit au sujet de ce livre : »"
+      ],
+      "coherence_score": 0.7986350059509277,
+      "split_depth": 2
+    },
+    {
+      "text": "Alenus s'est pro zi posé pour modèle les Héroïdes d'O- » vide; mais il est fort au-dessous de l' ο riginal. » Pourêtrecomplétementjuste, le biographe aurait dû ajouter que, tout en restant au-dessous de son glorieux ι modèle du siècle d'Auguste, Alen se distinguait par des qualités estimables, la notamment par une érudition étendue et une latinité généralement pure. Quel ques -unes de ses épîtres, entre autres i celle de Noémi à Booz, se font remarquer ι par une naïveté pleine de charme. Il est vrai que cette naïveté est parfois poussée trop loin, par exemple, dans les remon- i strances d'Ève à Gain, où la mère du , genre humain déclare que, quoique peu habituée à écrire, elle se voit forcée de 209 ALEN — ALENÇON 210 recourir à la plume, afin de faire connaître à son fils dénaturé les douleurs poignantes dont il inonde le cœur de ses parents! Les Héroïdes sacrées sont dédiées à Catherine de Brandebourg, dame de Jauche et d'Assche, dont l'auteur élevait alors les enfants",
+      "start_char": 1682,
+      "end_char": 2666,
+      "sentences": [
+        "Alenus s'est pro zi posé pour modèle les Héroïdes d'O- » vide;",
+        "mais il est fort au-dessous de l' ο riginal. »",
+        "Pourêtrecomplétementjuste, le biographe aurait dû ajouter que, tout en restant au-dessous de son glorieux ι modèle du siècle d'Auguste, Alen se distinguait par des qualités estimables, la notamment par une érudition étendue et une latinité généralement pure.",
+        "Quel ques",
+        "-unes de ses épîtres, entre autres i celle de Noémi à Booz, se font remarquer ι par une naïveté pleine de charme.",
+        "Il est vrai que cette naïveté est parfois poussée trop loin, par exemple, dans les remon- i strances d'Ève à Gain, où la mère du , genre humain déclare que, quoique peu habituée à écrire, elle se voit forcée de 209 ALEN —",
+        "ALENÇON 210 recourir à la plume,",
+        "afin de faire connaître à son fils dénaturé les douleurs poignantes dont il inonde le cœur de ses parents!"
+      ],
+      "coherence_score": 0.6361556053161621,
+      "split_depth": 2
+    },
+    {
+      "text": "Celte dédicace, écrite à Bruxelles le 15 juillet 1573, est peut-être la pièce la plus intéressante du volume. Blâmant Platon, Euripide, Simonide et plusieurs autres des traits acérés qu'ils ont lancés contre le sexe le plus faible; empruntant aux historiens de l'antiquité païenne les noms de la plupart des femmes qui se sont immortaiisées par de mâles vertus ; énumérant et célébrant les qualités précieuses qui sont leur apanage chez tous les peuples et à toutes les époques; évoquant le souvenir de celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science, Alen termine en plaçant les femmes au-dessus des hommes par leur piété envers Dieu, lequel, dit-il, ne fait pas de distinction entre les sexes. Le pédagogue du xvie siècle avait vaguement entrevu le vaste programme que, plus de deux siècles après, Legouvé devait réaliser avec autant de profondeur que d'éclat",
+      "start_char": 2667,
+      "end_char": 3572,
+      "sentences": [
+        "Celte dédicace, écrite à Bruxelles le 15 juillet 1573, est peut-être la pièce la plus intéressante du volume.",
+        "Blâmant Platon, Euripide, Simonide et plusieurs autres des traits acérés qu'ils ont lancés contre le sexe le plus faible; empruntant aux historiens de l'antiquité païenne les noms de la plupart des femmes qui se sont immortaiisées par de mâles vertus ;",
+        "énumérant et célébrant les qualités précieuses qui sont leur apanage chez tous les peuples et à toutes les époques;",
+        "évoquant le souvenir de celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science, Alen termine en plaçant les femmes au-dessus des hommes par leur piété envers Dieu, lequel, dit-il, ne fait pas de distinction entre les sexes."
+      ],
+      "coherence_score": 0.7014018893241882,
+      "split_depth": 2
+    },
+    {
+      "text": "L'historien Mantelius rapporte que le collège public de Hasselt conserva longtemps une réputation méritée, grâce au zèle et au talent d'une phalange de professeurs formés par Alen. J.'J. Thonissen. Manlelius, llatsclclum. — Swei'Hius, Âlhenœ Belgicœ. Foppcns, liibliolhera bclgica. Paquut, Mém. Hit. — [lofinsiii-l'eci-lkniiiji. De Vita neerlandorum qui carmina lalina cumposuerunt. *ALENÇON (François de Valois, duc D'), d'Anjou, de Brabant, comte de Flandre, etc., né à Paris en 1556, quatrième fils de Henri II, roi de France, et de Catherine de Médicis, frère de François II, de Charles IX et de Henri III. Le duché d'Alençon, dont il prit le nom, lui avait été donné comme apanage. En 1571, un ambassadeur espagnol, décrivant la cour du roi Charles IX, disait du duc d'Alençon que c'était un cavalier sans consistance, qu'il ne savait faire aucune réponse avec justesse ni aux ambassadeurs ni àpersonne",
+      "start_char": 3573,
+      "end_char": 4480,
+      "sentences": [
+        "L'historien Mantelius rapporte que le collège public de Hasselt conserva longtemps une réputation méritée, grâce au zèle et au talent d'une phalange de professeurs formés par Alen.",
+        "J.'J.",
+        "Thonissen.",
+        "Manlelius, llatsclclum.",
+        "— Swei'Hius, Âlhenœ Belgicœ.",
+        "Foppcns, liibliolhera bclgica.",
+        "Paquut, Mém.",
+        "Hit.",
+        "— [lofinsiii-l'eci-lkniiiji.",
+        "De Vita neerlandorum qui carmina lalina cumposuerunt.",
+        "*ALENÇON (François de Valois, duc D'), d'Anjou, de Brabant, comte de Flandre, etc., né à Paris en 1556, quatrième fils de Henri II, roi de France, et de Catherine de Médicis, frère de François II, de Charles IX et de Henri III.",
+        "Le duché d'Alençon, dont il prit le nom, lui avait été donné comme apanage."
+      ],
+      "coherence_score": 0.6544165015220642,
+      "split_depth": 2
+    },
+    {
+      "text": "Il manifesta toutefois une grande ambition, lorsque, en 1573, le duc d'Anjou (depuis Henri III) alla prendre possession du trône de Pologne. Héritier du nom et des armes de son frère, il s'appuyait sur les huguenots et les politiques et visait à la lieutenance générale du royaume, dans l'espoir de succéder à Charles IX, au détriment du nouveau roi de Pologne. Toutes ses entreprises ayant échoué, il tourna son attention vers les Pays-Bas, soulevés contre la domination espagnole. En 1578, il entra pour la première fois dans ces provinces et s'empara de Binche et de Maubeugp. Après ce succès, il conclut, le 13 août, avec les états généraux, un traité par lequel il promettait formellement d'assister les Pays-Bas contre don Juan d'Autriche. D'autre part, les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas et s'engageaient, pour le cas où ils changeraient de souverain, à le préférer à tout autre. Cet engagement fut accompli en 1580",
+      "start_char": 4481,
+      "end_char": 5452,
+      "sentences": [
+        "Il manifesta toutefois une grande ambition, lorsque, en 1573, le duc d'Anjou (depuis Henri III) alla prendre possession du trône de Pologne.",
+        "Héritier du nom et des armes de son frère, il s'appuyait sur les huguenots et les politiques et visait à la lieutenance générale du royaume, dans l'espoir de succéder à Charles IX, au détriment du nouveau roi de Pologne.",
+        "Toutes ses entreprises ayant échoué, il tourna son attention vers les Pays-Bas, soulevés contre la domination espagnole.",
+        "En 1578, il entra pour la première fois dans ces provinces et s'empara de Binche et de Maubeugp.",
+        "Après ce succès, il conclut, le 13 août, avec les états généraux, un traité par lequel il promettait formellement d'assister les Pays-Bas contre don Juan d'Autriche.",
+        "D'autre part, les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas et s'engageaient, pour le cas où ils changeraient de souverain, à le préférer à tout autre."
+      ],
+      "coherence_score": 0.7198160886764526,
+      "split_depth": 2
+    },
+    {
+      "text": "Après qu'Alexandre Farnèse eut obtenu la soumission des provinces wallones, après la prise de Maestricht, les états généraux, cédant aux suggestions de Guillaume d'Orange, résolurent de déférer la souveraineté des Pays-Bas au prince français. Des députés se rendirent au château de Plessislez-Tours, où résidait le duc d'Alençon, et celui-ci accepta, Ie29 septembre, l'offre des états généraux, après avoir au préalable ratifié un traité qui confirmait les privilèges des Pays-Bas et consacrait, à certains égards, la prépondérance des états. Le duc d'Alençon s'occupa de recruter une armée. De leur côté, les états généraux, pour faciliter et régulariser l'avènement du frère de Henri III, prononcèrent, le 26 juillet 1581, la déchéance de Philippe II. Le duc d'Alençon s'avança vers les Pays-Bas et força le prince de Parme à lever le siège de Cambrai. 11 passa ensuite en Angleterre pour presser son mariage avec la reine Elisabeth,dont il recherchait la main depuis longtemps",
+      "start_char": 5453,
+      "end_char": 6432,
+      "sentences": [
+        "Après qu'Alexandre Farnèse eut obtenu la soumission des provinces wallones, après la prise de Maestricht, les états généraux, cédant aux suggestions de Guillaume d'Orange, résolurent de déférer la souveraineté des Pays-Bas au prince français.",
+        "Des députés se rendirent au château de Plessislez-Tours, où résidait le duc d'Alençon, et celui-ci accepta, Ie29 septembre, l'offre des états généraux, après avoir au préalable ratifié un traité qui confirmait les privilèges des Pays-Bas et consacrait, à certains égards, la prépondérance des états.",
+        "Le duc d'Alençon s'occupa de recruter une armée.",
+        "De leur côté, les états généraux, pour faciliter et régulariser l'avènement du frère de Henri III, prononcèrent, le 26 juillet 1581, la déchéance de Philippe II.",
+        "Le duc d'Alençon s'avança vers les Pays-Bas et força le prince de Parme à lever le siège de Cambrai."
+      ],
+      "coherence_score": 0.7456496953964233,
+      "split_depth": 2
+    },
+    {
+      "text": "Leurré par la reine et enfin éconduit, le duc d'Alençon quitta Londres, après trois mois de séjour en Angleterre, et, faisant voile pour la Hol-211 ALENÇON — ALÊNE 212 lande, débarqua à Flessingue le 10 février 1582. Neuf jours plus tard, il était solennellement inauguré à Anvers comme duc de Brabant. Le mois suivant, il se rendit à Gand, où il fut reconnu et salué comme comte de Flandre. François de \"Valois, disons-le, était un méprisable souverain; il avait, selon les expressions du roi de Navarre, » le cœur double et » malin et le corps mal basti », et, de même que Henri III, il s'entourait de mignons dont il suivait aveuglément les détestables conseils. Le duc, mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours, n'était que trop disposé à violer ses serments. Il résolut de s'emparer des principales places du Brabant et de la Flandre, d'y mettre des garnisons françaises et d'imposer ensuite aux états généraux le système du bon plaisir",
+      "start_char": 6433,
+      "end_char": 7407,
+      "sentences": [
+        "Leurré par la reine et enfin éconduit, le duc d'Alençon quitta Londres, après trois mois de séjour en Angleterre, et, faisant voile pour la Hol-211 ALENÇON —",
+        "ALÊNE 212 lande, débarqua à Flessingue le 10 février 1582.",
+        "Neuf jours plus tard, il était solennellement inauguré à Anvers comme duc de Brabant.",
+        "Le mois suivant, il se rendit à Gand, où il fut reconnu et salué comme comte de Flandre.",
+        "François de \"Valois, disons-le, était un méprisable souverain;",
+        "il avait, selon les expressions du roi de Navarre, » le cœur double et » malin et le corps mal basti », et, de même que Henri III, il s'entourait de mignons dont il suivait aveuglément les détestables conseils.",
+        "Le duc, mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours, n'était que trop disposé à violer ses serments."
+      ],
+      "coherence_score": 0.6992211937904358,
+      "split_depth": 2
+    },
+    {
+      "text": "Le ,16 janvier 1583, vers la même heure, les Français, dispersés dans les principales villes, se mirent en mouvement ; mais presque partout ils furent prévenus et désarmés. Le duc s'é- tait réservé Anvers, et il tenta effectivement de s'emparer de la capitale des Pays-Bas. Il était à la tête d'une nombreuse et vaillante armée ; il méprisait la bourgeoisie qu'il se proposait d'asservir ; il entra dans Anvers comme dans une ville prise d'assaut. Les bourgeois s'armèrent, combattirent héroïquement contre les bandes françaises, et celles-ci furent décimées et repoussées. Elles se retirèrent en désordre jusqu'à Termonde, puis elles gagnèrent Dunkerque et finirent par évacuer le territoire belge. Malgré la honteuse déloyauté du due d'Àlençon, Guillaume d'Orange, qui espérait entraîner la France dans une guerre avec l'Espagne, conseillait aux états généraux d'oublier le passé et de se réconcilier avec le frère de Henri III",
+      "start_char": 7408,
+      "end_char": 8337,
+      "sentences": [
+        "Le ,16 janvier 1583, vers la même heure, les Français, dispersés dans les principales villes, se mirent en mouvement ;",
+        "mais presque partout ils furent prévenus et désarmés.",
+        "Le duc s'é- tait réservé Anvers, et il tenta effectivement de s'emparer de la capitale des Pays-Bas.",
+        "Il était à la tête d'une nombreuse et vaillante armée ;",
+        "il méprisait la bourgeoisie qu'il se proposait d'asservir ;",
+        "il entra dans Anvers comme dans une ville prise d'assaut.",
+        "Les bourgeois s'armèrent, combattirent héroïquement contre les bandes françaises, et celles-ci furent décimées et repoussées.",
+        "Elles se retirèrent en désordre jusqu'à Termonde, puis elles gagnèrent Dunkerque et finirent par évacuer le territoire belge."
+      ],
+      "coherence_score": 0.6734256148338318,
+      "split_depth": 2
+    },
+    {
+      "text": "Les états généraux, surmontant leur répugnance, se décidèrent enfin à envoyer des députés en Champagne, où leur ancien souverain s'était retiré; mais lorsque ces plénipotentiaires arrivèrent à Château-Thierry, ils trouvèrent le duc d'Alençon à l'agonie. Il mourut à vingt-huit ans, le 10 juin J.584 » d'un flux de sang, dit le Journal » de l'Eitoile, accompagné d'une fièvre« lente qui l'avait petit à petit atténué et » rendu tout sec et étique. » Le corps de l'avant-dernier des Valois fut transféré à Paris, où Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame. Th. JusCe.",
+      "start_char": 8338,
+      "end_char": 8940,
+      "sentences": [
+        "Les états généraux, surmontant leur répugnance, se décidèrent enfin à envoyer des députés en Champagne, où leur ancien souverain s'était retiré;",
+        "mais lorsque ces plénipotentiaires arrivèrent à Château-Thierry, ils trouvèrent le duc d'Alençon à l'agonie.",
+        "Il mourut à vingt-huit ans, le 10 juin J.584 » d'un flux de sang, dit le Journal » de l'Eitoile, accompagné d'une fièvre« lente qui l'avait petit à petit atténué et » rendu tout sec et étique. »",
+        "Le corps de l'avant-dernier des Valois fut transféré à Paris, où Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame.",
+        "Th.",
+        "JusCe."
+      ],
+      "coherence_score": 0.747161865234375,
+      "split_depth": 2
+    }
+  ]
+}

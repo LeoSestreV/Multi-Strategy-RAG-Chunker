@@ -1,0 +1,7 @@
+strategy,total_chunks,max_chunk_chars,min_chunk_chars,avg_chunk_chars,avg_sentences_per_chunk,avg_words_per_chunk,avg_tokens_per_chunk,avg_coherence_score,pronoun_start_ratio,avg_entity_density,avg_proposition_count,execution_time_s
+Strategy_FixedSize,1064,800,2,587.8,6.91,97.78,184.71,0.5651,0.055,13.96,,3241.78
+Strategy_Proposition,925,1930,10,668.3,6.08,108.27,207.84,0.6992,0.142,15.31,8.17,14306.34
+Strategy_Recursive,656,1068,51,839.9,9.25,139.91,262.4,0.6437,0.27,15.79,,3241.66
+Strategy_Semantic,561,10673,51,983.4,10.33,163.6,307.69,0.6235,0.103,19.95,,3241.83
+Strategy_Sentence,773,1497,51,729.7,7.76,121.47,228.54,0.6387,0.223,18.35,,3241.45
+Strategy_Token,895,1025,51,700.6,7.97,116.61,219.86,0.6558,0.293,16.17,,3241.52

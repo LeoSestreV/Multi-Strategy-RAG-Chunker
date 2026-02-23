@@ -1,0 +1,64 @@
+{
+  "source_file": "AUDEJAN (Hubert).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:52:43.360644",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AUDEJAN (Hubert), AUDEJANS ou OUDEJANS, poëte latin, né à Bruges en 1574, décédé, dans la même ville, le 14 septembre 1615. Issu d'une famille qui avait figuré dignement dans la magistrature communale, il fit ses études de philosophie à Louvain, où il obtint, au concours de 1598, la cinquième place d'honneur. Il remplit ^ensuite les fonctions de secrétaire de Juste Lipse. Bientôt il prit le degré de licencié en théologie et devint d'abord chanoine de Saint-Donat à Bruges, puis pénitencier de cette cathédrale. Ses productions littéraires consistent en un nombre considérable de pièces de vers latins où il faisait l'éloge des amis et des savants avec lesquels il était en relation. Selon l'usage du temps, ces pièces figurent en tête de la plupart des écrits des personnages dont elles chantent les louanges.",
+      "start_char": 0,
+      "end_char": 812,
+      "sentences": [
+        "AUDEJAN (Hubert),",
+        "AUDEJANS ou OUDEJANS, poëte latin, né à Bruges en 1574, décédé,",
+        "dans la même ville, le 14 septembre 1615.",
+        "Issu d'une famille qui avait figuré dignement dans la magistrature communale, il fit ses études de philosophie à Louvain, où il obtint, au concours de 1598, la cinquième place d'honneur.",
+        "Il remplit ^ensuite les fonctions de secrétaire de Juste Lipse.",
+        "Bientôt il prit le degré de licencié en théologie et devint d'abord chanoine de Saint-Donat à Bruges, puis pénitencier de cette cathédrale.",
+        "Ses productions littéraires consistent en un nombre considérable de pièces de vers latins où il faisait l'éloge des amis et des savants avec lesquels il était en relation.",
+        "Selon l'usage du temps, ces pièces figurent en tête de la plupart des écrits des personnages dont elles chantent les louanges."
+      ],
+      "coherence_score": 0.6905731558799744,
+      "sentence_count": 8
+    },
+    {
+      "text": "On cite parmi ses meilleurs vers ceux sui^la mort de Juste Lipsc et d'Abraham Ortclius, le géographe. Il avait aussi composé des notes sur les œuvres de Prudence, poëte chrétien fort renommé ; mais sa mort prématurée l'empêcha d'achever ce travail. Il»\" île Sainl Genois Paquol, Mémoires, l. V. — Biographie de la flandre occidentale Foppeus, Bibliotheca lielgita, 1.1.",
+      "start_char": 813,
+      "end_char": 1185,
+      "sentences": [
+        "On cite parmi ses meilleurs vers ceux sui^la mort de Juste Lipsc et d'Abraham Ortclius, le géographe.",
+        "Il avait aussi composé des notes sur les œuvres de Prudence, poëte chrétien fort renommé ;",
+        "mais sa mort prématurée l'empêcha d'achever ce travail.",
+        "Il»\" île Sainl",
+        "Genois",
+        "Paquol, Mémoires, l. V. —",
+        "Biographie de la flandre occidentale",
+        "Foppeus, Bibliotheca lielgita, 1.1."
+      ],
+      "coherence_score": 0.622532844543457,
+      "sentence_count": 8
+    },
+    {
+      "text": "p. i83 Hofnian -Peei'lkamp, De, Vila et doclrina h'eerlandorum, etc., p. 2i7. Sweerlius, Alhenœ Bclgicœ.",
+      "start_char": 1186,
+      "end_char": 1294,
+      "sentences": [
+        "p. i83",
+        "Hofnian",
+        "-Peei'lkamp,",
+        "De, Vila et doclrina h'eerlandorum, etc., p. 2i7.",
+        "Sweerlius, Alhenœ Bclgicœ."
+      ],
+      "coherence_score": 0.5695295333862305,
+      "sentence_count": 5
+    }
+  ]
+}

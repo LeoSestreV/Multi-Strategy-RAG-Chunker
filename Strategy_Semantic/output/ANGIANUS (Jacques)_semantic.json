@@ -1,0 +1,28 @@
+{
+  "source_file": "ANGIANUS (Jacques).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:36:35.182847",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ANGIANUS (Jacques), écrivain ecclésiastique, né en 1470, mort en 1553. Voir JACQUES D'ENGHIEN.",
+      "start_char": 0,
+      "end_char": 94,
+      "sentences": [
+        "ANGIANUS (Jacques), écrivain ecclésiastique, né en 1470, mort en 1553.",
+        "Voir",
+        "JACQUES D'ENGHIEN."
+      ],
+      "coherence_score": 0.7294672727584839
+    }
+  ]
+}

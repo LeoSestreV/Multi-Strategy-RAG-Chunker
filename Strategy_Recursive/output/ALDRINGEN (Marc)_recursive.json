@@ -1,0 +1,59 @@
+{
+  "source_file": "ALDRINGEN (Marc).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:25:31.502204",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ALDRINGEN (Marc), évêque de Seckau, né à Luxembourg, décédé en 1664. Le manuscrit intitulé Viri illustres de Luxembourg porte : » Marc, comte d'Aldrin- • gen, Luxembourgeois, frère de Paul, « docteur en théologie, de chanoine ho- « noraire de Salzbourg devient évêque de • Seckau en Styrie, prince du saint-em- » pire romain. Il fut frère aussi ethéri- » tier de Jean, comte d'Aldringen, gé- • néral en chef de l'armée impériale, » tous fils d'un citoyen luxembourgeois « dont l'aîné des frères est mort jésuite. » Cet évêque, né de parents obscurs, dut son élévation à ses illustres frères. Voir Aldringen, Jean). Il fut successivement directeur consistorial de Salzbourg, chanoine d'Olmutz, suffragant de Passau et évêque de Seckau en Styrie, où il figure sur les diptyques sous le nom de Jean IV, Marcus, comte d'Altringen. 11 fut nommé à l'évêché de Seckau le 18 septembre 1633 et mourut en 1664. C'est donc par erreur que D",
+      "start_char": 0,
+      "end_char": 928,
+      "sentences": [
+        "ALDRINGEN (Marc), évêque de Seckau, né à Luxembourg, décédé en 1664.",
+        "Le manuscrit intitulé Viri illustres de Luxembourg porte :",
+        "» Marc, comte d'Aldrin- • gen, Luxembourgeois, frère de Paul, « docteur en théologie, de chanoine ho- « noraire de Salzbourg devient évêque de • Seckau en Styrie, prince du saint-em- » pire romain.",
+        "Il fut frère aussi ethéri- » tier de Jean, comte d'Aldringen, gé- • néral en chef de l'armée impériale, » tous fils d'un citoyen luxembourgeois « dont l'aîné des frères est mort jésuite. »",
+        "Cet évêque, né de parents obscurs, dut son élévation à ses illustres frères.",
+        "Voir Aldringen, Jean).",
+        "Il fut successivement directeur consistorial de Salzbourg, chanoine d'Olmutz, suffragant de Passau et évêque de Seckau en Styrie, où il figure sur les diptyques sous le nom de Jean IV, Marcus, comte d'Altringen.",
+        "11 fut nommé à l'évêché de Seckau le 18 septembre 1633 et mourut en 1664."
+      ],
+      "coherence_score": 0.6539006233215332,
+      "split_depth": 2
+    },
+    {
+      "text": "Calmet fixe la mort de ce prince de l'Église en 1644, Bertholet et Neyen en 1654, et Perret en 1659. Bien que les évêques de Seckau n'eussent pas siège aux conseils de l'Empire, depuis que le pape Honorius III eut assujetti ces évêques à relever fief et à prêter hommage à l'archevêque de Salzbourg, ils continuèrent cependant de jouir du privilège de porter le titre de Princes de l'Empire, que leur avait d'abord octroyé l'empereur Frédéric II, le 26 octobre 1218, privilège confirmé plus tard, par diplôme impérial du 17 juin 1251. Marc d'Aldringen, quatre ans avant sa mort, le 17 janvier 1660, se ressouve-venant de son pays natal, fonda, au collège de Luxembourg, une bourse de trois mille florins du Ehin qui existe encore de nos jours à l'athénée de cette ville. Â. de Noue. Ncyen, Biographie Luxembourgeoise — Wiltlii'im, Disquis Anliq. Lux.— Aquilinus, Staats und Kirchen» Geschichte von Steyermarck. Schematismus der DiorcseSeekau.— üucelinus, part. , Germ. Saer., pp 50-51.—Vitriarii Institut. Juris publici, p. 1245.",
+      "start_char": 929,
+      "end_char": 1958,
+      "sentences": [
+        "Bien que les évêques de Seckau n'eussent pas siège aux conseils de l'Empire, depuis que le pape Honorius III eut assujetti ces évêques à relever fief et à prêter hommage à l'archevêque de Salzbourg, ils continuèrent cependant de jouir du privilège de porter le titre de Princes de l'Empire, que leur avait d'abord octroyé l'empereur Frédéric II, le 26 octobre 1218, privilège confirmé plus tard, par diplôme impérial du 17 juin 1251.",
+        "Marc d'Aldringen, quatre ans avant sa mort, le 17 janvier 1660, se ressouve-venant de son pays natal, fonda, au collège de Luxembourg, une bourse de trois mille florins du Ehin qui existe encore de nos jours à l'athénée de cette ville.",
+        "Â. de Noue.",
+        "Ncyen, Biographie Luxembourgeoise —",
+        "Wiltlii'im, Disquis",
+        "Anliq.",
+        "Lux.— Aquilinus, Staats und Kirchen» Geschichte von",
+        "Steyermarck.",
+        "Schematismus der DiorcseSeekau.— üucelinus, part.",
+        ", Germ.",
+        "Juris publici, p. 1245."
+      ],
+      "coherence_score": 0.693851113319397,
+      "split_depth": 2
+    }
+  ]
+}

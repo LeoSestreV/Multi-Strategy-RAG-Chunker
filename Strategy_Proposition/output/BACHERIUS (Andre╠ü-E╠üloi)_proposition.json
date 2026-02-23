@@ -1,0 +1,47 @@
+{
+  "source_file": "BACHERIUS (Andre╠ü-E╠üloi).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:39:11.404735",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BACHERIUS (André-Éloi) est jurisconsulte, professeur. BACHERIUS (André-Éloi) vit aux XVIe - XVIIe siècles. Voir est une action qui implique la consultation de quelque chose.",
+      "start_char": 0,
+      "end_char": 83,
+      "sentences": [
+        "BACHERIUS (André-Éloi)",
+        ", jurisconsulte, professeur, né à Poperinghe, vivait aux XVIe"
+      ],
+      "coherence_score": 0.5977740287780762,
+      "atomic_facts": [
+        "BACHERIUS (André-Éloi) est jurisconsulte, professeur.",
+        "BACHERIUS (André-Éloi) vit aux XVIe - XVIIe siècles.",
+        "Voir est une action qui implique la consultation de quelque chose."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "BACHERIUS (André-Éloi) est né à Poperinghe.",
+      "start_char": 0,
+      "end_char": 22,
+      "sentences": [
+        "BACHERIUS (André-Éloi)"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BACHERIUS (André-Éloi) est né à Poperinghe."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

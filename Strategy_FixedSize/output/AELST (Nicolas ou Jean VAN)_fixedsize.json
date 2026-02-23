@@ -1,0 +1,30 @@
+{
+  "source_file": "AELST (Nicolas ou Jean VAN).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:22:44.713674",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AELST ( Nicolas ou Jean VAN), graveur au burin .probablement de la même famille, peut-être le fils du précédent. On ne possède pas de renseignements sur cet artiste, et aucun biographe ne le mentionne; mais son nom figure, entre autres, sur le frontispice, très-bien gravé, de l'édition française, de 1629, du Traité de Perspective de Samuel Marolois, et sur celui de la traduction hollandaise de cet ouvrage, publiée à Amsterdam, en 1638, par Jean Jansson. r.-C. Vander Meersch. Kramm, De Levens en Werken der hollandsche en vlaamsche Kunslschilders, Becldhouwers, Graveurs en Douwmeesters, l\" dccl, bl.",
+      "start_char": 0,
+      "end_char": 604,
+      "sentences": [
+        "AELST (",
+        "Nicolas ou Jean VAN), graveur au burin .probablement de la même famille, peut-être le fils du précédent.",
+        "On ne possède pas de renseignements sur cet artiste, et aucun biographe ne le mentionne;",
+        "mais son nom figure, entre autres, sur le frontispice, très-bien gravé, de l'édition française, de 1629, du Traité de Perspective de Samuel Marolois, et sur celui de la traduction hollandaise de cet ouvrage, publiée à Amsterdam, en 1638, par Jean Jansson.",
+        "r.-C. Vander Meersch.",
+        "Kramm, De Levens en Werken der hollandsche en vlaamsche Kunslschilders, Becldhouwers, Graveurs en Douwmeesters, l\" dccl, bl."
+      ],
+      "coherence_score": 0.593298614025116,
+      "char_count": 604
+    }
+  ]
+}

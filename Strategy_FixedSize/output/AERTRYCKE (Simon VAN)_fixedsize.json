@@ -1,0 +1,54 @@
+{
+  "source_file": "AERTRYCKE (Simon VAN).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:23:25.381527",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AERTRYCKE (Simon VAN), bourgmestre de Bruges, issu d'une famille flamande ancienne qui fournit à l'État et à l'Église plusieurs hommes remarquables par leur savoir, leur patriotisme et leur dévouement, accompagna Louis de Male, comte de Flandre, à Paris, en 1351, avec quelques échevins de sa ville natale et s'y distingua par un trait de fierté qui donna de la célébrité à son nom. Le roideFrance, .Teanll,avait invité les seigneurs flamands à un grand festin en l'honneur du comte. Les dignitaires de la cour étaient assis sur des coussins. Sous prétexte de négligence d'étiquette et d'amour propre blessé, Van Aertrycke et ses compagnons plièrent leurs manteaux, faits d'étoffes précieuses, et s'en servirent en guise de coussins .",
+      "start_char": 0,
+      "end_char": 734,
+      "sentences": [
+        "AERTRYCKE (Simon VAN), bourgmestre de Bruges, issu d'une famille flamande ancienne qui fournit à l'État et à l'Église plusieurs hommes remarquables par leur savoir, leur patriotisme et leur dévouement, accompagna Louis de Male, comte de Flandre, à Paris, en 1351, avec quelques échevins de sa ville natale et s'y distingua par un trait de fierté qui donna de la célébrité à son nom.",
+        "Le roideFrance, .Teanll,avait invité les seigneurs flamands à un grand festin en l'honneur du comte.",
+        "Les dignitaires de la cour étaient assis sur des coussins.",
+        "Sous prétexte de négligence d'étiquette et d'amour",
+        "propre blessé, Van Aertrycke et ses compagnons plièrent leurs manteaux, faits d'étoffes précieuses, et s'en servirent en guise de coussins"
+      ],
+      "coherence_score": 0.6898460984230042,
+      "char_count": 734
+    },
+    {
+      "text": "leurs manteaux, faits d'étoffes précieuses, et s'en servirent en guise de coussins . A l'issue du festin, les Flamand;laissèrent leurs manteaux et se retirèrent. On les rappela pour leur faire observer qu'ils avaient oublié ce vêtement. Van Aertrycke répondit fièrement : « Nous de » Flandre, nous n'avons pas l'habitude, » lorsque nous avons assisté à un repas, » d'emporter les coussins de nos sièges. Le bourgmestre de Bruges voulut-il faire allusion à la prétention que les sergents du roi avaient fait valoir, dès avant le règne de Louis VII, qu'ils avaient le droit d'emporter les matelas et les coussins des maisons où le souverain avait séjourné? Cet abus, comme il est dit dans les ordonnances du Louvre, avait été supprimé par édit royal, quelques mois.",
+      "start_char": 650,
+      "end_char": 1413,
+      "sentences": [
+        ". A l'issue du festin, les Flamand;laissèrent leurs manteaux et se retirèrent.",
+        "On les rappela pour leur faire observer qu'ils avaient oublié ce vêtement.",
+        "Van Aertrycke répondit fièrement : «",
+        "Nous de » Flandre, nous n'avons pas l'habitude, » lorsque nous avons assisté à un repas, » d'emporter les coussins de nos sièges.",
+        "Le bourgmestre de Bruges voulut-il faire allusion à la prétention que les sergents du roi avaient fait valoir, dès avant le règne de Louis VII, qu'ils avaient le droit d'emporter les matelas et les coussins des maisons où le souverain avait séjourné?",
+        "Cet abus,"
+      ],
+      "coherence_score": 0.6352669596672058,
+      "char_count": 763
+    },
+    {
+      "text": "dans les ordonnances du Louvre, avait été supprimé par édit royal, quelques mois.avant le festin offert aux seigneurs flamands Vunde Putte",
+      "start_char": 1332,
+      "end_char": 1470,
+      "sentences": [
+        "Vunde Putte"
+      ],
+      "coherence_score": 1.0,
+      "char_count": 138
+    }
+  ]
+}

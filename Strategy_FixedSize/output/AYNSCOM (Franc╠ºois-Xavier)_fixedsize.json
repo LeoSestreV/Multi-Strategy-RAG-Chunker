@@ -1,0 +1,1835 @@
+{
+  "source_file": "AYNSCOM (Franc╠ºois-Xavier).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:59:37.962322",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 137,
+  "chunks": [
+    {
+      "text": "AYNSCOM (François-Xavier), d'ori gine anglaise, naquit à Anvers en 1624, et mourut dans la même ville, âgé de trente-six ans seulement. Il avait com mencé de bonne heure la carrière scien tifique ; dès l'âge de quatorze ans il en tra dans l'ordre des Jésuites. Il devint ensuite professeur de belles-lettres et de sciences mathématiques. Ce fut en 1656 qu'il publia l'ouvrage dans lequel il entreprit de défendre, ainsi que l'avait déjà fait le père Sarapa, le fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle.",
+      "start_char": 0,
+      "end_char": 534,
+      "sentences": [
+        "AYNSCOM (François-Xavier), d'ori gine anglaise, naquit à Anvers en 1624, et mourut dans la même ville, âgé de trente-six ans seulement.",
+        "Il avait com mencé de bonne heure la carrière scien tifique ;",
+        "dès l'âge de quatorze ans il en tra dans l'ordre des Jésuites.",
+        "Il devint ensuite professeur de belles-lettres et de sciences mathématiques.",
+        "Ce fut en 1656 qu'il publia l'ouvrage dans lequel il entreprit de défendre, ainsi que l'avait déjà fait le père Sarapa, le fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle.",
+        "in",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.6835454702377319,
+      "char_count": 534
+    },
+    {
+      "text": "Sarapa, le fameux ou vrage de Grégoire de Saint-Vincent sur la quadrature du cercle. Sa tâche eût été facile, s'il n'avait eu qu'à faire valoir le nombre et l'importance de vérités nou velles que renfermait ce recueil de ma thématiques, d'un des savants les plus ingénieux de cette époque ; mais il prétendait soutenir une proposition er ronée dont plusieurs géomètres démon traient la fausseté. Il est juste de recon naître, d'ailleurs, que ce qui aujourd'hui, grâce à la marche des sciences, se trouve pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés.",
+      "start_char": 450,
+      "end_char": 1039,
+      "sentences": [
+        "Sa tâche eût été facile, s'il n'avait eu qu'à faire valoir le nombre et l'importance de vérités nou velles que renfermait ce recueil de ma thématiques, d'un des savants les plus ingénieux de cette époque ;",
+        "mais il prétendait soutenir une proposition er ronée dont plusieurs géomètres démon traient la fausseté.",
+        "Il est juste de recon naître, d'ailleurs, que ce qui aujourd'hui, grâce à la marche des sciences, se trouve pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés.",
+        "in",
+        "in"
+      ],
+      "coherence_score": 0.7179229855537415,
+      "char_count": 589
+    },
+    {
+      "text": "pleinement démontré, pouvait autrefois arrêter encore les géomètres les plus exercés. Les admirateurs du talent de Grégoire de Saint-Vincent étaient nombreux ; mais les attaques de ceux qui croyaient qu'il s'était trompé sur la question de la qua drature du cercle n'en furent que d'au tant plus vives. Le père Aynscom en treprit, en 1656, de répondre aux plus habiles. Neuf ans après la publication du grand ouvrage de Grégoire de Saint-577 AYNSCOM - AYTONA 578 Vincent , il essaya de combattre les objections qu'ils opposaient à ses arguments. Plein de confiance, il ne songea nullement à écarter les difficultés : Quâ in re, dit-il, soîidius reliquis, versatisunt clariss. Dominus Christianus Hugenius , eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun Leotaudus S. I.",
+      "start_char": 954,
+      "end_char": 1753,
+      "sentences": [
+        "Les admirateurs du talent de Grégoire de Saint-Vincent étaient nombreux ;",
+        "mais les attaques de ceux qui croyaient qu'il s'était trompé sur la question de la qua drature du cercle n'en furent que d'au tant plus vives.",
+        "Le père Aynscom en treprit, en 1656, de répondre aux plus habiles.",
+        "Neuf ans après la publication du grand ouvrage de Grégoire de Saint-577 AYNSCOM",
+        "- AYTONA",
+        "578 Vincent",
+        ", il essaya de combattre les objections qu'ils opposaient à ses arguments.",
+        "Plein de confiance, il ne songea nullement à écarter les difficultés :",
+        "Quâ in re, dit-il, soîidius reliquis, versatisunt clariss.",
+        "Dominus Christianus Hugenius , eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun",
+        "Leotaudus S. I.",
+        "id",
+        "in",
+        "in"
+      ],
+      "coherence_score": 0.6081550121307373,
+      "char_count": 799
+    },
+    {
+      "text": "eruditissimique viri Adrianus Auzotius, Alexius Sylvius, et R. P. Vincentiun Leotaudus S. I. Geometra egregius : qui licet spe sua fahi, et scopum quem spectabant unie? , minime attigere, ut segnentes edocebunt libri, eâ certè in re geometricâ versati sunt methodo, quœ geometras dicet (1). L'autenr commence par établir, dans les quatre-vingt-sept premières pages de son ouvrage, les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter. Il commence par le père Mersenne, et démontre fort bien que ses objections ne sont pas valables et qu'il s'est trompé dans son argumentation. Quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté.",
+      "start_char": 1661,
+      "end_char": 2364,
+      "sentences": [
+        "Leotaudus S. I.",
+        "Geometra egregius : qui licet spe sua fahi, et scopum quem spectabant unie?",
+        ", minime attigere, ut segnentes edocebunt libri, eâ certè in re geometricâ versati sunt methodo, quœ geometras dicet (1).",
+        "L'autenr commence par établir, dans les quatre-vingt-sept premières pages de son ouvrage, les principes dont il croit avoir besoin pour répondre aux auteurs qu'il cherche à réfuter.",
+        "Il commence par le père Mersenne, et démontre fort bien que ses objections ne sont pas valables et qu'il s'est trompé dans son argumentation.",
+        "Quand il s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté.",
+        "in",
+        "in"
+      ],
+      "coherence_score": 0.6696025133132935,
+      "char_count": 703
+    },
+    {
+      "text": "s'en prend ensuite à l'illustre Huyghens, l'avantage ne reste plus de son côté. Le savant hollandais avait exposé clairement toutes les difficultés de cette importante question : il l'avait fait avec tous les égards que méritait le talent éminent du géomètre brugeois : Nostrâ sanè œtate, paucisque abhinc annis vir Clariss. D.",
+      "start_char": 2285,
+      "end_char": 2612,
+      "sentences": [
+        "Le savant hollandais avait exposé clairement toutes les difficultés de cette importante question : il l'avait fait avec tous les égards que méritait le talent éminent du géomètre brugeois :",
+        "Nostrâ sanè œtate, paucisque abhinc annis vir Clariss.",
+        "in",
+        "in"
+      ],
+      "coherence_score": 0.6715208888053894,
+      "char_count": 327
+    },
+    {
+      "text": "du géomètre brugeois : Nostrâ sanè œtate, paucisque abhinc annis vir Clariss. D. Gregorius à Sancto Vincentio, de quo mild deinceps dicendum restât, exqnisitâ prorsus novâque metligdo utramque quadraiuram aggressus est, et credidit eâdem se propemodum démonstrations absolvkse At ego cum amplissima quœ de liisce volumina emisit, perscriptis jam tlieorematis meis, diligentius evolverem (cei tus , si quod intenderat obtineret, saltem gravitatis me centra exldbiturum), intellexi tandem, majori svbtilitate quam successu rem arduam tevtatam fuisse, ratione quoque repertâ quâ id clarissimè ostendi posse confido.",
+      "start_char": 2532,
+      "end_char": 3144,
+      "sentences": [
+        "Nostrâ sanè œtate, paucisque abhinc annis vir Clariss.",
+        "D. Gregorius à Sancto Vincentio, de quo mild deinceps dicendum restât, exqnisitâ prorsus novâque metligdo utramque quadraiuram aggressus est, et credidit eâdem se propemodum",
+        "démonstrations absolvkse",
+        "At ego cum amplissima quœ de liisce volumina emisit, perscriptis jam",
+        "tlieorematis meis, diligentius evolverem (cei",
+        "tus",
+        ", si quod intenderat obtineret, saltem gravitatis me",
+        "centra exldbiturum), intellexi tandem, majori svbtilitate quam successu rem arduam tevtatam fuisse, ratione quoque repertâ",
+        "quâ",
+        "id",
+        "clarissimè ostendi",
+        "posse confido.",
+        "in",
+        "in"
+      ],
+      "coherence_score": 0.5594077110290527,
+      "char_count": 612
+    },
+    {
+      "text": "tevtatam fuisse, ratione quoque repertâ quâ id clarissimè ostendi posse confido. Ces mots, qui se trouvent dans l'introduction du second volume de Huyghens, page 313 de l'édi- (1) Franeisci Xaverii Aynscom, Anlverpiani b soriclale Jesu , exposilio ac drdnclio gcumetrira quadralurarum eirculi, R. P Grcgorii a S. Vinrtnlio,eui pramiltilur liber de naturà cl nffectionibu» ralionwn ac proportionum geomelricarum. Anlvcrpiic, apud Jncokum Jleursium. Anno IG.'iG. l'clil in-f • île 182 pnges. (2 Bcrni , Tilulos de Castilla, 1700 ; in fol , |>. 176. — Antonio Itumos, Aparato para la corniOCR. IUT. — T. 1.",
+      "start_char": 3064,
+      "end_char": 3667,
+      "sentences": [
+        "quâ",
+        "id",
+        "clarissimè ostendi",
+        "posse confido.",
+        "Ces mots, qui se trouvent dans l'introduction du second volume de Huyghens, page 313 de l'édi- (1) Franeisci",
+        "Xaverii",
+        "Aynscom,",
+        "Anlverpiani b soriclale",
+        "Jesu",
+        ", exposilio ac drdnclio gcumetrira quadralurarum eirculi, R. P Grcgorii a S. Vinrtnlio,eui pramiltilur liber de naturà",
+        "cl nffectionibu» ralionwn ac",
+        "proportionum geomelricarum.",
+        "Anlvcrpiic, apud Jncokum Jleursium.",
+        "Anno IG.'iG. l'clil in-f • île 182 pnges.",
+        "(2 Bcrni",
+        ", Tilulos de Castilla, 1700 ;",
+        "in",
+        "fol",
+        ", |>. 176. —",
+        "Antonio Itumos, Aparato para la corniOCR.",
+        "IUT.",
+        "in-",
+        "fol",
+        "duc",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.521479606628418,
+      "char_count": 603
+    },
+    {
+      "text": "1700 ; in fol , |>. 176. — Antonio Itumos, Aparato para la corniOCR. IUT. — T. 1.tion in-4°, qui parut à Leyde en 1724, prouvent, avec ceux qui les suivent, l'estime que le géomètre hollandais avait pour Grégoire de Saint-Vincent, bien qu'il se vît forcé de combattre une de ses propositions et en même temps les égards qu'il avait pour ses talents. On ne peut lire qu'avec un vif intérêt les lignes qu'il a consacrées à cette querelle, qui était à son époque d'une importance réelle pour la science, et qui aujourd'hui même n'est pas oubliée par les amis de la géométrie. Ad. Quclelet.",
+      "start_char": 3586,
+      "end_char": 4172,
+      "sentences": [
+        "in",
+        "fol",
+        ", |>. 176. —",
+        "Antonio Itumos, Aparato para la corniOCR.",
+        "IUT.",
+        "— T. 1.tion in-4°, qui parut à Leyde en 1724, prouvent, avec ceux qui les suivent, l'estime que le géomètre hollandais avait pour Grégoire de Saint-Vincent, bien qu'il se vît forcé de combattre une de ses propositions et en même temps les égards qu'il avait pour ses talents.",
+        "On ne peut lire qu'avec un vif intérêt les lignes qu'il a consacrées à cette querelle, qui était à son époque d'une importance réelle pour la science, et qui aujourd'hui même n'est pas oubliée par les amis de la géométrie.",
+        "Ad.",
+        "Quclelet.",
+        "in-",
+        "fol",
+        "in"
+      ],
+      "coherence_score": 0.5843392014503479,
+      "char_count": 586
+    },
+    {
+      "text": "qui aujourd'hui même n'est pas oubliée par les amis de la géométrie. Ad. Quclelet. *AYTONA (don Francisco de Moncada, marquis D') était arrière-petit-fils de Juan de Moncada, baron de Serós, grand sénéchal et vice-roi de Catalogne, grand justicier et vice-roi de Sicile, que Charles-Quint créa comte en 1523, et petit-fils de Francisco de Moncada, vice-roi de Catalogne et du royaume de Navarre, qui fut élevé à la dignité de marquis par Philippe II (2). Il naquit à Valence le 29 décembre 1586 (3). Son père, don Gaston de Moncada, qui mourut en 1626, avait gouverné la Sardaigne et la Catalogne ; il avait aussi représenté Philippe III près le saint-siége.",
+      "start_char": 4090,
+      "end_char": 4748,
+      "sentences": [
+        "in",
+        "Ad.",
+        "Quclelet.",
+        "*AYTONA (don Francisco de Moncada, marquis D') était arrière-petit-fils de Juan de Moncada, baron de Serós, grand sénéchal et vice-roi de Catalogne, grand justicier et vice-roi de Sicile, que Charles-Quint créa comte en 1523, et petit-fils de Francisco de Moncada, vice-roi de Catalogne et du royaume de Navarre, qui fut élevé à la dignité de marquis par Philippe II (2).",
+        "Il naquit à Valence le 29 décembre 1586 (3).",
+        "Son père, don Gaston de Moncada, qui mourut en 1626, avait gouverné la Sardaigne et la Catalogne ;",
+        "il avait aussi représenté Philippe III près le saint-siége.",
+        "in",
+        "So"
+      ],
+      "coherence_score": 0.6418280601501465,
+      "char_count": 658
+    },
+    {
+      "text": "Sardaigne et la Catalogne ; il avait aussi représenté Philippe III près le saint-siége. Lorsque, en 1621, l'expiration de la trêve de douze ans eut amené la reprise des hostilités dans les Pays-Bas, don Francisco de Moncada, qui portait alors le titre de comte d'Ossona, vint y servir dans l'armée espagnole. La maison de Moncada était en grand crédit auprès du comte-duc d'Olivarès, premier ministre et favori de Philippe IV. En 1624, le roi nomma don Francisco, qui se trouvait alors en Catalogne , son ambassadeur près la cour impériale, en remplacement du comte d'Oiiate. A Vienne, le comte d'Ossona s'acquit en peu de temps l'estime de l'empereur Ferdinand II et de ses ministres ; il assista, au mois de novembre 1627, aux fêtes du couronnement de Ferdinand III comme roi de Bohême.",
+      "start_char": 4661,
+      "end_char": 5449,
+      "sentences": [
+        "in",
+        "il avait aussi représenté Philippe III près le saint-siége.",
+        "Lorsque, en 1621, l'expiration de la trêve de douze ans eut amené la reprise des hostilités dans les Pays-Bas, don Francisco de Moncada, qui portait alors le titre de comte d'Ossona, vint y servir dans l'armée espagnole.",
+        "La maison de Moncada était en grand crédit auprès du comte-duc d'Olivarès, premier ministre et favori de Philippe IV.",
+        "En 1624, le roi nomma don Francisco, qui se trouvait alors en Catalogne",
+        ", son ambassadeur près la cour impériale, en remplacement du comte d'Oiiate.",
+        "A Vienne, le comte d'Ossona s'acquit en peu de temps l'estime de l'empereur Ferdinand II et de ses ministres ;",
+        "il assista, au mois de novembre 1627, aux fêtes du couronnement de Ferdinand III comme roi de Bohême.",
+        "duc",
+        "in"
+      ],
+      "coherence_score": 0.6400734782218933,
+      "char_count": 788
+    },
+    {
+      "text": "de novembre 1627, aux fêtes du couronnement de Ferdinand III comme roi de Bohême. reccion y adieion de Berni, 1777 ; in- fol p. 26. C'est la date que M. Weiss, dans la DiograpliieMichaud, nssigne ù sa nuissance , nous ne savons sur quelle autorité. On remarquera,toutefois, dans la suite de cette notice, qu'au mois de juillet 1630, Aytona accusait sculemcntquarantetrois ans, tandis que, si la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés.",
+      "start_char": 5368,
+      "end_char": 5839,
+      "sentences": [
+        "in",
+        "fol",
+        "reccion y adieion de Berni, 1777 ;",
+        "in-",
+        "fol",
+        "p. 26.",
+        "C'est la date que M. Weiss, dans la DiograpliieMichaud, nssigne ù sa nuissance",
+        ", nous ne savons sur quelle autorité.",
+        "On remarquera,toutefois, dans la suite de cette notice, qu'au mois de juillet 1630, Aytona accusait sculemcntquarantetrois ans, tandis que, si la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés.",
+        "Aytona",
+        "in"
+      ],
+      "coherence_score": 0.503045380115509,
+      "char_count": 471
+    },
+    {
+      "text": "la date citée est exacte, il en aurait eu alors quarante-quatre et demi passés. « 49579 ΑΥΤΟΝΑ 580 L'Espagne, engagée par son système potique dans des guerres en Italie, en Al lemagne, aux Pays-Bas, aux Indes, qui épuisaient son trésor, ne payait pas ses ambassadeurs ; Moncada, qui, depuis le décès de son père, avait pris le titre de marquis d'Aytona, par lequel nous le dé signerons maintenant, sollicita, à diffé rentes reprises et en des termes pressants, son rappel, ne pouvant supporter davan tage les dépenses auxquelles sa position l'obligeait.",
+      "start_char": 5760,
+      "end_char": 6313,
+      "sentences": [
+        "in",
+        "« 49579 ΑΥΤΟΝΑ 580 L'Espagne, engagée par son système potique dans des guerres en Italie, en Al lemagne, aux Pays-Bas, aux Indes, qui épuisaient son trésor, ne payait pas ses ambassadeurs ;",
+        "Moncada, qui, depuis le décès de son père, avait pris le titre de marquis d'Aytona, par lequel nous le dé signerons maintenant, sollicita, à diffé rentes reprises et en des termes pressants, son rappel, ne pouvant supporter davan tage les dépenses auxquelles sa position l'obligeait.",
+        "Aytona",
+        "in"
+      ],
+      "coherence_score": 0.5715664625167847,
+      "char_count": 553
+    },
+    {
+      "text": "ne pouvant supporter davan tage les dépenses auxquelles sa position l'obligeait. Il l'avait enfin obtenu au mois de septembre 1629, et il se disposait à partir pour l'Italie, quand un courrier lui apporta l'ordre du roi d'aller remplacer, à Bruxelles, le cardinal de la Cueva, qui le représentait auprès de l'infante Isa belle, et qui s'était attiré l'animadversion générale par sa hauteur et son arrogance. Il arriva à Bruxelles le 11 novembre.",
+      "start_char": 6233,
+      "end_char": 6678,
+      "sentences": [
+        "in",
+        "Il l'avait enfin obtenu au mois de septembre 1629, et il se disposait à partir pour l'Italie, quand un courrier lui apporta l'ordre du roi d'aller remplacer, à Bruxelles, le cardinal de la Cueva, qui le représentait auprès de l'infante Isa belle, et qui s'était attiré l'animadversion générale par sa hauteur et son arrogance.",
+        "Il arriva à Bruxelles le 11 novembre.",
+        "in"
+      ],
+      "coherence_score": 0.5101986527442932,
+      "char_count": 445
+    },
+    {
+      "text": "générale par sa hauteur et son arrogance. Il arriva à Bruxelles le 11 novembre. La charge des ambassadeurs d'Espagne à la cour de l'Infante consistait à éclai rer cette princesse de leurs conseils, à informer le roi et ses ministres de la si tuation des affaires aux Pays-Bas, à exercer une sorte d'autorité sur les Es pagnols qui remplissaient dans ces pro vinces des fonctions civiles ou militaires, à diriger, à surveiller l'emploi de l'argent qui était envoyé de la Péninsule : elle exigeait de l'activité, la connaissance des hommes et des choses, de la prudence, de la fermeté unie à de la modération. Aytona montra qu'elle n'était pas au-des sus de ses forces.",
+      "start_char": 6599,
+      "end_char": 7266,
+      "sentences": [
+        "in",
+        "Il arriva à Bruxelles le 11 novembre.",
+        "La charge des ambassadeurs d'Espagne à la cour de l'Infante consistait à éclai rer cette princesse de leurs conseils, à informer le roi et ses ministres de la si tuation des affaires aux Pays-Bas, à exercer une sorte d'autorité sur les Es pagnols qui remplissaient dans ces pro vinces des fonctions civiles ou militaires, à diriger, à surveiller l'emploi de l'argent qui était envoyé de la Péninsule : elle exigeait de l'activité, la connaissance des hommes et des choses, de la prudence, de la fermeté unie à de la modération.",
+        "Aytona montra qu'elle n'était pas au-des sus de ses forces.",
+        "Aytona",
+        "in"
+      ],
+      "coherence_score": 0.5993149876594543,
+      "char_count": 667
+    },
+    {
+      "text": "à de la modération. Aytona montra qu'elle n'était pas au-des sus de ses forces. Dès le début de sa mis sion, il représenta au comte-duc d'Olivarès la nécessité de donner aux Belges plus de part dans la conduite des affaires de leur pays qu'ils n'en avaient eu jus que-là: « Il n'y a—lui écrivit-il—d'autre » moyen d'imprimer une bonne direction » aux choses du service du Roi, que de » confier aux nationaux le salut de leur » patrie et de leur religion, et je ne sais » comment nous pourrons conserver ces (1) No hay otro medio ni forma para encaminar las cosas del servicio de Su Magd que confiar ά los del pais la publica salud de su patria y de su religion ... Yo no sė, señor, como podemos mos conservar estas provincias en la devocion de S. M.",
+      "start_char": 7187,
+      "end_char": 7936,
+      "sentences": [
+        "in",
+        "Aytona montra qu'elle n'était pas au-des sus de ses forces.",
+        "Dès le début de sa mis sion, il représenta au comte-duc d'Olivarès la nécessité de donner aux Belges plus de part dans la conduite des affaires de leur pays qu'ils n'en avaient eu jus que-là: «",
+        "Il n'y a—lui écrivit-il—d'autre » moyen d'imprimer une bonne direction » aux choses du service du Roi, que de » confier aux nationaux le salut de leur » patrie et de leur religion, et je ne sais » comment nous pourrons conserver ces (1)",
+        "No hay otro medio ni forma para encaminar las cosas del servicio de Su Magd que confiar ά los del pais la publica salud de su patria y de su religion ...",
+        "Aytona",
+        "duc",
+        "in"
+      ],
+      "coherence_score": 0.568150520324707,
+      "char_count": 749
+    },
+    {
+      "text": "no sė, señor, como podemos mos conservar estas provincias en la devocion de S. M. desconfiando dellos, y no dandoles parte en el govierno ; y quando S. M. tubiera un exėrcito grande y muy assistido de Espana juzgára yo por cosa peligrosa el tratar mal y despreciar esta gente, teniendo a Francia, Holanda y Ingalaterra que les » provinces en la dévotion de Sa Majesté, « si nous montrons de la défiance aux » gens du pays et ne les faisons point » participer au gouvernement.",
+      "start_char": 7855,
+      "end_char": 8330,
+      "sentences": [
+        "id",
+        "in",
+        "y quando S. M. tubiera un exėrcito grande y muy assistido de Espana juzgára yo por cosa peligrosa el tratar mal y despreciar esta gente, teniendo a Francia, Holanda y Ingalaterra que les » provinces en la dévotion de Sa Majesté, « si nous montrons de la défiance aux » gens du pays et ne les faisons point » participer au gouvernement.",
+        "in"
+      ],
+      "coherence_score": 0.44847819209098816,
+      "char_count": 475
+    },
+    {
+      "text": "défiance aux » gens du pays et ne les faisons point » participer au gouvernement. Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens, que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela. Je » puis assurer d'ailleurs Votre Excellence » que je n'en connais aucun dans lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1).",
+      "start_char": 8249,
+      "end_char": 8823,
+      "sentences": [
+        "in",
+        "Alors » même que Sa Majesté aurait une armée » puissante et à la solde de laquelle l'Es- » pagne pourvoirait régulièrement, je ju- » gérais pour très-périlleux de traiter « mal et dédaigner ces gens, que la » France, la Hollande, l'Angleterre ex- » citent à nous expulser, et auxquels el- » les offrent leur assistance pour cela.",
+        "Je » puis assurer d'ailleurs Votre Excellence » que je n'en connais aucun dans lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1).",
+        "in"
+      ],
+      "coherence_score": 0.5124911069869995,
+      "char_count": 574
+    },
+    {
+      "text": "lequel « on ne doive, selon moi, placer autant « de confiance qu'en nous-mêmes (1). Si ces sages avis eussent été écoutés, les Belges n'auraient pas supporté aussi im patiemment la domination espagnole, et le gouvernement n'aurait pas eu, quel que temps après, à déjouer une conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse.",
+      "start_char": 8740,
+      "end_char": 9094,
+      "sentences": [
+        "in",
+        "Si ces sages avis eussent été écoutés, les Belges n'auraient pas supporté aussi im patiemment la domination espagnole, et le gouvernement n'aurait pas eu, quel que temps après, à déjouer une conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse.",
+        "in"
+      ],
+      "coherence_score": 0.41554495692253113,
+      "char_count": 354
+    },
+    {
+      "text": "conspi ration à la tête de laquelle on vit plu sieurs des chefs de la noblesse. Ay tona donna à la cour de Madrid un au tre conseil non moins judicieux : c'était de renvoyer aux Pays-Bas le marquis de los Balbases (2) dont le départ avait été le signal des revers des armes espagno les (3), ou, au moins, d'y confier le com mandement des troupes à quelque géné ral de renom, entre les mains duquel fût concentrée toute l'autorité militaire : car la division de cette autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients (4).",
+      "start_char": 9015,
+      "end_char": 9567,
+      "sentences": [
+        "id",
+        "in",
+        "Ay tona donna à la cour de Madrid un au tre conseil non moins judicieux : c'était de renvoyer aux Pays-Bas le marquis de los Balbases (2) dont le départ avait été le signal des revers des armes espagno les (3), ou, au moins, d'y confier le com mandement des troupes à quelque géné ral de renom, entre les mains duquel fût concentrée toute l'autorité militaire : car la division de cette autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients (4).",
+        "in"
+      ],
+      "coherence_score": 0.4405815601348877,
+      "char_count": 552
+    },
+    {
+      "text": "autorité entre plu sieurs chefs pouvait entraîner d'irrémédia bles inconvénients (4). Enfin il fit sentir au comte-duc les conséquences fâcheuses qui pouvaient résulter des restrictions auxquelles étaient soumis les pouvoirs des généraux et des ministres du roi à Bruxelles, obligés d'attendre des ordres de Madrid, qui n'arrivaient qu'après six semaines ou deux mois, dans des affaires dont le succès dépendait d'une résolution prompte : » Les Romains, comme vous » le savez, lui écrivit-il, jamais ne donnèaronsejan que nos hechen y les ofrercen assistencia: para elto : y puedo asegurar a V. E. que nu conozco ά ninguno de quien no me parezea que se pueda hazer tanta confianza como de qualquicra de nosotros (Lettre du 5 décembre 1629.) (2 Ambroise Spinola.",
+      "start_char": 9482,
+      "end_char": 10243,
+      "sentences": [
+        "id",
+        "in",
+        "duc",
+        "in"
+      ],
+      "coherence_score": 0.4859375059604645,
+      "char_count": 761
+    },
+    {
+      "text": "como de qualquicra de nosotros (Lettre du 5 décembre 1629.) (2 Ambroise Spinola. (5) Lettres au roi et au comte-duc des G avril et 24 juillet 1650. Lettre au comte-duc du 24 juillet 1630. 581 ΑΥΤΟΝΑ 582 » rent d'instructions à leurs généraux ni à « leurs gouverneurs : si quelquefois ils le » firent, ce fut dans des cas tout à fait par li ticuliers et pour des entreprises qu'ils » avaient préparées de longue main (1). » En quittant les Pays-Bas, Spinola avait gardé le généralat de l'armée navale de Flandre. Au mois de mars 1630, le roi commit le marquis d'Aytona pour le suppléer dans ce poste pendant son ab sence (2), et, à la mort de l'illustre guer rier , survenue quelques mois après, il lui conféra la charge devenue va cante (3).",
+      "start_char": 10163,
+      "end_char": 10904,
+      "sentences": [
+        "in",
+        "Lettre au comte-duc du 24 juillet 1630.",
+        "581 ΑΥΤΟΝΑ 582 » rent d'instructions à leurs généraux ni à « leurs gouverneurs : si quelquefois ils le » firent, ce fut dans des cas tout à fait par li ticuliers et pour des entreprises qu'ils » avaient préparées de longue main (1).",
+        "» En quittant les Pays-Bas, Spinola avait gardé le généralat de l'armée navale de Flandre.",
+        "Au mois de mars 1630, le roi commit le marquis d'Aytona pour le suppléer dans ce poste pendant son ab sence (2), et, à la mort de l'illustre guer rier , survenue quelques mois après, il lui conféra la charge devenue va cante (3).",
+        "Aytona",
+        "duc",
+        "in"
+      ],
+      "coherence_score": 0.5595751404762268,
+      "char_count": 741
+    },
+    {
+      "text": "rier , survenue quelques mois après, il lui conféra la charge devenue va cante (3). A cette marque de sa confiance il ajouta une grâce spéciale : dans une cédule signée de sa main, il promit à Aytona d'honorer sa maison de la grandesse le même jour qu'il l'accorderait à d'au tres (4). Ce jour n'arriva pas du vivant du marquis : la promesse de Philippe IV eut son effet en 1640 seulement (5). Cependant les armes espagnoles es suyèrent, en 1632, un nouvel et grave échec : le marquis de Santa Cruz, que, l'année précédente, le roi avait appelé à commander ses troupes dans les Pays- Bas, ne put empêcher le prince d'Orange Frédéric-Henri de prendre Maestricht (22 août), après que la trahison du comte Henri de Bergh (voir ce nom) lui eut ouvert les portes de Ruremonde et de Venlo.",
+      "start_char": 10821,
+      "end_char": 11604,
+      "sentences": [
+        "in",
+        "A cette marque de sa confiance il ajouta une grâce spéciale : dans une cédule signée de sa main, il promit à Aytona d'honorer sa maison de la grandesse le même jour qu'il l'accorderait à d'au tres (4).",
+        "Ce jour n'arriva pas du vivant du marquis : la promesse de Philippe IV eut son effet en 1640 seulement (5).",
+        "Cependant les armes espagnoles es suyèrent, en 1632, un nouvel et grave échec : le marquis de Santa Cruz, que, l'année précédente, le roi avait appelé à commander ses troupes dans les Pays- Bas, ne put empêcher le prince d'Orange Frédéric-Henri de prendre Maestricht (22 août), après que la trahison du comte Henri de Bergh (voir ce nom) lui eut ouvert les portes de Ruremonde et de Venlo.",
+        "Aytona",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.6064795851707458,
+      "char_count": 783
+    },
+    {
+      "text": "Henri de Bergh (voir ce nom) lui eut ouvert les portes de Ruremonde et de Venlo. La clameur fut universelle contre l'impéritie du général espagnol, qui sollicita lui-même sa démission. Phi lippe IV nomma à sa place le marquis d'Aytona, en lui conservant son caractère d'ambassadeur (6); maislemarquis dutrenoncer à la charge de capitaine général de l'armée navale de Flandre, dans laquelle (1) Los Romanos, señor, corno V. E. save, nunca dicroti instruction ά sus generales y governadores ,· y si alguna vez la dieron, fuė en casos muy premeditados y particulares (Lettre du 18 janvier 1631. ) (2) l.cltrc d'Aytona au roi, du 7 mars 1630. (3) Lettre de l'infante Isabelle a Philippe IV, du 19 février 1631. Archives du royaume. Lettre d'Aytona au comte-duc, du 18 février.",
+      "start_char": 11524,
+      "end_char": 12296,
+      "sentences": [
+        "in",
+        "La clameur fut universelle contre l'impéritie du général espagnol, qui sollicita lui-même sa démission.",
+        "Phi lippe IV nomma à sa place le marquis d'Aytona, en lui conservant son caractère d'ambassadeur (6);",
+        "maislemarquis dutrenoncer à la charge de capitaine général de l'armée navale de Flandre, dans laquelle (1) Los Romanos, señor, corno V. E. save, nunca dicroti instruction ά sus generales y governadores ,· y si alguna vez la dieron, fuė en casos muy premeditados y particulares (Lettre du 18 janvier 1631.",
+        ") (2) l.cltrc d'Aytona au roi, du 7 mars 1630. (3)",
+        "Lettre de l'infante Isabelle a Philippe IV, du 19 février 1631.",
+        "Archives du royaume.",
+        "Lettre d'Aytona au comte-duc, du 18 février.",
+        "Aytona",
+        "duc",
+        "Archives du royaume.",
+        "in"
+      ],
+      "coherence_score": 0.5917899012565613,
+      "char_count": 772
+    },
+    {
+      "text": "février 1631. Archives du royaume. Lettre d'Aytona au comte-duc, du 18 février. (4) Lcllrcd' Aytona nu comte duc , du 19 février 1631. (5) D. Antonio Ramos, pp. 26 et 47. (6) Dépêche du 2 novembre 1632 à l'infante Isa belle. ( Archives du royaume. Después que Su Magd me mandó que cuydasse de esta armada, se han tornado mas de quatro cientos bajeles al enemign sin haver perdido ni uno solo della (Lettre d'Aytona au comteduc, du 18 février 1631. ) il avait rendu de notables services, car, en moins d'un an, la flotte hispano-fla mande avait pris plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12217,
+      "end_char": 12841,
+      "sentences": [
+        "id",
+        "in",
+        "Archives du royaume.",
+        "Lettre d'Aytona au comte-duc, du 18 février.",
+        "(4) Lcllrcd'",
+        "Aytona",
+        "nu comte",
+        "duc",
+        ", du 19 février 1631. (5)",
+        "D. Antonio Ramos, pp. 26 et 47.",
+        "(6) Dépêche du 2 novembre 1632 à l'infante Isa belle. (",
+        "Archives du royaume.",
+        "Después que Su Magd me mandó que cuydasse de esta armada, se han tornado mas de quatro cientos bajeles al enemign sin haver perdido ni uno solo della (Lettre d'Aytona au comteduc, du 18 février 1631.",
+        ") il avait rendu de notables services, car, en moins d'un an, la flotte hispano-fla mande avait pris plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+        "in"
+      ],
+      "coherence_score": 0.5711811184883118,
+      "char_count": 624
+    },
+    {
+      "text": "pris plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12761,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 80
+    },
+    {
+      "text": "ris plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12762,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 79
+    },
+    {
+      "text": "is plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12763,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 78
+    },
+    {
+      "text": "s plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12764,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 77
+    },
+    {
+      "text": "plus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12766,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 75
+    },
+    {
+      "text": "lus de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12767,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 74
+    },
+    {
+      "text": "us de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12768,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 73
+    },
+    {
+      "text": "s de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12769,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 72
+    },
+    {
+      "text": "de quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12771,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 70
+    },
+    {
+      "text": "e quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12772,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 69
+    },
+    {
+      "text": "quatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12774,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 67
+    },
+    {
+      "text": "uatre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12775,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 66
+    },
+    {
+      "text": "atre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12776,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 65
+    },
+    {
+      "text": "tre cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12777,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 64
+    },
+    {
+      "text": "re cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12778,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 63
+    },
+    {
+      "text": "e cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12779,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 62
+    },
+    {
+      "text": "cents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12781,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 60
+    },
+    {
+      "text": "ents bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12782,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 59
+    },
+    {
+      "text": "nts bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12783,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 58
+    },
+    {
+      "text": "ts bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12784,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 57
+    },
+    {
+      "text": "s bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12785,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 56
+    },
+    {
+      "text": "bâ timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12787,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 54
+    },
+    {
+      "text": "â timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12788,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 53
+    },
+    {
+      "text": "timents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12790,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 51
+    },
+    {
+      "text": "iments aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12791,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 50
+    },
+    {
+      "text": "ments aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12792,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 49
+    },
+    {
+      "text": "ents aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12793,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 48
+    },
+    {
+      "text": "nts aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12794,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 47
+    },
+    {
+      "text": "ts aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12795,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 46
+    },
+    {
+      "text": "s aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12796,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 45
+    },
+    {
+      "text": "aux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12798,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 43
+    },
+    {
+      "text": "ux Hollandais, sans en perdre un seul (7).",
+      "start_char": 12799,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 42
+    },
+    {
+      "text": "x Hollandais, sans en perdre un seul (7).",
+      "start_char": 12800,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 41
+    },
+    {
+      "text": "Hollandais, sans en perdre un seul (7).",
+      "start_char": 12802,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 39
+    },
+    {
+      "text": "ollandais, sans en perdre un seul (7).",
+      "start_char": 12803,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 38
+    },
+    {
+      "text": "llandais, sans en perdre un seul (7).",
+      "start_char": 12804,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 37
+    },
+    {
+      "text": "landais, sans en perdre un seul (7).",
+      "start_char": 12805,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 36
+    },
+    {
+      "text": "andais, sans en perdre un seul (7).",
+      "start_char": 12806,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 35
+    },
+    {
+      "text": "ndais, sans en perdre un seul (7).",
+      "start_char": 12807,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 34
+    },
+    {
+      "text": "dais, sans en perdre un seul (7).",
+      "start_char": 12808,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 33
+    },
+    {
+      "text": "ais, sans en perdre un seul (7).",
+      "start_char": 12809,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 32
+    },
+    {
+      "text": "is, sans en perdre un seul (7).",
+      "start_char": 12810,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 31
+    },
+    {
+      "text": "s, sans en perdre un seul (7).",
+      "start_char": 12811,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 30
+    },
+    {
+      "text": ", sans en perdre un seul (7).",
+      "start_char": 12812,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 29
+    },
+    {
+      "text": "sans en perdre un seul (7).",
+      "start_char": 12814,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 27
+    },
+    {
+      "text": "ans en perdre un seul (7).",
+      "start_char": 12815,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 26
+    },
+    {
+      "text": "ns en perdre un seul (7).",
+      "start_char": 12816,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 25
+    },
+    {
+      "text": "s en perdre un seul (7).",
+      "start_char": 12817,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 24
+    },
+    {
+      "text": "en perdre un seul (7).",
+      "start_char": 12819,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 22
+    },
+    {
+      "text": "n perdre un seul (7).",
+      "start_char": 12820,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 21
+    },
+    {
+      "text": "perdre un seul (7).",
+      "start_char": 12822,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 19
+    },
+    {
+      "text": "erdre un seul (7).",
+      "start_char": 12823,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 18
+    },
+    {
+      "text": "rdre un seul (7).",
+      "start_char": 12824,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 17
+    },
+    {
+      "text": "dre un seul (7).",
+      "start_char": 12825,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 16
+    },
+    {
+      "text": "re un seul (7).",
+      "start_char": 12826,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 15
+    },
+    {
+      "text": "e un seul (7).",
+      "start_char": 12827,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 14
+    },
+    {
+      "text": "un seul (7).",
+      "start_char": 12829,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 12
+    },
+    {
+      "text": "n seul (7).",
+      "start_char": 12830,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 11
+    },
+    {
+      "text": "seul (7).",
+      "start_char": 12832,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 9
+    },
+    {
+      "text": "eul (7).",
+      "start_char": 12833,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 8
+    },
+    {
+      "text": "ul (7).",
+      "start_char": 12834,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 7
+    },
+    {
+      "text": "l (7).",
+      "start_char": 12835,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 6
+    },
+    {
+      "text": "(7).",
+      "start_char": 12837,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 4
+    },
+    {
+      "text": "7).",
+      "start_char": 12838,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 3
+    },
+    {
+      "text": ").",
+      "start_char": 12839,
+      "end_char": 12841,
+      "sentences": [],
+      "coherence_score": 0.0,
+      "char_count": 2
+    },
+    {
+      "text": ". Aytona avait d'abord témoigné de la répugnance à être employé dans les opé rations de la guerre : » Je supplie Votre » Excellence, mandait-il au comte-duc, de » considérer que je ne suis soldat que » dans l'àme, par le désir et par quel li ques connaissances théoriques que » m'ont fait acquérir mes voyages et mes » études; que, pour commencer ce mé- » tier, j'ai déjà quarante-trois ans, et que » la faute de tout mauvais succès que » j'aurais retomberait sur Votre Excel- « lence, parce que tout le monde sait que » je suis sa créature et que je dépends » d'elle La fortune est variable, et les événements de la guerre sont sujets » à des interprétations diverses : alors » même que je me conduirais très-bien, » si les résultats n'étaient pas brillants, » on l'imputerait non pas à moi, mais à",
+      "start_char": 12840,
+      "end_char": 13639,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "duc",
+        "Aytona avait d'abord témoigné de la répugnance à être employé dans les opé rations de la guerre : »",
+        "Je supplie Votre » Excellence, mandait-il au comte-duc, de » considérer que je ne suis soldat que » dans l'àme, par le désir et par quel li ques connaissances théoriques que » m'ont fait acquérir mes voyages et mes » études;",
+        "in"
+      ],
+      "coherence_score": 0.5225165486335754,
+      "char_count": 799
+    },
+    {
+      "text": "si les résultats n'étaient pas brillants, » on l'imputerait non pas à moi, mais à » Votre Excellence, qui m'aurait choi- » si (8). » Plus tard, il changea de ma nière de voir : il demanda d'être adjoint au marquis de Santa Cruz, se trouvant mortifié, ainsi l'écrivit-il, » d'être occupé « de rapports et d'écritures dans le temps « qued'autresavaientl'épéeàlamain(9);» et ayant été invité par le comte-duc à lui désigner ceux qu'on pourrait placer à la tête de l'armée qui se rassemblait dans le Palatinat, il lui offrit ses services au cas que don Gonzalo de Cordova ou quelque autre général expérimenté n'acceptât pas ce poste (10). La nouvelle situation à la- (8) Suplico ά V. E.",
+      "start_char": 13558,
+      "end_char": 14240,
+      "sentences": [
+        "in",
+        "duc",
+        "in"
+      ],
+      "coherence_score": 0.4759511351585388,
+      "char_count": 682
+    },
+    {
+      "text": "expérimenté n'acceptât pas ce poste (10). La nouvelle situation à la- (8) Suplico ά V. E. considere que yo no soy sOldado,sino en el ánimo y deseos y con alguna teorica que mis peregrinaciones y ocupaeiones me han dado, y que para comenzar esta profesion tengo ya quarenta y tres años, y que de qualquiera mal suceso que huviere han de hechar á V. E. la culpa, porque todos me conocen por hechura de V.E. y dependiente suyo Los sucessos de la guerra son varios y sujetos ά varias interpretaciones ; y aunque me govierne muy bien, corno los effectos no scan muy tucidos, hecharán la culpa, no å mí, sino å V. E.que me cscogió (Lettre du 24 juillet 1G30. ) (9) Confirso à V. E.",
+      "start_char": 14151,
+      "end_char": 14826,
+      "sentences": [
+        "id",
+        "in",
+        "La nouvelle situation à la- (8) Suplico ά V. E. considere que yo no soy sOldado,sino en el ánimo y deseos y con alguna teorica que mis peregrinaciones y ocupaeiones me han dado, y que para comenzar esta profesion tengo ya quarenta y tres años, y que de qualquiera mal suceso que huviere han de hechar á V. E. la culpa, porque todos me conocen por hechura de V.E. y dependiente suyo",
+        "Los sucessos de la guerra son varios y sujetos ά varias interpretaciones ;",
+        "y aunque me govierne muy bien, corno los effectos no scan muy tucidos, hecharán la culpa, no å mí, sino å V. E.que me cscogió (Lettre du 24 juillet 1G30.",
+        "in"
+      ],
+      "coherence_score": 0.5058632493019104,
+      "char_count": 675
+    },
+    {
+      "text": "mí, sino å V. E.que me cscogió (Lettre du 24 juillet 1G30. ) (9) Confirso à V. E. que siento mucho hallarme en Flåndes embuello en consultas y papetes en tiempo que otros exėrcitan la espada ( Lettre du 15 mai 1631 au comte-duc. ) (10) Lettre du 17 décembre 1631. 583 ΑΥΤΟΝΑ 584 quelle l'appelait la confiance du roi n'eut donc rien qui dût le surprendre. Tl employa l'hiver de 1632 à renfor cer l'armée par des recrues faites en Bour gogne, en Irlande et dans les Pays-Bas, à mettre en ordre l'artillerie, à remonter la cavalerie, à former des magasins de munitions de guerre et de bouche; il fit donner deux payes à toutes les troupes, qui n'avaient pas reçu de solde depuis longtemps.",
+      "start_char": 14745,
+      "end_char": 15432,
+      "sentences": [
+        "in",
+        "duc",
+        ") (9) Confirso à V. E. que siento mucho hallarme en Flåndes embuello en consultas y papetes en tiempo que otros exėrcitan la espada (",
+        "Lettre du 15 mai 1631 au comte-duc.",
+        ") (10)",
+        "Lettre du 17 décembre 1631.",
+        "583 ΑΥΤΟΝΑ 584 quelle l'appelait la confiance du roi n'eut donc rien qui dût le surprendre.",
+        "Tl employa l'hiver de 1632 à renfor cer l'armée par des recrues faites en Bour gogne, en Irlande et dans les Pays-Bas, à mettre en ordre l'artillerie, à remonter la cavalerie, à former des magasins de munitions de guerre et de bouche;",
+        "il fit donner deux payes à toutes les troupes, qui n'avaient pas reçu de solde depuis longtemps.",
+        "in"
+      ],
+      "coherence_score": 0.508294939994812,
+      "char_count": 687
+    },
+    {
+      "text": "deux payes à toutes les troupes, qui n'avaient pas reçu de solde depuis longtemps. Avant d'entrer en campagne, il jugea nécessaire, et l'infante Isabelle partagea son opinion, de s'assurer de la place de Bouchain. Georges de Carondelet, seigneur de Noyelles, qui y comman dait, entretenait, depuis quelque temps, des intelligences avec les Français, à qui on le soupçonnait de vouloir la livrer ; il s'était refusé à recevoir une compagnie d'infanterie qu'y avait envoyée la gou vernante. Mandé par cette princesse à Bruxelles, il avait cherché des prétextes pour s'excuser d'y venir. Cette conduite ne pouvait qu'augmenter les soupçons qu'on avait conçus sur sa fidélité.",
+      "start_char": 15350,
+      "end_char": 16022,
+      "sentences": [
+        "id",
+        "in",
+        "Avant d'entrer en campagne, il jugea nécessaire, et l'infante Isabelle partagea son opinion, de s'assurer de la place de Bouchain.",
+        "Georges de Carondelet, seigneur de Noyelles, qui y comman dait, entretenait, depuis quelque temps, des intelligences avec les Français, à qui on le soupçonnait de vouloir la livrer ;",
+        "il s'était refusé à recevoir une compagnie d'infanterie qu'y avait envoyée la gou vernante.",
+        "Mandé par cette princesse à Bruxelles, il avait cherché des prétextes pour s'excuser d'y venir.",
+        "Cette conduite ne pouvait qu'augmenter les soupçons qu'on avait conçus sur sa fidélité.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.6055231094360352,
+      "char_count": 672
+    },
+    {
+      "text": "conduite ne pouvait qu'augmenter les soupçons qu'on avait conçus sur sa fidélité. Aytona, ayant fait ses préparatifs avec tout le secret et la promptitude possible, or donna, le 5 avril, au commissaire général de la cavalerie, Pedro de Barañano Aguirre, d'occuper les avenues par les quelles Carondelet pouvait recevoir du secours de Prance ; il fit en même temps marcher vers Bouchain le lieutenant de mestre de camp général Jean de Garay avec un corps d'infanterie, ainsi que d'au tres troupes tirées des garnisons des pla ces voisines. Ces dispositions prises, il quitta Bruxelles. Arrivé à Valenciennes, il envoya à Carondelet une lettre par la quelle l'Infante lui enjoignait de donner entrée dans la ville à la garnison que le marquis d'Aytona jugerait à propos d'y mettre.",
+      "start_char": 15941,
+      "end_char": 16720,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "Aytona, ayant fait ses préparatifs avec tout le secret et la promptitude possible, or donna, le 5 avril, au commissaire général de la cavalerie, Pedro de Barañano Aguirre, d'occuper les avenues par les quelles Carondelet pouvait recevoir du secours de Prance ;",
+        "il fit en même temps marcher vers Bouchain le lieutenant de mestre de camp général Jean de Garay avec un corps d'infanterie, ainsi que d'au tres troupes tirées des garnisons des pla ces voisines.",
+        "Ces dispositions prises, il quitta Bruxelles.",
+        "Arrivé à Valenciennes, il envoya à Carondelet une lettre par la quelle l'Infante lui enjoignait de donner entrée dans la ville à la garnison que le marquis d'Aytona jugerait à propos d'y mettre.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.5632792115211487,
+      "char_count": 779
+    },
+    {
+      "text": "dans la ville à la garnison que le marquis d'Aytona jugerait à propos d'y mettre. Carondelet, voyant bien que toute résistance serait inutile, n'en fit pas de difficulté, et deux cents Wallons du régiment de Ribaucourt, que suivi rent cent Espagnols, furent introduits dans la place, où le marquis entra luimême, mais pour n'y passer que quelques heures : le même jour, qui était le 6 avril, (1) Relation véritable et punluellcde ce qui s'est passé en la réduction de bouchain en la vraye obéissance de Sa Majesté. Traduit d'espagnol en il alla coucher à Cambrai.",
+      "start_char": 16639,
+      "end_char": 17202,
+      "sentences": [
+        "in",
+        "Aytona",
+        "duc",
+        "Carondelet, voyant bien que toute résistance serait inutile, n'en fit pas de difficulté, et deux cents Wallons du régiment de Ribaucourt, que suivi rent cent Espagnols, furent introduits dans la place, où le marquis entra luimême, mais pour n'y passer que quelques heures : le même jour, qui était le 6 avril, (1) Relation véritable et punluellcde ce qui s'est passé en la réduction de bouchain en la vraye obéissance de Sa Majesté.",
+        "Traduit d'espagnol en il alla coucher à Cambrai.",
+        "in"
+      ],
+      "coherence_score": 0.5282333493232727,
+      "char_count": 563
+    },
+    {
+      "text": "vraye obéissance de Sa Majesté. Traduit d'espagnol en il alla coucher à Cambrai. Il y était de deux fois vingt-quatre heures à peine,lors qu'il découvrit, par des lettres intercep tées, que Carondelet continuait ses pra tiques avec la Prance ; alors il donna l'or dre au sergent-major Apelman, du régi ment de Kibaucourt, de l'arrêter. Apel man s'étant présenté chez le gouverneur, celui-ci, lorsqu'il eut connaissance de la commission qu'il venait remplir, entra dans une fureur telle que, saisissant un couteau qui était à sa portée, il l'en blessa mortellement; il tua de la même manière un adjudant et un capitaine dont Apelman s'était fait accompagner, et, d'un coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui.",
+      "start_char": 17122,
+      "end_char": 17871,
+      "sentences": [
+        "id",
+        "in",
+        "Traduit d'espagnol en il alla coucher à Cambrai.",
+        "Il y était de deux fois vingt-quatre heures à peine,lors qu'il découvrit, par des lettres intercep tées, que Carondelet continuait ses pra tiques avec la Prance ;",
+        "alors il donna l'or dre au sergent-major Apelman, du régi ment de Kibaucourt, de l'arrêter.",
+        "Apel man s'étant présenté chez le gouverneur, celui-ci, lorsqu'il eut connaissance de la commission qu'il venait remplir, entra dans une fureur telle que, saisissant un couteau qui était à sa portée, il l'en blessa mortellement;",
+        "il tua de la même manière un adjudant et un capitaine dont Apelman s'était fait accompagner, et, d'un coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui.",
+        "in"
+      ],
+      "coherence_score": 0.5993186235427856,
+      "char_count": 749
+    },
+    {
+      "text": "coup de pistolet, il étendit roide à ses pieds un soldat qui était aussi avec lui. Au bruit de cette épouvantable tra gédie, un officier accourut, suivi de quelques soldats. Un de ceux-ci déchar gea sur Carondelet son arme, qui ne fit que lui brûler la casaque; mais un autre l'assomma d'un coup de crosse de son mousquet. Aytona commit au gouverne ment de Bouchain le vicomte d'Alpen, mestre de camp d'un régiment wallon ; il revint à Bruxelles le 10 avril (1). Il en partit le 30, pour rassembler l'armée royale, sur l'avis que le prince d'Orange avait quitté la Haye et se pré parait à recommencer les hostilités.",
+      "start_char": 17789,
+      "end_char": 18405,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "Au bruit de cette épouvantable tra gédie, un officier accourut, suivi de quelques soldats.",
+        "Un de ceux-ci déchar gea sur Carondelet son arme, qui ne fit que lui brûler la casaque;",
+        "mais un autre l'assomma d'un coup de crosse de son mousquet.",
+        "Aytona commit au gouverne ment de Bouchain le vicomte d'Alpen, mestre de camp d'un régiment wallon ;",
+        "il revint à Bruxelles le 10 avril (1).",
+        "Il en partit le 30, pour rassembler l'armée royale, sur l'avis que le prince d'Orange avait quitté la Haye et se pré parait à recommencer les hostilités.",
+        "in"
+      ],
+      "coherence_score": 0.5853111743927002,
+      "char_count": 616
+    },
+    {
+      "text": "prince d'Orange avait quitté la Haye et se pré parait à recommencer les hostilités. Lierre, située entre Anvers et Malines, lui parut le lieu le plus propre à cet effet; il y réunit douze mille hommes d'infan terie, trois millechevaux, dix-huit pièces d'artillerie et quatre cents chariots de munitions et de vivres. Il ne tarda pas à apprendre que le dessein du prince, dont les forces étaient de beaucoup supérieu res aux siennes, était d'assiéger Rhinberg, de bloquer Gueldre et de faire une inva sion en Plandre.",
+      "start_char": 18322,
+      "end_char": 18838,
+      "sentences": [
+        "in",
+        "Lierre, située entre Anvers et Malines, lui parut le lieu le plus propre à cet effet;",
+        "il y réunit douze mille hommes d'infan terie, trois millechevaux, dix-huit pièces d'artillerie et quatre cents chariots de munitions et de vivres.",
+        "Il ne tarda pas à apprendre que le dessein du prince, dont les forces étaient de beaucoup supérieu res aux siennes, était d'assiéger Rhinberg, de bloquer Gueldre et de faire une inva sion en Plandre.",
+        "in"
+      ],
+      "coherence_score": 0.5535117387771606,
+      "char_count": 516
+    },
+    {
+      "text": "était d'assiéger Rhinberg, de bloquer Gueldre et de faire une inva sion en Plandre. Ayant délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi, il se détermina pour le pre mier : il marcha, le 15 mai, vers la Meuse, qu'ilpassa près de Maeseyck, tandis que le comte de Styrum,à la tête de soixante-dix françois. L'an M.DC.XXXIII. ln-i° de 15 pages.— Gazette de France, ann. 1655, n° 37.— Lellre d'Ay tona au comte-duc d'Olivarès, du 13 avril 1655. S85 ΑΥΤΟΝΑ 586 compagnies de cavalerie hollandaise, dis putait ce passage au baron de Balançon du côté de Buremonde.",
+      "start_char": 18755,
+      "end_char": 19452,
+      "sentences": [
+        "in",
+        "duc",
+        "Ayant délibéré avec les chefs de l'armée sur celui des deux partis qu'il convenait de prendre, ou d'aller au secours de Ehinberg, ou de mettre le siège devant quelqu'une des places de l'ennemi, il se détermina pour le pre mier : il marcha, le 15 mai, vers la Meuse, qu'ilpassa près de Maeseyck, tandis que le comte de Styrum,à la tête de soixante-dix françois.",
+        "L'an M.DC.XXXIII.",
+        "ln-i° de 15 pages.—",
+        "Gazette de France, ann.",
+        "1655, n° 37.—",
+        "Lellre d'Ay tona au comte-duc d'Olivarès, du 13 avril 1655.",
+        "S85 ΑΥΤΟΝΑ 586 compagnies de cavalerie hollandaise, dis putait ce passage au baron de Balançon du côté de Buremonde.",
+        "in"
+      ],
+      "coherence_score": 0.524987518787384,
+      "char_count": 697
+    },
+    {
+      "text": "cavalerie hollandaise, dis putait ce passage au baron de Balançon du côté de Buremonde. Il entra dans Stevensweert, qu'il fortifia, renforça la garnison de Gueldre et occupa le château de Montfort ; mais, pendant ce temps, le gouverneur de Rhinberg avait capitulé (3 juin). Le reste de la campagne se passa en marches et contre-marches des deux armées: par l'habileté de ses dispo sitions et la promptitude de ses mouve ments, Aytona déjoua tous les projets de Frédéric-Henri, quoique celui-ci eût reçu un renfort de trois à quatre mille hommes de cavalerie suédoise.",
+      "start_char": 19365,
+      "end_char": 19932,
+      "sentences": [
+        "in",
+        "Aytona",
+        "Il entra dans Stevensweert, qu'il fortifia, renforça la garnison de Gueldre et occupa le château de Montfort ;",
+        "mais, pendant ce temps, le gouverneur de Rhinberg avait capitulé (3 juin).",
+        "Le reste de la campagne se passa en marches et contre-marches des deux armées: par l'habileté de ses dispo sitions et la promptitude de ses mouve ments, Aytona déjoua tous les projets de Frédéric-Henri, quoique celui-ci eût reçu un renfort de trois à quatre mille",
+        "hommes de cavalerie suédoise.",
+        "in"
+      ],
+      "coherence_score": 0.6084117293357849,
+      "char_count": 567
+    },
+    {
+      "text": "celui-ci eût reçu un renfort de trois à quatre mille hommes de cavalerie suédoise. En Flan dre, le roi perdit le fort de la Philippine, dont s'empara le comte Guillaume de Nas sau,lieutenant du prince d'Orange; le fort de Sainte-Anne était aussi tombé au pou voir de ce dernier, mais le comtp de Fon taine le reprit. Les deux armées, espa gnole et hollandaise, rentrèrent dans leurs garnisons à l'approche de l'hiver (1). Le 1er décembre 1633 mourut l'in fante Isabelle (voir ce nom).",
+      "start_char": 19850,
+      "end_char": 20334,
+      "sentences": [
+        "in",
+        "hommes de cavalerie suédoise.",
+        "En Flan dre, le roi perdit le fort de la Philippine, dont s'empara le comte Guillaume de Nas sau,lieutenant du prince d'Orange;",
+        "le fort de Sainte-Anne était aussi tombé au pou voir de ce dernier, mais le comtp de Fon taine le reprit.",
+        "Les deux armées, espa gnole et hollandaise, rentrèrent dans leurs garnisons à l'approche de l'hiver (1).",
+        "Le 1er décembre 1633 mourut l'in fante Isabelle (voir ce nom).",
+        "in"
+      ],
+      "coherence_score": 0.5929696559906006,
+      "char_count": 484
+    },
+    {
+      "text": "l'approche de l'hiver (1). Le 1er décembre 1633 mourut l'in fante Isabelle (voir ce nom). Philippe IV, dès le mois de mars 1630, avait envoyé au marquis d'Aytona un pli cacheté qu'il ne devait ouvrir que lorsqu'il verrait en danger la vie de la princesse : ce pli renfermait des lettres par lesquelles, en cas de décès de sa tante, le roi commet tait au gouvernement politique des Pays- Bas, avec lui Aytona, le duc d'Arschot, l'archevêque de Malines, don Carlos Co lonia, le marquis de Fuentes et le comte de Feria. Aytona se hâta de convoquer le conseil d'État, pour lui donner com munication de la volonté royale.",
+      "start_char": 20245,
+      "end_char": 20861,
+      "sentences": [
+        "in",
+        "Aytona",
+        "duc",
+        "Le 1er décembre 1633 mourut l'in fante Isabelle (voir ce nom).",
+        "Philippe IV, dès le mois de mars 1630, avait envoyé au marquis d'Aytona un pli cacheté qu'il ne devait ouvrir que lorsqu'il verrait en danger la vie de la princesse : ce pli renfermait des lettres par lesquelles, en cas de décès de sa tante, le roi commet tait au gouvernement politique des Pays- Bas, avec lui Aytona, le duc d'Arschot, l'archevêque de Malines, don Carlos Co lonia, le marquis de Fuentes et le comte de Feria.",
+        "Aytona se hâta de convoquer le conseil d'État, pour lui donner com munication de la volonté royale.",
+        "in"
+      ],
+      "coherence_score": 0.5543104410171509,
+      "char_count": 616
+    },
+    {
+      "text": "convoquer le conseil d'État, pour lui donner com munication de la volonté royale. Les nou veaux gouverneurs, à l'exception du duc d'Arschot, qui était en Espagne,entrèrent tout de suite en fonctions ; mais ils n'exercèrent pas longtemps le pouvoir dont ils venaient d'être investis : le 30 décembre, le marquis d'Aytona, qui avait conservé le commandement de l'armée, fut nommé par le roi lieutenant, gou verneur et capitaine général des Pays- Bas et de Bourgogne jusqu'à l'arrivée du cardinal-infant Ferdinand, son frère, à qui, depuis plusieurs années, ce gouver- (1) Lettres d'Aytona au roi, des 16 juin, 4 août, 23 septembre et 4 novembre 1G33. Page 394. nement était destiné. Il notifia sa nomi nation aux états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634.",
+      "start_char": 20780,
+      "end_char": 21573,
+      "sentences": [
+        "in",
+        "Aytona",
+        "duc",
+        "Les nou veaux gouverneurs, à l'exception du duc d'Arschot, qui était en Espagne,entrèrent tout de suite en fonctions ;",
+        "mais ils n'exercèrent pas longtemps le pouvoir dont ils venaient d'être investis : le 30 décembre, le marquis d'Aytona, qui avait conservé le commandement de l'armée, fut nommé par le roi lieutenant, gou verneur et capitaine général des Pays- Bas et de Bourgogne jusqu'à l'arrivée du cardinal-infant Ferdinand, son frère, à qui, depuis plusieurs années, ce gouver- (1)",
+        "Lettres d'Aytona au roi, des 16 juin, 4 août, 23 septembre et 4 novembre 1G33.",
+        "Page 394.",
+        "nement était destiné.",
+        "Il notifia sa nomi nation aux états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634.",
+        "in"
+      ],
+      "coherence_score": 0.5792700052261353,
+      "char_count": 793
+    },
+    {
+      "text": "états et aux conseils de jus tice des Pays-Bas par des lettres du 24 janvier 1634. Le 27, les états généraux, qui étaient assemblés à Bruxelles depuis le mois de septembre 1632, lui envoyè rent une députation pour le complimen ter. Nous avons dit, dans la notice consa crée à Philippe-Charles d'Arenberg, duc d'Arschot (2), comment la conjuration de la noblesse belge avait été révélée à la cour de Madrid. Philippe IV, dans le même temps qu'il se déterminait à faire arrêter à sa cour le duc d'Arschot, donna l'ordre à Aytona de s'assurer des person nes des princes d'Épinoy et de Barbançon et du comte de Hennin (3).",
+      "start_char": 21491,
+      "end_char": 22109,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "duc",
+        "Le 27, les états généraux, qui étaient assemblés à Bruxelles depuis le mois de septembre 1632, lui envoyè rent une députation pour le complimen ter.",
+        "Nous avons dit, dans la notice consa crée à Philippe-Charles d'Arenberg, duc d'Arschot (2), comment la conjuration de la noblesse belge avait été révélée à la cour de Madrid.",
+        "Philippe IV, dans le même temps qu'il se déterminait à faire arrêter à sa cour le duc d'Arschot, donna l'ordre à Aytona de s'assurer des person nes des princes d'Épinoy et de Barbançon et du comte de Hennin (3).",
+        "in"
+      ],
+      "coherence_score": 0.5561275482177734,
+      "char_count": 618
+    },
+    {
+      "text": "s'assurer des person nes des princes d'Épinoy et de Barbançon et du comte de Hennin (3). Aytona se mit incontinent en mesure de l'exécuter ; mais il n'y réussit qu'à l'égard du prince de Barbançon (voir ce nom); les deux autres, avertis à temps, se réfugièrent en France. Deux jours après cet événement, qui avait jeté une grande inquiétude dans les esprits, le 29 avril, il publia un mani feste destiné à les rassurer ; il y disait que » le roi avait toujours tenu et tenait ses « sujets des provinces obéissantes, de » quelque qualité ou condition qu'ils fus- » sent, pour très-fidèles, très-obéissants » et très-affectionnés à S. M., et qu'outre ce, S. M.",
+      "start_char": 22021,
+      "end_char": 22679,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "Aytona se mit incontinent en mesure de l'exécuter ;",
+        "mais il n'y réussit qu'à l'égard du prince de Barbançon (voir ce nom);",
+        "les deux autres, avertis à temps, se réfugièrent en France.",
+        "Deux jours après cet événement, qui avait jeté une grande inquiétude dans les esprits, le 29 avril, il publia un mani feste destiné à les rassurer ;",
+        "in"
+      ],
+      "coherence_score": 0.5936898589134216,
+      "char_count": 658
+    },
+    {
+      "text": "très-fidèles, très-obéissants » et très-affectionnés à S. M., et qu'outre ce, S. M. se tenait pour entière- » ment apaisée de ceux qui se pouvaient » avoir aucunement oubliés, tout ainsi comme si rien n'en fût advenu, en leur » pardonnant ce en quoi ils pouvaient avoir mespris en ce regard, sans excep- « lion de fautes ni de personnes, sauf des » condamnés par sentence du grand » conseil, des détenus, de ceux qui s'é- » taient à cette occasion absentés passé » un an, des princes d'Épinoy et de Bar- » bançon et du comte de Hennin, les- » quels S. M. avait commandé d'être » mis en lieu d'a-surance, pour leur pro- » pre bien et la tranquillité du pays (4). Cette amnistie produisit un bon effet.",
+      "start_char": 22596,
+      "end_char": 23296,
+      "sentences": [
+        "id",
+        "in",
+        "Cette amnistie produisit un bon effet.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.4892626106739044,
+      "char_count": 700
+    },
+    {
+      "text": "pre bien et la tranquillité du pays (4). Cette amnistie produisit un bon effet. Jaloux de signaler son administration par quelque entreprise d'éclat, Aytona conçut le dessein de reconquérir Maes- (3) Lettre du 18 mars 1634.(Archives du royau me. ) (4) Gazette de Fance, année 1634, n° 46, p. 189. S87 ΑΥΤΟΝΑ 588 tricht Tandis qu'il était occupé à concen trer les troupes destinées à cette expédi tion, il reçut des lettres du roi qui lui prescrivaient de congédier les états géné raux. Comme il ne pouvait en ce moment quitter l'armée, il chargea l'audiencier (1) de notifier les intentions du roi aux états, lesquels se déclarèrent prêts à y obtem pérer, et se séparèrent en effet le 10 juil let (2). Ce fut le même jour qu'Aytona investit Maestricht.",
+      "start_char": 23217,
+      "end_char": 23969,
+      "sentences": [
+        "in",
+        "Aytona",
+        "Cette amnistie produisit un bon effet.",
+        "Jaloux de signaler son administration par quelque entreprise d'éclat,",
+        "Aytona conçut le dessein de reconquérir Maes- (3)",
+        "Lettre du 18 mars 1634.(Archives du royau me.",
+        ") (4) Gazette de Fance, année 1634, n° 46, p. 189.",
+        "S87 ΑΥΤΟΝΑ",
+        "588 tricht",
+        "Tandis qu'il était occupé à concen trer les troupes destinées à cette expédi tion, il reçut des lettres du roi qui lui prescrivaient de congédier les états géné raux.",
+        "Comme il ne pouvait en ce moment quitter l'armée, il chargea l'audiencier (1) de notifier les intentions du roi aux états, lesquels se déclarèrent prêts à y obtem pérer, et se séparèrent en effet le 10 juil let (2).",
+        "Ce fut le même jour qu'Aytona investit Maestricht.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.5972190499305725,
+      "char_count": 752
+    },
+    {
+      "text": "en effet le 10 juil let (2). Ce fut le même jour qu'Aytona investit Maestricht. Il forma de ses trou pes quatre corps commandés par le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon. Le prince d'Orange, dès qu'il avait eu vent du projet du général espagnol, avait fait entrer dans la place le duc de Bouil lon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de ca valerie. Pour mieux l'empêcher encore de poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables.",
+      "start_char": 23890,
+      "end_char": 24505,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "duc",
+        "Ce fut le même jour qu'Aytona investit Maestricht.",
+        "Il forma de ses trou pes quatre corps commandés par le duc de Lerma, le comte Jean de Nassau, le marquis de Lede et le baron de Balançon.",
+        "Le prince d'Orange, dès qu'il avait eu vent du projet du général espagnol, avait fait entrer dans la place le duc de Bouil lon avec quatre mille cinq cents hommes d'infanterie et quinze compagnies de ca valerie.",
+        "Pour mieux l'empêcher encore de poursuivre son entreprise, il fit mine de vouloir assiéger Breda, et le 3 septembre, il se présenta devant celte ville à la tête de forces considérables.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.5763795375823975,
+      "char_count": 615
+    },
+    {
+      "text": "septembre, il se présenta devant celte ville à la tête de forces considérables. Ainsi qu'il l'a vait prévu, Aytona accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége; à leur approche, Frédéric- Henri se retira et renvoya les siennes dans leurs quartiers. Aytona fit, le 8 sep tembre, son entrée dans Breda comme en triomphe ; il y fut reçu par les habitants avec de grandes démonstrations de joie, et pour perpétuer la mémoire de cet évé nement, on grava, sur une pierre qui fut placée dans la principale église, une in scription portant que cette ville, autre fois conquise par la valeur de Spinola, avait été délivrée du siège par l'appro che d'Aytona et par la seule terreur de de son nom.",
+      "start_char": 24426,
+      "end_char": 25186,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "Ainsi qu'il l'a vait prévu, Aytona accourut aussitôt, avec la plus grande partie des troupes qui étaient devant Maestricht, pour lui faire lever le siége;",
+        "à leur approche, Frédéric- Henri se retira et renvoya les siennes dans leurs quartiers.",
+        "Aytona fit, le 8 sep tembre, son entrée dans Breda comme en triomphe ;",
+        "il y fut reçu par les habitants avec de grandes démonstrations de joie, et pour perpétuer la mémoire de cet évé nement, on grava, sur une pierre qui fut placée dans la principale église, une in scription portant que cette ville, autre fois conquise par la valeur de Spinola, avait été délivrée du siège par l'appro che d'Aytona et par la seule terreur de de son nom.",
+        "Maestricht,",
+        "in"
+      ],
+      "coherence_score": 0.6265007853507996,
+      "char_count": 760
+    },
+    {
+      "text": "délivrée du siège par l'appro che d'Aytona et par la seule terreur de de son nom. On fit même frapper une médaille en son honneur. Maestricht, cependant, avait été ravitaillée, et les Espagnols durent renoncer à s'en rendre maîtres. Aytona ramena ses troupes dans la Campine, se contentant d'observer les mouvements du prince d'Orange jusqu'au moment où les deux armées prirent leurs quartiers d'hiver (3). (1) Lonis -François Verreycken, baron de Bonlez, nudiencier el premier secrétaire d'État. |2) Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (3) Gazette de France, année 1634.",
+      "start_char": 25105,
+      "end_char": 25766,
+      "sentences": [
+        "in",
+        "Aytona",
+        "On fit même frapper une médaille en son honneur.",
+        "Maestricht,",
+        "cependant, avait été ravitaillée, et les Espagnols durent renoncer à s'en rendre maîtres.",
+        "Aytona ramena ses troupes dans la Campine, se contentant d'observer les mouvements du prince d'Orange jusqu'au moment où les deux armées prirent leurs quartiers d'hiver (3). (1) Lonis",
+        "-François Verreycken, baron de Bonlez, nudiencier el premier secrétaire d'État.",
+        "|2)",
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes.",
+        "Actes des étals généraux de 1652, t. II, pp. 347 et suivantes. (3)",
+        "Gazette de France, année 1634.",
+        "in"
+      ],
+      "coherence_score": 0.6389918327331543,
+      "char_count": 661
+    },
+    {
+      "text": "généraux de 1652, t. II, pp. 347 et suivantes. (3) Gazette de France, année 1634. —Van Sur ces entrefaites, on apprit, à Bruxel les, que le cardinal-infant (voir Fer dinand d'Autriche) n'était plus qu'à quelques journées des frontières des Pays- Bas : le 15 octobre, Aytona quitta cette capitale, avec une suite nombreuse de no blesse, pour se porter au-devant de lui; il le rencontra, le 23, à Juliers. Là il se démit, entre ses mains, du gouvernement intérimaire qui lui avait été confié. Le roi, dès le mois de novembre 1632, l'avait nommé grand maître (mayordomo mayor) de la maison de son frère (4); il entra immédiatement dans l'exercice de cette charge, conservant, du reste, le commandement des troupes sous les or dres du prince, dont il ne tarda pas à avoir toute la confiance.",
+      "start_char": 25685,
+      "end_char": 26472,
+      "sentences": [
+        "in",
+        "Aytona",
+        "Gazette de France, année 1634.",
+        "—Van Sur ces entrefaites, on apprit, à Bruxel les, que le cardinal-infant (voir Fer dinand d'Autriche) n'était plus qu'à quelques journées des frontières des Pays- Bas : le 15 octobre, Aytona quitta cette capitale, avec une suite nombreuse de no blesse, pour se porter au-devant de lui;",
+        "il le rencontra, le 23, à Juliers.",
+        "Là il se démit, entre ses mains, du gouvernement intérimaire qui lui avait été confié.",
+        "Le roi, dès le mois de novembre 1632, l'avait nommé grand maître (mayordomo mayor) de la maison de son frère (4);",
+        "il entra immédiatement dans l'exercice de cette charge, conservant, du reste, le commandement des troupes sous les or dres du prince, dont il ne tarda pas à avoir toute la confiance.",
+        "in"
+      ],
+      "coherence_score": 0.5919591188430786,
+      "char_count": 787
+    },
+    {
+      "text": "troupes sous les or dres du prince, dont il ne tarda pas à avoir toute la confiance. Le 2 avril 1635, à la nouvelle qu'un corps espagnol s'était emparé de Trèves par surprise, le cardinal-infant l'y envoya, pour reconnaître l'état de la ville, et y introduire un renfort d'infanterie et de cavalerie avec des munitions de guerre. A son passage par Luxembourg, Aytona vit l'électeur, qui y avait été conduit pri sonnier; il s'efforça, avec peu de succès, d'obtenir son concours à des mesures que projetait le gouvernement espagnol. Ar rivé à Trèves, il jugea nécessaire, après en avoir inspecté les fortifications, d'y tracer trois nouveaux forts : l'un au delà de la Moselle, les deux autres au haut et au-dessous de la ville. Il revint à Bruxel les le 20 avril.",
+      "start_char": 26388,
+      "end_char": 27150,
+      "sentences": [
+        "in",
+        "Aytona",
+        "Le 2 avril 1635, à la nouvelle qu'un corps espagnol s'était emparé de Trèves par surprise, le cardinal-infant l'y envoya, pour reconnaître l'état de la ville, et y introduire un renfort d'infanterie et de cavalerie avec des munitions de guerre.",
+        "A son passage par Luxembourg, Aytona vit l'électeur, qui y avait été conduit pri sonnier;",
+        "il s'efforça, avec peu de succès, d'obtenir son concours à des mesures que projetait le gouvernement espagnol.",
+        "Ar rivé à Trèves, il jugea nécessaire, après en avoir inspecté les fortifications, d'y tracer trois nouveaux forts : l'un au delà de la Moselle, les deux autres au haut et au-dessous de la ville.",
+        "Il revint à Bruxel les le 20 avril.",
+        "in"
+      ],
+      "coherence_score": 0.584098756313324,
+      "char_count": 762
+    },
+    {
+      "text": "deux autres au haut et au-dessous de la ville. Il revint à Bruxel les le 20 avril. Le mois suivant, il accom pagna le cardinal-infant, lorsque ce prince alla se mettre à la tête de l'armée, pour résister aux Français et aux Hollandais coalisés qui avaient envahi le Brabant ; il le suivit plus tard au pays de Clèves. Le 11 août, au camp de Goch, il fut pris d'une fièvre maligne qui l'emporta six jours après. Le cardinal-infant, dans la lettre où il donna avis de sa mort à Phi lippe IV, rendit un hommage mérité à sa mémoire : »Le service de Votre Majesté, » lui écrivit-il, a fait une grande perte : « le zèle, la sollicitude, l'attention du » marquis d'Aytona pour les intérêts de Histoire métallique des Provinces-Unies, t. Il, p. 217. Histoire générale des Provinces-Unies, t. VIΙΙ, pp.",
+      "start_char": 27068,
+      "end_char": 27861,
+      "sentences": [
+        "in",
+        "Aytona",
+        "Il revint à Bruxel les le 20 avril.",
+        "Le mois suivant, il accom pagna le cardinal-infant, lorsque ce prince alla se mettre à la tête de l'armée, pour résister aux Français et aux Hollandais coalisés qui avaient envahi le Brabant ;",
+        "il le suivit plus tard au pays de Clèves.",
+        "Le 11 août, au camp de Goch, il fut pris d'une fièvre maligne qui l'emporta six jours après.",
+        "Le cardinal-infant, dans la lettre où il donna avis de sa mort à Phi lippe IV, rendit un hommage mérité à sa mémoire : »Le service de Votre Majesté, » lui écrivit-il, a fait une grande perte : « le zèle, la sollicitude, l'attention du » marquis d'Aytona pour les intérêts de Histoire métallique des Provinces-Unies, t.",
+        "Il, p. 217.",
+        "in"
+      ],
+      "coherence_score": 0.5947450399398804,
+      "char_count": 793
+    },
+    {
+      "text": "Provinces-Unies, t. Il, p. 217. Histoire générale des Provinces-Unies, t. VIΙΙ, pp. 7 et 8. Lettre d'Aytona au roi, du 26 novembre 1652. 589 AYTONA - AYTTA 590 » Votre Majesté étaient incomparables. Ces qualités, jointes à l'amabilité de » son caractère, me le font vivement re- » gretter, et c'est un sentiment qui est « partagé par tout le monde. Le vide « qu'il laisse pour tout ce qui était à sa « charge est considérable.",
+      "start_char": 27778,
+      "end_char": 28204,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "Il, p. 217.",
+        "Histoire générale des Provinces-Unies, t. VIΙΙ, pp. 7 et 8.",
+        "Lettre d'Aytona au roi, du 26 novembre 1652.",
+        "589 AYTONA",
+        "- AYTTA 590 » Votre Majesté étaient incomparables.",
+        "Ces qualités, jointes à l'amabilité de » son caractère, me le font vivement re- » gretter, et c'est un sentiment qui est « partagé par tout le monde.",
+        "Le vide « qu'il laisse pour tout ce qui était à sa « charge est considérable.",
+        "in",
+        "Ce"
+      ],
+      "coherence_score": 0.5929908752441406,
+      "char_count": 426
+    },
+    {
+      "text": "monde. Le vide « qu'il laisse pour tout ce qui était à sa « charge est considérable. Quant au mili- » taire, ça été une disposition de Dieu « que j'aie en ce moment auprès de moi le » prince Thomas (de Savoie) et le duc de » Lerma, qui sont des personnes de toute « satisfaction A l'égard du gouverne- » ment politique, le marquis l'entendait » si bien, et il avait une telle connais- « sance des habitants de ces provinces et « de la manière de les conduire, que je » ne vois pas comment on pourra le ïem- » placer (1). » Don Francisco de Moncada, troisième marquis d'Aytona, n'était pas seulement un habile diplomate et un homme de guerre distingué : avant, que sa vie fût tout entière consacrée aux affaires publiques, il s'occupait de littérature et il avait écrit plusieurs ouvrages.",
+      "start_char": 28120,
+      "end_char": 28908,
+      "sentences": [
+        "id",
+        "in",
+        "Aytona",
+        "duc",
+        "Le vide « qu'il laisse pour tout ce qui était à sa « charge est considérable.",
+        "Quant au mili- » taire, ça été une disposition de Dieu « que j'aie en ce moment auprès de moi le » prince Thomas (de Savoie) et le duc de » Lerma, qui sont des personnes de toute « satisfaction A l'égard du gouverne- » ment politique, le marquis l'entendait » si bien, et il avait une telle connais- « sance des habitants de ces provinces et « de la manière de les conduire, que je » ne vois pas comment on pourra le ïem- » placer (1).",
+        "» Don Francisco de Moncada, troisième marquis d'Aytona, n'était pas seulement un habile diplomate et un homme de guerre distingué : avant, que sa vie fût tout entière consacrée aux affaires publiques, il s'occupait de littérature et il avait écrit plusieurs ouvrages.",
+        "in"
+      ],
+      "coherence_score": 0.5478379726409912,
+      "char_count": 788
+    },
+    {
+      "text": "affaires publiques, il s'occupait de littérature et il avait écrit plusieurs ouvrages. Ou a de lui : io Expedition de los Catalanes contra Griegosy Turcos. Barcelone, 1623, iu-4» ; réimprimée à Madrid, 1775 et 1805, et à Barcelone, 1842; in-8° ; insérée, par M.Ochoa,dans le Tesoro de los Jdsloriadores espaäoles. Paris (Baudry),1841; in So 2° Vida de Manlio Torquato Severino Boecio, imprimée après sa mort , Francfort, 1642 ; 3o Une généalogie de la maison de Moncada, insérée par Pierre de Marca, dans son Histoire de Béarn. Paris, 1650; in-4o.",
+      "start_char": 28822,
+      "end_char": 29369,
+      "sentences": [
+        "id",
+        "in",
+        "in-",
+        "Ou a de lui : io Expedition de los Catalanes contra Griegosy Turcos.",
+        "Barcelone, 1623, iu-4» ;",
+        "réimprimée à Madrid, 1775 et 1805, et à Barcelone, 1842;",
+        "in-8° ;",
+        "insérée, par M.Ochoa,dans le Tesoro de los Jdsloriadores espaäoles.",
+        "Paris (Baudry),1841;",
+        "in",
+        "So",
+        "2°",
+        "Vida de Manlio Torquato",
+        "Severino Boecio,",
+        "imprimée après sa mort",
+        ", Francfort, 1642 ;",
+        "3o",
+        "Une généalogie de la maison de Moncada, insérée par Pierre de Marca, dans son Histoire de Béarn.",
+        "Paris, 1650;",
+        "in-4o."
+      ],
+      "coherence_score": 0.5113644003868103,
+      "char_count": 547
+    },
+    {
+      "text": "Moncada, insérée par Pierre de Marca, dans son Histoire de Béarn. Paris, 1650; in-4o. La Bibliothèque royale à Bruxelles possède d'Aytona deux recueils de lettres inédites : l'un contient celles qu'il écrivit au comte-duc d'Olivarès pendant son ambassade à Vienne et aux Pays- Bas ; le second celles qu'il adressa à Philippe IV, depuis son arrivée à Bruxelles jusqu'à la fin de 1633. Ces lettres, auxquelles, comme on a pu le voir, nous (!) lia hecho el srrvicio de V. M. una gran pérdida, porque su zcto, su euydado y alencion eran incomparables. Por esta parle y to que él era amable ha sido de gran sentimicnto para wii,i/ ge- Hcralmcnlc ha dcxado mucho desseo de si. La [alla nue harû para lodo to que era de su cargo sera grande.",
+      "start_char": 29284,
+      "end_char": 30018,
+      "sentences": [
+        "id",
+        "in",
+        "in-",
+        "Aytona",
+        "duc",
+        "in",
+        "Paris, 1650;",
+        "in-4o.",
+        "La Bibliothèque royale à Bruxelles possède d'Aytona deux recueils de lettres inédites : l'un contient celles qu'il écrivit au comte-duc d'Olivarès pendant son ambassade à Vienne et aux Pays- Bas ;",
+        "le second celles qu'il adressa à Philippe IV, depuis son arrivée à Bruxelles jusqu'à la fin de 1633.",
+        "Ces lettres, auxquelles, comme on a pu le voir, nous (!) lia hecho el srrvicio de V. M. una gran pérdida, porque su zcto, su euydado y alencion eran incomparables.",
+        "Por esta parle y to que él era amable ha sido de gran sentimicnto para wii,i/ ge- Hcralmcnlc ha dcxado mucho desseo de si.",
+        "La [alla nue harû para lodo",
+        "to que era de su cargo sera grande.",
+        "Ce"
+      ],
+      "coherence_score": 0.5579935312271118,
+      "char_count": 734
+    },
+    {
+      "text": "mucho desseo de si. La [alla nue harû para lodo to que era de su cargo sera grande. Para lo militai; ha sido providencia de Dios que oy se Italien cerca mi persona elavons fait de nombreux emprunts, jettent de vives lumières sur les événements qui se passèrent en Allemagne et aux Pays- Bas, et les mouvements de la politique européenne, pendant les dix années qu'elles embrassent. Gachard. * AYTTA (Viglius D'), de Zuichem, président du conseil privé et du conseil d'État, né le 19 octobre 1507 à Barrahuys, habitation de campagne de ses parents, non loin du village de Zuichem, en Frise. Il était fils de Volkert Aytta et d'Ida Ilannia, tous deux issus de familles distinguées.",
+      "start_char": 29935,
+      "end_char": 30614,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "La [alla nue harû para lodo",
+        "to que era de su cargo sera grande.",
+        "Para lo militai;",
+        "ha sido providencia de Dios que oy se Italien cerca mi persona elavons fait de nombreux emprunts, jettent de vives lumières sur les événements qui se passèrent en Allemagne et aux Pays- Bas, et les mouvements de la politique européenne, pendant les dix années qu'elles embrassent.",
+        "Gachard.",
+        "* AYTTA (Viglius D'), de Zuichem, président du conseil privé et du conseil d'État, né le 19 octobre 1507 à Barrahuys, habitation de campagne de ses parents, non loin du village de Zuichem, en Frise.",
+        "Il était fils de Volkert",
+        "Aytta",
+        "et d'Ida Ilannia, tous deux issus de familles distinguées.",
+        "Viglius"
+      ],
+      "coherence_score": 0.6151909828186035,
+      "char_count": 679
+    },
+    {
+      "text": "fils de Volkert Aytta et d'Ida Ilannia, tous deux issus de familles distinguées. Toutefois la direction de son éducation fut confiée à son oncle paternel Bucho d'Aytta, d'abord curé de Huizum, puis appelé, pour son mérite supérieur, à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande. Le jeune Viglius, après avoir terminé ses premières études à Deventer et à Leyde, reçut la tonsure cléricale le 19 septembre 1522. Il se rendit bientôt à l'Université de Louvain et y demeura pendant près de quatre ans, se livrant avec ardeur à l'étude du droit. De Louvain il alla à F Université de Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier.",
+      "start_char": 30534,
+      "end_char": 31246,
+      "sentences": [
+        "in",
+        "duc",
+        "in",
+        "Aytta",
+        "et d'Ida Ilannia, tous deux issus de familles distinguées.",
+        "Toutefois la direction de son éducation fut confiée à son oncle paternel Bucho d'Aytta, d'abord curé de Huizum, puis appelé, pour son mérite supérieur, à remplir les fonctions eminentes de conseiller de la Prise et de membre de la cour de Hollande.",
+        "Le jeune Viglius,",
+        "après avoir terminé ses premières études à Deventer et à Leyde, reçut la tonsure cléricale le 19 septembre 1522.",
+        "Il se rendit bientôt à l'Université de Louvain et y demeura pendant près de quatre ans, se livrant avec ardeur à l'étude du droit.",
+        "De Louvain il alla à F Université de Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier.",
+        "Viglius"
+      ],
+      "coherence_score": 0.6145139336585999,
+      "char_count": 712
+    },
+    {
+      "text": "Dôle, où il passa trois ans, d'abord comme élève puis comme professeur particulier. Il compléta ses études à Avignon, où il suivit les leçons du célèbre André Alciat, et à Valence, en Dauphiné, où il reçut le bonnet de docteur, le 8 mai 1529.0n le trouve ensuite à Bourges, remplaçant Alciat dans la chaire confiée à ce professeur eminent, et travaillant à son premier ouvrage, intitulé : De Institutione jurisconsulii. Enfin, en 1531, il passe les monfs et obtient la chaire des Institutes à l'Université de Padoue. Ce ne fut pas pour longtemps, car il ne tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster.",
+      "start_char": 31163,
+      "end_char": 31803,
+      "sentences": [
+        "in",
+        "in",
+        "Il compléta ses études à Avignon, où il suivit les leçons du célèbre André Alciat, et à Valence, en Dauphiné, où il reçut le bonnet de docteur, le 8 mai 1529.0n le trouve ensuite à Bourges, remplaçant Alciat dans la chaire confiée à ce professeur eminent, et travaillant à son premier ouvrage, intitulé : De Institutione jurisconsulii.",
+        "Enfin, en 1531, il passe les monfs et obtient la chaire des Institutes à l'Université de Padoue.",
+        "Ce",
+        "ne fut pas pour longtemps, car il ne tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster."
+      ],
+      "coherence_score": 0.667812168598175,
+      "char_count": 640
+    },
+    {
+      "text": "tarda point à être nommé officiai de François de Waldeck, prince-évêque de Munster. Après la défaite des anabaptistes, qui s'étaient rendus maîtres de cette ville, Viglius quitta François de Waldeck et accepta de l'électeur de Bavière, avec le titre de conseiller, la chaire de droit à principe Thomas y cl duquede Lerma, porque son personas de loda salîsfacion En quunto al gobierno politico, el marque's lo ténia tan compreendido y ténia tanlo ronocimiento de los naturalcs destas provincias y forma de governatlcs, que no vco cosaque pucila suplir su [alla (I.Htrc(lu20 iioùl tfiô'i, aux Archives iln ruy:itime.)591 ΑΥΤΤΑ 592 l'Universitéd'Ingolstadt. Mais le moment était venu où il allait mettre au service de sa patrie sa grande intelligence et sa science profonde.",
+      "start_char": 31720,
+      "end_char": 32491,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Après la défaite des anabaptistes, qui s'étaient rendus maîtres de cette ville, Viglius quitta François de Waldeck et accepta de l'électeur de Bavière, avec le titre de conseiller, la chaire de droit à principe Thomas y cl duquede Lerma, porque son personas de loda salîsfacion En quunto al gobierno politico, el marque's lo ténia tan compreendido y ténia tanlo ronocimiento de los naturalcs destas provincias y forma de governatlcs, que no vco cosaque pucila suplir su [alla (I.Htrc(lu20 iioùl tfiô'i, aux Archives iln",
+        "ruy:itime.)591",
+        "ΑΥΤΤΑ 592 l'Universitéd'Ingolstadt.",
+        "Mais le moment était venu où il allait mettre au service de sa patrie sa grande intelligence et sa science profonde.",
+        "Viglius"
+      ],
+      "coherence_score": 0.5917931795120239,
+      "char_count": 771
+    },
+    {
+      "text": "allait mettre au service de sa patrie sa grande intelligence et sa science profonde. Depuis longtemps le gouvernement des Pays-Bas cherchait à s'attacher le jurisconsulte que se dispu taient les princes de l'Allemagne. En 1541, par l'intervention de Marie de Hongrie, Viglius fut nommé membre du conseil privé. On l'employa tout aussitôt dans une négociation épineuse avec le duc de Clèves, qui disputait à Charles-Quint le duché de Gueldre et le comté de Zutphen. Deux voyages à Nuremberg n'ayant eu aucun résultat, Viglius défendit, dans un écrit apologétique, les droits de l'Em pereur, justifiant ainsi les efforts de Charles-Quint pour compléter, par l'an nexion de la Gueldre et de Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas.",
+      "start_char": 32407,
+      "end_char": 33176,
+      "sentences": [
+        "in",
+        "duc",
+        "in",
+        "Depuis longtemps le gouvernement des Pays-Bas cherchait à s'attacher le jurisconsulte que se dispu taient les princes de l'Allemagne.",
+        "En 1541, par l'intervention de Marie de Hongrie, Viglius fut nommé membre du conseil privé.",
+        "On l'employa tout aussitôt dans une négociation épineuse avec le duc de Clèves, qui disputait à Charles-Quint le duché de Gueldre et le comté de Zutphen.",
+        "Deux voyages à Nuremberg n'ayant eu aucun résultat, Viglius défendit, dans un écrit apologétique, les droits de l'Em pereur, justifiant ainsi les efforts de Charles-Quint pour compléter, par l'an nexion de la Gueldre et de Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas.",
+        "Viglius"
+      ],
+      "coherence_score": 0.5818158388137817,
+      "char_count": 769
+    },
+    {
+      "text": "Zutphen, la réunion des dix-sept provinces qui formè rent désormais les Pays-Bas. Viglius préférant une retraite studieuse à la car rière diplomatique , sollicita bientôt (1543) et obtint son agrégation au grand conseil de Malines. Mais Charles-Quint ne tarda point à le rappeler à la cour et voulut qu'il l'accompagnât à la diète de Spire. Avant d'entreprendre ce nouveau voyage, Viglius épousa, à Malines, Jac queline Damant, dont le père était con seiller et trésorier de l'Empereur. Nous le trouvons, l'année suivante, à la diète de Spire (1544), où il fut le principal négo ciateur du traité d'alliance conclu entre Charles-Quint et le roi de Danemark.",
+      "start_char": 33095,
+      "end_char": 33752,
+      "sentences": [
+        "in",
+        "in",
+        "Viglius préférant une retraite studieuse à la car rière diplomatique",
+        ", sollicita bientôt (1543) et obtint son agrégation au grand conseil de Malines.",
+        "Mais Charles-Quint ne tarda point à le rappeler à la cour et voulut qu'il l'accompagnât à la diète de Spire.",
+        "Avant d'entreprendre ce nouveau voyage, Viglius épousa, à Malines, Jac queline Damant, dont le père était con seiller et trésorier de l'Empereur.",
+        "Nous le trouvons, l'année suivante, à la diète de Spire (1544), où il fut le principal négo ciateur du traité d'alliance conclu entre Charles-Quint et le roi de Danemark.",
+        "Viglius"
+      ],
+      "coherence_score": 0.6715057492256165,
+      "char_count": 657
+    },
+    {
+      "text": "négo ciateur du traité d'alliance conclu entre Charles-Quint et le roi de Danemark. Sa participation à la diète de Worms ne fut pas moins active, soit qu'il s'efforçât d'aplanir les différends survenus dans la famille impériale, soit qu'il intervînt dans les délibérations que nécessitait l'attitude menaçante des protestants d'Alle magne, naguère ligués à Smalkade. Char les -Quint, ayant triomphé des confé dérés , réunit (154S) une nouvelle diète à Augsbourg, où Viglius fut de nou veau appelé pour donner un avis sur les grandes questions soulevées par l'Em pereur victorieux. Il avait obtenu pré cédemment la charge de conservateur des archives de la Elandre, qui étaient dépo sées dans la forteresse de Rupelmonde. Mais Charles-Quint lui réservait une ré compense plus éclatante.",
+      "start_char": 33669,
+      "end_char": 34454,
+      "sentences": [
+        "in",
+        "in",
+        "Sa participation à la diète de Worms ne fut pas moins active, soit qu'il s'efforçât d'aplanir les différends survenus dans la famille impériale, soit qu'il intervînt dans les délibérations que nécessitait l'attitude menaçante des protestants d'Alle magne, naguère ligués à Smalkade.",
+        "Char les",
+        "-Quint, ayant triomphé des confé dérés",
+        ", réunit (154S) une nouvelle diète à Augsbourg, où Viglius",
+        "fut de nou veau appelé pour donner un avis sur les grandes questions soulevées par l'Em pereur victorieux.",
+        "Il avait obtenu pré cédemment la charge de conservateur des archives de la Elandre, qui étaient dépo sées dans la forteresse de Rupelmonde.",
+        "Mais Charles-Quint lui réservait une ré compense plus éclatante.",
+        "Viglius"
+      ],
+      "coherence_score": 0.6789407730102539,
+      "char_count": 785
+    },
+    {
+      "text": "de Rupelmonde. Mais Charles-Quint lui réservait une ré compense plus éclatante. En 1549, il fut élevé à la dignité de président du con seil privé et de garde des sceaux. Le nou veau président accompagna, dans les dif férentes provinces des Pays-Bas, le prince Philippe, lorsque, pour se conformer au désir de son père, il se fit inaugu rer comme héritier présomptif. Viglius , dit-on, prit la plus grande part à la ré daction du fameux édit par lequel Char les -Quint voulut, en 1550, arrêter les progrès toujours croissants de la réforme dans les Pays-Bas. Mais si Viglius était l'inflexible défenseur des principes dont s'autorisait l'Empereur pour vouer au fer et au feu les adversaires du catholicisme, il admettait toutefois quelques tempéra ments dans l'exécution.",
+      "start_char": 34375,
+      "end_char": 35145,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Char les",
+        "Mais Charles-Quint lui réservait une ré compense plus éclatante.",
+        "En 1549, il fut élevé à la dignité de président du con seil privé et de garde des sceaux.",
+        "Le nou veau président accompagna, dans les dif férentes provinces des Pays-Bas, le prince Philippe, lorsque, pour se conformer au désir de son père, il se fit inaugu rer comme héritier présomptif.",
+        "Viglius",
+        ", dit-on, prit la plus grande part à la ré daction du fameux édit par lequel Char les",
+        "-Quint voulut, en 1550, arrêter les progrès toujours croissants de la réforme dans les Pays-Bas.",
+        "Mais si Viglius était l'inflexible défenseur des principes dont s'autorisait l'Empereur pour vouer au fer et au feu les adversaires du catholicisme, il admettait toutefois quelques tempéra ments dans l'exécution."
+      ],
+      "coherence_score": 0.6519874334335327,
+      "char_count": 770
+    },
+    {
+      "text": "du catholicisme, il admettait toutefois quelques tempéra ments dans l'exécution. C'est ainsi qu'il s'efforça d'exempter de la proscription les négociants étrangers dont la présence contribuait tant à la splendeur d'Anvers. » J'ai travaillé de tout mon pouvoir, « écrivit-il lui-même, à faire adoucir les » articles qui avaient besoin d'être miti li gés. » Viglius, qui avait été également élevé à la présidence du conseil d'État, voulut terminer sa carrière le jour où Char les -Quint abdiqua la souveraineté des Pays-Bas. Il avait, en conséquence, demandé la démission de ses différents emplois. Mais les sollicitations de Marie de Hongrie et les exhortations de Char les -Quint lui-même modifièrent sa pre mière résolution. Il consentit à servir Philippe II.",
+      "start_char": 35065,
+      "end_char": 35825,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Char les",
+        "Viglius",
+        "C'est ainsi qu'il s'efforça d'exempter de la proscription les négociants étrangers dont la présence contribuait tant à la splendeur d'Anvers.",
+        "» J'ai travaillé de tout mon pouvoir, « écrivit-il lui-même, à faire adoucir les » articles qui avaient besoin d'être miti li gés.",
+        "» Viglius, qui avait été également élevé à la présidence du conseil d'État, voulut terminer sa carrière le jour où Char les",
+        "-Quint abdiqua la souveraineté des Pays-Bas.",
+        "Il avait, en conséquence, demandé la démission de ses différents emplois.",
+        "Mais les sollicitations de Marie de Hongrie et les exhortations de Char les",
+        "-Quint lui-même modifièrent sa pre mière résolution.",
+        "Il consentit à servir Philippe II."
+      ],
+      "coherence_score": 0.6500744223594666,
+      "char_count": 760
+    },
+    {
+      "text": "lui-même modifièrent sa pre mière résolution. Il consentit à servir Philippe II. Depuis 1552, il avait perdu Jacqueline Damant, sa femme, et, n'ayant point d'enfants, il voulut, en prenant les ordres sacrés, réaliser un dessein qu'il avait formé dans sa jeunesse. Il avait, du reste, la certitude d'obtenir par là une position éminemment lucrative, celle de coadjuteur ou de successeur désigné de Luc Munich, dernier abbé de Saint-Bavon et premier prévôt de la collégiale qui avaitremplacé cette abbaye. En 1556, Viglius obtint à cet effet l'assentiment de Philippe II, mais à la condition de ne point abandonner le service du souverain.",
+      "start_char": 35745,
+      "end_char": 36382,
+      "sentences": [
+        "in",
+        "in",
+        "Viglius",
+        "Il consentit à servir Philippe II.",
+        "Depuis 1552, il avait perdu Jacqueline Damant, sa femme, et, n'ayant point d'enfants, il voulut, en prenant les ordres sacrés, réaliser un dessein qu'il avait formé dans sa jeunesse.",
+        "Il avait, du reste, la certitude d'obtenir par là une position éminemment lucrative, celle de coadjuteur ou de successeur désigné de Luc Munich, dernier abbé de Saint-Bavon et premier prévôt de la collégiale qui avaitremplacé cette abbaye.",
+        "En 1556, Viglius obtint à cet effet l'assentiment de Philippe II, mais à la condition de ne point abandonner le service du souverain."
+      ],
+      "coherence_score": 0.6919681429862976,
+      "char_count": 637
+    },
+    {
+      "text": "Philippe II, mais à la condition de ne point abandonner le service du souverain. Cette autorisation lui fut accordée par le saint-siége, lorsque, en 1562, après la mort de Luc Munich, Viglius eut pris possession de la prévôté etreçu les ordres majeurs des mains de Granvelle, arche-593 ΑΥΤΤΑ — ΑΥΤΤΑ DE ZUICHEM 594 vêque de Malines. Prévôt de Saint-Bavon, président du conseil privé et du con seil d'État, maître des requêtes en Hol lande, etc., Viglius futencore investi des importantes fonctions de chancelier de l'ordre de la Toison d'or. Il n'avait donc rien perdu de la hautefaveur dont il jouis sait sous le règne de Charles-Quint.",
+      "start_char": 36302,
+      "end_char": 36939,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Ce",
+        "Viglius",
+        "Cette autorisation lui fut accordée par le saint-siége, lorsque, en 1562, après la mort de Luc Munich, Viglius eut pris possession de la prévôté etreçu les ordres majeurs des mains de Granvelle, arche-593 ΑΥΤΤΑ — ΑΥΤΤΑ DE ZUICHEM 594 vêque de Malines.",
+        "Prévôt de Saint-Bavon, président du conseil privé et du con seil d'État, maître des requêtes en Hol lande, etc., Viglius futencore investi des importantes fonctions de chancelier de l'ordre de la Toison d'or.",
+        "Il n'avait donc rien perdu de la hautefaveur dont il jouis sait sous le règne de Charles-Quint."
+      ],
+      "coherence_score": 0.7140668630599976,
+      "char_count": 637
+    },
+    {
+      "text": "rien perdu de la hautefaveur dont il jouis sait sous le règne de Charles-Quint. En effet, Philippe II, lorsqu'il s'éloigna des Pays-Bas, l'avait placé, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte qui devait diriger et surveiller Marguerite de Parme, nom mée gouvernante générale. Mais bientôt l'influence occulte de cette consulte indis posa les autres membres du conseil d'É- tat et contribua à la formation du parti national à la tête duquel se placèrent Guillaume d'Orange, ainsi que les comtes d'Egmont et de Hornes. Le Taciturne al lait triompher : Granvelle reçut l'ordre secret de sortir des Pays-Bas.",
+      "start_char": 36860,
+      "end_char": 37500,
+      "sentences": [
+        "in",
+        "in",
+        "En effet, Philippe II, lorsqu'il s'éloigna des Pays-Bas, l'avait placé, avec Granvelle et le comte de Berlaymont, dans le comité secret ou consulte qui devait diriger et surveiller Marguerite de Parme, nom mée gouvernante générale.",
+        "Mais bientôt l'influence occulte de cette consulte indis posa les autres membres du conseil d'É- tat et contribua à la formation du parti national à la tête duquel se placèrent Guillaume d'Orange, ainsi que les comtes d'Egmont et de Hornes.",
+        "Le Taciturne al lait triompher : Granvelle reçut l'ordre secret de sortir des Pays-Bas."
+      ],
+      "coherence_score": 0.7274928092956543,
+      "char_count": 640
+    },
+    {
+      "text": "Taciturne al lait triompher : Granvelle reçut l'ordre secret de sortir des Pays-Bas. Alors une nouvelle lutte s'engagea entre les trois seigneurs ligués et les cardinalistes, c'est- à-dire les anciens amis de Granvelle, lutte tantôt sourde et tantôt ouverte, dans laquelle Viglius montra de l'habi leté, mais qui était au-dessus de ses for ces. La'fermeté et l'énergie n'étaient point les qualités dominantes du célèbre président : c'était plutôt un politique méticuleux, un homme timide qui cour bait la tête sous la tempête et qui ru sait avec les événements. Après avoir d'abord accueilli avec faveur le choix du duc d'Albe comme successeur de Margue rite de Parme, il eut soin de ne point se compromettre : aussi se gardait-il de coo pérer aux actes les plus tyranniques du nouveau gouverneur.",
+      "start_char": 37416,
+      "end_char": 38213,
+      "sentences": [
+        "id",
+        "in",
+        "duc",
+        "in",
+        "Viglius",
+        "Alors une nouvelle lutte s'engagea entre les trois seigneurs ligués et les cardinalistes, c'est- à-dire les anciens amis de Granvelle, lutte tantôt sourde et tantôt ouverte, dans laquelle Viglius montra de l'habi leté, mais qui était au-dessus de ses for ces.",
+        "La'fermeté et l'énergie n'étaient point les qualités dominantes du célèbre président : c'était plutôt un politique méticuleux, un homme timide qui cour bait la tête sous la tempête et qui ru sait avec les événements.",
+        "Après avoir d'abord accueilli avec faveur le choix du duc d'Albe comme successeur de Margue rite de Parme, il eut soin de ne point se compromettre : aussi se gardait-il de coo pérer aux actes les plus tyranniques du nouveau gouverneur."
+      ],
+      "coherence_score": 0.565767228603363,
+      "char_count": 797
+    },
+    {
+      "text": "se gardait-il de coo pérer aux actes les plus tyranniques du nouveau gouverneur. 11 refusa de siéger au conseil des troubles. Il protesta contre l'établissement du dixième denier. D'un autre côté, il alléguait sans cesse son grand âge et sa mauvaise santé pour obte nir la démission de ses emplois. Enfin, en 1569, Philippe II nomma Charles de Tysnacq chef et président du conseil privé, mais il retint Viglius en la charge de président du conseil d'État. Sousl'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe, Viglius tâcha de s'effacer autant que possible. Mais Requesens étant mort BIOGR. NAT. — T. I. presque soudainement, le conseil d'État dut prendre les rênes du gouvernement.",
+      "start_char": 38133,
+      "end_char": 38848,
+      "sentences": [
+        "id",
+        "in",
+        "duc",
+        "in",
+        "So",
+        "Viglius",
+        "11 refusa de siéger au conseil des troubles.",
+        "Il protesta contre l'établissement du dixième denier.",
+        "D'un autre côté, il alléguait sans cesse son grand âge et sa mauvaise santé pour obte nir la démission de ses emplois.",
+        "Enfin, en 1569, Philippe II nomma Charles de Tysnacq chef et président du conseil privé, mais il retint Viglius en la charge de président du conseil d'État.",
+        "Sousl'orageuse administration du grand commandeur Requesens, successeur du duc d'Albe, Viglius tâcha de s'effacer autant que possible.",
+        "Mais Requesens étant mort BIOGR.",
+        "NAT.",
+        "— T. I. presque soudainement, le conseil d'État dut prendre les rênes du gouvernement."
+      ],
+      "coherence_score": 0.6142934560775757,
+      "char_count": 715
+    },
+    {
+      "text": "I. presque soudainement, le conseil d'État dut prendre les rênes du gouvernement. Or Viglius fut loin, en ces conjonctures, de seconder le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole. Dans le conseil d'État, il fit partie de la minorité ultraroyaliste et refusa en conséquence de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe, qui s'étaient insurgées et qui, après avoir échoué dans leurs tentatives contre Bru xelles, venaient d'emporter Alost d'assaut. Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576, avec les comtes de Mansfeldt et de Berlaymont, conduit sur la Grand'Place, et emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit.",
+      "start_char": 38767,
+      "end_char": 39538,
+      "sentences": [
+        "in",
+        "duc",
+        "in",
+        "Viglius",
+        "Or Viglius fut loin, en ces conjonctures, de seconder le mouvement national qui avait pour but d'affranchir les Pays-Bas de la tyrannie espagnole.",
+        "Dans le conseil d'État, il fit partie de la minorité ultraroyaliste et refusa en conséquence de sanctionner la proscription ou mise hors la loi des vieilles bandes du duc d'Albe, qui s'étaient insurgées et qui, après avoir échoué dans leurs tentatives contre Bru xelles, venaient d'emporter Alost d'assaut.",
+        "Accusé de trahison, Viglius fut arrêté, le 4 septembre 1576, avec les comtes de Mansfeldt et de Berlaymont, conduit sur la Grand'Place, et emprisonné dans l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit."
+      ],
+      "coherence_score": 0.5876387357711792,
+      "char_count": 771
+    },
+    {
+      "text": "l'édi fice où les comtes d'Egmont et de Hornes avaient passé leur dernière nuit. Le sort de Viglius et de ses deux collègues fut moins tragique. Viglius avait recouvré sa liberté lorsque don Juan d'Autri che, après s'être accordé avec les états généraux, fit son entrée solennelle à Bruxelles. Le vieux conseiller de Char les Quint et de Philippe II montrait d'ailleurs peu de confiance dans le vain queur de Lépante et prédisait de nou veaux orages. Il ne les vit point, car il mourut à Bruxelles, le 8 mai 1577, sept jours après l'installation de don Juan. Le 14 mars précédent, Viglius, âgé de soixante et dix ans, avaitdicté un volumi neux testament dans lequel il exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand.",
+      "start_char": 39458,
+      "end_char": 40208,
+      "sentences": [
+        "in",
+        "in",
+        "Char les",
+        "Viglius",
+        "Le sort de Viglius et de ses deux collègues fut moins tragique.",
+        "Viglius avait recouvré sa liberté lorsque don Juan d'Autri che, après s'être accordé avec les états généraux, fit son entrée solennelle à Bruxelles.",
+        "Le vieux conseiller de Char les",
+        "Quint et de Philippe II montrait d'ailleurs peu de confiance dans le vain queur de Lépante et prédisait de nou veaux orages.",
+        "Il ne les vit point, car il mourut à Bruxelles, le 8 mai 1577, sept jours après l'installation de don Juan.",
+        "Le 14 mars précédent, Viglius, âgé de soixante et dix ans, avaitdicté un volumi neux testament dans lequel il exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand."
+      ],
+      "coherence_score": 0.7030455470085144,
+      "char_count": 750
+    },
+    {
+      "text": "exprimait formellement le vœu d'être inhumé dans l'église de Saint-Bavon, à Gand. Ce vœu fut accompli par ses exécuteurs testamen taires. Viglius trouva le repos éternel dans la crypte de la célèbre cathédrale. Il avait été constamment fidèle à sa devise : Vita mortalium vigilia. Peu d'hommes ont marqué leur vie par des veilles plus la borieuses. La liste des ouvrages ou élucubrations de Viglius remplit trois pages des Analectes de Hoynck Van Papendrecht, qui a, du reste, consacré un volume tout entier à cet homme eminent. Mais pour qui veut bien connaître Vi glius, mieux vaut lire sa correspondance que des ébauches souvent indigestes. Th. Juste. *AYTTA DE ZUICHEM (Bucho D'), docteur en théologie et licencié ès-lois, 30 595 AYTTA DE ZUIGHEM - AZEVED0-C0NT1NH0-Y -BERNAL ö!",
+      "start_char": 40127,
+      "end_char": 40909,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Ce",
+        "Viglius",
+        "Ce vœu fut accompli par ses exécuteurs testamen taires.",
+        "Viglius trouva le repos éternel dans la crypte de la célèbre cathédrale.",
+        "Il avait été constamment fidèle à sa devise : Vita mortalium vigilia.",
+        "Peu d'hommes ont marqué leur vie par des veilles plus la borieuses.",
+        "La liste des ouvrages ou élucubrations de Viglius remplit trois pages des Analectes de Hoynck Van Papendrecht, qui a, du reste, consacré un volume tout entier à cet homme eminent.",
+        "Mais pour qui veut bien connaître Vi glius, mieux vaut lire sa correspondance que des ébauches souvent indigestes.",
+        "Th.",
+        "Juste.",
+        "*AYTTA DE ZUICHEM (Bucho D'), docteur en théologie et licencié ès-lois, 30 595 AYTTA DE ZUIGHEM",
+        "- AZEVED0-C0NT1NH0-Y",
+        "Th."
+      ],
+      "coherence_score": 0.6768119931221008,
+      "char_count": 782
+    },
+    {
+      "text": "théologie et licencié ès-lois, 30 595 AYTTA DE ZUIGHEM - AZEVED0-C0NT1NH0-Y -BERNAL ö!)6 neveu de \"Viglius , fut successivement chanoine de la cathédrale de Térouanne, chanoine gradué et premier archidiacre de l'évêché d'Ypres, coadjuteur de son oncle et enfin prévôt effectif de Saint-Bavon, au mois d'octobre 1577. L'année précédente, il avait été député, par le clergé de Flandre, à l'assemblée des états généraux réunis à Bruxelles, et il ratifia, en cette qualité, la mémorable pacification de Gand. Longtemps il demeura fidèle à cet acte patriotique, car il tint le parti des états jusqu'en 1579. Envoyé alors au congrès de Cologne, il fit sa soumission et se réconcilia avec Philippe II. Dès ce moment, il ne cessa de donner des preuves d'un grand zèle catholique.",
+      "start_char": 40823,
+      "end_char": 41594,
+      "sentences": [
+        "id",
+        "in",
+        "in",
+        "Viglius",
+        "- AZEVED0-C0NT1NH0-Y",
+        "-BERNAL ö!)6 neveu de \"Viglius",
+        ", fut successivement chanoine de la cathédrale de Térouanne, chanoine gradué et premier archidiacre de l'évêché d'Ypres, coadjuteur de son oncle et enfin prévôt effectif de Saint-Bavon, au mois d'octobre 1577.",
+        "L'année précédente, il avait été député, par le clergé de Flandre, à l'assemblée des états généraux réunis à Bruxelles, et il ratifia, en cette qualité, la mémorable pacification de Gand.",
+        "Longtemps il demeura fidèle à cet acte patriotique, car il tint le parti des états jusqu'en 1579.",
+        "Envoyé alors au congrès de Cologne, il fit sa soumission et se réconcilia avec Philippe II.",
+        "Dès ce moment, il ne cessa de donner des preuves d'un grand zèle catholique."
+      ],
+      "coherence_score": 0.7040480375289917,
+      "char_count": 771
+    },
+    {
+      "text": "II. Dès ce moment, il ne cessa de donner des preuves d'un grand zèle catholique. En 15 83, Ernest de Bavière, prince-évêque de Liège,ayant été élu électeur deCologneen remplacement de l'archevêque Gebhard Truchsès, Bucho d'Aytta se montra l'inflexible adversaire du prélat excommunié et le combattit les armes à la main. Il défendit vaillamment le château de Kaiserwerth dont il avait été nommé gouverneur. Mort à Bois-le-Duc, le 30 octobre 1599, Bucho d'Aytta fut, comme Viglius, son oncle, enseveli dans la cathédrale de Saint-Bavon, à Gand. Th. juste.",
+      "start_char": 41514,
+      "end_char": 42068,
+      "sentences": [
+        "in",
+        "in",
+        "Aytta",
+        "Viglius",
+        "Th.",
+        "Dès ce moment, il ne cessa de donner des preuves d'un grand zèle catholique.",
+        "En 15 83, Ernest de Bavière, prince-évêque de Liège,ayant été élu électeur deCologneen remplacement de l'archevêque Gebhard Truchsès, Bucho d'Aytta se montra l'inflexible adversaire du prélat excommunié et le combattit les armes à la main.",
+        "Il défendit vaillamment le château de Kaiserwerth dont il avait été nommé gouverneur.",
+        "Mort à Bois-le-Duc, le 30 octobre 1599, Bucho d'Aytta",
+        "fut, comme Viglius, son oncle, enseveli dans la cathédrale de Saint-Bavon, à Gand.",
+        "Th.",
+        "juste."
+      ],
+      "coherence_score": 0.7169952392578125,
+      "char_count": 554
+    }
+  ]
+}

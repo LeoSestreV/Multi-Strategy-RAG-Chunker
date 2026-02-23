@@ -1,0 +1,27 @@
+{
+  "source_file": "AMELEN (Jean).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:30:52.372282",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AMELEN (Jean)ou AMELIUS, architecte qui vivait au XVe siècle. Voir APPELMANS.",
+      "start_char": 0,
+      "end_char": 77,
+      "sentences": [
+        "AMELEN (Jean)ou AMELIUS, architecte qui vivait au XVe siècle.",
+        "Voir",
+        "APPELMANS."
+      ],
+      "coherence_score": 0.8092471957206726,
+      "char_count": 77
+    }
+  ]
+}

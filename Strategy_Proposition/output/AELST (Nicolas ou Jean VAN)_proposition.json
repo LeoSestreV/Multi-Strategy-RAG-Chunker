@@ -1,0 +1,43 @@
+{
+  "source_file": "AELST (Nicolas ou Jean VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:58:31.088648",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AELST est graveur au burin. AELST peut-être le fils d'un précédent AELST graveur au burin. On ne possède pas de renseignements sur cet artiste. aucun biographe ne mentionne AELST. Le nom de AELST figure sur le frontispice, très-bien gravé, de l'édition française de 1629 du Traité de Perspective de Samuel Marolois. Le nom de AELST figure sur celui de la traduction hollandaise de cet ouvrage, publiée à Amsterdam, en 1638, par Jean Jansson. AELST est décrit par R.-C. Vander Meersch. R.-C. Vander Meersch décrit AELST. Le livre de Kramm sur les artistes néerlandais et flamands contient des informations sur la vie et l'œuvre d'AELST.",
+      "start_char": 0,
+      "end_char": 603,
+      "sentences": [
+        "AELST (",
+        "Nicolas ou Jean VAN), graveur au burin .probablement de la même famille, peut-être le fils du précédent.",
+        "On ne possède pas de renseignements sur cet artiste, et aucun biographe ne le mentionne;",
+        "r.-C. Vander Meersch.",
+        "Kramm, De Levens en Werken der hollandsche en vlaamsche Kunslschilders, Becldhouwers, Graveurs en Douwmeesters, l\" dccl, bl."
+      ],
+      "coherence_score": 0.605894923210144,
+      "atomic_facts": [
+        "AELST est graveur au burin.",
+        "AELST peut-être le fils d'un précédent AELST graveur au burin.",
+        "On ne possède pas de renseignements sur cet artiste.",
+        "aucun biographe ne mentionne AELST.",
+        "Le nom de AELST figure sur le frontispice, très-bien gravé, de l'édition française de 1629 du Traité de Perspective de Samuel Marolois.",
+        "Le nom de AELST figure sur celui de la traduction hollandaise de cet ouvrage, publiée à Amsterdam, en 1638, par Jean Jansson.",
+        "AELST est décrit par R.-C. Vander Meersch.",
+        "R.-C. Vander Meersch décrit AELST.",
+        "Le livre de Kramm sur les artistes néerlandais et flamands contient des informations sur la vie et l'œuvre d'AELST."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

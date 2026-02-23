@@ -1,0 +1,99 @@
+{
+  "source_file": "ARENBERGH (Franc╠ºois VAN).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:44:43.504930",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "ARENBERGH (François VAN) , poëte flamand, né à Louvain en 1811, fit de bonnes études et se destina à l'état ecclé siastique. Après avoir été sacré prêtre, il occupa successivement les places de pro fesseur et de directeur au collége de Gheel ; mais, miné par la maladie à la quelle il devait succomber, il se retira dans sa famille à Louvain, où il décéda le 5 octobre 1845. Il possédait à fond la langue flamande et composa des pièces de 439 ' ARENBERGH - ARNAL 440 poésie de grand mérite, tant sous le rapport de l'expression que sous celui des idées et du sentiment. Ses derniers morceaux sont la plupart ascétiques et contiennent des aspirations élevées vers Dieu et la sainte Vierge. D'autres sujets sont puisés dans l'histoire, tels que l'ode sur la défaite des Normands près de Louvain, en 893 (1) , l'éloge de l'Université (2) et la belle pièce sur la chute deNapoléon(3).",
+      "start_char": 0,
+      "end_char": 878,
+      "sentences": [
+        "ARENBERGH (François VAN)",
+        ", poëte flamand, né à Louvain en 1811, fit de bonnes études et se destina à l'état ecclé siastique.",
+        "Après avoir été sacré prêtre, il occupa successivement les places de pro fesseur et de directeur au collége de Gheel ;",
+        "mais, miné par la maladie à la quelle il devait succomber, il se retira dans sa famille à Louvain, où il décéda le 5 octobre 1845.",
+        "Il possédait à fond la langue flamande et composa des pièces de 439 ' ARENBERGH - ARNAL 440 poésie de grand mérite, tant sous le rapport de l'expression que sous celui des idées et du sentiment.",
+        "Ses derniers morceaux sont la plupart ascétiques et contiennent des aspirations élevées vers Dieu et la sainte Vierge.",
+        "D'autres sujets sont puisés dans l'histoire, tels que l'ode sur la défaite des Normands près de Louvain, en 893 (1)",
+        ", l'éloge de l'Université (2) et la belle pièce sur la chute deNapoléon(3)."
+      ],
+      "coherence_score": 0.6485722661018372,
+      "sentence_count": 8
+    },
+    {
+      "text": "Il laissa quelques bons sermons en manuscrit, que M. l'avocat Huygens de Louvain conserve avec soin. C'est par erreur que l'éditeur des poésies de François van Arenbergb, qui sortirent des presses de Van Linthout etO à Louvain, en 1861, y inséra la légende de sainte Dymphne, patronne de l'église de Gheel. Cette romance historique, qui fut couronnée par la Société littéraire d'Assenede, en 1838, est due à M. F.-J. Blieck , et parut déjà dans le premier volume de ses Mengelingen, publiés à Courtrai en 1839. Pb. Blommaert. ARGENTEAU (MERCY D'). Divers personnages ont porté ce nom. Voir MEECY D'ARGENTEAD.",
+      "start_char": 879,
+      "end_char": 1487,
+      "sentences": [
+        "Il laissa quelques bons sermons en manuscrit, que M. l'avocat Huygens de Louvain conserve avec soin.",
+        "C'est par erreur que l'éditeur des poésies de François van Arenbergb, qui sortirent des presses de Van Linthout etO à Louvain, en 1861, y inséra la légende de sainte Dymphne, patronne de l'église de Gheel.",
+        "Cette romance historique, qui fut couronnée par la Société littéraire d'Assenede, en 1838, est due à M. F.-J. Blieck , et parut déjà dans le premier volume de ses Mengelingen, publiés à Courtrai en 1839.",
+        "Pb.",
+        "Blommaert.",
+        "ARGENTEAU (MERCY D').",
+        "Divers personnages ont porté ce nom.",
+        "Voir MEECY D'ARGENTEAD."
+      ],
+      "coherence_score": 0.7288549542427063,
+      "sentence_count": 8
+    },
+    {
+      "text": "ARGENTEAU (Renaud D'), sire d'Argenteau et de Hermalle, dit le bon chevalier, vivait au XIVe siècle. Il se qualifiait prince deMontglion, sénéchal du duché de Limbourg. Les chroniques liégeoises de l'époque sont remplies du récit de ses exploits. En 1328, il se trouva à la tête d'une troupe d'Allemands pour le service d'Adolphe de la Marck, évêque de Liège, contre les Liégeois. La valeur qu'il déploya à la bataille dite du Thier de Nierbonne, lez-Hui, amena la défaite des Liégeois. Ceux-ci, à leur tour, assiégèrent le sire d'Argenteau dans son château, en 1347, et s'emparèrent de la forteresse, malgré la vigoureuse résistance des défenseurs et malgré les efforts du duc Jean III de Brabant, qui était allié du sire d'Argenteau. Le général Guillaume. Goclhnls, Dictionnaire généalogique.",
+      "start_char": 1488,
+      "end_char": 2282,
+      "sentences": [
+        "ARGENTEAU (Renaud D'), sire d'Argenteau et de Hermalle, dit le bon chevalier, vivait au XIVe siècle.",
+        "Il se qualifiait prince deMontglion, sénéchal du duché de Limbourg.",
+        "Les chroniques liégeoises de l'époque sont remplies du récit de ses exploits.",
+        "En 1328, il se trouva à la tête d'une troupe d'Allemands pour le service d'Adolphe de la Marck, évêque de Liège, contre les Liégeois.",
+        "La valeur qu'il déploya à la bataille dite du Thier de Nierbonne, lez-Hui, amena la défaite des Liégeois.",
+        "Ceux-ci, à leur tour, assiégèrent le sire d'Argenteau dans son château, en 1347, et s'emparèrent de la forteresse, malgré la vigoureuse résistance des défenseurs et malgré les efforts du duc Jean III de Brabant, qui était allié du sire d'Argenteau.",
+        "Le général Guillaume.",
+        "Goclhnls, Dictionnaire généalogique."
+      ],
+      "coherence_score": 0.7096489667892456,
+      "sentence_count": 8
+    },
+    {
+      "text": "ARGENTIL (Charles D'), compositeur de musique , vivait au XVIe siècle. Les (I) Voir page 229 du iliddclaer, I. III; 18i2- 1813. (2i Voir p. 20 des Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT; 18Si. Plusieursdétails biographiques manquent sur ce musicien, qui fut chanteur et compositeur de la chapelle pontificale dans la première moitié du xvie siècle.",
+      "start_char": 2283,
+      "end_char": 2652,
+      "sentences": [
+        "ARGENTIL",
+        "(Charles D'), compositeur de musique , vivait au XVIe siècle.",
+        "Les (I)",
+        "Voir page 229 du iliddclaer, I. III;",
+        "18i2- 1813.",
+        "(2i Voir p. 20 des Lcllervruchlen van licl Leuvcnscli Gcnootschap : TÏDEH VLVT;",
+        "18Si.",
+        "Plusieursdétails biographiques manquent sur ce musicien, qui fut chanteur et compositeur de la chapelle pontificale dans la première moitié du xvie siècle."
+      ],
+      "coherence_score": 0.555996835231781,
+      "sentence_count": 8
+    },
+    {
+      "text": "Contrairement à l'assertion de l'abbé Baini, <]ui, dans son ouvrage Memorie storicocritiche délia vita et délie opère di Giovanni Pierluigida Palestrina, vol. I, page 20, range d'Argentil parmi les musiciens flamands, M. Fétis le croit originaire de la Picardie, où il existe une famille de ce nom. Aucun document n'est venu jusqu'ici trancher la question entre les deux savants musicographes. Quelques motets de Charles d'Argentil ont été imprimés dans des recueils publiés en Italie, antérieurement à 1 5 5 0. Cliev. L. de Burbure.",
+      "start_char": 2653,
+      "end_char": 3186,
+      "sentences": [
+        "Contrairement à l'assertion de l'abbé Baini, <]ui, dans son ouvrage Memorie storicocritiche délia vita et délie opère di Giovanni Pierluigida Palestrina, vol.",
+        "I, page 20, range d'Argentil parmi les musiciens flamands, M. Fétis le croit originaire de la Picardie, où il existe une famille de ce nom.",
+        "Aucun document n'est venu jusqu'ici trancher la question entre les deux savants musicographes.",
+        "Quelques motets de Charles d'Argentil ont été imprimés dans des recueils publiés en Italie, antérieurement à 1 5 5 0.",
+        "Cliev.",
+        "L. de Burbure."
+      ],
+      "coherence_score": 0.645525336265564,
+      "sentence_count": 6
+    }
+  ]
+}

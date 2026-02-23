@@ -1,0 +1,47 @@
+{
+  "source_file": "BAERLE (Jean VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:58:38.746838",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "BAERLE (Jean VAN) est un écrivain ecclésiastique. BAERLE mourut en 1539. Voir BAERLE (Jean VAN) pour plus d'informations.",
+      "start_char": 0,
+      "end_char": 71,
+      "sentences": [
+        "BAERLE (Jean VAN), écrivain ecclé siastique,",
+        "né à Baerle, mort en 1539."
+      ],
+      "coherence_score": 0.5395554900169373,
+      "atomic_facts": [
+        "BAERLE (Jean VAN) est un écrivain ecclésiastique.",
+        "BAERLE mourut en 1539.",
+        "Voir BAERLE (Jean VAN) pour plus d'informations."
+      ],
+      "proposition_count": 3
+    },
+    {
+      "text": "BAERLE naquit à Baerle.",
+      "start_char": 0,
+      "end_char": 44,
+      "sentences": [
+        "BAERLE (Jean VAN), écrivain ecclé siastique,"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAERLE naquit à Baerle."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

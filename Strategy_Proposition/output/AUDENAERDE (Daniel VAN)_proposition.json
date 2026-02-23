@@ -1,0 +1,324 @@
+{
+  "source_file": "AUDENAERDE (Daniel VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:09:36.328995",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 13,
+  "chunks": [
+    {
+      "text": "AUDENAERDE, AUDENAERDE est né à Hamme, près de Termonde, en 1615. AUDENAERDE est mort à Anvers en 1678. AUDENAERDE entra fort jeune dans l'ordre des Carmes déchaussés. AUDENAERDE prit le surnom de Daniel à Firgine Maria sous lequel il est plus particulièrement connu. AUDENAERDE se signala par ses vertus. AUDENAERDE se signala par sa science. AUDENAERDE était dévoué charitable à toute épreuve. Dans une maladie contagieuse qui sévissait à Anvers en 1G78, AUDENAERDE devint victime. AUDENAERDE a laissé un grand nombre d'écrits. La plupart des écrits d'AUDENAERDE sont en flamand.",
+      "start_char": 0,
+      "end_char": 734,
+      "sentences": [
+        "AUDENAERDE (Daniel VAN), écrivain ecclésiastique, né à Hamme, près de Termonde, en 1615, mort à Anvers en 1678.Il entra fort jeune dans l'ordre des Carmes déchaussés et y prit le surnpm de Daniel à Firgine Maria, sous lequel il est plus particulièrement connu.",
+        "Il se signala par ses vertus, sa science et un dévouement charitable à toute épreuve, dont il devint victime dans une maladie contagieuse qui sévissait à Anvers en 1G78.",
+        "Il a laissé un grand nombre d'é- crits la plupart en flamand : la Bibliotheca carmelitana, t. I, pp. 376-579, en énumère quinze traitant de sujets ascétiques ou de la vie de personnages religieux distingués.",
+        "Les auteurs ecclésiastiques les plusrecommandables louent ses qualités eminentes et son savoir."
+      ],
+      "coherence_score": 0.6485382318496704,
+      "atomic_facts": [
+        "AUDENAERDE, AUDENAERDE est né à Hamme, près de Termonde, en 1615.",
+        "AUDENAERDE est mort à Anvers en 1678.",
+        "AUDENAERDE entra fort jeune dans l'ordre des Carmes déchaussés.",
+        "AUDENAERDE prit le surnom de Daniel à Firgine Maria sous lequel il est plus particulièrement connu.",
+        "AUDENAERDE se signala par ses vertus.",
+        "AUDENAERDE se signala par sa science.",
+        "AUDENAERDE était dévoué charitable à toute épreuve.",
+        "Dans une maladie contagieuse qui sévissait à Anvers en 1G78, AUDENAERDE devint victime.",
+        "AUDENAERDE a laissé un grand nombre d'écrits.",
+        "La plupart des écrits d'AUDENAERDE sont en flamand."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans la Bibliotheca carmelitana, t. I, pp. 376-579, quinze traités d'AUDENAERDE traitant de sujets ascétiques ou de la vie de personnages religieux distingués sont enumérés. Les auteurs ecclésiastiques les plus recommandables louent les qualités eminentes et le savoir d'AUDENAERDE. AUDENAERDE OU THOMAS A VIRGINE est prédicateur et écrivain ecclésiastique. AUDENAERDE est mort à Geldre. Le 22 février 1668 est la date de la mort d'AUDENAERDE. AUDENAERDE entra très-jeune dans l'ordre des Carmes déchaussés, où il se distingua surtout par un talent remarquable de prédication. On lui doit deux ouvrages ascétiques intitulés : lo Concordia Evangelica Christi. AUDENAERDE publia Antvcrpiœ en 1673. Antvcrpiœ est publié en in-4o. AUDENAERDE est de Type Gratiarum B.-V. Mariœ.",
+      "start_char": 639,
+      "end_char": 1112,
+      "sentences": [
+        "Les auteurs ecclésiastiques les plusrecommandables louent ses qualités eminentes et son savoir.",
+        "B°«",
+        "JcSaint",
+        "Il entra très-jeune dans l'ordre des Carmes déchaussés, où il se distingua surtout par un talent remarquable de prédication.",
+        "On lui doit deux ouvrages ascétiques intitulés : lo Concordia Evangelica Christi.",
+        "Antvcrpiœ, 1673;",
+        "in-4o",
+        "2°"
+      ],
+      "coherence_score": 0.5647392868995667,
+      "atomic_facts": [
+        "Dans la Bibliotheca carmelitana, t. I, pp. 376-579, quinze traités d'AUDENAERDE traitant de sujets ascétiques ou de la vie de personnages religieux distingués sont enumérés.",
+        "Les auteurs ecclésiastiques les plus recommandables louent les qualités eminentes et le savoir d'AUDENAERDE.",
+        "AUDENAERDE OU THOMAS A VIRGINE est prédicateur et écrivain ecclésiastique.",
+        "AUDENAERDE est mort à Geldre.",
+        "Le 22 février 1668 est la date de la mort d'AUDENAERDE.",
+        "AUDENAERDE entra très-jeune dans l'ordre des Carmes déchaussés, où il se distingua surtout par un talent remarquable de prédication.",
+        "On lui doit deux ouvrages ascétiques intitulés : lo Concordia Evangelica Christi.",
+        "AUDENAERDE publia Antvcrpiœ en 1673.",
+        "Antvcrpiœ est publié en in-4o.",
+        "AUDENAERDE est de Type Gratiarum B.-V. Mariœ."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE est né à Audenaerde. Coloniœ est Typus Gratiarum B.-V. Mariœ. 1687; est à Coloniœ, -Agrippinœ. AUDENAERDE est à Paris. AUDENAERDE est de Saint-Génois. La bibliothèque d'AUDENAERDE est Carmelilana. AUDENAERDE, p. 832. AUDOMARE AUDENAERDE, évêque de Tournay en 812. Voir AUDENAERDE VANDELMAIRE. AUDOMARUS A SANCTO BERTIO AUDENAERDE, écrivain ecclésiastique, né à Ostende au XVIIe siècle.",
+      "start_char": 735,
+      "end_char": 1372,
+      "sentences": [
+        "B°«",
+        "Typus Gratiarum B.-V. Mariœ.",
+        "-Agrippinœ, 1687;",
+        "in-8<>. H«",
+        "\" de Saint-Génois.",
+        "liibliolheca",
+        "Il, p. 832.",
+        "AUDOMARE, évêque de Tournay en 812.",
+        "Voir VANDELMAIRE.",
+        "AUDOMARUS A SANCTO BERTIO, écrivain ecclésiastique, né à Ostende au XVIIe siècle."
+      ],
+      "coherence_score": 0.6064742803573608,
+      "atomic_facts": [
+        "AUDENAERDE est né à Audenaerde.",
+        "Coloniœ est Typus Gratiarum B.-V. Mariœ.",
+        "1687; est à Coloniœ, -Agrippinœ.",
+        "AUDENAERDE est à Paris.",
+        "AUDENAERDE est de Saint-Génois.",
+        "La bibliothèque d'AUDENAERDE est Carmelilana.",
+        "AUDENAERDE, p. 832.",
+        "AUDOMARE AUDENAERDE, évêque de Tournay en 812.",
+        "Voir AUDENAERDE VANDELMAIRE.",
+        "AUDOMARUS A SANCTO BERTIO AUDENAERDE, écrivain ecclésiastique, né à Ostende au XVIIe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "-Agrippinœ est en 1687. AUFFAY JEAN D' OU DAUFFAY est maître des requêtes au grand conseil de la duchesse Marie de Bourgogne. Ce conseil est fixé à Malines par Charles le Téméraire en l'an 1473. Charles le Téméraire rend ce conseil ambulant par sa fille. À partir de l'année 1477, ce conseil doit se réunir dans la ville où siégeait la duchesse. AUDENAERDE est Jean Oft'uys qui figure parmi les huit commissaires choisis par le gouvernement ducal pour juger, conjointement avec les autorités de la commune de Gand, messires d'Hugonet, d'Himbercourt (voir ces noms) et le protonotaire de Clugny, paraît n'être autre que Jean d'Auffay. La précieuse cédule du 28 mars 1476, qui contient ce nom, ne lui donne point la qualité de monseigneur et ne le range point au nombre des chevaliers. Un pareil choix indique que d'Auffay n'était pas mal en cour, et qu'il n'inspirait cependant aucune défiance aux partisans des privilèges populaires et de la nationalité flamande. Aux importantes négociations dont il fut chargé dans la suite, on voit qu'il sut mériter par sa science juridique et son fidèle dévouement la confiance dont l'a- vaient honoré ses maîtres. AUDENAERDE est mentionné parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI.",
+      "start_char": 1142,
+      "end_char": 2701,
+      "sentences": [
+        "Coloniœ",
+        "* AUFFAY (Jean D') OU DAUFFAY, né à Béthune, fut maître des requêtes au grand conseil de la duchesse Marie de Bourgogne.",
+        "Ce conseil, fixé à Malines par Charles le Téméraire (1473), avait été rendu ambulant par sa fille.",
+        "A dater de 1477, il devait se réunir dans la ville où siégeait la duchesse.",
+        "Le Jean Oft'uys qui figure parmi les huit commissaires choisis par le gouvernement ducalpour juger, conjointement avec les autorités de la commune de Gand, messires d'Hugonet, d'Himbercourt (voir ces noms) et le protonotaire de Clugny, paraît n'être autre que Jean d'Auffay.",
+        "La précieuse cédule du 28 mars 1476, qui contient ce nom, ne lui donne point la qualité de monseigneur et ne le range point au nombre des chevaliers.",
+        "Un pareil choix indique que d'Auffay n'était pas mal en cour, et qu'il n'inspirait cependant aucune défiance aux partisans des privilèges populaires et de la nationalité flamande.",
+        "Aux importantes négociations dont il fut chargé dans la suite, on voit qu'il sut mériter par sa science juridique et son fidèle dévouement la confiance dont l'a- vaient honoré ses maîtres.",
+        "L'histoire le mentionne parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI, vet qui entamèrent aussitôt des négociations laborieuses en vue d'une paix définitive."
+      ],
+      "coherence_score": 0.7038853764533997,
+      "atomic_facts": [
+        "-Agrippinœ est en 1687.",
+        "AUFFAY JEAN D' OU DAUFFAY est maître des requêtes au grand conseil de la duchesse Marie de Bourgogne.",
+        "Ce conseil est fixé à Malines par Charles le Téméraire en l'an 1473.",
+        "Charles le Téméraire rend ce conseil ambulant par sa fille.",
+        "À partir de l'année 1477, ce conseil doit se réunir dans la ville où siégeait la duchesse.",
+        "AUDENAERDE est Jean Oft'uys qui figure parmi les huit commissaires choisis par le gouvernement ducal pour juger, conjointement avec les autorités de la commune de Gand, messires d'Hugonet, d'Himbercourt (voir ces noms) et le protonotaire de Clugny, paraît n'être autre que Jean d'Auffay.",
+        "La précieuse cédule du 28 mars 1476, qui contient ce nom, ne lui donne point la qualité de monseigneur et ne le range point au nombre des chevaliers.",
+        "Un pareil choix indique que d'Auffay n'était pas mal en cour, et qu'il n'inspirait cependant aucune défiance aux partisans des privilèges populaires et de la nationalité flamande.",
+        "Aux importantes négociations dont il fut chargé dans la suite, on voit qu'il sut mériter par sa science juridique et son fidèle dévouement la confiance dont l'a- vaient honoré ses maîtres.",
+        "AUDENAERDE est mentionné parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE voit DE SMET. AUFFAY JEAN D' OU DAUFFAY, AUDENAERDE est né à Béthune. AUDENAERDE entama aussitôt des négociations laborieuses en vue d'une paix définitive. C'est sans doute à cette époque que AUDENAERDE composa le mémoire assez volumineux qui nous est resté de lui. AUDENAERDE écrivit ce mémoire pour soutenir les droits de Marie de Bourgogne et de son époux Maximilien aux duchez de Bourgongne, 'comtez d'Artois, Bourgongne, Boulo- 'gne, Gruisnes, villes et chatellenies de u Lille, Douay et Orchies avec les appar- 'tenances, etc. Louis XI jugea le plaidoyer digne d'une réplique. AUDENAERDE est chargé par Louis XI du procureur général, Jean de Saint- Romain. Le manuscrit original de AUDENAERDE repose à la Bibliothèque impériale de Paris. AUDENAERDE voit dans une miniature allégorique Marie de Bourgogne défendant sa cause devant son implacable adversaire. Lille voit réponse pas point été publiée, tandis que l'écrit justificatif de Jean d'Auffay figure dans le Codex juris gentium diplomaticns édité par Leibnitz en 1693; mais l'illustre éditeur enlève l'œuvre à son véritable auteur pour l'attribuer au chancelier de Bourgogne.",
+      "start_char": 1373,
+      "end_char": 3737,
+      "sentences": [
+        "Voir DE SMET.",
+        "* AUFFAY (Jean D') OU DAUFFAY, né à Béthune, fut maître des requêtes au grand conseil de la duchesse Marie de Bourgogne.",
+        "L'histoire le mentionne parmi les hauts mandataires qui signèrent, le 27 août 1480, une trêve entre le duc Maximilien et le roi Louis XI, vet qui entamèrent aussitôt des négociations laborieuses en vue d'une paix définitive.",
+        "C'est sans doute à cette époque que Jean d'Auffay composa le mémoire assezvolumineuxqui nous est resté de lui, pour soutenir les droits de Marie de Bourgogne et de son époux Maximilien » aux duchez de Bourgongne , « comtez d'Artois, Bourgongne, Boulo- « gne, Gruisnes, villes et chatellenies de u Lille, Douay et Orchies avec lesappar- « tenances, etc. » Jean d'Auffay avait été spécialement choisi pour écrire cette justification.",
+        "Louis XI jugea le plaidoyer digne d'une réplique, et il en chargea sou procureur général, Jean de Saint- Romain.",
+        "Le manuscrit original de Jean d'Auffay repose à la Bibliothèque impériale de Paris.",
+        "On y voit, dans une miniature allégorique, Marie de Bourgogne défendant sa cause devant son implacable adversaire.",
+        "La réponse se trouve à Lille : elle n'a point été publiée, tandis que l'écrit justificatif de Jean d'Auffay figure dans le Codex juris gentium diplomaticns, édité par Leibnitz en 1693; mais l'illustre éditeur enlève l'œuvre à son véritable auteur pour l'attribuer au chancelier de Bourgogne."
+      ],
+      "coherence_score": 0.6984513998031616,
+      "atomic_facts": [
+        "AUDENAERDE voit DE SMET.",
+        "AUFFAY JEAN D' OU DAUFFAY, AUDENAERDE est né à Béthune.",
+        "AUDENAERDE entama aussitôt des négociations laborieuses en vue d'une paix définitive.",
+        "C'est sans doute à cette époque que AUDENAERDE composa le mémoire assez volumineux qui nous est resté de lui.",
+        "AUDENAERDE écrivit ce mémoire pour soutenir les droits de Marie de Bourgogne et de son époux Maximilien aux duchez de Bourgongne, 'comtez d'Artois, Bourgongne, Boulo- 'gne, Gruisnes, villes et chatellenies de u Lille, Douay et Orchies avec les appar- 'tenances, etc.",
+        "Louis XI jugea le plaidoyer digne d'une réplique.",
+        "AUDENAERDE est chargé par Louis XI du procureur général, Jean de Saint- Romain.",
+        "Le manuscrit original de AUDENAERDE repose à la Bibliothèque impériale de Paris.",
+        "AUDENAERDE voit dans une miniature allégorique Marie de Bourgogne défendant sa cause devant son implacable adversaire.",
+        "Lille voit réponse pas point été publiée, tandis que l'écrit justificatif de Jean d'Auffay figure dans le Codex juris gentium diplomaticns édité par Leibnitz en 1693; mais l'illustre éditeur enlève l'œuvre à son véritable auteur pour l'attribuer au chancelier de Bourgogne."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE prend aussi avec le texte certaines libertés que pennettrait plus la critique allemande contemporaine, si545 AUDENAERDE est scrupuleuse en son exactitude. AUDENAERDE a une exactitude scrupuleuse. Il y a de nombreux manuscrits du mémoire de d'Auffay. Des manuscrits du mémoire de d'Auffay sont fort nombreux. On trouve un manuscrit à la Haye. Un manuscrit est trouvé à la Haye. On trouve un manuscrit à Lille. Un manuscrit est trouvé à Lille. On trouve un manuscrit à Amiens.",
+      "start_char": 3738,
+      "end_char": 4062,
+      "sentences": [
+        "Il prend aussi avec le texte certaineslibertésquenesepennettraitplus la critique allemande contemporaine, si545",
+        "546 scrupuleuse en son exactitude.",
+        "Les manuscrits du mémoire de d'Auffay sont fort nombreux.",
+        "On en trouve un à la Haye, un à Lille, un à Amiens, deux à Arras, dont l'un est une copie de l'époque ;"
+      ],
+      "coherence_score": 0.6206437945365906,
+      "atomic_facts": [
+        "AUDENAERDE prend aussi avec le texte certaines libertés que pennettrait plus la critique allemande contemporaine, si545",
+        "AUDENAERDE est scrupuleuse en son exactitude.",
+        "AUDENAERDE a une exactitude scrupuleuse.",
+        "Il y a de nombreux manuscrits du mémoire de d'Auffay.",
+        "Des manuscrits du mémoire de d'Auffay sont fort nombreux.",
+        "On trouve un manuscrit à la Haye.",
+        "Un manuscrit est trouvé à la Haye.",
+        "On trouve un manuscrit à Lille.",
+        "Un manuscrit est trouvé à Lille.",
+        "On trouve un manuscrit à Amiens."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE est AUSSAY. Un manuscrit est trouvé à Amiens. Deux manuscrits sont trouvés à Arras. Il y a deux manuscrits trouvés à Arras. L'un des manuscrits à Arras est une copie de l'époque. AUDENAERDE requiers que se je » dis rien ou reprens aucuns points trop • aigrement (au jugement des gens du » roy) ou trop laschement (au jugement • du Conseil de mesdits sr et dame), qu'il » me soit pardonné AUDENAERDE, nageant entre « deux, j'ai labouré et se je n'y ai sceu » parvenir, c'est mon ignorance, etc. II fait lui-même ensuite l'analyse de son travail, divisé en deux parties principales. En la première, dit-il, je dédui-» ray le droit universel possessoire à ma « très-redoubtée dame (lors damoiselle) « escheu par le trespas de feu monsgr » le duc Charles, son père, que Dieu ab-» soille. En la seconde partie, qui sera la » plus grande et contiendra autant de » parcelles (paroles, imprime Leibnitz) » que de pays dont poeult estre question, AUDENAERDE je monstreray particulièrement le droit » que madite dame en seigneurie et pro- « priétéa en chascun desdits pays, villes, « terres et sgries : respondant aux ob- » jections que font au contraire les gens « du Roy. On voit que d'Auffay fut l'un des champions de notre nationalité, au milieu des IUOGR. HAT. AUDENAERDE courait au XVe siècle des grands périls que faisait le roi de France.",
+      "start_char": 3859,
+      "end_char": 6079,
+      "sentences": [
+        "AUSSAY",
+        "On en trouve un à la Haye, un à Lille, un à Amiens, deux à Arras, dont l'un est une copie de l'époque ;",
+        "et requiers que se je » dis rien ou reprens aucuns points trop • aigrement (au jugement des gens du » roy) ou trop laschement (au jugement • du Conseil de mesdits sr et dame), qu'il » me soit pardonné",
+        "Car, nageant entre « deux, j'ai labouré et se je n'y ai sceu » parvenir, c'est mon ignorance, etc. » II fait lui-même ensuite l'analyse de son travail, divisé en deux parties principales. » En la première, dit-il, je dédui- » ray le droit universel possessoire à ma « très-redoubtée dame (lors damoiselle) « escheu par le trespas de feu monsgr » le duc Charles, son père, que Dieu ab- » soille.",
+        "En la seconde partie, qui sera la » plus grande et contiendra autant de » parcelles (paroles, imprime Leibnitz) » que de pays dont poeult estre question, » je monstreray particulièrement le droit » que madite dame en seigneurie et pro- « priétéa en chascun desdits pays, villes, « terres et sgries : respondant aux ob- » jections que font au contraire les gens « du Roy. »",
+        "On voit que d'Auffay fut l'un des champions de notre nationalité, au milieu des IUOGR. HAT.",
+        "— T. I.grands périls que lui faisait courir, au XVe siècle, l'ambition du roi de France."
+      ],
+      "coherence_score": 0.7187579274177551,
+      "atomic_facts": [
+        "AUDENAERDE est AUSSAY.",
+        "Un manuscrit est trouvé à Amiens.",
+        "Deux manuscrits sont trouvés à Arras.",
+        "Il y a deux manuscrits trouvés à Arras.",
+        "L'un des manuscrits à Arras est une copie de l'époque.",
+        "AUDENAERDE requiers que se je » dis rien ou reprens aucuns points trop • aigrement (au jugement des gens du » roy) ou trop laschement (au jugement • du Conseil de mesdits sr et dame), qu'il » me soit pardonné",
+        "AUDENAERDE, nageant entre « deux, j'ai labouré et se je n'y ai sceu » parvenir, c'est mon ignorance, etc. II fait lui-même ensuite l'analyse de son travail, divisé en deux parties principales. En la première, dit-il, je dédui-» ray le droit universel possessoire à ma « très-redoubtée dame (lors damoiselle) « escheu par le trespas de feu monsgr » le duc Charles, son père, que Dieu ab-» soille.",
+        "En la seconde partie, qui sera la » plus grande et contiendra autant de » parcelles (paroles, imprime Leibnitz) » que de pays dont poeult estre question, AUDENAERDE je monstreray particulièrement le droit » que madite dame en seigneurie et pro- « priétéa en chascun desdits pays, villes, « terres et sgries : respondant aux ob- » jections que font au contraire les gens « du Roy.",
+        "On voit que d'Auffay fut l'un des champions de notre nationalité, au milieu des IUOGR. HAT.",
+        "AUDENAERDE courait au XVe siècle des grands périls que faisait le roi de France."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE était indifférent aux Belges du xixe siècle. F. uenneben ne saurait être indifférent aux Belges du xixe siècle, AUDENAERDE. AUDENAERDE est de ce titre. J. de Saint-Génois procès contre Hugonet et Himbercourt Bulletins de VAcadémie de Belgique année 1859 AUDENAERDE. AUDENAERDE est décrit dans 'Kervyn, Histoire de Flandre.' La vie d'AUDENAERDE est discutée dans les Bulletins de la Commission royale d'histoire, t. VII, p. 9. Des informations sur AUDENAERDE peuvent être trouvées dans le Catalugue des manuscrits de la Bibliothèque de Tournai. AUDENAERDE est mentionné dans les Manuscrits de la Bibliothèque de Gand (n\" 37 du catalogue). AUDENAERDE est dans Leibnitz, Codex diplomaticus, 2° partie.",
+      "start_char": 5991,
+      "end_char": 6525,
+      "sentences": [
+        "— T. I.grands périls que lui faisait courir, au XVe siècle, l'ambition du roi de France.",
+        "A ce titre, il ne saurait être indifférent aux Belges du xixe siècle, F. uenneben.",
+        "J. de Saint-Génois, Procès contre Hugonet et Himbercourt (",
+        "Kervyn, Histoire de Flandre.",
+        "Bulletins de la Commission royale d'histoire, t. VII, p. 9.",
+        "Catalugue des manuscrits de la Bibliothèque de Tournai.",
+        "— Manuscrits de la Bibliothèque de Gand (n\" 37 du catalogue).",
+        "Leibnitz, Codex diplomaticus, 2° partie."
+      ],
+      "coherence_score": 0.6972985863685608,
+      "atomic_facts": [
+        "AUDENAERDE était indifférent aux Belges du xixe siècle.",
+        "F. uenneben ne saurait être indifférent aux Belges du xixe siècle, AUDENAERDE.",
+        "AUDENAERDE est de ce titre.",
+        "J. de Saint-Génois procès contre Hugonet et Himbercourt",
+        "Bulletins de VAcadémie de Belgique année 1859 AUDENAERDE.",
+        "AUDENAERDE est décrit dans 'Kervyn, Histoire de Flandre.'",
+        "La vie d'AUDENAERDE est discutée dans les Bulletins de la Commission royale d'histoire, t. VII, p. 9.",
+        "Des informations sur AUDENAERDE peuvent être trouvées dans le Catalugue des manuscrits de la Bibliothèque de Tournai.",
+        "AUDENAERDE est mentionné dans les Manuscrits de la Bibliothèque de Gand (n\" 37 du catalogue).",
+        "AUDENAERDE est dans Leibnitz, Codex diplomaticus, 2° partie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AUDENAERDE, évêque d'Utrecht, vit au Xe siècle et décéda en 1008. Pour plus d'informations sur ANSFRIDE, voir AUDRAERDE. AUDENAERDE est le cinquième évêque de Tournai et vivait au VIe siècle. AUDENAERDE rassembla sous sa crosse les deux diocèses de Noyon et de Tournai. AUDENAERDE mourut vers 563. AUDENAERDE fut élu par le chapitre de Noyon, au préjudice de celui de Tournai. AUDENAERDE fixa sa résidence à Noyon. Des mécontentements surgirent de là. Ces mécontentements ne cessèrent que lorsque les Tournaisiens obtinrent qu'on leur rendît leur évêque particulier. AUDENAERDE est F. nennebert.",
+      "start_char": 6526,
+      "end_char": 7029,
+      "sentences": [
+        "AUFROI, évêque d'Utrecht, décédé en 1008.",
+        "Voir ANSFRIDE.",
+        "AUGUSTIN, cinquième évêque de Tournai, vivait au VIe siècle.",
+        "Saint Médard avait réuni sous sa crosse les deux diocèses de Noyon et de Tournai.",
+        "A sa mort, vers 563, Augustin fut élu par le chapitre de Noyon, au préjudice de celui de Tournai, et il fixa sa résidence à Noyon.",
+        "De là des mécontentements, qui ne cessèrent que lorsque les Tournaisiens eurent obtenu qu'on leur rendît leur évêque particulier.",
+        "F. nennebert."
+      ],
+      "coherence_score": 0.6631916761398315,
+      "atomic_facts": [
+        "AUDENAERDE, évêque d'Utrecht, vit au Xe siècle et décéda en 1008.",
+        "Pour plus d'informations sur ANSFRIDE, voir AUDRAERDE.",
+        "AUDENAERDE est le cinquième évêque de Tournai et vivait au VIe siècle.",
+        "AUDENAERDE rassembla sous sa crosse les deux diocèses de Noyon et de Tournai.",
+        "AUDENAERDE mourut vers 563.",
+        "AUDENAERDE fut élu par le chapitre de Noyon, au préjudice de celui de Tournai.",
+        "AUDENAERDE fixa sa résidence à Noyon.",
+        "Des mécontentements surgirent de là.",
+        "Ces mécontentements ne cessèrent que lorsque les Tournaisiens obtinrent qu'on leur rendît leur évêque particulier.",
+        "AUDENAERDE est F. nennebert."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ils attendirent six siècles.",
+      "start_char": 6987,
+      "end_char": 7015,
+      "sentences": [
+        "Ils attendirent six siècles."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Ils attendirent six siècles."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AUDENAERDE est AUGUSTIN.",
+      "start_char": 7030,
+      "end_char": 7039,
+      "sentences": [
+        "AUGUSTIN."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUDENAERDE est AUGUSTIN."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AUDENAERDE de SAINT-GOMAR est poëte flamand, né à Termonde en 1656, mort en 1703.",
+      "start_char": 7040,
+      "end_char": 7107,
+      "sentences": [
+        "DE SAINT-GOMAR, poëte flamand, né à Termonde en 1656, mort en 1703."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AUDENAERDE de SAINT-GOMAR est poëte flamand, né à Termonde en 1656, mort en 1703."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Voir VERMEIREN pour AUDENAERDE.",
+      "start_char": 7108,
+      "end_char": 7123,
+      "sentences": [
+        "Voir VERMEIREN."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Voir VERMEIREN pour AUDENAERDE."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

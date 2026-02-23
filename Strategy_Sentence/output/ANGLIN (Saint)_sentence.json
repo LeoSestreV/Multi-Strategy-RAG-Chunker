@@ -1,0 +1,118 @@
+{
+  "source_file": "ANGLIN (Saint).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:36:59.339355",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "text": "ANGLIN (Saint), onzième abbé de Stavelot, décédé en 746. Les manuscrits de l'abbaye de Stavelot nous disent que, selon le cartulaire abbatial, Anglin eut un règne de 44 ans , le plus long certainement de tous les princes-abbés; que, selon le manuscrit du moine de Saint- Laurent à Liège, son règne dura 22 ans; qu'il fut le conseil de Plectrude, femme de Pépin ; qu'il construisit dan? les propriétés de Plectrude, à Xhignesse, l'église299 ANGLIN — ANNEESSENS 300 de Saint-Pierre, dans laquelle repose son fils, le bienheureux Sylvain, et qu'Anglin y fut lui-même enterré. Saint Anglin rétablit la discipline et forma de nombreux disciples entre autres saint Agilolfe.",
+      "start_char": 0,
+      "end_char": 668,
+      "sentences": [
+        "ANGLIN (Saint), onzième abbé de Stavelot, décédé en 746.",
+        "Les manuscrits de l'abbaye de Stavelot nous disent que, selon le cartulaire abbatial, Anglin eut un règne de 44 ans , le plus long certainement de tous les princes-abbés;",
+        "que, selon le manuscrit du moine de Saint- Laurent à Liège, son règne dura 22 ans;",
+        "qu'il fut le conseil de Plectrude, femme de Pépin ;",
+        "qu'il construisit dan?",
+        "les propriétés de Plectrude, à Xhignesse, l'église299 ANGLIN —",
+        "ANNEESSENS 300 de Saint-Pierre, dans laquelle repose son fils, le bienheureux Sylvain, et qu'Anglin y fut lui-même enterré.",
+        "Saint Anglin rétablit la discipline et forma de nombreux disciples entre autres saint Agilolfe."
+      ],
+      "coherence_score": 0.6741099953651428,
+      "sentence_count": 8
+    },
+    {
+      "text": "(Voir ce nom. ) On possède deux diplômes accordes à Anglin, dans les années 746 ou 747, par Chilperic III, roi d'Austrasie. Ce prince, surnommé le Stupide, avoue lui-même, dans ces documents, qu'il a été élevé sur le trône par les fils de Charles Martel, qui, plus tard, après lui avoir rasé la tête, l'enfermèrent dans un couvent. Ces diplômes confirment les immunités de Malmédy et de Slavelot. Le second a surtout une grande valeur historique, parce qu'il est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères. On y trouve les sept assesseurs, dont quatre évêques, un abbé et un comte. En outre ces diplômes fournissent la preuve que, dès l'origine des deux maisons monastiques, les abbés de Stavelot eurent des droits régaliens et qu'ils ont été considérés dès le principe sous le double aspect de chefs ecclésiastiques et de vassaux de l'Empire. A. de Noue.",
+      "start_char": 669,
+      "end_char": 1646,
+      "sentences": [
+        "(Voir ce nom.",
+        ") On possède deux diplômes accordes à Anglin, dans les années 746 ou 747, par Chilperic III, roi d'Austrasie.",
+        "Ce prince, surnommé le Stupide, avoue lui-même, dans ces documents, qu'il a été élevé sur le trône par les fils de Charles Martel, qui, plus tard, après lui avoir rasé la tête, l'enfermèrent dans un couvent.",
+        "Ces diplômes confirment les immunités de Malmédy et de Slavelot.",
+        "Le second a surtout une grande valeur historique, parce qu'il est une espèce de jugement prononcé par Carloman, en sa qualité de maire du palais, aux plaids de Dunaville, pour la restitution de Lethernau (Lierneux) à ces monastères.",
+        "On y trouve les sept assesseurs, dont quatre évêques, un abbé et un comte.",
+        "En outre ces diplômes fournissent la preuve que, dès l'origine des deux maisons monastiques, les abbés de Stavelot eurent des droits régaliens et qu'ils ont été considérés dès le principe sous le double aspect de chefs ecclésiastiques et de vassaux de l'Empire.",
+        "A. de Noue."
+      ],
+      "coherence_score": 0.6771089434623718,
+      "sentence_count": 8
+    },
+    {
+      "text": "ANICIUS, médecin, soixante ans après Jésus-Christ. Ce personnage, que nous accueillons sous toute réserve, est le premier médecin belge connu; il était natif de Tongres ou du pays des Tongrois. Fils de parents libres et attaché, en qualité de médecin, à la première cohorte tongroise, comme le prouve l'inscription que nous donnons ci-dessous, il paraît avoir passé avec Agricola dans la Grande-Bretagne et y être mort en l'an 85, à l'âge de vingt-cinq ans. Une inscription latine qu'on a trouvée dans le Northumberland, près de la muraille de Sévère, résume ces détails; la voici : »HIC1O — IKGF.MIO — MtDlCO. — ORD.",
+      "start_char": 1647,
+      "end_char": 2264,
+      "sentences": [
+        "ANICIUS, médecin, soixante ans après Jésus-Christ.",
+        "Ce personnage, que nous accueillons sous toute réserve, est le premier médecin belge connu;",
+        "il était natif de Tongres ou du pays des Tongrois.",
+        "Fils de parents libres et attaché, en qualité de médecin, à la première cohorte tongroise, comme le prouve l'inscription que nous donnons ci-dessous, il paraît avoir passé avec Agricola dans la Grande-Bretagne et y être mort en l'an 85, à l'âge de vingt-cinq ans.",
+        "Une inscription latine qu'on a trouvée dans le Northumberland, près de la muraille de Sévère, résume ces détails;",
+        "la voici : »HIC1O —",
+        "IKGF.MIO — MtDlCO.",
+        "— ORD."
+      ],
+      "coherence_score": 0.7317694425582886,
+      "sentence_count": 8
+    },
+    {
+      "text": "COH. TUNGR.— VIX ANS. XXV. Bnn de Snint Genois Journal de l'instruction publique, 1845, p. 72. ANIEN, abbé d'Oudenbourg, chroniqueur, né à Cassel (ancienne Flandre),décédé en 1462. Voir COUSSERE",
+      "start_char": 2265,
+      "end_char": 2465,
+      "sentences": [
+        "COH.",
+        "TUNGR.— VIX ANS.",
+        "XXV.",
+        "Bnn de Snint",
+        "Genois",
+        "Journal de l'instruction publique, 1845, p. 72.",
+        "ANIEN, abbé d'Oudenbourg, chroniqueur, né à Cassel (ancienne Flandre),décédé en 1462.",
+        "Voir COUSSERE"
+      ],
+      "coherence_score": 0.6983858942985535,
+      "sentence_count": 8
+    },
+    {
+      "text": "{Anien). ANLY (Jean D'), historien, né à Montmédy (ancien Luxembourg), vers 1540. Il était de noble lignée, et prenait le titre d'écuyer, seigneur de Mohimont. Aucun de ses ouvrages n'est imprimé. Il a laissé les manuscrits suivants : 1° liecueil et abbrégé de plusieurs histoires, contenant les faits et gestes des princes d'Ardenne, spécialement des ducs et comtes de Luxembourg et Chiny. Ensemble une table généalogique de la postérité de Clodion le C/tevelu. Ce manuscrit est conservé à la Bibliothèque de Bourgogne (Bibliothèque royale), à Bruxelles.",
+      "start_char": 2466,
+      "end_char": 3021,
+      "sentences": [
+        "{Anien).",
+        "ANLY (Jean D'), historien, né à Montmédy (ancien Luxembourg), vers 1540.",
+        "Il était de noble lignée, et prenait le titre d'écuyer, seigneur de Mohimont.",
+        "Aucun de ses ouvrages n'est imprimé.",
+        "Il a laissé les manuscrits suivants : 1° liecueil et abbrégé de plusieurs histoires, contenant les faits et gestes des princes d'Ardenne, spécialement des ducs et comtes de Luxembourg et Chiny.",
+        "Ensemble",
+        "une table généalogique de la postérité de Clodion le C/tevelu.",
+        "Ce manuscrit est conservé à la Bibliothèque de Bourgogne (Bibliothèque royale), à Bruxelles."
+      ],
+      "coherence_score": 0.6419983506202698,
+      "sentence_count": 8
+    },
+    {
+      "text": "2° Sommaire et brief discours des troubles et guerres civiles des Pays-Bas, extraiet de plusieurs histoires et mémoires, par Jean d'Anly, àMontmédy, 1583. Mirseus possédait, en 1641, ce manuscrit, probablement perdu aujourd'hui. F. Henncbcrt. ANNAPES, patriarche de Jérusalem, décédé en 1291. Voir HANAPES.",
+      "start_char": 3022,
+      "end_char": 3328,
+      "sentences": [
+        "2°",
+        "Sommaire et brief",
+        "discours des troubles et guerres civiles des Pays-Bas, extraiet de plusieurs histoires et mémoires,",
+        "par Jean d'Anly, àMontmédy, 1583.",
+        "Mirseus possédait, en 1641, ce manuscrit, probablement perdu aujourd'hui.",
+        "F. Henncbcrt.",
+        "ANNAPES, patriarche de Jérusalem, décédé en 1291.",
+        "Voir HANAPES."
+      ],
+      "coherence_score": 0.548152506351471,
+      "sentence_count": 8
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "source_file": "AUVERLOT (Albert).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T10:54:52.576075",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "AUVERLOT (Albert) , naquit à Tournai, le 8 juillet 1762, dans les rangs les plus humbles de la société. Il n'en eut que plus de mérite à conquérir une position indépendante dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien. Après avoir fait ses humanités au collège de sa ville natale, il entra comme clerc chez un procureur dont il fut bientôt le confrère. A cette époque, les Pays- Bas se ressentaient déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France. Auverlot embrassa avec ardeur les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée. Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793). Neuf noms étaient sortis d'une élection plus ou moins libre.",
+      "start_char": 0,
+      "end_char": 900,
+      "sentences": [
+        "AUVERLOT (Albert)",
+        ", naquit à Tournai, le 8 juillet 1762, dans les rangs les plus humbles de la société.",
+        "Il n'en eut que plus de mérite à conquérir une position indépendante dans un temps où l'on avait plus de peine qu'aujourd'hui à devenir quelque chose quand on n'était rien.",
+        "Après avoir fait ses humanités au collège de sa ville natale, il entra comme clerc chez un procureur dont il fut bientôt le confrère.",
+        "A cette époque, les Pays- Bas se ressentaient déjà de la contagion de la fièvre révolutionnaire qui s'allumait en France.",
+        "Auverlot embrassa avec ardeur les idées de progrès que nourrissait chez nous une minorité intelligente et passionnée.",
+        "Lorsque les troupes républicaines entrèrent à Tournai, le 8 novembre 1792, les habitants furent convoqués en assemblées primaires pour élire une administration provisoire (9 j anvier 1793).",
+        "Neuf noms étaient sortis d'une élection plus ou moins libre."
+      ],
+      "coherence_score": 0.6724562644958496,
+      "sentence_count": 8
+    },
+    {
+      "text": "Les commissaires de la nation, par un de ces coups d'autorité familiers au régime de l'époque, crurent bon de renforcer la nouvelle régence en y adjoignant onze individus non désignés par les électeurs. Auverlot fut du351 AUVERLOT — AUVIN 552 nombre : preuve assez claire qu'on avait distingué la solidité et la ferveur de ses convictions. Cependant, dès le 30 mars, la retraite précipitée des Français, trahis par la victoire, fit rentrer pour trois mois dans le néant les nouveaux administrateurs. La victoire de Fleurus leur rendit le pouvoir : Auverlot fut promu alors aux fonctions de fiscal et d'accusateur public de la commune (1794). Ses connaissances juridiques le désignèrent, la même année, au choix de l'administration centrale de la ci-devant Belgique, pour faire partie de la commission provisoire de justice, destinée à remplacer, jusqu'à la constitution des nouveaux tribunaux, l'ancienne organisation judiciaire, balayée par la tourmente.",
+      "start_char": 901,
+      "end_char": 1856,
+      "sentences": [
+        "Les commissaires de la nation, par un de ces coups d'autorité familiers au régime de l'époque, crurent bon de renforcer la nouvelle régence en y adjoignant onze individus non désignés par les électeurs.",
+        "Auverlot fut du351",
+        "AUVERLOT —",
+        "AUVIN 552 nombre : preuve assez claire qu'on avait distingué la solidité et la ferveur de ses convictions.",
+        "Cependant, dès le 30 mars, la retraite précipitée des Français, trahis par la victoire, fit rentrer pour trois mois dans le néant les nouveaux administrateurs.",
+        "La victoire de Fleurus leur rendit le pouvoir :",
+        "Auverlot fut promu alors aux fonctions de fiscal et d'accusateur public de la commune (1794).",
+        "Ses connaissances juridiques le désignèrent, la même année, au choix de l'administration centrale de la ci-devant Belgique, pour faire partie de la commission provisoire de justice, destinée à remplacer, jusqu'à la constitution des nouveaux tribunaux, l'ancienne organisation judiciaire, balayée par la tourmente."
+      ],
+      "coherence_score": 0.6409176588058472,
+      "sentence_count": 8
+    },
+    {
+      "text": "En le nommant ensuite commissaire du pouvoir exécutif près la municipalité deTournai, le directoire témoignait la confiance la plus étendue dans son énergie et dans son civisme. Un trait de sa carrière administrative nous fait estimer en lui un de ces hommes que leur présence d'esprit et leur décision rendent si précieux aux jours d'orage; un de ces citoyens dévoués qui, sous la domination étrangère, ne se laissent pas aller à une égoïste abstention, et aiment mieux accepter les chances redoutables de l'autorité que de la laisser tomber en des mains indignes et devenir un instrument d'anarchie. Après le coup d'État de fructidor, il y eut un retour de terreur,avec le cortège ordinaire d'aveugle vandalisme. Les saints de pierre qui peuplent le large portique de la vieille cathédrale couraient le danger d'être septembrisés. Auverlot, pour protéger ces hôtes inoffensifs, n'hésita pas à faire murer les baies ogivales donnant accès dans le saint lieu. Les Tournaisiens ne se montrèrent pas ingrats envers l'intrépide commissaire.",
+      "start_char": 1857,
+      "end_char": 2894,
+      "sentences": [
+        "En le nommant ensuite commissaire du pouvoir exécutif près la municipalité deTournai, le directoire témoignait la confiance la plus étendue dans son énergie et dans son civisme.",
+        "Un trait de sa carrière administrative nous fait estimer en lui un de ces hommes que leur présence d'esprit et leur décision rendent si précieux aux jours d'orage;",
+        "un de ces citoyens dévoués qui, sous la domination étrangère, ne se laissent pas aller à une égoïste abstention, et aiment mieux accepter les chances redoutables de l'autorité que de la laisser tomber en des mains indignes et devenir un instrument d'anarchie.",
+        "Après le coup d'État de fructidor, il y eut un retour de terreur,avec le cortège ordinaire d'aveugle vandalisme.",
+        "Les saints de pierre qui peuplent le large portique de la vieille cathédrale couraient le danger d'être septembrisés.",
+        "Auverlot,",
+        "pour protéger ces hôtes inoffensifs, n'hésita pas à faire murer les baies ogivales donnant accès dans le saint lieu.",
+        "Les Tournaisiens ne se montrèrent pas ingrats envers l'intrépide commissaire."
+      ],
+      "coherence_score": 0.6746255159378052,
+      "sentence_count": 8
+    },
+    {
+      "text": "Élu en 17 9 8, membre du conseil des Cinq-Cents, il alla ensuite siéger au Corps législatif jusqu'en l'an xn (1803). Une mort subite mit fin, en 1820, à une carrière si bien remplie : ses dernières années s'é- taientpasséesdansl'exercicepaisibled'une charge de notaire qu'il possédait depuis l'an V. F' Henncberl. Ilovcrlant. Histoire de Tournai. Cliolin, Histoire de Tournai — Documents inédits. AUVIGNY (Jean DE CASTRE D'), écrivain et militaire, naquit, en 1712, dans le Hainaut et fut tué au combat de Dettingen en 1743. Il servit avec distinction dans les chevau-légers et se fit un nom dans les lettres par la publication de plusieurs ouvrages historiques dont quelques-uns ne sont pas sans mérite, notamment les trois premiers volumes d'une Histoire de Paris et les huit premiers volumes des Vies des Hommes illustres de la France, ouvrage qui fut continué par l'abbé Perau et par Turpin.",
+      "start_char": 2895,
+      "end_char": 3791,
+      "sentences": [
+        "Élu en 17 9 8, membre du conseil des Cinq-Cents, il alla ensuite siéger au Corps législatif jusqu'en l'an xn (1803).",
+        "Une mort subite mit fin, en 1820, à une carrière si bien remplie : ses dernières années s'é- taientpasséesdansl'exercicepaisibled'une charge de notaire qu'il possédait depuis l'an V. F' Henncberl.",
+        "Ilovcrlant.",
+        "Histoire de Tournai.",
+        "Cliolin, Histoire de Tournai —",
+        "Documents inédits.",
+        "AUVIGNY (Jean DE CASTRE D'), écrivain et militaire, naquit, en 1712, dans le Hainaut et fut tué au combat de Dettingen en 1743.",
+        "Il servit avec distinction dans les chevau-légers et se fit un nom dans les lettres par la publication de plusieurs ouvrages historiques dont quelques-uns ne sont pas sans mérite, notamment les trois premiers volumes d'une Histoire de Paris et les huit premiers volumes des Vies des Hommes illustres de la France, ouvrage qui fut continué par l'abbé Perau et par Turpin."
+      ],
+      "coherence_score": 0.7064677476882935,
+      "sentence_count": 8
+    },
+    {
+      "text": "On a encore de Jean de Castre, qui travaillait en collaboration avec l'abbé Desfontaines, deux volumes d1'Amusements historiques et les Mémoires (prétendus) de Mademoiselle de Barneveldt, 2 volumes. Général Guillaume. AUVIN (Charles-Joseph-Arnold Victor baron D') ou DAUVIN, homme de lettres, né à Burdinne (comté de Namur), le 31 juillet 1756, de Jean Charles d'Auvin et de Françoise de Hamal. Il appartenait à une ancienne famille namuroise qui a donné, au siège épiscopal de Namur, Jean d'Auvin, son sixième évêque (qui suit). Dans des actes du xvie et du xvne siècle, ses ancêtres sont qualifiés de nobles, de chevaliers et d'écuyers; l'un d'eux même est désigné sous le titre de baron Ch.",
+      "start_char": 3792,
+      "end_char": 4485,
+      "sentences": [
+        "On a encore de Jean de Castre, qui travaillait en collaboration avec l'abbé Desfontaines, deux volumes d1'Amusements historiques et les Mémoires (prétendus) de Mademoiselle de Barneveldt, 2 volumes.",
+        "Général Guillaume.",
+        "AUVIN (Charles-Joseph-Arnold",
+        "Victor baron D') ou DAUVIN, homme de lettres, né à Burdinne (comté de Namur),",
+        "le 31 juillet 1756, de Jean Charles d'Auvin et de Françoise de Hamal.",
+        "Il appartenait à une ancienne famille namuroise qui a donné, au siège épiscopal de Namur, Jean d'Auvin, son sixième évêque (qui suit).",
+        "Dans des actes du xvie et du xvne siècle, ses ancêtres sont qualifiés de nobles, de chevaliers et d'écuyers;",
+        "l'un d'eux même est désigné sous le titre de baron Ch."
+      ],
+      "coherence_score": 0.691238284111023,
+      "sentence_count": 8
+    },
+    {
+      "text": "d'Auvin. Nous le voyons figurer lui-même dans la liste des personnes admises à siéger à l'état noble de Namur, en 1788, sous la désignation de M. d'Auvin, seigneur d'Hodoumont. C'est la seule particularité que l'on connaisse de sa vie publique. » Orphelin très jeune ,dit-il lui-même, « dans ses Mélanges (cahier V, p. 57), j'ai « voyagé beaucoup. J'ai parcouru la » France, l'Allemagne tout entière, la « Hongrie, la Transylvanie, la Hollande, » la Pologne, la Prusse et l'Italie. Mon » goût pour l'histoire naturelle a absorbé » toutes mes attentions.",
+      "start_char": 4486,
+      "end_char": 5038,
+      "sentences": [
+        "d'Auvin.",
+        "Nous le voyons figurer lui-même dans la liste des personnes admises à siéger à l'état noble de Namur, en 1788, sous la désignation de M. d'Auvin, seigneur d'Hodoumont.",
+        "C'est la seule particularité que l'on connaisse de sa vie publique.",
+        "» Orphelin très",
+        "jeune",
+        ",dit-il lui-même, « dans ses Mélanges (cahier V, p. 57), j'ai « voyagé beaucoup.",
+        "J'ai parcouru la » France, l'Allemagne tout entière, la « Hongrie, la Transylvanie, la Hollande, » la Pologne, la Prusse et l'Italie.",
+        "Mon » goût pour l'histoire naturelle a absorbé » toutes mes attentions."
+      ],
+      "coherence_score": 0.6123703122138977,
+      "sentence_count": 8
+    },
+    {
+      "text": "Quoique j'aie » appris la langue de la plupart des pays » que j'ai visités, j'ai cependant voyagé » avec très-peu de fruits, parce que j'étais « trop jeune. Je n'ai recueilli de ces « grands espaces que j'ai parcourus que « des minéraux, des pétrifications, des » coquillages et quelques objets d'art553 AUVIN 554 « dont j'ai formé un cabinet assez consi- » dérable. » Ce cabinet, ainsi que sa collection de médailles installés par lui dans le magnifique château d'Hodoumont, dont-il avait tracé les jardins, fut vendu et dispersé à Anvers, en 1838. D'Auvin était mort, dans sa belle propriété, le 23 février 1837, en laissant quatre enfants, dont un fils et une fille, issus de sa femme Alexandre Marotte. Le baron d'Auvin a su conquérir une place dans le domaine littéraire par une publication bizarre mais intéressante, divisée en divers cahiers publiés à des intervalles inégaux, de 1815 à 1836. Les neuf premiers fascicules édités à Bruxelles portent pour titre : Mélanges de littérature et de politique pour servir à l'histoire ou pot pourri par M. d'Auvin, Belge. Au dixième cahier, imprime en 1828, son nom est remplacé sur la couverture par celui de Jacques, qui est censé être son valet,le maître étant devenu trop vieux pour écrire encore lui-même.",
+      "start_char": 5039,
+      "end_char": 6298,
+      "sentences": [
+        "Quoique j'aie » appris la langue de la plupart des pays » que j'ai visités, j'ai cependant voyagé » avec très-peu de fruits, parce que j'étais « trop jeune.",
+        "Je n'ai recueilli de ces « grands espaces que j'ai parcourus que « des minéraux, des pétrifications, des » coquillages et quelques objets d'art553 AUVIN 554 « dont j'ai formé un cabinet assez consi- » dérable. »",
+        "Ce cabinet, ainsi que sa collection de médailles installés par lui dans le magnifique château d'Hodoumont, dont-il avait tracé les jardins, fut vendu et dispersé à Anvers, en 1838.",
+        "D'Auvin était mort, dans sa belle propriété, le 23 février 1837, en laissant quatre enfants, dont un fils et une fille, issus de sa femme Alexandre Marotte.",
+        "Le baron d'Auvin a su conquérir une place dans le domaine littéraire par une publication bizarre mais intéressante, divisée en divers cahiers publiés à des intervalles inégaux, de 1815 à 1836.",
+        "Les neuf premiers fascicules édités à Bruxelles portent pour titre : Mélanges de littérature et de politique pour servir à l'histoire ou pot",
+        "pourri par M. d'Auvin, Belge.",
+        "Au dixième cahier, imprime en 1828, son nom est remplacé sur la couverture par celui de Jacques, qui est censé être son valet,le maître étant devenu trop vieux pour écrire encore lui-même."
+      ],
+      "coherence_score": 0.6756712198257446,
+      "sentence_count": 8
+    },
+    {
+      "text": "Le quinzième cahier porte la date de juin 1836. Il est terminé par une prière d'adieu, pleine de généreux sentiments et dans laquelle l'auteur annonce qu'étant près de sa fin, il cesse cette publication. Du reste, ce soi-disant Jacques était le pseudonyme d'un ancien serviteur, type de fidélité et d'honnêteté, qui s'appelait Jean-Charles Charlier et qui demeura chez lui pendant cinquante-six ans, sans qu'il eût jamais écrit une seule ligne pour son maître. Les Mélanges justifient leur titre et forment un véritable pot -pourri , une sorte de journal où d'Auvin jette pêlemêle des historiettes, des extraits de journaux, des récits de causes célèbres, des débats parlementaires, des petits traités de morale, des aperçus historiques, des anecdotes, des pensées philosophiques et des aphorismes. Au milieu de eet amas confus, on remarque cependant un esprit droit, frondeur et caustique, mais surtout disposé au bien. L'auteur ne manquait ni de culture littéraire, ni d'érudition,et bien que cette espèce de mémorial soit dépourvu d'ordre et de méthode, il réunit l'agrément à un certain intérêt historique.",
+      "start_char": 6299,
+      "end_char": 7407,
+      "sentences": [
+        "Le quinzième cahier porte la date de juin 1836.",
+        "Il est terminé par une prière d'adieu, pleine de généreux sentiments et dans laquelle l'auteur annonce qu'étant près de sa fin, il cesse cette publication.",
+        "Du reste, ce soi-disant Jacques était le pseudonyme d'un ancien serviteur, type de fidélité et d'honnêteté, qui s'appelait Jean-Charles Charlier et qui demeura chez lui pendant cinquante-six ans, sans qu'il eût jamais écrit une seule ligne pour son maître.",
+        "Les Mélanges justifient leur titre et forment un véritable pot",
+        "-pourri",
+        ", une sorte de journal où d'Auvin jette pêlemêle des historiettes, des extraits de journaux, des récits de causes célèbres, des débats parlementaires, des petits traités de morale, des aperçus historiques, des anecdotes, des pensées philosophiques et des aphorismes.",
+        "Au milieu de eet amas confus, on remarque cependant un esprit droit, frondeur et caustique, mais surtout disposé au bien.",
+        "L'auteur ne manquait ni de culture littéraire, ni d'érudition,et bien que cette espèce de mémorial soit dépourvu d'ordre et de méthode, il réunit l'agrément à un certain intérêt historique."
+      ],
+      "coherence_score": 0.630882203578949,
+      "sentence_count": 8
+    },
+    {
+      "text": "Quandil parle des événementsdu royaume des Pays-Bas qui préparèrent la révolution de 1830 , ses tirades contre les ministres et les actes du roi Guillaume 1er, comme celles qu'il lance contre Napoléon I\", sont fort vives. On voit que tout ce qui était tyrannique et injuste blessait profondément sa conscience et son patriotisme. Contrairement à ceux qui écrivent des mémoires de leur temps, le baron d'Auvin est fort sobre de détails personnels; il ne parle presque jamais de lui - même. Peu soucieux du bruit ou des honneurs, il se tint constamment à l'écart, et ne voulut même pas faire re-- connaître officiellement son titre de baron par le gouvernement hollandais.",
+      "start_char": 7407,
+      "end_char": 8076,
+      "sentences": [
+        "Quandil",
+        "parle des événementsdu royaume des Pays-Bas qui préparèrent la révolution de 1830",
+        ", ses tirades contre les ministres et les actes du roi Guillaume 1er, comme celles qu'il lance contre Napoléon I\", sont fort vives.",
+        "On voit que tout ce qui était tyrannique et injuste blessait profondément sa conscience et son patriotisme.",
+        "Contrairement à ceux qui écrivent des mémoires de leur temps, le baron d'Auvin est fort sobre de détails personnels;",
+        "il ne parle presque jamais de lui",
+        "- même.",
+        "Peu soucieux du bruit ou des honneurs, il se tint constamment à l'écart, et ne voulut même pas faire re-- connaître officiellement son titre de baron par le gouvernement hollandais."
+      ],
+      "coherence_score": 0.6183868646621704,
+      "sentence_count": 8
+    },
+    {
+      "text": "Les Mélanges, pour être complets, doivent former seize cahiers in-8<>, qui sont recherchés des bibliophiles et qu'on trouve rarement réunis ; le seizième cahier surtout est peu commun. Le Courrier de la Meuse a consacré aux Mélanges un compte rendu, dans son numéro du 7 septembre 1825. B°\" de Saint-Génois. Galliot, Hisl.de Namur, t. III, p. 529, t. IV, p. (63. — Documents de famille. Dictionnaire universel et classique d'histoire et de géographie. Goetlials, Onomaslicon, p. 93. AUVIN (Jean D') ou DAUVIN, évêque de Namur",
+      "start_char": 8077,
+      "end_char": 8606,
+      "sentences": [
+        "Les Mélanges, pour être complets, doivent former seize cahiers in-8<>, qui sont recherchés des bibliophiles et qu'on trouve rarement réunis ; le seizième cahier surtout est peu commun.",
+        "Le Courrier de la Meuse a consacré aux Mélanges un compte rendu, dans son numéro du 7 septembre 1825.",
+        "B°\" de Saint-Génois.",
+        "Galliot, Hisl.de Namur, t. III, p. 529, t. IV, p. (63.",
+        "— Documents de famille.",
+        "Dictionnaire universel et classique d'histoire et de géographie.",
+        "Goetlials, Onomaslicon, p. 93.",
+        "AUVIN (Jean D') ou DAUVIN, évêque de Namur"
+      ],
+      "coherence_score": 0.6487113237380981,
+      "sentence_count": 8
+    },
+    {
+      "text": ", naquit en 1559, selon toute probabilité, dans cette ville et y mourut le 15 septembre 1629. Son père, Jean d'Auvin, et sa mère, Marie de Monbeek, tenaientun rang distingué dans la noblesse de la province de Namur. Après avoir obtenu le grade de licencié en théologie, il devint chanoine gradué de la cathédrale, et, depuis 1597, archidiacre du diocèse et grand vicaire de l'é- vêque de Buisseret, son prédécesseur. Nommé à son tour au siège épiscopal à Namur, par les archiducs, en 1614, et confirmé en cette qualité par le pape Paul V,il fut sacré.le 22 novembre 1615, par E. Vander Burch, évêque de Gand, assisté de l'évêque de Bois-le-Duc et du suifragant de Liège. Gramaye, qui semble avoir eu recours à ses connaissances historiques pour la composition de ses Antiquitates Belgicœ, assure que c'était un homme de savoir et de grande piété (Namurcum, p. 47). En 1617, il contribua puissamment à la restauration de l'église555 AUV1N — AVESNES 556 du monastère de Boneffe, récemment incendiée alors par les Hollandais, et y consacra quatre nulels. Deux ans après, il fit imprimer les offices propres des saints de son diocèse, rédigés suivant la forme du bréviaire romain. Il eut pour collaborateur de cet ouvrage le P. Monin, auteur du Sacrarmm Leodiense.",
+      "start_char": 8606,
+      "end_char": 9866,
+      "sentences": [
+        ", naquit en 1559, selon toute probabilité, dans cette ville et y mourut le 15 septembre 1629.",
+        "Son père, Jean d'Auvin, et sa mère, Marie de Monbeek, tenaientun rang distingué dans la noblesse de la province de Namur.",
+        "Après avoir obtenu le grade de licencié en théologie, il devint chanoine gradué de la cathédrale, et, depuis 1597, archidiacre du diocèse et grand vicaire de l'é- vêque de Buisseret, son prédécesseur.",
+        "Nommé à son tour au siège épiscopal à Namur, par les archiducs, en 1614, et confirmé en cette qualité par le pape Paul V,il fut sacré.le 22 novembre 1615, par E. Vander Burch, évêque de Gand, assisté de l'évêque de Bois-le-Duc et du suifragant de Liège.",
+        "Gramaye, qui semble avoir eu recours à ses connaissances historiques pour la composition de ses Antiquitates Belgicœ, assure que c'était un homme de savoir et de grande piété (Namurcum, p. 47).",
+        "En 1617, il contribua puissamment à la restauration de l'église555 AUV1N — AVESNES 556 du monastère de Boneffe, récemment incendiée alors par les Hollandais, et y consacra quatre nulels.",
+        "Deux ans après, il fit imprimer les offices propres des saints de son diocèse, rédigés suivant la forme du bréviaire romain.",
+        "Il eut pour collaborateur de cet ouvrage le P. Monin, auteur du Sacrarmm Leodiense."
+      ],
+      "coherence_score": 0.711212158203125,
+      "sentence_count": 8
+    },
+    {
+      "text": "Les divers actes de son administration portent les traces de son activité, ainsi que de son désir de relever les pompes du culte et de réprimer les abus qui, à la faveur des troubles antérieurs, s'étaient glissés dans les diverses parties de son diocèse. Les synodes de Namur et les archives de la cathédrale, conservées aux archives del'État, dans cette ville, en font foi et prouvent que c'était un des prélats les plus méritants des Pays-Bas catholiques, en même temps qu'un ami des lettres et des arts. B<»> de Saint-Génois. Gaillot, Hisl. de Namur, t. III, p, 175 ; t. IV, p. 548. Annales de la Société archéologique de Namur, t. IV, p. 108. Gallia Christiana, I. 111, p 5i6A, elt. VIII,pp.58!2elsuiv.(1864)",
+      "start_char": 9867,
+      "end_char": 10582,
+      "sentences": [
+        "Les divers actes de son administration portent les traces de son activité, ainsi que de son désir de relever les pompes du culte et de réprimer les abus qui, à la faveur des troubles antérieurs, s'étaient glissés dans les diverses parties de son diocèse.",
+        "Les synodes de Namur et les archives de la cathédrale, conservées aux archives del'État, dans cette ville, en font foi et prouvent que c'était un des prélats les plus méritants des Pays-Bas catholiques, en même temps qu'un ami des lettres et des arts.",
+        "B<»> de Saint-Génois.",
+        "Gaillot, Hisl.",
+        "de Namur, t. III, p, 175 ;",
+        "t. IV, p. 548.",
+        "Annales de la Société archéologique de Namur, t. IV, p. 108.",
+        "Gallia Christiana, I. 111, p 5i6A, elt.",
+        "VIII,pp.58!2elsuiv.(1864)"
+      ],
+      "coherence_score": 0.6617230176925659,
+      "sentence_count": 9
+    }
+  ]
+}

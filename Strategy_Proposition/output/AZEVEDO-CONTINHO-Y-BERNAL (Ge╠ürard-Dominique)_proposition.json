@@ -1,0 +1,92 @@
+{
+  "source_file": "AZEVEDO-CONTINHO-Y-BERNAL (Ge╠ürard-Dominique).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:38:41.146042",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AZEVEDO fit ses études aux oratoriens de sa ville natale et se destina de bonne heure aux ordres sadrés. En 1730, à peine âgé de dix-huit ans, AZEVEDO obtint un canonicat dans l'église de Notre-Dame. Toutefois ce n'est qu'en 1735 que AZEVEDO devint prêtre. Elevé à la dignité de prévôt du chapitre de cette église, AZEVEDO l'occupa jusqu'à sa mort, arrivée le 22 février 1782. AZEVEDO exerça noblement la bienfaisance envers les malheureux. AZEVEDO protégea aussi les artistes et notamment le peintre malinois Sneyers, dont il fut en quelque sorte le Mécène. La plus grande partie de la vie d'AZEVEDO fut vouée à l'étude de l'histoire de sa ville natale. AZEVEDO s'appliqua surtout à puiser auxsources authentiques, telles que chroniques, archives, chartes, afin de mieux élucider son travail. AZEVEDO rivalisa de zèle avec les savants Corneille van Ghestel et Foppens. AZEVEDO est particulièrement connu par sa collaboration à des chroniques locales en flamand, publiées, à Lomain, sous divers titres et sous forme de vingt-six suites numérotées avec le titre de Korte OJironyke der sladt et provincie van Mechelen.",
+      "start_char": 206,
+      "end_char": 1314,
+      "sentences": [
+        "Il fit ses études aux oratoriens de sa ville natale et se destina de bonne heure aux ordres sadrés.",
+        "En 1730, à peine âgé de dix-huit ans, il obtint un canonicat dans l'église de Notre-Dame.",
+        "Toutefois ce n'est qu'en 1735 qu'il devint prêtre.",
+        "Elevé à la dignité de prévôt du chapitre de cette église, il l'occupa jusqu'à sa mort, arrivée le 22 février 1782.",
+        "Dans sa longue carrière, Azevedo exerça noblement la bienfaisance envers les malheureux ;",
+        "il protégea aussi les artistes et notamment le peintre malinois Sneyers, dont il fut en quelque sorte le Mécène.",
+        "La plus grande partie de sa vie fut vouée à l'étude de l'histoire de sa ville natale.",
+        "Il s'appliqua surtout à puiser auxsources authentiques, telles que chroniques, archives, chartes, afin de mieux élucider son travail.",
+        "Il rivalisa de zèle en ce point avec les savants Corneille van Ghestel etFoppens.",
+        "Azevedo est particulièrement connu par sa collaboration à des chroniques locales en flamand, publiées, àLomain, sous divers titres et sous forme de vingt-six suites numérotées avec le titre de Korte OJironyke der sladt ende provincie van Mechelen."
+      ],
+      "coherence_score": 0.6760115623474121,
+      "atomic_facts": [
+        "AZEVEDO fit ses études aux oratoriens de sa ville natale et se destina de bonne heure aux ordres sadrés.",
+        "En 1730, à peine âgé de dix-huit ans, AZEVEDO obtint un canonicat dans l'église de Notre-Dame.",
+        "Toutefois ce n'est qu'en 1735 que AZEVEDO devint prêtre.",
+        "Elevé à la dignité de prévôt du chapitre de cette église, AZEVEDO l'occupa jusqu'à sa mort, arrivée le 22 février 1782.",
+        "AZEVEDO exerça noblement la bienfaisance envers les malheureux.",
+        "AZEVEDO protégea aussi les artistes et notamment le peintre malinois Sneyers, dont il fut en quelque sorte le Mécène.",
+        "La plus grande partie de la vie d'AZEVEDO fut vouée à l'étude de l'histoire de sa ville natale.",
+        "AZEVEDO s'appliqua surtout à puiser auxsources authentiques, telles que chroniques, archives, chartes, afin de mieux élucider son travail.",
+        "AZEVEDO rivalisa de zèle avec les savants Corneille van Ghestel et Foppens.",
+        "AZEVEDO est particulièrement connu par sa collaboration à des chroniques locales en flamand, publiées, à Lomain, sous divers titres et sous forme de vingt-six suites numérotées avec le titre de Korte OJironyke der sladt et provincie van Mechelen."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "D'autres écrits, relatifs au même sujet, furent publiés par AZEVEDO seul ou en société avec son frère Joseph Azevedo. AZEVEDO a laissé en manuscrit un éloge en latin de Pierre Divaeus et un grand nombre de copies d'actes et de pièces historiques concernant la seigneurie de Malines. AZEVEDO donne une nomenclature exacte et détaillée de toutes ses productions qu'il serait trop long d'insérer ici. AZEVEDO doit aussi une vie de saint Rombaut, publiée à Louvain en 1763; AZEVEDO publie in-12 de 35 pages sous le titre de : Kort Begryp van 't lesen, lyden et mirakelen van den H. Rumoldus. AZEVEDO est Bonde Saint-Genols. Matériaux 7nanuscrils sont de AZEVEDO. AZEVEDO a Matériaux 7nanuscrils. AZEVEDO possède un livre numéro 831 (n° 1528 du catalogue de la Bibliothèque royale).",
+      "start_char": 1315,
+      "end_char": 2016,
+      "sentences": [
+        "D'autres écrits, relatifs au même sujet, furent publiés par lui seul ou en société avec son frère Joseph Azevedo.",
+        "Il a laissé en manuscrit un éloge en latin de Pierre Divaeus et un grand nombre de copies d'actes et de pièces historiques concernant la seigneurie de Malines.",
+        "M. Goethals, dans ses Lectures, t. I, donne une nomenclature exacte et détaillée de toutes ses productions qu'il serait trop long d'insérer ici.",
+        "On lui doit aussi une vie de saint Rombaut, publiée à Louvain en 1763;",
+        "in-12 de 35 pages, sous le titre de :",
+        "Kort Begryp van 't lesen, lyden en mirakelen van den H. Rumoldus.",
+        "Bonde Saint-Genols.",
+        "Paquot, Matériaux 7nanuscrils,\\t.",
+        "831 (n° 1528 du catalogue de la Bibliothèque royale)."
+      ],
+      "coherence_score": 0.588857889175415,
+      "atomic_facts": [
+        "D'autres écrits, relatifs au même sujet, furent publiés par AZEVEDO seul ou en société avec son frère Joseph Azevedo.",
+        "AZEVEDO a laissé en manuscrit un éloge en latin de Pierre Divaeus et un grand nombre de copies d'actes et de pièces historiques concernant la seigneurie de Malines.",
+        "AZEVEDO donne une nomenclature exacte et détaillée de toutes ses productions qu'il serait trop long d'insérer ici.",
+        "AZEVEDO doit aussi une vie de saint Rombaut, publiée à Louvain en 1763;",
+        "AZEVEDO publie in-12 de 35 pages sous le titre de :",
+        "Kort Begryp van 't lesen, lyden et mirakelen van den H. Rumoldus.",
+        "AZEVEDO est Bonde Saint-Genols.",
+        "Matériaux 7nanuscrils sont de AZEVEDO.",
+        "AZEVEDO a Matériaux 7nanuscrils.",
+        "AZEVEDO possède un livre numéro 831 (n° 1528 du catalogue de la Bibliothèque royale)."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le livre numéro 831 (n° 1528 du catalogue de la Bibliothèque royale est de AZEVEDO.",
+      "start_char": 1963,
+      "end_char": 2016,
+      "sentences": [
+        "831 (n° 1528 du catalogue de la Bibliothèque royale)."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Le livre numéro 831 (n° 1528 du catalogue de la Bibliothèque royale est de AZEVEDO."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

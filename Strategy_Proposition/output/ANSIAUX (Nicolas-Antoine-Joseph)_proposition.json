@@ -1,0 +1,75 @@
+{
+  "source_file": "ANSIAUX (Nicolas-Antoine-Joseph).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:11:12.338457",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "ANSIAUX (Nicolas-Antoine) prit le grade de docteur en médecine à l'université de Louvain. ANSIAUX (Nicolas-Antoine) s'établit dans sa ville natale. ANSIAUX mourut à Liége, en avril 1825. ANSIAUX fut attiré à Liège, où ANSIAUX fut nommé médecin du prince-évêque, en 1784. ANSIAUX y fut longtemps médecin en chef des hospices civils. ANSIAUX fut président du premier comité de la vaccine établi dans le pays. ANSIAUX fut aussi président de la Société libre des sciences physiques et médicales de Liège. Il a publié un travail intitulé: ANSIAUX est influencé par les doctrines médicales dans la pratique (Esprit des journaux, 1785, t. X et t. XI), et traduit en vers français les Aphorismes d'Hippocrate (ibid.) ANSIAUX est mort en 1791.",
+      "start_char": 0,
+      "end_char": 712,
+      "sentences": [
+        "ANSIAUX (Nicolas-Antoine",
+        ", médecin, né à Ciney, en 1745, mort à Liége, en avril 1825.",
+        "mais sa réputation l'attira à Liège, où jl fut nommé médecin du prince-évêque, en 1784.",
+        "Il y fut longtemps médecin en chef des hospices civils et président du premier comité de la vaccine établi dans le pays;",
+        "il fut aussi président de la Société libre des sciences physiques et médicales de Liège.",
+        "Il a publié un travail intitulé:",
+        "De l'Influence des doctrines médicales dans la pratique (Esprit des journaux, 1785, t. X et t. XI), et une traduction en vers français des Aphorismes d'Hippocrate (ibid.",
+        ", 1791)."
+      ],
+      "coherence_score": 0.6498821973800659,
+      "atomic_facts": [
+        "ANSIAUX (Nicolas-Antoine) prit le grade de docteur en médecine à l'université de Louvain.",
+        "ANSIAUX (Nicolas-Antoine) s'établit dans sa ville natale.",
+        "ANSIAUX mourut à Liége, en avril 1825.",
+        "ANSIAUX fut attiré à Liège, où ANSIAUX fut nommé médecin du prince-évêque, en 1784.",
+        "ANSIAUX y fut longtemps médecin en chef des hospices civils.",
+        "ANSIAUX fut président du premier comité de la vaccine établi dans le pays.",
+        "ANSIAUX fut aussi président de la Société libre des sciences physiques et médicales de Liège.",
+        "Il a publié un travail intitulé:",
+        "ANSIAUX est influencé par les doctrines médicales dans la pratique (Esprit des journaux, 1785, t. X et t. XI), et traduit en vers français les Aphorismes d'Hippocrate (ibid.)",
+        "ANSIAUX est mort en 1791."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANSIAUX Joseph, médecin, né à Ciney, en 1745. G. Dewalque.",
+      "start_char": 25,
+      "end_char": 798,
+      "sentences": [
+        "Joseph",
+        "G. Dewalque."
+      ],
+      "coherence_score": 0.9508215188980103,
+      "atomic_facts": [
+        "ANSIAUX Joseph, médecin, né à Ciney, en 1745.",
+        "G. Dewalque."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "La réputation d'ANSIAUX l'a fait être nommé membre de plusieurs sociétés savantes.",
+      "start_char": 713,
+      "end_char": 785,
+      "sentences": [
+        "Sa réputation l'avait fait nommer membre de plusieurs sociétés savantes."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "La réputation d'ANSIAUX l'a fait être nommé membre de plusieurs sociétés savantes."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

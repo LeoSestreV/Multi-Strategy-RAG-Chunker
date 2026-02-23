@@ -1,0 +1,203 @@
+{
+  "source_file": "AELST (Nicolas VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:00:13.474158",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "AELST naquit probablement à Bruxelles en 1526. Tous les biographes affirment que AELST naquit à Bruxelles en 1526. AELST apprit son art sous la direction de Jérôme Cock. Tous les biographes affirment sans cependant en fournir la preuve que AELST est graveur à la pointe et au burin. AELST se rendit à Rome après avoir terminé ses études artistiques. AELST s'établit à Rome en qualité de graveur et de marchand d'estampes. Jérôme Cock s'était établi à Rome vers la même époque. Rome était le séjour d'un grand nombre d'artistes démérite pendant la première moitié du seizième siècle. Ces artistes maniaient avec une égale distinction le burin et le pinceau dans Rome pendant la première moitié du seizième siècle. AELST mit en rapport avec la plupart d'entre eux.",
+      "start_char": 0,
+      "end_char": 730,
+      "sentences": [
+        "AELST (",
+        "Nicolas VAN), graveur à la pointe et au burin.",
+        "Tous les biographes affirment, sans cependant en fournir la preuve, que cet artiste naquit à Bruxelles en 1526.",
+        "Après avoir terminé ses études artistiques, il se rendit, très-jeune, en Italie, et se fixa, en qualité de graveur et de marchand d'estampes, à Rome, où Jérôme Cock s'était établi vers la même époque.",
+        "Rome était, pendant la première moitié du seizième siècle, le séjour d'un grand nombre d'artistes démérite,qui maniaient avec une égale distinction le burin et le pinceau.",
+        "Van Aelst se mit en rapport avec la plupart d'entre eux, et se constitua l'éditeur de leurs principales productions."
+      ],
+      "coherence_score": 0.6834760904312134,
+      "atomic_facts": [
+        "AELST naquit probablement à Bruxelles en 1526.",
+        "Tous les biographes affirment que AELST naquit à Bruxelles en 1526.",
+        "AELST apprit son art sous la direction de Jérôme Cock.",
+        "Tous les biographes affirment sans cependant en fournir la preuve que AELST est graveur à la pointe et au burin.",
+        "AELST se rendit à Rome après avoir terminé ses études artistiques.",
+        "AELST s'établit à Rome en qualité de graveur et de marchand d'estampes.",
+        "Jérôme Cock s'était établi à Rome vers la même époque.",
+        "Rome était le séjour d'un grand nombre d'artistes démérite pendant la première moitié du seizième siècle.",
+        "Ces artistes maniaient avec une égale distinction le burin et le pinceau dans Rome pendant la première moitié du seizième siècle.",
+        "AELST mit en rapport avec la plupart d'entre eux."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST apprit son art probablement à Anvers. Le baron de Heinecken, Malpé et M. Ch. sont présents. Le Blanc attribuent à AELST entre mitres les pièces suivantes : 1° Adoration des Bergers, d'après Annibal Carrache ; 2° Statue équestre de Henri II, d'après Dan. AELST est Ricciarelli. AELST est dans la 3ème position. AELST est une paysanne. AELST est des environs de Rome. AELST Fontaine Felice à Home en 1589; Les Quatre Ages de AELST sont inondés, d'après Tempesta; AELST est 6o;",
+      "start_char": 7,
+      "end_char": 2320,
+      "sentences": [
+        "Nicolas VAN), graveur à la pointe et au burin.",
+        "Le baron de Heinecken, Malpé et M. Ch.",
+        "Le Blanc, qui ont donné le catalogue de son œuvre, lui attribuent, entre mitres, les pièces suivantes : 1° Adoration des Bergers, d'après Annibal Carrache ; 2° Statue équestre de Henri II, d'après Dan.",
+        "Ricciarelli ;",
+        "3°",
+        "Paysanne",
+        "des environs de Rome",
+        "4° Fontaine Felice, à Home, 1589; 5°",
+        "Les Quatre Ages du inonde, d'après Tempesta;",
+        "6o"
+      ],
+      "coherence_score": 0.5297176837921143,
+      "atomic_facts": [
+        "AELST apprit son art probablement à Anvers.",
+        "Le baron de Heinecken, Malpé et M. Ch. sont présents.",
+        "Le Blanc attribuent à AELST entre mitres les pièces suivantes : 1° Adoration des Bergers, d'après Annibal Carrache ; 2° Statue équestre de Henri II, d'après Dan.",
+        "AELST est Ricciarelli.",
+        "AELST est dans la 3ème position.",
+        "AELST est une paysanne.",
+        "AELST est des environs de Rome.",
+        "AELST Fontaine Felice à Home en 1589;",
+        "Les Quatre Ages de AELST sont inondés, d'après Tempesta;",
+        "AELST est 6o;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST se constitua l'éditeur de leurs principales productions. Son commerce y prit bientôt un grand développement. Dans l'espace de plus d'un demi-siècle, AELST publia successivement un nombre considérable de planches. AELST est dans le premier volume du Journal a?Agriculture pratique du royaume de Relgiijue. Les gravures sont d'AERNOUDTS U Il y a des gravures. AELST fut édité par Georges Ghisi, Pierre Fachetti, Chérubin Alberti, Raphaël Sciaminossi, Vespasien Strada, Annibal Carrache, le Guide et surtout par Antoine Tempesta. La date de la mort d'AELST est inconnue. A sa mort, les planches de son fonds passèrent entre les mains de ïhoinassin, deJoh. En 1613, à l'âge de quatre-vingt-sept ans, AELST publia une suite de vingt-quatre estampes gravées par Tempesta et représentant des combats et autres actions militaires, tirés de l'Écriture sainte.",
+      "start_char": 614,
+      "end_char": 1705,
+      "sentences": [
+        "Van Aelst se mit en rapport avec la plupart d'entre eux, et se constitua l'éditeur de leurs principales productions.",
+        "Son commerce y prit bientôt un grand développement, et, dans l'espace de plus d'un demi-siècle, il y publia successivement un nombre considérable de plan- (2) Voyez la Biographie de J.-L. Van Aelbroeck, par Cli.",
+        "Murri'ii, dans le premier volume du Journal a?Agriculture pratique du royaume de Relgiijue.",
+        "AERNOUDTS U",
+        "ches gravées,",
+        "entre autres, par Georges Ghisi, Pierre Fachetti, Chérubin Alberti, Raphaël Sciaminossi, Vespasien Strada, Annibal Carrache, le Guide et surtout par Antoine Tempesta, dont il paraît avoir été l'éditeur de prédilection",
+        "On ignore la date de sa mort, mais on peut affirmer avec certitude qu'il parvint à un âge trèsavancé;",
+        "car il publia, en 1613, c'est-à-dire à l'âge de quatre-vingt-sept ans, une suite de vingt-quatre estampes gravées par Tempesta et représentant des combats et autres actions militaires, tirés de l'É- criture sainte.",
+        "A sa mort, les planches de son fonds passèrent entre les mains de ïhoinassin, deJoh."
+      ],
+      "coherence_score": 0.6534121036529541,
+      "atomic_facts": [
+        "AELST se constitua l'éditeur de leurs principales productions.",
+        "Son commerce y prit bientôt un grand développement.",
+        "Dans l'espace de plus d'un demi-siècle, AELST publia successivement un nombre considérable de planches.",
+        "AELST est dans le premier volume du Journal a?Agriculture pratique du royaume de Relgiijue.",
+        "Les gravures sont d'AERNOUDTS U",
+        "Il y a des gravures.",
+        "AELST fut édité par Georges Ghisi, Pierre Fachetti, Chérubin Alberti, Raphaël Sciaminossi, Vespasien Strada, Annibal Carrache, le Guide et surtout par Antoine Tempesta.",
+        "La date de la mort d'AELST est inconnue.",
+        "A sa mort, les planches de son fonds passèrent entre les mains de ïhoinassin, deJoh.",
+        "En 1613, à l'âge de quatre-vingt-sept ans, AELST publia une suite de vingt-quatre estampes gravées par Tempesta et représentant des combats et autres actions militaires, tirés de l'Écriture sainte."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le journal, I.iégc, 1848.93, contient AELST —",
+      "start_char": 1035,
+      "end_char": 1058,
+      "sentences": [
+        "I.iégc, 1848.93 AELST —"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Le journal, I.iégc, 1848.93, contient AELST —"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AELST est à Home et AELST est à Venise avec Steffano Scolari. Van Aelst travaille d'après ses propres dessins et surtout d'après ceux des maîtres de l'école romaine. La Création de l'homme selon AELST est d'après Jules Romain ; AELST est à Paris. Psyché et l'Amour sont d'après AELST. Psyché et l'Amour sont selon AELST. Cela est d'après AELST. Ce sujet est d'après AELST. En 1554, Psyché et l'Amour sont selon AELST. AELST est représenté dans 'Vénus et Adonis' d'après Ghisi.",
+      "start_char": 1706,
+      "end_char": 2447,
+      "sentences": [
+        "deRubeis, le jeune, à Home, et de Steffano Scolari, à Venise.",
+        "Van Aelst, qui, comme graveur, ne sortit jamais de la classe des artistes médiocres, travailla d'après ses propres dessins et surtout d'après ceux des maîtres de l'école romaine.",
+        "La Création de l'homme, d'après Jules Romain ;",
+        "7°",
+        "Psyché et l'Amour,",
+        "d'après le même",
+        ", 1554",
+        "; 8o Vénus et Adonis, d'après Ghisi;"
+      ],
+      "coherence_score": 0.5542464852333069,
+      "atomic_facts": [
+        "AELST est à Home et AELST est à Venise avec Steffano Scolari.",
+        "Van Aelst travaille d'après ses propres dessins et surtout d'après ceux des maîtres de l'école romaine.",
+        "La Création de l'homme selon AELST est d'après Jules Romain ;",
+        "AELST est à Paris.",
+        "Psyché et l'Amour sont d'après AELST.",
+        "Psyché et l'Amour sont selon AELST.",
+        "Cela est d'après AELST.",
+        "Ce sujet est d'après AELST.",
+        "En 1554, Psyché et l'Amour sont selon AELST.",
+        "AELST est représenté dans 'Vénus et Adonis' d'après Ghisi."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST est représenté dans 'Sainte Famille' d'après Jules Romain. AELST est représenté dans 'Les Églises de Rome' en 1600. AELST est représenté dans 'Le Portrait de Sixte V'. AELST conduisit par la main l'Enfant Jésus, de sa composition. Il est probable que AELST ait aussi quelques morceaux d'architecture et, entre autres, un escalier daté de 1582. La Bibliothèque royale de Bruxelles conserve une épreuve d'une grande estampe de AELST, représentant saint Raymond de Penafort, exécutée en 1601, pour la canonisation de ce saint. Les estampes gravées par AELST sont souvent marquées de son monogramme, formé des lettres N. V. A., suivies des mots fecil ou sculpuit; AELST sorties de son fonds portent le même monogramme ou simplement les lettres N. V. A. suivies du inot fomiis. P. C. Vandcr Meerscli est AELST. Ilcinccken, Dictionnaire des Artistes mentionne AELST.",
+      "start_char": 2448,
+      "end_char": 3232,
+      "sentences": [
+        "i)o Sainte Famille, d'après Jules Romain ;",
+        "10° Les Églises de Rome, 1600;",
+        "l\\o Le Portrait de Sixte V;",
+        "12» Saint Joseph conduisant par la main l'Enfant Jésus, de sa composition.",
+        "11 est probable qu'on lui doit aussi quelques morceaux d'architecture et, entre autres, un escalier daté de 1582.",
+        "La Bibliothèque royale de Bruxelles conserve une épreuve d'une grande estampe de lui, représentant saint Raymond de Penafort, exécutée en 1601, pour la canonisation de ce saint.",
+        "Les estampes gravées par Van Aelst sont souvent marquées de son monogramme, formé des lettres N. V. A., suivies des mots fecil ou sculpuit;",
+        "celles sorties de son fonds portent le même monogramme, ou simplement les lettres N. V. A. suivies du inot fomiis.",
+        "P. C. Vandcr Meerscli.",
+        "Ilcinccken, Dictionnaire des Artistes."
+      ],
+      "coherence_score": 0.6375701427459717,
+      "atomic_facts": [
+        "AELST est représenté dans 'Sainte Famille' d'après Jules Romain.",
+        "AELST est représenté dans 'Les Églises de Rome' en 1600.",
+        "AELST est représenté dans 'Le Portrait de Sixte V'.",
+        "AELST conduisit par la main l'Enfant Jésus, de sa composition.",
+        "Il est probable que AELST ait aussi quelques morceaux d'architecture et, entre autres, un escalier daté de 1582.",
+        "La Bibliothèque royale de Bruxelles conserve une épreuve d'une grande estampe de AELST, représentant saint Raymond de Penafort, exécutée en 1601, pour la canonisation de ce saint.",
+        "Les estampes gravées par AELST sont souvent marquées de son monogramme, formé des lettres N. V. A., suivies des mots fecil ou sculpuit;",
+        "AELST sorties de son fonds portent le même monogramme ou simplement les lettres N. V. A. suivies du inot fomiis.",
+        "P. C. Vandcr Meerscli est AELST.",
+        "Ilcinccken, Dictionnaire des Artistes mentionne AELST."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Malpé est AELST. AELST est mentionné dans Notice sur les Graveurs, t. I, p. 2. AELST est discuté dans Le Blanc, Manuel de l'amateur d'estampes, t. I. Un monogramme associé à AELST est décrit dans Brulliot, Dictionnaire des monogrammes, t. I, n° G3i, el l. ll.n» 2154. AELST est traité dans Knimm, De Levens en Werken der lioUandschc en vlaamsche Kunslschilders, etc., I. I, p. 6. AELST est le Peintre-Graveur. AELST est présent dans le texte à divers endroits.",
+      "start_char": 3241,
+      "end_char": 3541,
+      "sentences": [
+        "Malpé,",
+        "Notice sur les Graveurs, t. I, p. 2.",
+        "Le Blanc, Manuel de l'amateur d'estampes, t. I. —",
+        "Brulliot, Dictionnaire des monogrammes, t. I, n° G3i, el l. ll.n» 2154.",
+        "Knimm, De Levens en Werken der lioUandschc en vlaamsche Kunslschilders, etc., I. I, p. 6.",
+        "llurtsch, Le Peintre- Graveur, passim."
+      ],
+      "coherence_score": 0.6380491256713867,
+      "atomic_facts": [
+        "Malpé est AELST.",
+        "AELST est mentionné dans Notice sur les Graveurs, t. I, p. 2.",
+        "AELST est discuté dans Le Blanc, Manuel de l'amateur d'estampes, t. I.",
+        "Un monogramme associé à AELST est décrit dans Brulliot, Dictionnaire des monogrammes, t. I, n° G3i, el l. ll.n» 2154.",
+        "AELST est traité dans Knimm, De Levens en Werken der lioUandschc en vlaamsche Kunslschilders, etc., I. I, p. 6.",
+        "AELST est le Peintre-Graveur.",
+        "AELST est présent dans le texte à divers endroits."
+      ],
+      "proposition_count": 7
+    }
+  ]
+}

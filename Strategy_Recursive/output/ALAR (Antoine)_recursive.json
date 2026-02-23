@@ -1,0 +1,42 @@
+{
+  "source_file": "ALAR (Antoine).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:24:01.089140",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ALAR (Antoine), ALLART, ALLARD ou ALLARDI, écrivain ecclésiastique, né à Valenciennes (ancien Hainaut), vers 1575, mort en 1628. Après avoir pris l'habit de dominicain dans sa ville natale, vers 1600, il s'acquit, en prêchant en Belgique, une telle réputation d'éloquence et de zèle, qu'il reçut, en 1615, de ses supérieurs le titre de Prédicateur général. Il remplit deux fois les fonctions de prieur au couvent de Valenciennes. Mais re qui a surtout préserve son nom de l'oubli, ce sont ses ouvrages mystiques, dont l'un, par l'étrangeté du style et la bizarrerie du titre, se recommande parti-culièrement à la curiosité des bibliophiles. 1° Les Allumettes d'aviour du jardin délicieux de la confrairie du saint Rosaire de la Vierge Marie , avec plusieurs beaux miracles, etc. Valenciennes, Jean Vervliet, 1617 ; in-12 ; 2° La Vie et les Miracles du B. Louys Bertrand, de Vordre des Frères prescheurs, et sa béatification par Paul V. Traduit en français de l'espagnol du P. Balthasar Juan Eocca Tournay, Adr. Quinqué ; in-12. F. Henneberl.",
+      "start_char": 0,
+      "end_char": 1041,
+      "sentences": [
+        "ALAR (Antoine), ALLART, ALLARD ou ALLARDI, écrivain ecclésiastique, né à Valenciennes (ancien Hainaut), vers 1575, mort en 1628.",
+        "Après avoir pris l'habit de dominicain dans sa ville natale, vers 1600, il s'acquit, en prêchant en Belgique, une telle réputation d'éloquence et de zèle, qu'il reçut, en 1615, de ses supérieurs le titre de Prédicateur général.",
+        "Il remplit deux fois les fonctions de prieur au couvent de Valenciennes.",
+        "Mais re qui a surtout préserve son nom de l'oubli, ce sont ses ouvrages mystiques, dont l'un, par l'étrangeté du style et la bizarrerie du titre, se recommande parti-culièrement à la curiosité des bibliophiles.",
+        "1°",
+        "Les Allumettes d'aviour du jardin délicieux de la confrairie du saint Rosaire de la Vierge Marie , avec plusieurs beaux miracles, etc. Valenciennes, Jean Vervliet, 1617 ;",
+        "in-12 ;",
+        "Tournay, Adr.",
+        "Quinqué ;",
+        "in-12.",
+        "F. Henneberl."
+      ],
+      "coherence_score": 0.5466901063919067,
+      "split_depth": 2
+    }
+  ]
+}

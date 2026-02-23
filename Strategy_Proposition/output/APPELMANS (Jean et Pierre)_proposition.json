@@ -1,0 +1,214 @@
+{
+  "source_file": "APPELMANS (Jean et Pierre).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T12:13:45.734449",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "text": "APPELMANS (Jean et Pierre) sont archi tectes du XIVe et du XVe siècle. Deux artistes de ce nom ont contribué à la construction de la magnifique cathédrale d'Anvers. Nous nous sommes livré à un examen critique, à l'aide des documents authentiques que nous avons découverts. Nous permettons de rectifier sommairement les erreurs répandues sur eux dans les ouvrages de Gramaye, Papebrochius, Scribanius, Mars hall, Mertens et Torfs et plusieurs autres. APPELMANS est né avant l'année 1353 probablement à Anvers. Gramaye lati nisa le nom d'APPELMANS en Joannes Amelius. APPELMANS décéda entre le 1er avril et le 28 septembre 1395 dans la même ville (nouveau style). APPELMANS épousa avant 1373 Mersoete ou Soete Buys, fille de HenriBuys d'Anvers. Il en eut un fils nommé Pierre. Pierre est mentionné ci-après.",
+      "start_char": 0,
+      "end_char": 817,
+      "sentences": [
+        "APPELMANS (Jean et Pierre)",
+        ", archi tectes du XIVe et du XVe siècle.",
+        "Jean Appelmans, dont Gramaye lati nisa le nom en Joannes Amelius, est né antérieurement à l'année 1353, proba blement à Anvers.",
+        "Il décéda dans la même ville entre le 1er avril et le 28 sep tembre 1395 (nouveau style).",
+        "Il avait épousé, dès avant 1373, Mersoete ou Soete Buys, fille de HenriBuys, d'Anvers.",
+        "Il en eut un fils nommé Pierre,mentionné ci-après."
+      ],
+      "coherence_score": 0.6849700212478638,
+      "atomic_facts": [
+        "APPELMANS (Jean et Pierre) sont archi tectes du XIVe et du XVe siècle.",
+        "Deux artistes de ce nom ont contribué à la construction de la magnifique cathédrale d'Anvers.",
+        "Nous nous sommes livré à un examen critique, à l'aide des documents authentiques que nous avons découverts.",
+        "Nous permettons de rectifier sommairement les erreurs répandues sur eux dans les ouvrages de Gramaye, Papebrochius, Scribanius, Mars hall, Mertens et Torfs et plusieurs autres.",
+        "APPELMANS est né avant l'année 1353 probablement à Anvers.",
+        "Gramaye lati nisa le nom d'APPELMANS en Joannes Amelius.",
+        "APPELMANS décéda entre le 1er avril et le 28 septembre 1395 dans la même ville (nouveau style).",
+        "APPELMANS épousa avant 1373 Mersoete ou Soete Buys, fille de HenriBuys d'Anvers.",
+        "Il en eut un fils nommé Pierre.",
+        "Pierre est mentionné ci-après."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "APPELMANS BIOGR est. Chev. est APPELMANS L. de Burbure est APPELMANS APPS (Jean D') est évêque de Liége et vivait en 1229. APPELMANS voit JEAN D'APS. APPELMANS est APSHOVEN. APPELMANS voit les divers artistes du nom de",
+      "start_char": 930,
+      "end_char": 5645,
+      "sentences": [
+        "BIOGR.",
+        "Chev.",
+        "L. de Burbure.",
+        "APS (Jean D'), évêque de Liége, vivait en 1229.",
+        "Voir JEAN D'APS.",
+        "APSHOVEN.",
+        "Voir les divers artistes du nom d'"
+      ],
+      "coherence_score": 0.7359108924865723,
+      "atomic_facts": [
+        "APPELMANS BIOGR est.",
+        "Chev. est APPELMANS",
+        "L. de Burbure est APPELMANS",
+        "APPS (Jean D') est évêque de Liége et vivait en 1229.",
+        "APPELMANS voit JEAN D'APS.",
+        "APPELMANS est APSHOVEN.",
+        "APPELMANS voit les divers artistes du nom de"
+      ],
+      "proposition_count": 7
+    },
+    {
+      "text": "APPELMANS se remaria à Mersoete, peu de temps après la mort de son mari. APPELMANS nouveau mari était un autre architecte nommé Jean Sanders. APPELMANS prit part à la construction de l'église de Saint-Georges, dont les travaux étaient en voie d'achèvement au moment de son décès. Il est très-présumable que APPELMANS coopéra également aux ceux du grand chœur de la cathédrale, commencés vers 1352; Ce dernier point n'est pas suffisamment établi. Pierre APPELMANS, fils du précédent, naquit à Anvers, au plus tard en 1373. En 1398, il était déjà majeur. APPELMANS vit le jour dans une maison située au rempart dit des tailleurs de pierre, à côté de celle appelée den Dondercloot (le boulet de canon) appartient encore et a appartenu aussi à ses descendants APPELMANS a embrassé la profession de tailleur de pierre, comme son père, Pierre APPELMANS était déjà, en 1406, parmi les principaux operarti ou ouvriers employés aux travaux de construction de la cathédrale",
+      "start_char": 827,
+      "end_char": 1802,
+      "sentences": [
+        "Buys se remaria, peu de temps après la mort de son mari, avec un autre architecte, nommé Jean Sanders.",
+        "— T. J. Jean Appelmans a pris part à la con struction de l'église de Saint-Georges, dont les travaux étaient en voie d'achè vement au moment de son décès.",
+        "Il est très-présumable qu'il a coopéré égale ment à ceux du grand chœur de la cathé drale, commencés vers 1352;",
+        "mais ce dernier point n'est pas suffisamment établi.",
+        "Pierre Appelmans , fils du précédent, naquit à Anvers, au plus tard en 1373 : en 1398, il était déjà majeur.",
+        "La maison où il vit le jour était située au rempart dit des tailleurs de pierre, à côté de celle appelée den",
+        "Dondercloot (le boulet de canon ), dont l'enseigne gothique exis te encore et qui a appartenu aussi à ses descendants.",
+        "Ayant embrassé la profession de tailleur de pierre, comme son père, Pierre Appelmans était déjà, en 1406, parmi les principaux operarti ou ouvriers employés aux travaux de con struction de la cathédrale."
+      ],
+      "coherence_score": 0.6843046545982361,
+      "atomic_facts": [
+        "APPELMANS se remaria à Mersoete, peu de temps après la mort de son mari.",
+        "APPELMANS nouveau mari était un autre architecte nommé Jean Sanders.",
+        "APPELMANS prit part à la construction de l'église de Saint-Georges, dont les travaux étaient en voie d'achèvement au moment de son décès.",
+        "Il est très-présumable que APPELMANS coopéra également aux ceux du grand chœur de la cathédrale, commencés vers 1352;",
+        "Ce dernier point n'est pas suffisamment établi.",
+        "Pierre APPELMANS, fils du précédent, naquit à Anvers, au plus tard en 1373.",
+        "En 1398, il était déjà majeur.",
+        "APPELMANS vit le jour dans une maison située au rempart dit des tailleurs de pierre, à côté de celle appelée den",
+        "Dondercloot (le boulet de canon) appartient encore et a appartenu aussi à ses descendants",
+        "APPELMANS a embrassé la profession de tailleur de pierre, comme son père, Pierre APPELMANS était déjà, en 1406, parmi les principaux operarti ou ouvriers employés aux travaux de construction de la cathédrale"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Quelques années après, APPELMANS obtint la direction supérieure de ces imposantes bâtisses en qualité d'architecte ou maître de l'œuvre, en flamand meester van den wercke ende metselrien van Onser Vrouwen APPELMANS commença le chœur du gigantesque monument après l'achèvement des nombreuses nefs et chapelles de l'église. En 1520, APPELMANS put entreprendre de nouveaux travaux grâce à l'état des finances. APPELMANS termina dignement le gigantesque monument en commençant le chœur, seule partie du plan qui n'eût pas encore été exécutée. 11 355 APPELMANS fut engagé dans des travaux. Charles-Quint posa la première pierre. ARANDA posa la première pierre pour Charles-Quint. Le lélB juillet 1521, les travaux furent poussés d'abord avec vigueur. Les travaux avancèrent rapidement à un grand degré. Les travaux ne furent jamais terminés.",
+      "start_char": 1803,
+      "end_char": 3167,
+      "sentences": [
+        "Quelques an nées après, il obtint la direction supé rieure de ces imposantes bâtisses en qua lité d'architecte ou maître de l'œuvre, en flamand meester van den wercke ende metselrien van Onser Vrouwen",
+        "Effectivement, lorsqu'en 1520, après l'achèvement des nombreuses nefs et chapelles de l'église, l'état des finances eut permis d'entreprendre de nouveaux travaux, il fut résolu, afin de terminer dignement le gigantesque monument, de commencer le chœur, seule partie du plan d'Appelmans qui n'eût pas encore été exécutée.",
+        "Malheureusement, ces travaux, dont 11 355 APPELMANS —",
+        "ARANDA 356 Charles-Quint lui-même posa la première pierre,",
+        "lelB juillet 1521,quoique poussés d'abord avec vigueur et arrivés en peu d'années à un grand degré d'avancement, ne furent jamais terminés."
+      ],
+      "coherence_score": 0.6581862568855286,
+      "atomic_facts": [
+        "Quelques années après, APPELMANS obtint la direction supérieure de ces imposantes bâtisses en qualité d'architecte ou maître de l'œuvre, en flamand meester van den wercke ende metselrien van Onser Vrouwen",
+        "APPELMANS commença le chœur du gigantesque monument après l'achèvement des nombreuses nefs et chapelles de l'église.",
+        "En 1520, APPELMANS put entreprendre de nouveaux travaux grâce à l'état des finances.",
+        "APPELMANS termina dignement le gigantesque monument en commençant le chœur, seule partie du plan qui n'eût pas encore été exécutée.",
+        "11 355 APPELMANS fut engagé dans des travaux.",
+        "Charles-Quint posa la première pierre.",
+        "ARANDA posa la première pierre pour Charles-Quint.",
+        "Le lélB juillet 1521, les travaux furent poussés d'abord avec vigueur.",
+        "Les travaux avancèrent rapidement à un grand degré.",
+        "Les travaux ne furent jamais terminés."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "11 355 APPELMANS fut résolu. APPELMANS furent abandonnés totalement. On commença à les démolir à la fin du xvie siècle. Les beaux matériaux qu'on en tira comme d'une carrière, servirent à rebâtir plusieurs ouvrages de la ville et, en 1612,1616 et 1620, les portails de la cathédrale elle-même. Aujourd'hui, les restes des colonnes et des voûtes de la crypte à ras de terre, qui, d'après le plqn d'Appelmans, devaient supporter le nouveau chœur, sont cachés sous les terres amoncelées formant le jardin du presbytère. Plusieurs maisons sont adossées aux murs extérieurs et aux contre-forts de la grandiose construction. APPELMANS a apporté des soins aux travaux de la cathédrale d'Anvers, et APPELMANS n'a pas uniquement rendu ce service. En 1425, APPELMANS était l'un des trois délimitaleurs jurés de sa ville natale, appelés en flamand gesworen erfscheyders, Les attributions des gesworen erfscheyders comprenaient l'examen et la solution arbitrale des différends relatifs aux servitudes, à l'usage et à la démarcation des propriétés urbaines. APPELMANS est mort à Anvers, le 15 mai 1434.",
+      "start_char": 2915,
+      "end_char": 4530,
+      "sentences": [
+        "Malheureusement, ces travaux, dont 11 355 APPELMANS —",
+        "Enfin les troubles politiques, le manque de ressources pécuniaires, et, avouons-le, le développement exagéré de ces travaux, les firent abandonner totalement.",
+        "On commença à les démolir à la fin du xvie siècle, et les beaux matériaux qu'on en tira comme d'une carrière, servirent à rebâtir plusieurs ouvrages de la ville et, en 1612,1616 et 1620, les portails de la cathédrale elle-même.",
+        "Aujourd'hui, les restes des colonnes et des voûtes de la crypte à ras de terre, qui, d'après le plqn d'Appelmans, devaient supporter le nouveau chœur, sont cachés sous les terres amoncelées formant le jardin du presbytère, tandis que plusieurs maisons sont adossées aux murs extérieurs et aux contre-forts de la grandiose construction.",
+        "Les soins que Pierre Appelmans a apportés aux travaux de la cathédrale d'Anvers,ne sont pas le seul service qu'il ait rendu.",
+        "En 1425, il était au nombre des trois délimitaleurs jurés de sa ville natale , dits en flamand gesworen erfscheyders,",
+        "dont les attributions comprenaient l'examen et la solution arbitrale des différends relatifs aux servitudes, à l'usage et à la démarcation des propriétés urbaines.",
+        "Appelmans mourut à Anvers, le 15 mai 1434."
+      ],
+      "coherence_score": 0.6103927493095398,
+      "atomic_facts": [
+        "11 355 APPELMANS fut résolu.",
+        "APPELMANS furent abandonnés totalement.",
+        "On commença à les démolir à la fin du xvie siècle.",
+        "Les beaux matériaux qu'on en tira comme d'une carrière, servirent à rebâtir plusieurs ouvrages de la ville et, en 1612,1616 et 1620, les portails de la cathédrale elle-même.",
+        "Aujourd'hui, les restes des colonnes et des voûtes de la crypte à ras de terre, qui, d'après le plqn d'Appelmans, devaient supporter le nouveau chœur, sont cachés sous les terres amoncelées formant le jardin du presbytère.",
+        "Plusieurs maisons sont adossées aux murs extérieurs et aux contre-forts de la grandiose construction.",
+        "APPELMANS a apporté des soins aux travaux de la cathédrale d'Anvers, et APPELMANS n'a pas uniquement rendu ce service.",
+        "En 1425, APPELMANS était l'un des trois délimitaleurs jurés de sa ville natale, appelés en flamand gesworen erfscheyders,",
+        "Les attributions des gesworen erfscheyders comprenaient l'examen et la solution arbitrale des différends relatifs aux servitudes, à l'usage et à la démarcation des propriétés urbaines.",
+        "APPELMANS est mort à Anvers, le 15 mai 1434."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "APPELMANS furent suspendus en 1533, à la suite d'un violent incendie qui détruisit les toitures et le mobilier de l'église, qu'il fallut d'abord rétablir. APPELMANS ne furent repris, plus tard, que avec tiédeur. Les troubles politiques, le manque de ressources pécuniaires, et, avouons-le, le développement exagéré de ces travaux, les firent abandonner totalement. APPELMANS avait contracté mariage avec Elisabeth Reynere, fille naturelle de Jean Keynere et de Beatrix Poirters APPELMANS se sépara d'elle en 1427. De cette union, APPELMANS ne naquit qu'une fille, nommée Elisabeth Elisabeth était mariée, dès avant 1434 , avec Jean Smit Les descendants portèrent tantôt le nom àeSmit, tantôt, et plus souvent, celui a!Appelmans APPELMANS forme Smit alias prévalut au xvie siècle. APPELMANS prirent part, de génération en génération, aux travaux de la cathédrale, jusqu'en 1527.",
+      "start_char": 3168,
+      "end_char": 5232,
+      "sentences": [
+        "Suspendus en 1533, à la suite d'un violent incendie qui détruisit les toitures et le mobilier de l'é- glise, qu'il fallut d'abord rétablir, ils ne furent repris, plus tard, qu'avec tiédeur.",
+        "Enfin les troubles politiques, le manque de ressources pécuniaires, et, avouons-le, le développement exagéré de ces travaux, les firent abandonner totalement.",
+        "Vers 1414, il avait contracté mariage avec Elisabeth Reynere, fille naturelle de Jean Keynere et de Beatrix Poirters;",
+        "mais il se sépara d'elle en 1427.",
+        "De cette union, il ne naquit qu'une fille, nommée Elisabeth, qui était mariée, dès avant 1434 , avec Jean Smit.",
+        "Leurs descendants portèrent tantôt le nom àeSmit, tantôt, et plus souvent, celui a!Appelmans;",
+        "cependant la forme Smit alias Appelmans prévalut au xvie siècle.",
+        "Ils prirentpart,de génération en génération,aux travaux de la cathédrale, jusqu'en 1527.Il n'apparaît pas de nos recherches que ni Jean ni Pierre Appelmans, dont le nom est si populaire à Anvers, y aient élevé ou restauré aucun autre monument que ceux que nous avons mentionnés."
+      ],
+      "coherence_score": 0.6740599870681763,
+      "atomic_facts": [
+        "APPELMANS furent suspendus en 1533, à la suite d'un violent incendie qui détruisit les toitures et le mobilier de l'église, qu'il fallut d'abord rétablir.",
+        "APPELMANS ne furent repris, plus tard, que avec tiédeur.",
+        "Les troubles politiques, le manque de ressources pécuniaires, et, avouons-le, le développement exagéré de ces travaux, les firent abandonner totalement.",
+        "APPELMANS avait contracté mariage avec Elisabeth Reynere, fille naturelle de Jean Keynere et de Beatrix Poirters",
+        "APPELMANS se sépara d'elle en 1427.",
+        "De cette union, APPELMANS ne naquit qu'une fille, nommée Elisabeth",
+        "Elisabeth était mariée, dès avant 1434 , avec Jean Smit",
+        "Les descendants portèrent tantôt le nom àeSmit, tantôt, et plus souvent, celui a!Appelmans",
+        "APPELMANS forme Smit alias prévalut au xvie siècle.",
+        "APPELMANS prirent part, de génération en génération, aux travaux de la cathédrale, jusqu'en 1527."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il n'apparaît pas de nos recherches que ni Jean ni Pierre APPELMANS ont élevé ou restauré aucun autre monument que ceux que nous avons mentionnés. Une inscription tumulaire à leur mémoire était visible autrefois dans l'Église de Saint-Georges. Cette inscription choisie pour lieu de sépulture par les deux architectes se voyait autrefois dans l'Église de Saint-Georges. Elle est rapportée dans l'Histoire de la ville d'Anvers par Eug.",
+      "start_char": 4954,
+      "end_char": 5497,
+      "sentences": [
+        "Ils prirentpart,de génération en génération,aux travaux de la cathédrale, jusqu'en 1527.Il n'apparaît pas de nos recherches que ni Jean ni Pierre Appelmans, dont le nom est si populaire à Anvers, y aient élevé ou restauré aucun autre monument que ceux que nous avons mentionnés.",
+        "Une inscription tumulaire à leur mémoire, dont une partie seulement est venue jusqu'à nous , se voyait autrefois dans Féglise de Saint-Georges, choisie pour lieu de sépulture par les deux architectes.",
+        "Elle est rapportée dans YHistoire de la ville d'Anvers par Eug."
+      ],
+      "coherence_score": 0.7426093220710754,
+      "atomic_facts": [
+        "Il n'apparaît pas de nos recherches que ni Jean ni Pierre APPELMANS ont élevé ou restauré aucun autre monument que ceux que nous avons mentionnés.",
+        "Une inscription tumulaire à leur mémoire était visible autrefois dans l'Église de Saint-Georges.",
+        "Cette inscription choisie pour lieu de sépulture par les deux architectes se voyait autrefois dans l'Église de Saint-Georges.",
+        "Elle est rapportée dans l'Histoire de la ville d'Anvers par Eug."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "APPELMANS gens est page 278.",
+      "start_char": 5498,
+      "end_char": 5514,
+      "sentences": [
+        "Gens , page 278."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "APPELMANS gens est page 278."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

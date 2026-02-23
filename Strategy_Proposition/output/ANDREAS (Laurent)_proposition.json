@@ -1,0 +1,73 @@
+{
+  "source_file": "ANDREAS (Laurent).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:41:58.821629",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ANDREAS (Laurent), born Belgian, taught philosophy in Vienne around the middle of the XVI century. ANDREAS was a member of the company of Jésus. ANDREAS had students including the father Georges Scherer. The father Georges Scherer was among ANDREAS's (Laurent) students. ANDREAS published an work titled: Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur. The work titled: Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur., was published by ANDREAS. ANDREAS was a magister artium et plâlosoplaœ in the church. ANDREAS est dans le collège S. J. ANDREAS est membre de l'Ordre des Saints-Sauveurs. ANDREAS a défendu la restauration des études avant cela.",
+      "start_char": 0,
+      "end_char": 438,
+      "sentences": [
+        "ANDREAS (Laurent), Belge de naissance, enseigna la philosophie à Vienne vers le milieu du XVIe siècle.",
+        "Il était membre de la compagnie de Jésus et compta au nombre de ses élèves le père Georges Scherer.",
+        "Il a publié un ouvrage ayant pour titre : Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur.",
+        "Andrea, artium et plâlosoplaœ magüiro in ecclesia",
+        "SS.",
+        "ante"
+      ],
+      "coherence_score": 0.6028538942337036,
+      "atomic_facts": [
+        "ANDREAS (Laurent), born Belgian, taught philosophy in Vienne around the middle of the XVI century.",
+        "ANDREAS was a member of the company of Jésus.",
+        "ANDREAS had students including the father Georges Scherer.",
+        "The father Georges Scherer was among ANDREAS's (Laurent) students.",
+        "ANDREAS published an work titled: Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur.",
+        "The work titled: Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur., was published by ANDREAS.",
+        "ANDREAS was a magister artium et plâlosoplaœ in the church.",
+        "ANDREAS est dans le collège S. J.",
+        "ANDREAS est membre de l'Ordre des Saints-Sauveurs.",
+        "ANDREAS a défendu la restauration des études avant cela."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ANDREAS est à Cas. ANDREAS est autour du festival 00. La publication des livres a été faite selon la coutume de la défense de la restauration des études. A-t-on publié les livres? ANDREAS est dans les bâtiments du Collège, en août de l'année 1560. Le livre mesure 4 pages inférieures. Le livre est imprimé par J. Liagre. ANDREAS est écrit par Al.de liacker. ANDREAS est dans la Bibliothèque des écrivains de la Compagnie de Jésus.",
+      "start_char": 103,
+      "end_char": 613,
+      "sentences": [
+        "Il était membre de la compagnie de Jésus et compta au nombre de ses élèves le père Georges Scherer.",
+        "Il a publié un ouvrage ayant pour titre : Assertiones logicœ, physicœ, mathematicœ, vietaphysicee et ethicœ, a juvenibus S. J. prœdde Laur.",
+        "studiorum restaurationem pro more defensa.",
+        "Typis data?",
+        "in œdibus Collegii, 1560;",
+        "in-4«.",
+        "J. Liagre.",
+        "et Al.de liacker, Bibliothèque des écrivains de la Compagnie de Jésus."
+      ],
+      "coherence_score": 0.5338106751441956,
+      "atomic_facts": [
+        "ANDREAS est à Cas.",
+        "ANDREAS est autour du festival 00.",
+        "La publication des livres a été faite selon la coutume de la défense de la restauration des études.",
+        "A-t-on publié les livres?",
+        "ANDREAS est dans les bâtiments du Collège, en août de l'année 1560.",
+        "Le livre mesure 4 pages inférieures.",
+        "Le livre est imprimé par J. Liagre.",
+        "ANDREAS est écrit par Al.de liacker.",
+        "ANDREAS est dans la Bibliothèque des écrivains de la Compagnie de Jésus."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

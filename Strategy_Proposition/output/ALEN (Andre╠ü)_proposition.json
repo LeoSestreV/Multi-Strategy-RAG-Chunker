@@ -1,0 +1,387 @@
+{
+  "source_file": "ALEN (Andre╠ü).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:15:43.621696",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 15,
+  "chunks": [
+    {
+      "text": "ALEN, poëte, naquit à Herck-la-Ville, au commencement du XVIe siècle. ALEN mourut à Hasselt. ALENUS, poëte, fut rec-teur d'un collége public qu'on venait de fonder au chef-lieu actuel du Limbourg belge. ALENUS dirigea l'école latine de sa ville natale pendant plusieurs années. La date de la mort d'ALEN est le 30 juil let 1578. ALEN remplit ces fonctions avec tant de succès que plusieurs familles notables et influentes des Pays-Bas le chargèrent de l'éducation de leurs enfants. ALEN connaissait très-bien le latin et le grec. De nombreux passages de ses Héroïdes sacrées révèlent une érudition biblique peu commune. Jouissant d'appointe ments honnêtes ALEN jouissait d'appointe ments honnêtes",
+      "start_char": 0,
+      "end_char": 678,
+      "sentences": [
+        "ALEN (André)ou",
+        "ALENUS, poëte, né à Herck-la-Ville, au commencement du XVIe siècle, mort à Hasselt",
+        "le 30 juil let 1578",
+        "Il remplit ces fonctions avec tant de succès que plusieurs familles notables et influentes des Pays-Bas le chargèrent de l'éducation de leurs enfants.",
+        "Il con naissait très-bien le latin et le grec, et de nombreux passages de ses Héroïdes sacrées révèlent une érudition biblique peu commune.",
+        "Jouissant · d'appointe",
+        "ments honnêtes « (honesto honorario)"
+      ],
+      "coherence_score": 0.5844232439994812,
+      "atomic_facts": [
+        "ALEN, poëte, naquit à Herck-la-Ville, au commencement du XVIe siècle.",
+        "ALEN mourut à Hasselt.",
+        "ALENUS, poëte, fut rec-teur d'un collége public qu'on venait de fonder au chef-lieu actuel du Limbourg belge.",
+        "ALENUS dirigea l'école latine de sa ville natale pendant plusieurs années.",
+        "La date de la mort d'ALEN est le 30 juil let 1578.",
+        "ALEN remplit ces fonctions avec tant de succès que plusieurs familles notables et influentes des Pays-Bas le chargèrent de l'éducation de leurs enfants.",
+        "ALEN connaissait très-bien le latin et le grec.",
+        "De nombreux passages de ses Héroïdes sacrées révèlent une érudition biblique peu commune.",
+        "Jouissant d'appointe ments honnêtes",
+        "ALEN jouissait d'appointe ments honnêtes"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN parcourut et termina sa paisible carrière entouré du respect et de la reconnaissance de ses concitoyens. Dans ce lieu, ALEN reposait. HIC CUBAT Lieu de repos d'ALEN était l'église parois siale de Saint-Quentin de Hasselt. ALEN s'appelait ANDREAS MUSARUM. ALEN était CULTOR. ALENUS enseigne les enfants. ALEN est celui qui enseigne les enfants. Non pas sans ALEN est celui qui loue DIU est celui qui adore",
+      "start_char": 678,
+      "end_char": 1089,
+      "sentences": [
+        ", il parcourut et termina sa paisible carrière entouré du respect et de la reconnaissance de ses concitoyens.",
+        "Il y a quelques an nées, on lisait encore, à l'église parois siale de Saint-Quentin de Hasselt, lieu de sa sépulture, l'épitaphe qu'il avait lui-même composée et qui ne brillait pas précisément par une modestie exces sive : HIC CUBAT",
+        "ANDREAS MUSARUM",
+        "CULTOR",
+        "ALENUS, QUI DOCUIT PUEROS",
+        "NON SINE",
+        "LAUDE",
+        "DIU"
+      ],
+      "coherence_score": 0.8560084700584412,
+      "atomic_facts": [
+        "ALEN parcourut et termina sa paisible carrière entouré du respect et de la reconnaissance de ses concitoyens.",
+        "Dans ce lieu, ALEN reposait. HIC CUBAT",
+        "Lieu de repos d'ALEN était l'église parois siale de Saint-Quentin de Hasselt.",
+        "ALEN s'appelait ANDREAS MUSARUM.",
+        "ALEN était CULTOR.",
+        "ALENUS enseigne les enfants.",
+        "ALEN est celui qui enseigne les enfants.",
+        "Non pas sans",
+        "ALEN est celui qui loue",
+        "DIU est celui qui adore"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN est requis dans les cieux. ALEN est demandé dans les cieux. L'âme d'ALEN soit acceptée. L'âme de ALEN soit acceptée. Les cieux soient donnés à ALEN, comme souhaité, comme prié. Les cieux soient donnés à ALEN, comme désiré, comme demandé. ALEN soit donné l'arc-en-ciel, comme espéré, comme prié. ALEN est ami du LECTEUR, DIEU. ALEN a laissé un recueil de poésies intitulé Sacrarum Heroidum libri tres. Dans ce recueil, il y a beaucoup de choses utiles pour comprendre l'histoire de l'Ancien et du Nouveau Testament, ainsi que des éléments qui contribuent à accroître la piété. Ce recueil est destiné à une jeunesse studieuse et digne. Le recueil de poésies a été écrit par ALEN.",
+      "start_char": 1089,
+      "end_char": 1448,
+      "sentences": [
+        ". UT REQUIES",
+        "ANIMÆ",
+        "COELESTI",
+        "DETUR IH ARCE, EXOPTAT, ROGITES,",
+        "LECTOR AMICE, DEUM.",
+        "Alen a laissé un recueil de poésies la tines intitulé : Sacrarum Heroidum libri tres : in quibus prater alia plurima, qua ad intelligendas Veteris et Novi Testamen ti historias et pietatis incrementum conferunt, studiosa juventuti utilia scituque dignissima continentur.",
+        "Auctore"
+      ],
+      "coherence_score": 0.7997762560844421,
+      "atomic_facts": [
+        "ALEN est requis dans les cieux.",
+        "ALEN est demandé dans les cieux.",
+        "L'âme d'ALEN soit acceptée.",
+        "L'âme de ALEN soit acceptée.",
+        "Les cieux soient donnés à ALEN, comme souhaité, comme prié.",
+        "Les cieux soient donnés à ALEN, comme désiré, comme demandé.",
+        "ALEN soit donné l'arc-en-ciel, comme espéré, comme prié.",
+        "ALEN est ami du LECTEUR, DIEU.",
+        "ALEN a laissé un recueil de poésies intitulé Sacrarum Heroidum libri tres. Dans ce recueil, il y a beaucoup de choses utiles pour comprendre l'histoire de l'Ancien et du Nouveau Testament, ainsi que des éléments qui contribuent à accroître la piété. Ce recueil est destiné à une jeunesse studieuse et digne.",
+        "Le recueil de poésies a été écrit par ALEN."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN, Eburone, est l'auteur. Ce livre est à Velpius en l'année 1574. Ce livre est de format in-8°. Paquot parle du sujet de ce livre : » ALEN sont des lettres en vers élégiaques sous le nom de la plupart des 'saints et des saintes de l'Ancien et du Nouveau-Testament... ALEN s'est pro zi posé pour modèle les Héroïdes d'O- » vide ALEN est fort au-dessous de l' ο riginal. Pourêtrecomplétementjuste, le biographe aurait dû ajouter que, tout en restant au-dessous de son glorieux ι modèle du siècle d'Auguste, ALEN se distinguait par des qualités estimables, la notamment par une érudition étendue et une latinité généralement pure. ALEN de ses épîtres, entre autres i celle de Noémi à Booz, se font remarquer ι par une naïveté pleine de charme. Il est vrai que cette naïveté est parfois poussée trop loin, par exemple, dans les remon- i strances d'Ève à Gain, où la mère du , genre humain déclare que, quoique peu habituée à écrire, elle se voit forcée de 209 ALEN —",
+      "start_char": 1449,
+      "end_char": 2396,
+      "sentences": [
+        "Andrea Aleno, Eburone.",
+        "Velpius, 1574;",
+        "in-8°.",
+        "Paquot dit au sujet de ce livre : »",
+        "Ce sont des lettres en vers élé- » giaques sous le nom de la plupart des « saints et des saintes de l'Ancien et du » Nouveau-Testament...",
+        "Alenus s'est pro zi posé pour modèle les Héroïdes d'O- » vide;",
+        "mais il est fort au-dessous de l' ο riginal. »",
+        "Pourêtrecomplétementjuste, le biographe aurait dû ajouter que, tout en restant au-dessous de son glorieux ι modèle du siècle d'Auguste, Alen se distinguait par des qualités estimables, la notamment par une érudition étendue et une latinité généralement pure.",
+        "Quel ques",
+        "Il est vrai que cette naïveté est parfois poussée trop loin, par exemple, dans les remon- i strances d'Ève à Gain, où la mère du , genre humain déclare que, quoique peu habituée à écrire, elle se voit forcée de 209 ALEN —"
+      ],
+      "coherence_score": 0.5696084499359131,
+      "atomic_facts": [
+        "ALEN, Eburone, est l'auteur.",
+        "Ce livre est à Velpius en l'année 1574.",
+        "Ce livre est de format in-8°.",
+        "Paquot parle du sujet de ce livre : »",
+        "ALEN sont des lettres en vers élégiaques sous le nom de la plupart des 'saints et des saintes de l'Ancien et du Nouveau-Testament...",
+        "ALEN s'est pro zi posé pour modèle les Héroïdes d'O- » vide",
+        "ALEN est fort au-dessous de l' ο riginal.",
+        "Pourêtrecomplétementjuste, le biographe aurait dû ajouter que, tout en restant au-dessous de son glorieux ι modèle du siècle d'Auguste, ALEN se distinguait par des qualités estimables, la notamment par une érudition étendue et une latinité généralement pure.",
+        "ALEN de ses épîtres, entre autres i celle de Noémi à Booz, se font remarquer ι par une naïveté pleine de charme.",
+        "Il est vrai que cette naïveté est parfois poussée trop loin, par exemple, dans les remon- i strances d'Ève à Gain, où la mère du , genre humain déclare que, quoique peu habituée à écrire, elle se voit forcée de 209 ALEN —"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN est à Lovanii. Rutg. est présent. ALEN est J.'J. ALEN est Thonissen. Manlelius, llatsclclum est ALEN — Swei'Hius est ALEN, Âlhenœ Belgicœ. ALEN is the Duke of Alençon, Count of Flandre, etc. ALEN manifesta toutefois une grande ambition, lorsque ALEN duc d'Anjou (depuis Henri III) alla prendre possession du trône de Pologne. ALEN héritier du nom et des armes de son frère, il s'appuyait sur les huguenots et les politiques et visait à la lieutenance générale du royaume, dans l'espoir de succéder à Charles IX, au détriment du nouveau roi de Pologne. Toutes ses entreprises ayant échoué, ALEN tourna son attention vers les Pays-Bas.",
+      "start_char": 1472,
+      "end_char": 4970,
+      "sentences": [
+        "Lovanii, Rutg.",
+        "J.'J.",
+        "Thonissen.",
+        "Manlelius, llatsclclum.",
+        "— Swei'Hius, Âlhenœ Belgicœ.",
+        "*ALENÇON (François de Valois, duc D'), d'Anjou, de Brabant, comte de Flandre, etc., né à Paris en 1556, quatrième fils de Henri II, roi de France, et de Catherine de Médicis, frère de François II, de Charles IX et de Henri III.",
+        "Il manifesta toutefois une grande ambition, lorsque, en 1573, le duc d'Anjou (depuis Henri III) alla prendre possession du trône de Pologne.",
+        "Héritier du nom et des armes de son frère, il s'appuyait sur les huguenots et les politiques et visait à la lieutenance générale du royaume, dans l'espoir de succéder à Charles IX, au détriment du nouveau roi de Pologne.",
+        "Toutes ses entreprises ayant échoué, il tourna son attention vers les Pays-Bas, soulevés contre la domination espagnole."
+      ],
+      "coherence_score": 0.7329831719398499,
+      "atomic_facts": [
+        "ALEN est à Lovanii.",
+        "Rutg. est présent.",
+        "ALEN est J.'J.",
+        "ALEN est Thonissen.",
+        "Manlelius, llatsclclum est ALEN",
+        "— Swei'Hius est ALEN, Âlhenœ Belgicœ.",
+        "ALEN is the Duke of Alençon, Count of Flandre, etc.",
+        "ALEN manifesta toutefois une grande ambition, lorsque ALEN duc d'Anjou (depuis Henri III) alla prendre possession du trône de Pologne.",
+        "ALEN héritier du nom et des armes de son frère, il s'appuyait sur les huguenots et les politiques et visait à la lieutenance générale du royaume, dans l'espoir de succéder à Charles IX, au détriment du nouveau roi de Pologne.",
+        "Toutes ses entreprises ayant échoué, ALEN tourna son attention vers les Pays-Bas."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALENÇON 210 recourir à la plume, ALEN a un fils dénaturé! ALEN dédie Les Héroïdes sacrées à Catherine de Brandebourg, dame de Jauche et d'Assche, dont ALEN élevait alors les enfants. Catherine de Brandebourg est dame de Jauche et d'Assche. ALEN dédicace cette pièce écrite à Bruxelles le 15 juillet 1573, qui est peut-être la plus intéressante du volume. Cette pièce a été écrite à Bruxelles le 15 juillet 1573. ALEN blâme Platon, Euripide, Simonide et plusieurs autres des traits acérés qu'ils ont lancés contre le sexe le plus faible. ALEN emprunte aux historiens de l'antiquité païenne les noms de la plupart des femmes qui se sont immortalisées par des vertus mâles. ALEN est enumerant et célébrant les qualités précieuses qui sont leur apanage chez tous les peuples et à toutes les époques. Ces qualités précieuses sont leur apanage chez tous les peuples et à toutes les époques.",
+      "start_char": 2397,
+      "end_char": 3146,
+      "sentences": [
+        "ALENÇON 210 recourir à la plume,",
+        "afin de faire connaître à son fils dénaturé les douleurs poignantes dont il inonde le cœur de ses parents!",
+        "Les Héroïdes sacrées sont dédiées à Catherine de Brandebourg, dame de Jauche et d'Assche, dont l'auteur élevait alors les enfants.",
+        "Celte dédicace, écrite à Bruxelles le 15 juillet 1573, est peut-être la pièce la plus intéressante du volume.",
+        "Blâmant Platon, Euripide, Simonide et plusieurs autres des traits acérés qu'ils ont lancés contre le sexe le plus faible; empruntant aux historiens de l'antiquité païenne les noms de la plupart des femmes qui se sont immortaiisées par de mâles vertus ;",
+        "énumérant et célébrant les qualités précieuses qui sont leur apanage chez tous les peuples et à toutes les époques;"
+      ],
+      "coherence_score": 0.6659727096557617,
+      "atomic_facts": [
+        "ALENÇON 210 recourir à la plume,",
+        "ALEN a un fils dénaturé!",
+        "ALEN dédie Les Héroïdes sacrées à Catherine de Brandebourg, dame de Jauche et d'Assche, dont ALEN élevait alors les enfants.",
+        "Catherine de Brandebourg est dame de Jauche et d'Assche.",
+        "ALEN dédicace cette pièce écrite à Bruxelles le 15 juillet 1573, qui est peut-être la plus intéressante du volume.",
+        "Cette pièce a été écrite à Bruxelles le 15 juillet 1573.",
+        "ALEN blâme Platon, Euripide, Simonide et plusieurs autres des traits acérés qu'ils ont lancés contre le sexe le plus faible.",
+        "ALEN emprunte aux historiens de l'antiquité païenne les noms de la plupart des femmes qui se sont immortalisées par des vertus mâles.",
+        "ALEN est enumerant et célébrant les qualités précieuses qui sont leur apanage chez tous les peuples et à toutes les époques.",
+        "Ces qualités précieuses sont leur apanage chez tous les peuples et à toutes les époques."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN fait connaître à son fils dénaturé les douleurs poignantes dont ALEN inonde le cœur de ses parents! ALEN evoque le souvenir de celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science. Celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science sont au-dessus des hommes par leur piété envers Dieu. Dieu ne fait pas de distinction entre les sexes. Le pédagogue du xvie siècle avait vaguement entrevu le vaste programme que, plus de deux siècles après, Legouvé devait réaliser avec autant de profondeur que d'éclat. L'historien Mantelius rapporte que le collège public de Hasselt conserva longtemps une réputation méritée. Cette réputation méritée est due au zèle et au talent d'une phalange de professeurs formés par Alen. En 1578, ALEN entra pour la première fois dans ces provinces et s'empara de Binche et de Maubeugp. ALEN conclut avec les états généraux, le 13 août, un traité par lequel ALEN promettait formellement d'assister les Pays-Bas contre don Juan d'Autriche. les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas",
+      "start_char": 2430,
+      "end_char": 5423,
+      "sentences": [
+        "afin de faire connaître à son fils dénaturé les douleurs poignantes dont il inonde le cœur de ses parents!",
+        "évoquant le souvenir de celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science, Alen termine en plaçant les femmes au-dessus des hommes par leur piété envers Dieu, lequel, dit-il, ne fait pas de distinction entre les sexes.",
+        "Le pédagogue du xvie siècle avait vaguement entrevu le vaste programme que, plus de deux siècles après, Legouvé devait réaliser avec autant de profondeur que d'éclat.",
+        "L'historien Mantelius rapporte que le collège public de Hasselt conserva longtemps une réputation méritée, grâce au zèle et au talent d'une phalange de professeurs formés par Alen.",
+        "En 1578, il entra pour la première fois dans ces provinces et s'empara de Binche et de Maubeugp.",
+        "Après ce succès, il conclut, le 13 août, avec les états généraux, un traité par lequel il promettait formellement d'assister les Pays-Bas contre don Juan d'Autriche.",
+        "D'autre part, les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas et s'engageaient, pour le cas où ils changeraient de souverain, à le préférer à tout autre."
+      ],
+      "coherence_score": 0.6853651404380798,
+      "atomic_facts": [
+        "ALEN fait connaître à son fils dénaturé les douleurs poignantes dont ALEN inonde le cœur de ses parents!",
+        "ALEN evoque le souvenir de celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science.",
+        "Celles qui se sont illustrées par le culte de la poésie, de la philosophie et de la science sont au-dessus des hommes par leur piété envers Dieu.",
+        "Dieu ne fait pas de distinction entre les sexes.",
+        "Le pédagogue du xvie siècle avait vaguement entrevu le vaste programme que, plus de deux siècles après, Legouvé devait réaliser avec autant de profondeur que d'éclat.",
+        "L'historien Mantelius rapporte que le collège public de Hasselt conserva longtemps une réputation méritée.",
+        "Cette réputation méritée est due au zèle et au talent d'une phalange de professeurs formés par Alen.",
+        "En 1578, ALEN entra pour la première fois dans ces provinces et s'empara de Binche et de Maubeugp.",
+        "ALEN conclut avec les états généraux, le 13 août, un traité par lequel ALEN promettait formellement d'assister les Pays-Bas contre don Juan d'Autriche.",
+        "les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN composed Latin poems.",
+      "start_char": 3908,
+      "end_char": 3961,
+      "sentences": [
+        "De Vita neerlandorum qui carmina lalina cumposuerunt."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ALEN composed Latin poems."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ALEN was born in Paris in 1556. Les états généraux prononcèrent la déchéance de Philippe II le 26 juillet 1581. Pour faciliter et régulariser l'avènement du frère de Henri III, les états généraux firent cette déclaration. Le duc d'Alençon s'avança vers les Pays-Bas. Le prince de Parme fut contraint par ALEN à lever le siège de Cambrai. ALEN passa ensuite en Angleterre pour presser son mariage avec la reine Elisabeth, dont il recherchait la main depuis longtemps. Leurré par la reine et enfin éconduit, ALEN quitta Londres, après trois mois de séjour en Angleterre, et, faisant voile pour la Hol-211. ALÊNE 212 lande ALEN débarqua à Flessingue le 10 février 1582. Neuf jours plus tard, ALEN était solennellement inauguré à Anvers comme duc de Brabant.",
+      "start_char": 3962,
+      "end_char": 6744,
+      "sentences": [
+        "*ALENÇON (François de Valois, duc D'), d'Anjou, de Brabant, comte de Flandre, etc., né à Paris en 1556, quatrième fils de Henri II, roi de France, et de Catherine de Médicis, frère de François II, de Charles IX et de Henri III.",
+        "De leur côté, les états généraux, pour faciliter et régulariser l'avènement du frère de Henri III, prononcèrent, le 26 juillet 1581, la déchéance de Philippe II.",
+        "Le duc d'Alençon s'avança vers les Pays-Bas et força le prince de Parme à lever le siège de Cambrai.",
+        "11 passa ensuite en Angleterre pour presser son mariage avec la reine Elisabeth,dont il recherchait la main depuis longtemps.",
+        "Leurré par la reine et enfin éconduit, le duc d'Alençon quitta Londres, après trois mois de séjour en Angleterre, et, faisant voile pour la Hol-211 ALENÇON —",
+        "ALÊNE 212 lande, débarqua à Flessingue le 10 février 1582.",
+        "Neuf jours plus tard, il était solennellement inauguré à Anvers comme duc de Brabant."
+      ],
+      "coherence_score": 0.6762340664863586,
+      "atomic_facts": [
+        "ALEN was born in Paris in 1556.",
+        "Les états généraux prononcèrent la déchéance de Philippe II le 26 juillet 1581.",
+        "Pour faciliter et régulariser l'avènement du frère de Henri III, les états généraux firent cette déclaration.",
+        "Le duc d'Alençon s'avança vers les Pays-Bas.",
+        "Le prince de Parme fut contraint par ALEN à lever le siège de Cambrai.",
+        "ALEN passa ensuite en Angleterre pour presser son mariage avec la reine Elisabeth, dont il recherchait la main depuis longtemps.",
+        "Leurré par la reine et enfin éconduit, ALEN quitta Londres, après trois mois de séjour en Angleterre, et, faisant voile pour la Hol-211.",
+        "ALÊNE 212 lande",
+        "ALEN débarqua à Flessingue le 10 février 1582.",
+        "Neuf jours plus tard, ALEN était solennellement inauguré à Anvers comme duc de Brabant."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN is the fourth son of Henri II, king of France, and Catherine de Médicis. ALEN has brothers named François II, Charles IX, and Henri III. The duchy of Alençon, which was given as an apanage, belongs to ALEN. In 1571, a Spanish ambassador described the court of King Charles IX, saying that the Duke of Alençon is a knight without consistency. The Spanish ambassador said that ALEN does not know how to respond with justice neither to ambassadors nor to anyone. Cet engagement fut accompli en 1580. Après qu'Alexandre Farnèse eut obtenu la soumission des provinces wallonnes, après la prise de Maestricht, les états généraux cédant aux suggestions de Guillaume d'Orange résolvent de déférer la souveraineté des Pays-Bas au prince français. ALEN résida au château de Plessislez-Tours. Des députés se rendirent à la résidence d'ALEN. Le duc d'Alençon accepta l'offre des états généraux le 29 septembre.",
+      "start_char": 3962,
+      "end_char": 6003,
+      "sentences": [
+        "*ALENÇON (François de Valois, duc D'), d'Anjou, de Brabant, comte de Flandre, etc., né à Paris en 1556, quatrième fils de Henri II, roi de France, et de Catherine de Médicis, frère de François II, de Charles IX et de Henri III.",
+        "Le duché d'Alençon, dont il prit le nom, lui avait été donné comme apanage.",
+        "En 1571, un ambassadeur espagnol, décrivant la cour du roi Charles IX, disait du duc d'Alençon que c'était un cavalier sans consistance, qu'il ne savait faire aucune réponse avec justesse ni aux ambassadeurs ni àpersonne.",
+        "Cet engagement fut accompli en 1580.",
+        "Après qu'Alexandre Farnèse eut obtenu la soumission des provinces wallones, après la prise de Maestricht, les états généraux, cédant aux suggestions de Guillaume d'Orange, résolurent de déférer la souveraineté des Pays-Bas au prince français.",
+        "Des députés se rendirent au château de Plessislez-Tours, où résidait le duc d'Alençon, et celui-ci accepta, Ie29 septembre, l'offre des états généraux, après avoir au préalable ratifié un traité qui confirmait les privilèges des Pays-Bas et consacrait, à certains égards, la prépondérance des états."
+      ],
+      "coherence_score": 0.6676309704780579,
+      "atomic_facts": [
+        "ALEN is the fourth son of Henri II, king of France, and Catherine de Médicis.",
+        "ALEN has brothers named François II, Charles IX, and Henri III.",
+        "The duchy of Alençon, which was given as an apanage, belongs to ALEN.",
+        "In 1571, a Spanish ambassador described the court of King Charles IX, saying that the Duke of Alençon is a knight without consistency.",
+        "The Spanish ambassador said that ALEN does not know how to respond with justice neither to ambassadors nor to anyone.",
+        "Cet engagement fut accompli en 1580.",
+        "Après qu'Alexandre Farnèse eut obtenu la soumission des provinces wallonnes, après la prise de Maestricht, les états généraux cédant aux suggestions de Guillaume d'Orange résolvent de déférer la souveraineté des Pays-Bas au prince français.",
+        "ALEN résida au château de Plessislez-Tours.",
+        "Des députés se rendirent à la résidence d'ALEN.",
+        "Le duc d'Alençon accepta l'offre des états généraux le 29 septembre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "les états généraux s'engageaient, pour le cas où ils changeraient de souverain, à préférer ALEN à tout autre. Les privilèges des Pays-Bas furent confirmés par un traité ratifié par ALEN avant l'acceptation de l'offre. La prépondérance des états fut consacrée à certains égards par le traité Le duc d'Alençon s'occupa de recruter une armée. ALEN se rendit à Gand un mois suivant. ALEN fut reconnu et salué comme comte de Flandre à Gand. François de \"Valois, disons-le\", était méprisable en tant que souverain. François de \"Valois, disons-le\", avait le cœur double et malin. François de \"Valois, disons-le\", avait un corps mal basti. Henri III s'entourait de mignons dont François de \"Valois, disons-le\", suivait aveuglément les conseils.",
+      "start_char": 5234,
+      "end_char": 7107,
+      "sentences": [
+        "D'autre part, les états généraux lui conféraient le titre de défenseur de la liberté des Pays-Bas et s'engageaient, pour le cas où ils changeraient de souverain, à le préférer à tout autre.",
+        "Des députés se rendirent au château de Plessislez-Tours, où résidait le duc d'Alençon, et celui-ci accepta, Ie29 septembre, l'offre des états généraux, après avoir au préalable ratifié un traité qui confirmait les privilèges des Pays-Bas et consacrait, à certains égards, la prépondérance des états.",
+        "Le duc d'Alençon s'occupa de recruter une armée.",
+        "Le mois suivant, il se rendit à Gand, où il fut reconnu et salué comme comte de Flandre.",
+        "François de \"Valois, disons-le, était un méprisable souverain;",
+        "il avait, selon les expressions du roi de Navarre, » le cœur double et » malin et le corps mal basti », et, de même que Henri III, il s'entourait de mignons dont il suivait aveuglément les détestables conseils."
+      ],
+      "coherence_score": 0.7668908834457397,
+      "atomic_facts": [
+        "les états généraux s'engageaient, pour le cas où ils changeraient de souverain, à préférer ALEN à tout autre.",
+        "Les privilèges des Pays-Bas furent confirmés par un traité ratifié par ALEN avant l'acceptation de l'offre.",
+        "La prépondérance des états fut consacrée à certains égards par le traité",
+        "Le duc d'Alençon s'occupa de recruter une armée.",
+        "ALEN se rendit à Gand un mois suivant.",
+        "ALEN fut reconnu et salué comme comte de Flandre à Gand.",
+        "François de \"Valois, disons-le\", était méprisable en tant que souverain.",
+        "François de \"Valois, disons-le\", avait le cœur double et malin.",
+        "François de \"Valois, disons-le\", avait un corps mal basti.",
+        "Henri III s'entourait de mignons dont François de \"Valois, disons-le\", suivait aveuglément les conseils."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN était mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours. ALEN était à la tête d'une nombreuse et vaillante armée. ALEN méprisait la bourgeoisie qu'il se proposait d'asservir. ALEN entra dans Anvers comme dans une ville prise d'assaut. Les bourgeois s'armèrent. ALEN combattit héroiquement contre les bourgeois. Les bourgeois combattirent héroiquement contre les bandes françaises. LES BANDES FRANÇAISES furent décimées et repoussées. ALEN mourut à vingt-huit ans, le 10 juin J.584 'd'un flux de sang', dit le Journal', accompagné d'une fièvre 'lente qui l'avait petit à petit atténué et 'rendu tout sec et étiche. Le corps de l'avant-dernier des Valois fut transféré à Paris",
+      "start_char": 7108,
+      "end_char": 8940,
+      "sentences": [
+        "Le duc, mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours, n'était que trop disposé à violer ses serments.",
+        "Il était à la tête d'une nombreuse et vaillante armée ;",
+        "il méprisait la bourgeoisie qu'il se proposait d'asservir ;",
+        "il entra dans Anvers comme dans une ville prise d'assaut.",
+        "Les bourgeois s'armèrent, combattirent héroïquement contre les bandes françaises, et celles-ci furent décimées et repoussées.",
+        "Il mourut à vingt-huit ans, le 10 juin J.584 » d'un flux de sang, dit le Journal » de l'Eitoile, accompagné d'une fièvre« lente qui l'avait petit à petit atténué et » rendu tout sec et étique. »",
+        "Le corps de l'avant-dernier des Valois fut transféré à Paris, où Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame."
+      ],
+      "coherence_score": 0.6634383201599121,
+      "atomic_facts": [
+        "ALEN était mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours.",
+        "ALEN était à la tête d'une nombreuse et vaillante armée.",
+        "ALEN méprisait la bourgeoisie qu'il se proposait d'asservir.",
+        "ALEN entra dans Anvers comme dans une ville prise d'assaut.",
+        "Les bourgeois s'armèrent.",
+        "ALEN combattit héroiquement contre les bourgeois.",
+        "Les bourgeois combattirent héroiquement contre les bandes françaises.",
+        "LES BANDES FRANÇAISES furent décimées et repoussées.",
+        "ALEN mourut à vingt-huit ans, le 10 juin J.584 'd'un flux de sang', dit le Journal', accompagné d'une fièvre 'lente qui l'avait petit à petit atténué et 'rendu tout sec et étiche.",
+        "Le corps de l'avant-dernier des Valois fut transféré à Paris"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALEN était disposé à violer ses serments.",
+      "start_char": 7108,
+      "end_char": 7238,
+      "sentences": [
+        "Le duc, mécontent des conditions qui lui avaient été imposées à Plessis-lez-ïours, n'était que trop disposé à violer ses serments."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ALEN était disposé à violer ses serments."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ALEN resolved to seize the principal places of Brabant and Flanders, to place French garrisons there, and to impose afterwards on the general estates the system of bon plaisir. On, January 1583, around the same hour, the French, dispersed in the main cities, began to move; But almost everywhere they were warned and disarmed. The duke reserved Anvers for himself, and he indeed attempted to seize the capital of the Netherlands.",
+      "start_char": 7239,
+      "end_char": 7691,
+      "sentences": [
+        "Il résolut de s'emparer des principales places du Brabant et de la Flandre, d'y mettre des garnisons françaises et d'imposer ensuite aux états généraux le système du bon plaisir.",
+        "Le ,16 janvier 1583, vers la même heure, les Français, dispersés dans les principales villes, se mirent en mouvement ;",
+        "mais presque partout ils furent prévenus et désarmés.",
+        "Le duc s'é- tait réservé Anvers, et il tenta effectivement de s'emparer de la capitale des Pays-Bas."
+      ],
+      "coherence_score": 0.7173891663551331,
+      "atomic_facts": [
+        "ALEN resolved to seize the principal places of Brabant and Flanders, to place French garrisons there, and to impose afterwards on the general estates the system of bon plaisir.",
+        "On, January 1583, around the same hour, the French, dispersed in the main cities, began to move;",
+        "But almost everywhere they were warned and disarmed.",
+        "The duke reserved Anvers for himself, and he indeed attempted to seize the capital of the Netherlands."
+      ],
+      "proposition_count": 4
+    },
+    {
+      "text": "Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame",
+      "start_char": 8798,
+      "end_char": 8940,
+      "sentences": [
+        "Le corps de l'avant-dernier des Valois fut transféré à Paris, où Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Henri III lui fit célébrer de magnifiques obsèques en l'église de Notre-Dame"
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

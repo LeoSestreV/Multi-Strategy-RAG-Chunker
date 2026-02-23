@@ -1,0 +1,28 @@
+{
+  "source_file": "BAERLE (Jean VAN).txt",
+  "strategy": "sentence_based_chunking",
+  "timestamp": "2026-02-23T11:03:25.407304",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_sentences_per_chunk": 8,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "BAERLE (Jean VAN), écrivain ecclé siastique, né à Baerle, mort en 1539. Voir JEAN VAN BAERLE.",
+      "start_char": 0,
+      "end_char": 93,
+      "sentences": [
+        "BAERLE (Jean VAN), écrivain ecclé siastique,",
+        "né à Baerle, mort en 1539.",
+        "Voir JEAN VAN BAERLE."
+      ],
+      "coherence_score": 0.5710783004760742,
+      "sentence_count": 3
+    }
+  ]
+}

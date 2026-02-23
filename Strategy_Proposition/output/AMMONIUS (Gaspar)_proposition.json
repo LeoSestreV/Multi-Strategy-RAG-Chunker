@@ -1,0 +1,129 @@
+{
+  "source_file": "AMMONIUS (Gaspar).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:36:55.237210",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AMMONIUS Gaspar, hébraïsant de la renaissance vécut le jour vers le milieu du XVe siècle à Hasselt, ville de l'ancien pays des Éburons, appartenant à la principauté de Liége. On semble reconnaître, avec Paquot, le nom de Vander Mauden dans le nom latin d'Ammonius. AMMONIUS passa la plus grande partie de sa vie en Allemagne. AMMONIUS fit profession dans l'ordre des ermites de Saint-Augustin et reçut le bonnet de docteur en théo logie là. Lan 1488, AMMONIUS devint prieur du couvent de Laugingen ou Lawingen (du ché de Neubourg, dans l'ancien cercle de Bavière), et en 1500, il fut élu provin cial de la province du Rhin et de la Souabe. AMMONIUS mort est placée après l'année 1524. La principale célébrité d'AMMONIUS consiste dans la part qu'il a prise aux travaux de langue et de grammaire hébraïque qui, depuis les premières années du XVIe siècle, ont fondé l'enseignement de cette langue, appliqué surtout à l'exé gèse biblique. AMMONIUS est incapable de confirmer l'étendue de ses services. AMMONIUS a des relations personnelles avec Jean Œcolampade et Wolfgang Capiton, qui sont controversistes renommés. 263 AMMONIUS a des relations personnelles avec eux.",
+      "start_char": 0,
+      "end_char": 1162,
+      "sentences": [
+        "AMMONIUS (Gaspar), hébraïsant de la renaissance",
+        ", vit le jour vers le milieu du XVe siècle, à Hasselt, ville de l'ancien pays des Éburons, appartenant à la prin cipauté de Liége.",
+        "c'est là qu'il fit profession dans l'ordre des ermites de Saint-Augustin et qu'il reçut le bonnet de docteur en théo logie.",
+        "Lan 1488, il devint prieur du couvent de Laugingen ou Lawingen (du ché de Neubourg, dans l'ancieh cercle de Bavière), et en 1500, il fut élu provin cial de la province du Rhin et de la Souabe.",
+        "Sa mort est placée après l'année 1524.",
+        "La principale célébrité d'Ammo nius consiste dans la part qu'il a prise aux travaux de langue et de grammaire hébraïque qui, dès les premières années du XVIe siècle, ont fondé l'enseignement de cette langue, appliqué surtout à l'exé gèse biblique.",
+        "Mais on ne saurait rien affirmer sur l'étendue de ses services.",
+        "On prête à ce religieux augustin des rela tions personnelles avec des controversistes de renom, par exemple, avec Jean Œcolampade et Wolfgang Capiton, à qui 263 AMM0N1US"
+      ],
+      "coherence_score": 0.6542654633522034,
+      "atomic_facts": [
+        "AMMONIUS Gaspar, hébraïsant de la renaissance vécut le jour vers le milieu du XVe siècle à Hasselt, ville de l'ancien pays des Éburons, appartenant à la principauté de Liége.",
+        "On semble reconnaître, avec Paquot, le nom de Vander Mauden dans le nom latin d'Ammonius.",
+        "AMMONIUS passa la plus grande partie de sa vie en Allemagne.",
+        "AMMONIUS fit profession dans l'ordre des ermites de Saint-Augustin et reçut le bonnet de docteur en théo logie là.",
+        "Lan 1488, AMMONIUS devint prieur du couvent de Laugingen ou Lawingen (du ché de Neubourg, dans l'ancien cercle de Bavière), et en 1500, il fut élu provin cial de la province du Rhin et de la Souabe.",
+        "AMMONIUS mort est placée après l'année 1524.",
+        "La principale célébrité d'AMMONIUS consiste dans la part qu'il a prise aux travaux de langue et de grammaire hébraïque qui, depuis les premières années du XVIe siècle, ont fondé l'enseignement de cette langue, appliqué surtout à l'exé gèse biblique.",
+        "AMMONIUS est incapable de confirmer l'étendue de ses services.",
+        "AMMONIUS a des relations personnelles avec Jean Œcolampade et Wolfgang Capiton, qui sont controversistes renommés.",
+        "263 AMMONIUS a des relations personnelles avec eux."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "264 AMMONIUS aurait donné des leçons d'hébreu à AMOUR. AMMONIUS a donné des leçons d'hébreu. Un traité de grammaire est attribué à AMMONIUS, qui est similaire aux livres élémentaires composés dans la même période par des juifs convertis ou par des religieux de divers ordres. AMMONIUS traité Grammalica liebraica est intitulé qidnque lihros distrïbuta. AMMONIUS n'est pas imprimé Sébastien Miinster témoigne AMMONIUS dans dédicace principale édition sa grammaire hébraïque Opus fframmalieum consummatum, etc. AMMONIUS est publié Basilese, 1542. AMMONIUS est un homme d'une loyauté irréprochable, AMMONIUS est un théologien très-versé dans la langue hébraïque. AMMONIUS est mis au nombre des hébraïsants contemporains qui se sont distingués par des écrits AMMONIUS n'est pas encore publié",
+      "start_char": 1163,
+      "end_char": 2034,
+      "sentences": [
+        "- AMOUR 264 il aurait donné des leçons d'hébreu.",
+        "On cite sous son nom un traité de grammaire analogue à ces livres élémentaires, composés en grand nombre dans la même période par des juifs convertis ou par des religieux de divers ordres.",
+        "Le traité d'Ammonius était intitulé : Grammalica liebraica in qidnque lihros distrïbuta.",
+        "11 n'est pas imprimé, et il aurait été conservé d'abord dans la bibliothèque de Conrad Pellican, à Zurich .",
+        "Sébastien Miinster,qui avait connu Ammonius, lui rend témoignage, dans la dédicace de la principale édition de sa grammaire hébraïque (Opus fframmalieum consummatum, etc.",
+        "Basilese, 1542).",
+        "Il le donne comme un homme d'une loyauté irréprochable, comme un théologien très-versé dans la langue hébraïque.",
+        "Il le met au nombre des hébraïsants contemporains qui se sont distingués par des écrits, quoique son travail ne soit pas encore publié."
+      ],
+      "coherence_score": 0.6101583242416382,
+      "atomic_facts": [
+        "264 AMMONIUS aurait donné des leçons d'hébreu à AMOUR.",
+        "AMMONIUS a donné des leçons d'hébreu.",
+        "Un traité de grammaire est attribué à AMMONIUS, qui est similaire aux livres élémentaires composés dans la même période par des juifs convertis ou par des religieux de divers ordres.",
+        "AMMONIUS traité Grammalica liebraica est intitulé qidnque lihros distrïbuta.",
+        "AMMONIUS n'est pas imprimé",
+        "Sébastien Miinster témoigne AMMONIUS dans dédicace principale édition sa grammaire hébraïque Opus fframmalieum consummatum, etc.",
+        "AMMONIUS est publié Basilese, 1542.",
+        "AMMONIUS est un homme d'une loyauté irréprochable, AMMONIUS est un théologien très-versé dans la langue hébraïque.",
+        "AMMONIUS est mis au nombre des hébraïsants contemporains qui se sont distingués par des écrits",
+        "AMMONIUS n'est pas encore publié"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMMONIUS se dit lui-même redevable à Ammonius de notions sur la versification des Hébreux. Les auteurs qui ont cité le livre d'Ammonius comme imprimé, l'ont confondu avec l'un ou l'autre des rudiments hébraïques de Sébastien Münster ce livre est sorti des presses de Bâle à la distance de peu d'années. AMMONIUS genre de méprises bibliographiques paraît avoir été assez fréquent à une époque où AMMONIUS citait bien des livres sur la foi d'autrui. Félix Néve. Bibliolheca belgim,t. I, pp. 526-527. AMMONIUS Paquol Mémoires édit. AMMONIUS est dans AMMONIUS est sur la page AMMONIUS est à la ligne et colonne 1,1",
+      "start_char": 2035,
+      "end_char": 2576,
+      "sentences": [
+        "Il se dit lui-même redevable à Ammonius de notions sur la versification des Hébreux.",
+        "Il semble que les auteurs qui ont cité le livre d'Ammonius comme imprimé, l'auront confondu avec l'un ou l'autre des rudiments hébraïques de Sébastien Münster, sortis des presses de Bâle, à la distance de peu d'années.",
+        "Le même genre de méprises bibliographiques paraît avoir été assez fréquent à une époque où l'on citait bien des livres sur la foi d'autrui.",
+        "Félix Néve.",
+        "Bibliolheca belgim,t. I, pp. 526-527.",
+        "Paquol, Mémoires, édit.",
+        "in",
+        "fol",
+        "1.1,"
+      ],
+      "coherence_score": 0.5709426403045654,
+      "atomic_facts": [
+        "AMMONIUS se dit lui-même redevable à Ammonius de notions sur la versification des Hébreux.",
+        "Les auteurs qui ont cité le livre d'Ammonius comme imprimé, l'ont confondu avec l'un ou l'autre des rudiments hébraïques de Sébastien Münster",
+        "ce livre est sorti des presses de Bâle à la distance de peu d'années.",
+        "AMMONIUS genre de méprises bibliographiques paraît avoir été assez fréquent à une époque où AMMONIUS citait bien des livres sur la foi d'autrui.",
+        "Félix Néve.",
+        "Bibliolheca belgim,t. I, pp. 526-527.",
+        "AMMONIUS Paquol Mémoires édit.",
+        "AMMONIUS est dans",
+        "AMMONIUS est sur la page",
+        "AMMONIUS est à la ligne et colonne 1,1"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AMMONIUS est discuté sur les pages 434-435. P. Colomies, d'Italie et d'Hispanie orientale, parle d'AMMONIUS. Eil. parle d'AMMONIUS. Wolf discute d'AMMONIUS sur les pages 219-220.— Ossiiigcr parle d'AMMONIUS. AMMONIUS écrivit le traité 'BiAfiof/iecaau^iuliniana', AMMONIUS écrit ce traité sur les pages 42-43.",
+      "start_char": 2577,
+      "end_char": 2706,
+      "sentences": [
+        "pp. 434-435",
+        ". — P. Colomies, îtalia et Hispania orientalis.",
+        "Eil.",
+        "Wolf, pp. 219-220.— Ossiiigcr.",
+        "BiAfiof/iecaau^iuliniana,",
+        "pp 42-43."
+      ],
+      "coherence_score": 0.578599750995636,
+      "atomic_facts": [
+        "AMMONIUS est discuté sur les pages 434-435.",
+        "P. Colomies, d'Italie et d'Hispanie orientale, parle d'AMMONIUS.",
+        "Eil. parle d'AMMONIUS.",
+        "Wolf discute d'AMMONIUS sur les pages 219-220.— Ossiiigcr parle d'AMMONIUS.",
+        "AMMONIUS écrivit le traité 'BiAfiof/iecaau^iuliniana',",
+        "AMMONIUS écrit ce traité sur les pages 42-43."
+      ],
+      "proposition_count": 6
+    }
+  ]
+}

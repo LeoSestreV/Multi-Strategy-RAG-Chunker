@@ -1,0 +1,98 @@
+{
+  "source_file": "ALDRINGEN (Marc).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:10:09.285522",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "ALDRINGEN Marc, ALDRINGEN naquit à Luxembourg, ALDRINGEN décéda en 1664. ALDRINGEN Marc est évêque de Seckau. Le manuscrit intitulé Viri illustres de Luxembourg porte : » Marc, comte d'Aldrin-gen, Luxembourgeois, frère de Paul, docteur en théologie, de chanoine honoraire de Salzbourg devient évêque de Seckau en Styrie, prince du saint-empire romain. » ALDRINGEN Marc est aussi frère ethérier de Jean, comte d'Aldringen. Il fut frère aussi ethérier de Jean, comte d'Aldringen, général en chef de l'armée impériale. Tous les fils d'un citoyen luxembourgeois sont morts. Le plus aîné des frères est mort jésuite. ALDRINGEN est né de parents obscurs. ALDRINGEN dut son élévation à ses illustres frères. Voir ALDRINGEN, Jean.",
+      "start_char": 0,
+      "end_char": 615,
+      "sentences": [
+        "ALDRINGEN (Marc), évêque de Seckau, né à Luxembourg, décédé en 1664.",
+        "Le manuscrit intitulé Viri illustres de Luxembourg porte :",
+        "» Marc, comte d'Aldrin- • gen, Luxembourgeois, frère de Paul, « docteur en théologie, de chanoine ho- « noraire de Salzbourg devient évêque de • Seckau en Styrie, prince du saint-em- » pire romain.",
+        "Il fut frère aussi ethéri- » tier de Jean, comte d'Aldringen, gé- • néral en chef de l'armée impériale, » tous fils d'un citoyen luxembourgeois « dont l'aîné des frères est mort jésuite. »",
+        "Cet évêque, né de parents obscurs, dut son élévation à ses illustres frères.",
+        "Voir Aldringen, Jean)."
+      ],
+      "coherence_score": 0.662723183631897,
+      "atomic_facts": [
+        "ALDRINGEN Marc, ALDRINGEN naquit à Luxembourg, ALDRINGEN décéda en 1664.",
+        "ALDRINGEN Marc est évêque de Seckau.",
+        "Le manuscrit intitulé Viri illustres de Luxembourg porte :",
+        "» Marc, comte d'Aldrin-gen, Luxembourgeois, frère de Paul, docteur en théologie, de chanoine honoraire de Salzbourg devient évêque de Seckau en Styrie, prince du saint-empire romain.",
+        "» ALDRINGEN Marc est aussi frère ethérier de Jean, comte d'Aldringen.",
+        "Il fut frère aussi ethérier de Jean, comte d'Aldringen, général en chef de l'armée impériale.",
+        "Tous les fils d'un citoyen luxembourgeois sont morts. Le plus aîné des frères est mort jésuite.",
+        "ALDRINGEN est né de parents obscurs.",
+        "ALDRINGEN dut son élévation à ses illustres frères.",
+        "Voir ALDRINGEN, Jean."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDRINGEN fut successivement directeur consistorial de Salzbourg. ALDRINGEN fut chanoine d'Olmutz. ALDRINGEN fut suffragant de Passau. ALDRINGEN fut évêque de Seckau en Styrie. Dans Seckau en Styrie, ALDRINGEN figure sur les diptyques sous le nom de Jean IV, Marcus, comte d'Altringen. Le 18 septembre 1633, ALDRINGEN fut nommé à l'évêché de Seckau. ALDRINGEN mourut en 1664. ALDRINGEN fixe la mort de ce prince de l'Église en 1644. Bertholet et Neyen fixent la mort de ce prince de l'Église en 1654. Perret fixe la mort de ce prince de l'Église en 1659.",
+      "start_char": 616,
+      "end_char": 1031,
+      "sentences": [
+        "Il fut successivement directeur consistorial de Salzbourg, chanoine d'Olmutz, suffragant de Passau et évêque de Seckau en Styrie, où il figure sur les diptyques sous le nom de Jean IV, Marcus, comte d'Altringen.",
+        "11 fut nommé à l'évêché de Seckau le 18 septembre 1633 et mourut en 1664.",
+        "C'est donc par erreur que D. Calmet fixe la mort de ce prince de l'Église en 1644, Bertholet et Neyen en 1654, et Perret en 1659."
+      ],
+      "coherence_score": 0.7182361483573914,
+      "atomic_facts": [
+        "ALDRINGEN fut successivement directeur consistorial de Salzbourg.",
+        "ALDRINGEN fut chanoine d'Olmutz.",
+        "ALDRINGEN fut suffragant de Passau.",
+        "ALDRINGEN fut évêque de Seckau en Styrie.",
+        "Dans Seckau en Styrie, ALDRINGEN figure sur les diptyques sous le nom de Jean IV, Marcus, comte d'Altringen.",
+        "Le 18 septembre 1633, ALDRINGEN fut nommé à l'évêché de Seckau.",
+        "ALDRINGEN mourut en 1664.",
+        "ALDRINGEN fixe la mort de ce prince de l'Église en 1644.",
+        "Bertholet et Neyen fixent la mort de ce prince de l'Église en 1654.",
+        "Perret fixe la mort de ce prince de l'Église en 1659."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ALDRINGEN est Ncyen, Biographie Luxembourgeoise — ALDRINGEN est Wiltlii'im, Disquis ALDRINGEN est Anliq. ALDRINGEN est Lux.— Aquilinus, Staats und Kirchen» Geschichte von ALDRINGEN Schematismus der DiorcseSeekau est de Steyermarck. ALDRINGEN, part. üucelinus est de Vitriarii Institut, pp. 50-51. Germ. ALDRINGEN est. Saer. ALDRINGEN est de Vitriarii Institut, pp. 50-51. ALDRINGEN est Juris publici à la page 1245.",
+      "start_char": 1714,
+      "end_char": 1963,
+      "sentences": [
+        "Ncyen, Biographie Luxembourgeoise —",
+        "Wiltlii'im, Disquis",
+        "Anliq.",
+        "Lux.— Aquilinus, Staats und Kirchen» Geschichte von",
+        "Steyermarck.",
+        "Schematismus der DiorcseSeekau.— üucelinus, part.",
+        ", Germ.",
+        "Saer., pp. 50-51.—Vitriarii Institut.",
+        "Juris publici, p. 1245."
+      ],
+      "coherence_score": 0.7039641737937927,
+      "atomic_facts": [
+        "ALDRINGEN est Ncyen, Biographie Luxembourgeoise —",
+        "ALDRINGEN est Wiltlii'im, Disquis",
+        "ALDRINGEN est Anliq.",
+        "ALDRINGEN est Lux.— Aquilinus, Staats und Kirchen» Geschichte von",
+        "ALDRINGEN Schematismus der DiorcseSeekau est de Steyermarck.",
+        "ALDRINGEN, part. üucelinus est de Vitriarii Institut, pp. 50-51.",
+        "Germ. ALDRINGEN est.",
+        "Saer. ALDRINGEN est de Vitriarii Institut, pp. 50-51.",
+        "ALDRINGEN est Juris publici à la page 1245."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

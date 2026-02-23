@@ -1,0 +1,181 @@
+{
+  "source_file": "AELST (Guillaume VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:58:12.821537",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "text": "AELST mort à Anvers. Guillaume VAN AELST écrivain ecclésiastique. Peu de détails sur la vie de AELST Guillaume van. On a peu de détails sur la vie de AELST. AELST ouvrit une école dans sa ville natale. Il y eut une école ouverte par AELST dans sa ville natale. AELST donne ce détail dans la préface d'un livre publié après sa mort de père. Ce détail est donné par AELST dans la préface d'un livre publié après sa mort de père. Le titre de cet ouvrage nous est inconnu pour AELST. Pour AELST, le titre de cet ouvrage est inconnu.",
+      "start_char": 0,
+      "end_char": 427,
+      "sentences": [
+        "AELST (Guillaume VAN), écrivain ecclésiastique, mort à Anvers",
+        "On a peu de détails sur la vie de Guillaume van Aelst ;",
+        "on sait cependant qu'il ouvrit une école dans sa ville natale, qu'il se maria et qu'il eut une fille nommée Catherine.",
+        "C'est elle-même qui nous donne ce détail, dans la préface d'un livre publié après la mort de son père.",
+        "Le titre de cet ouvrage nous est inconnu."
+      ],
+      "coherence_score": 0.6818345785140991,
+      "atomic_facts": [
+        "AELST mort à Anvers.",
+        "Guillaume VAN AELST écrivain ecclésiastique.",
+        "Peu de détails sur la vie de AELST Guillaume van.",
+        "On a peu de détails sur la vie de AELST.",
+        "AELST ouvrit une école dans sa ville natale.",
+        "Il y eut une école ouverte par AELST dans sa ville natale.",
+        "AELST donne ce détail dans la préface d'un livre publié après sa mort de père.",
+        "Ce détail est donné par AELST dans la préface d'un livre publié après sa mort de père.",
+        "Le titre de cet ouvrage nous est inconnu pour AELST.",
+        "Pour AELST, le titre de cet ouvrage est inconnu."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST né vers l'an 1600 en 1659. AELST naquit vers l'an 1600 et mourut en 1659. AELST connaissait parfaitement le latin et le français. AELST a une maîtrise parfaite du latin et du français. On attribue à AELST les publications suivantes qui ne sont à proprement parler que des traductions. Les publications suivantes ont été attribuées à AELST, qui ne sont à proprement parler que des traductions. Ces publications ont été très-estimées. Ces traductions ont été très estimées. Le premier ouvrage a eu jusqu'à quatre éditions différentes : 1° De X première boeken der Nederlandsche oorloglien, bescreven door den Eeno. Le premier ouvrage a eu jusqu'à quatre éditions différentes. Le premier est De X première boeken der Nederlandsche oorloglien, bescreven door den Eeno.",
+      "start_char": 62,
+      "end_char": 771,
+      "sentences": [
+        "en 1659, où il semble être né vers l'an 1600",
+        "Guillaume van Aelst connaissait parfaitement le latin et le français, et on lui doit les publications suivantes, qui ne sont à proprement parler que des traductions ;",
+        "mais elles ont été très-estimées, car le premier ouvrage a eu jusqu'à quatre éditions différentes : 1° De X eerste boeken der Nederlandsche oorloglien, bescreven door den Eeno."
+      ],
+      "coherence_score": 0.659058690071106,
+      "atomic_facts": [
+        "AELST né vers l'an 1600 en 1659.",
+        "AELST naquit vers l'an 1600 et mourut en 1659.",
+        "AELST connaissait parfaitement le latin et le français.",
+        "AELST a une maîtrise parfaite du latin et du français.",
+        "On attribue à AELST les publications suivantes qui ne sont à proprement parler que des traductions.",
+        "Les publications suivantes ont été attribuées à AELST, qui ne sont à proprement parler que des traductions.",
+        "Ces publications ont été très-estimées.",
+        "Ces traductions ont été très estimées.",
+        "Le premier ouvrage a eu jusqu'à quatre éditions différentes : 1° De X première boeken der Nederlandsche oorloglien, bescreven door den Eeno.",
+        "Le premier ouvrage a eu jusqu'à quatre éditions différentes. Le premier est De X première boeken der Nederlandsche oorloglien, bescreven door den Eeno."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST pater Faminianus Strada, priester der Maetschappy van Jesus, aenvanghende met liet vertreck van Keyser vertrekt Keyser Karel V vertrekt AELST begin der regeringlie van AELST est duc de Parme et Placencie à (1) AELST est mort à Paris. Les rumeurs scandaleuses sur le conflit, en particulier le commerce libre des grains dans les Pays-Bas, sont une source de souci pour AELST, qui est un paysan et un marchand de céréales en vue. AELST est préoccupé par les rumeurs scandaleuses sur le conflit, en particulier le commerce libre des grains dans les Pays-Bas. (iiind, chez Snoeck-Ducaju, 1824 ; Le livre est publié en format in-8° de 55 pages. Il a été révisé et traduit en latin moderne et les personnages principaux ont été bien décrits, ce qui est très utile pour comprendre la vie du sujet.",
+      "start_char": 772,
+      "end_char": 1355,
+      "sentences": [
+        "Pater Faminianus Strada, priester der Maetschappy van Jesus, aenvanghende met liet vertreck van",
+        "Keyser",
+        "Karel V",
+        "tot liet begin der regeringlie van",
+        "Alexander Farnesius, hertog van Parma en Placencen, op (1)",
+        "Wacrluidzockende rcdeneringen over den twist, opziglclyk den vryen graenhandel in het koningnjk der iVederlanden, tuasclicn eenen grondcigenucr, ccncn boer en ecnen koopman in vretnde granen.",
+        "(iiind, chez Snoeck-Ducaju, 1824 ;",
+        "in-8° de 55 pages.nieuw in V latyn overzien en verbeiert ende ver der t met de voornaemMe personagien, seer conslig naer 't leven in 't coper gesneden."
+      ],
+      "coherence_score": 0.6030054688453674,
+      "atomic_facts": [
+        "AELST pater Faminianus Strada, priester der Maetschappy van Jesus, aenvanghende met liet vertreck van",
+        "Keyser vertrekt",
+        "Keyser Karel V vertrekt",
+        "AELST begin der regeringlie van",
+        "AELST est duc de Parme et Placencie à (1)",
+        "AELST est mort à Paris.",
+        "Les rumeurs scandaleuses sur le conflit, en particulier le commerce libre des grains dans les Pays-Bas, sont une source de souci pour AELST, qui est un paysan et un marchand de céréales en vue.",
+        "AELST est préoccupé par les rumeurs scandaleuses sur le conflit, en particulier le commerce libre des grains dans les Pays-Bas.",
+        "(iiind, chez Snoeck-Ducaju, 1824 ;",
+        "Le livre est publié en format in-8° de 55 pages. Il a été révisé et traduit en latin moderne et les personnages principaux ont été bien décrits, ce qui est très utile pour comprendre la vie du sujet."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "AELST's third part begins with the stadthoudership of Alexander Farneze,",
+      "start_char": 1356,
+      "end_char": 1432,
+      "sentences": [
+        "Het ticeede deel begint met het stadthouderschap van Alexander Farneze, enz."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AELST's third part begins with the stadthoudership of Alexander Farneze,"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "From the year MDLXXVIII to the year MDXO. AELST ignora la date de la troisième. AELST est le 2o. AELST sert à Anvers, chez Jacques.van Ghelen, en 1646, pour des oeuvres spirituelles dans l'isolation. Le livre d'AELST est publié à Anvers, chez Jacques.van Ghelen, en 1646. AELST existe une autre édition de 1664. Cet ouvrage est traduit du français du Père Paul Barry, de la Compagnie de Jésus. in-18. De Liefde Godts est traduit par AELST, de la Compagnie de Francisons de Sales. AELST est publié à Anvers en 1651 et 1658, en format in-8°, par Aernout van Brakel. Le livre est signé P. D. Ruyi.",
+      "start_char": 1432,
+      "end_char": 2175,
+      "sentences": [
+        ", van het jaer MDLXXVIII M het jaer MDXO.",
+        "Nous ignorons la date de la troisième.",
+        "2o",
+        "De Eensaemheydt van Philagia dienende tot gheestelyke oeffeningen in de eensaemheydt.",
+        "Anvers, chez Jacques.van Ghelen, 1646 ;",
+        "il en existe une autre édition de 1664;",
+        "in-18.",
+        "Cet ouvrage est traduit du français du Père Paul Barry, de la Compagnie de Jésus.",
+        "Anvers, 1651 et 1658, in-8°, chez Aernout van Brakel.",
+        "P. D. Ruyi."
+      ],
+      "coherence_score": 0.4879990220069885,
+      "atomic_facts": [
+        "From the year MDLXXVIII to the year MDXO.",
+        "AELST ignora la date de la troisième.",
+        "AELST est le 2o.",
+        "AELST sert à Anvers, chez Jacques.van Ghelen, en 1646, pour des oeuvres spirituelles dans l'isolation.",
+        "Le livre d'AELST est publié à Anvers, chez Jacques.van Ghelen, en 1646.",
+        "AELST existe une autre édition de 1664.",
+        "Cet ouvrage est traduit du français du Père Paul Barry, de la Compagnie de Jésus. in-18.",
+        "De Liefde Godts est traduit par AELST, de la Compagnie de Francisons de Sales.",
+        "AELST est publié à Anvers en 1651 et 1658, en format in-8°, par Aernout van Brakel.",
+        "Le livre est signé P. D. Ruyi."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "This was written by Nicolas van Ravensteyn in 1649;",
+      "start_char": 1481,
+      "end_char": 1519,
+      "sentences": [
+        ", ty pis Nicolas van Ravensteyn, 1649;"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "This was written by Nicolas van Ravensteyn in 1649;"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "AELST une première édition avait déjà paru en 1634, chez la veuve Verdussen, à Anvers, in-folio; une autre en 1646, chez la veuve Cnobbaert, in-8°. enfin une quatrième édition fut publiée en 1659, à Delft, chez Jacques Sayery, in-8°. Le livre appartient à la Bibliolhecascriplorum. Le livre est écrit en Anlvcrpiensium, AELST mourut à Paris. Le texte est trouvé sur la page 124. Le manuscrit appartient à la bibliothèque royale de Bruxelles. Le numéro du manuscrit est 11598.",
+      "start_char": 1520,
+      "end_char": 2299,
+      "sentences": [
+        "in-8°.",
+        "Une première édition avait déjà paru en 1634, chez la veuve Verdussen, à Anvers, in-folio;",
+        "une autre en 1646, chez la veuve Cnobbaert, in-8°;",
+        "Bibliolhecascriplorum",
+        "Anlvcrpiensium,",
+        "t. III, p. 124.",
+        "Mnnuscrit appartenant a lu DiUiolhèque royale de Bruxelles, n° 11598."
+      ],
+      "coherence_score": 0.6501134037971497,
+      "atomic_facts": [
+        "AELST une première édition avait déjà paru en 1634, chez la veuve Verdussen, à Anvers, in-folio;",
+        "une autre en 1646, chez la veuve Cnobbaert, in-8°.",
+        "enfin une quatrième édition fut publiée en 1659, à Delft, chez Jacques Sayery, in-8°.",
+        "Le livre appartient à la Bibliolhecascriplorum.",
+        "Le livre est écrit en Anlvcrpiensium,",
+        "AELST mourut à Paris.",
+        "Le texte est trouvé sur la page 124.",
+        "Le manuscrit appartient à la bibliothèque royale de Bruxelles.",
+        "Le numéro du manuscrit est 11598."
+      ],
+      "proposition_count": 9
+    }
+  ]
+}

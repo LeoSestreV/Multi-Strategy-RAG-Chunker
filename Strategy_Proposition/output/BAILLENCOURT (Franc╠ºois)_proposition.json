@@ -1,0 +1,125 @@
+{
+  "source_file": "BAILLENCOURT (Franc╠ºois).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T14:06:15.119318",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "text": "BAILLENCOURT (François) fut né à Nivelles en 1611. BAILLENCOURT (François) mourut le 3 novembre 1681. BAILLENCOURT (François) fit ses études de philosophie au collège du Lis à Louvain. BAILLENCOURT (François) fut proclamé docteur en droit canon et civil de cette université le 23 novembre 1646. BAILLENCOURT (François) fut successivement professeur. BAILLENCOURT (François) fut chanoine de la collégiale de Saint-Pierre de Louvain. BAILLENCOURT (François) fut chanoine de celle de Saint-Hermès à Renaix. BAILLENCOURT (François) fut recteur de l'université à trois différentes reprises. BAILLENCOURT (François) fut président pendant treize ans du collège Wenkelem. BAILLENCOURT (François) fut appelé en 1657 pour siéger au grand conseil à Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé.",
+      "start_char": 0,
+      "end_char": 637,
+      "sentences": [
+        "BAILLENCOURT (François), évêque de Bruges, né à Nivelles en 1611, mort le 3 novembre 1681.",
+        "Il fit ses études de philosophie au collège du Lis, à Louvain, et fut proclamé docteur en droit canon et civil de cette université, le 23 novembre 1646.",
+        "Successivement professeur, chanoine de la collégiale de Saint-Pierre de Louvain, de celle de Saint-Hermès à Renaix, recteur de l'université à trois différentes reprises, président pendant treize ans du collège Wenkelem , il fut appelé, en 1657, à siéger au grand conseil âe Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé;"
+      ],
+      "coherence_score": 0.6936668753623962,
+      "atomic_facts": [
+        "BAILLENCOURT (François) fut né à Nivelles en 1611.",
+        "BAILLENCOURT (François) mourut le 3 novembre 1681.",
+        "BAILLENCOURT (François) fit ses études de philosophie au collège du Lis à Louvain.",
+        "BAILLENCOURT (François) fut proclamé docteur en droit canon et civil de cette université le 23 novembre 1646.",
+        "BAILLENCOURT (François) fut successivement professeur.",
+        "BAILLENCOURT (François) fut chanoine de la collégiale de Saint-Pierre de Louvain.",
+        "BAILLENCOURT (François) fut chanoine de celle de Saint-Hermès à Renaix.",
+        "BAILLENCOURT (François) fut recteur de l'université à trois différentes reprises.",
+        "BAILLENCOURT (François) fut président pendant treize ans du collège Wenkelem.",
+        "BAILLENCOURT (François) fut appelé en 1657 pour siéger au grand conseil à Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAILLENCOURT (François) devint enfin grand vicaire de l'archevêché de Malines. BAILLENCOURT attira l'attention de la cour de Madrid par ses qualités éminentes et sa piété. LA COUR DE MADRID attira sur BAILLENCOURT son attention par ses qualités éminentes et sa piété. Marie-Anne d'Autriche désigna BAILLENCOURT pour l'évêché de Bruges durant la minorité du roi Charles II en 1670. BAILLENCOURT fut désigné par Marie-Anne d'Autriche pour l'évêché de Bruges durant la minorité du roi Charles II en 1670. Le pape Clément X confirma le choix de BAILLENCOURT pour l'évêché de Bruges. BAILLENCOURT fut confirmé dans son choix par le pape Clément X pour l'évêché de Bruges. BAILLET fut sacré à Malines par l'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, le 28 juin 1671. L'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, sacra BAILLET à Malines le 28 juin 1671. BAILLENCOURT mourut après un épiscopat de dix ans, âgé de septante ans.",
+      "start_char": 244,
+      "end_char": 1310,
+      "sentences": [
+        "Successivement professeur, chanoine de la collégiale de Saint-Pierre de Louvain, de celle de Saint-Hermès à Renaix, recteur de l'université à trois différentes reprises, président pendant treize ans du collège Wenkelem , il fut appelé, en 1657, à siéger au grand conseil âe Malines, en qualité de membre ecclésiastique, en remplacement de Balthasar Vander Beken, nommé membre du conseil privé;",
+        "Ses qualités éminentes et sa piété attirèrent sur lui l'attention de la cour de Madrid.",
+        "Marie-Anne d'Autriche, régente d'Espagne, durant la minorité du roi Charles II, le désigna pour l'évêché de Bruges en 1670.",
+        "Le pape Clément X confirma ce choix et il fut sacré à Malines639 BAILLENCOURT —",
+        "BAILLET 640 par l'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, le 28 juin 1671.",
+        "Il mourut après un épiscopat de dix ans, âgé de septante ans, laissant une partie de ses biens aux pauvres, et léguant au collège Wenkelem, qu'il avait dirigé à Louvain, sa riche bibliothèque formée à grands frais."
+      ],
+      "coherence_score": 0.6437671780586243,
+      "atomic_facts": [
+        "BAILLENCOURT (François) devint enfin grand vicaire de l'archevêché de Malines.",
+        "BAILLENCOURT attira l'attention de la cour de Madrid par ses qualités éminentes et sa piété.",
+        "LA COUR DE MADRID attira sur BAILLENCOURT son attention par ses qualités éminentes et sa piété.",
+        "Marie-Anne d'Autriche désigna BAILLENCOURT pour l'évêché de Bruges durant la minorité du roi Charles II en 1670.",
+        "BAILLENCOURT fut désigné par Marie-Anne d'Autriche pour l'évêché de Bruges durant la minorité du roi Charles II en 1670.",
+        "Le pape Clément X confirma le choix de BAILLENCOURT pour l'évêché de Bruges.",
+        "BAILLENCOURT fut confirmé dans son choix par le pape Clément X pour l'évêché de Bruges.",
+        "BAILLET fut sacré à Malines par l'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, le 28 juin 1671.",
+        "L'archevêque Alphonse de Berghes, assisté des évêques de Gand et d'Anvers, sacra BAILLET à Malines le 28 juin 1671.",
+        "BAILLENCOURT mourut après un épiscopat de dix ans, âgé de septante ans."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BAILLENCOURT laissa une partie de ses biens aux pauvres. BAILLENCOURT légua au collège Wenkelem sa riche bibliothèque formée à grands frais. BAILLENCOURT est Bon de Saint-Genois. BAILLENCOURT est membre des évêques de Bruges. Bruges est la ville. BAILLENCOURT est à Bruges. BAILLENCOURT meurt à Paris en 1751. Le livre 'Vande Putte, His toire de l'évêché de Bruges' est publié en 1751. Le livre 'Vande Putte, His toire de l'évêché de Bruges' est in-18. BAILLENCOURT est fol.",
+      "start_char": 1096,
+      "end_char": 1455,
+      "sentences": [
+        "Il mourut après un épiscopat de dix ans, âgé de septante ans, laissant une partie de ses biens aux pauvres, et léguant au collège Wenkelem, qu'il avait dirigé à Louvain, sa riche bibliothèque formée à grands frais.",
+        "Bon de Saint-Genois.",
+        "episcoporum Brugensium",
+        "Bruges",
+        ", 1751, in-18.— Vande Putte, His toire de l'évêché de Bruges",
+        "In-",
+        "fol"
+      ],
+      "coherence_score": 0.5444244146347046,
+      "atomic_facts": [
+        "BAILLENCOURT laissa une partie de ses biens aux pauvres.",
+        "BAILLENCOURT légua au collège Wenkelem sa riche bibliothèque formée à grands frais.",
+        "BAILLENCOURT est Bon de Saint-Genois.",
+        "BAILLENCOURT est membre des évêques de Bruges.",
+        "Bruges est la ville.",
+        "BAILLENCOURT est à Bruges.",
+        "BAILLENCOURT meurt à Paris en 1751.",
+        "Le livre 'Vande Putte, His toire de l'évêché de Bruges' est publié en 1751.",
+        "Le livre 'Vande Putte, His toire de l'évêché de Bruges' est in-18.",
+        "BAILLENCOURT est fol."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le Compendium appartient à BAILLENCOURT. Le Chronologicum appartient à BAILLENCOURT.",
+      "start_char": 1332,
+      "end_char": 1356,
+      "sentences": [
+        "Compendium",
+        "Chronologicum"
+      ],
+      "coherence_score": 1.0000001192092896,
+      "atomic_facts": [
+        "Le Compendium appartient à BAILLENCOURT.",
+        "Le Chronologicum appartient à BAILLENCOURT."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "BAILLENCOURT est fol., page 65.",
+      "start_char": 1456,
+      "end_char": 1464,
+      "sentences": [
+        ", p. 65."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BAILLENCOURT est fol., page 65."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_file": "ARRIGO (Nicolas).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:44:58.442728",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ARRIGO (Nicolas), dit FLAMINGO, peintre et verrier, né en Flandre, vivait au XVe siècle. D'après Siret (Dictionnaire des Peintres, 2e édition, p. 16), cet artiste serait à proprement parler le même que Nicolas Hendrickx de Malines. Son nom de famille de Hendrickx aurait pris la forme italienne de Harrigo ou Arrigo ; de là la confusion qui existe dans les biographies au sujet de l'identité de ce personnage. Voir",
+      "start_char": 0,
+      "end_char": 414,
+      "sentences": [
+        "ARRIGO (Nicolas), dit FLAMINGO, peintre et verrier, né en Flandre, vivait au XVe siècle.",
+        "D'après Siret (Dictionnaire des Peintres, 2e édition, p. 16), cet artiste serait à proprement parler",
+        "le même que Nicolas Hendrickx de Malines.",
+        "Son nom de famille de Hendrickx aurait pris la forme italienne de Harrigo ou Arrigo ;",
+        "de là la confusion qui existe dans les biographies au sujet de l'identité de ce personnage.",
+        "Voir"
+      ],
+      "coherence_score": 0.6838551759719849,
+      "split_depth": 0
+    }
+  ]
+}

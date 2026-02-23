@@ -1,0 +1,80 @@
+{
+  "source_file": "AERTRYCKE (Simon VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:01:10.648900",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "AERTRYCKE, Simon VAN, bourgmestre de Bruges, accompagna Louis de Male, comte de Flandre, à Paris, en 1351, avec quelques échevins de sa ville natale et s'y distingua par un trait de fierté qui donna de la célébrité à son nom. AERTRYCKE appartenait à une famille flamande ancienne fournissant à l'État et à l'Église plusieurs hommes remarquables par leur savoir, leur patriotisme et leur dévouement. Le roideFrance, Teanll,avait invité les seigneurs flamands à un grand festin en l'honneur du comte. Les dignitaires de la cour étaient assis sur des coussins. Sous prétexte de négligence d'étiquette et d'amour AERTRYCKE s'exécuta avec une fierté qui dépassa les bornes. AERTRYCKE et ses compagnons utilisèrent leurs manteaux en guise de coussins, car ils étaient faits d'étoffes précieuses. AERTRYCKE et ses compagnons plièrent leurs manteaux. Les Flamands se retirèrent après le festin. Les Flamand laissèrent leurs manteaux après le festin.",
+      "start_char": 0,
+      "end_char": 810,
+      "sentences": [
+        "AERTRYCKE (Simon VAN), bourgmestre de Bruges, issu d'une famille flamande ancienne qui fournit à l'État et à l'Église plusieurs hommes remarquables par leur savoir, leur patriotisme et leur dévouement, accompagna Louis de Male, comte de Flandre, à Paris, en 1351, avec quelques échevins de sa ville natale et s'y distingua par un trait de fierté qui donna de la célébrité à son nom.",
+        "Le roideFrance, .Teanll,avait invité les seigneurs flamands à un grand festin en l'honneur du comte.",
+        "Les dignitaires de la cour étaient assis sur des coussins.",
+        "Sous prétexte de négligence d'étiquette et d'amour",
+        "propre blessé, Van Aertrycke et ses compagnons plièrent leurs manteaux, faits d'étoffes précieuses, et s'en servirent en guise de coussins",
+        ". A l'issue du festin, les Flamand;laissèrent leurs manteaux et se retirèrent."
+      ],
+      "coherence_score": 0.7137787342071533,
+      "atomic_facts": [
+        "AERTRYCKE, Simon VAN, bourgmestre de Bruges, accompagna Louis de Male, comte de Flandre, à Paris, en 1351, avec quelques échevins de sa ville natale et s'y distingua par un trait de fierté qui donna de la célébrité à son nom.",
+        "AERTRYCKE appartenait à une famille flamande ancienne fournissant à l'État et à l'Église plusieurs hommes remarquables par leur savoir, leur patriotisme et leur dévouement.",
+        "Le roideFrance, Teanll,avait invité les seigneurs flamands à un grand festin en l'honneur du comte.",
+        "Les dignitaires de la cour étaient assis sur des coussins.",
+        "Sous prétexte de négligence d'étiquette et d'amour",
+        "AERTRYCKE s'exécuta avec une fierté qui dépassa les bornes.",
+        "AERTRYCKE et ses compagnons utilisèrent leurs manteaux en guise de coussins, car ils étaient faits d'étoffes précieuses.",
+        "AERTRYCKE et ses compagnons plièrent leurs manteaux.",
+        "Les Flamands se retirèrent après le festin.",
+        "Les Flamand laissèrent leurs manteaux après le festin."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "On rappela AERTRYCKE et ses compagnons pour leur faire observer qu'ils avaient oublié ce vêtement. On rappela AERTRYCKE et ses compagnons car ils avaient oublié leur vêtement. AERTRYCKE de Flandre, AERTRYCKE n'avons pas l'habitude, AERTRYCKE lorsque AERTRYCKE avons assisté à un repas, d'emporter les coussins de nos sièges. Le bourgmestre de Bruges voulut-il faire allusion à la prétention que les sergents du roi avaient fait valoir, dès avant le règne de Louis VII, qu'ils avaient le droit d'emporter les matelas et les coussins des maisons où le souverain avait séjourné? comme il est dit dans les ordonnances du Louvre, avait été supprimé par édit royal, quelques mois.avant le festin offert aux seigneurs flamands AERTRYCKE est Vunde Putte.",
+      "start_char": 811,
+      "end_char": 1475,
+      "sentences": [
+        "On les rappela pour leur faire observer qu'ils avaient oublié ce vêtement.",
+        "Nous de » Flandre, nous n'avons pas l'habitude, » lorsque nous avons assisté à un repas, » d'emporter les coussins de nos sièges.",
+        "Le bourgmestre de Bruges voulut-il faire allusion à la prétention que les sergents du roi avaient fait valoir, dès avant le règne de Louis VII, qu'ils avaient le droit d'emporter les matelas et les coussins des maisons où le souverain avait séjourné?",
+        "comme il est dit dans les ordonnances du Louvre, avait été supprimé par édit royal, quelques mois.avant le festin offert aux seigneurs flamands",
+        "Vunde Putte"
+      ],
+      "coherence_score": 0.6873615980148315,
+      "atomic_facts": [
+        "On rappela AERTRYCKE et ses compagnons pour leur faire observer qu'ils avaient oublié ce vêtement.",
+        "On rappela AERTRYCKE et ses compagnons car ils avaient oublié leur vêtement.",
+        "AERTRYCKE de Flandre, AERTRYCKE n'avons pas l'habitude, AERTRYCKE lorsque AERTRYCKE avons assisté à un repas, d'emporter les coussins de nos sièges.",
+        "Le bourgmestre de Bruges voulut-il faire allusion à la prétention que les sergents du roi avaient fait valoir, dès avant le règne de Louis VII, qu'ils avaient le droit d'emporter les matelas et les coussins des maisons où le souverain avait séjourné?",
+        "comme il est dit dans les ordonnances du Louvre, avait été supprimé par édit royal, quelques mois.avant le festin offert aux seigneurs flamands",
+        "AERTRYCKE est Vunde Putte."
+      ],
+      "proposition_count": 6
+    },
+    {
+      "text": "AERTRYCKE répondit fièrement.",
+      "start_char": 886,
+      "end_char": 922,
+      "sentences": [
+        "Van Aertrycke répondit fièrement : «"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AERTRYCKE répondit fièrement."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

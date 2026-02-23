@@ -1,0 +1,46 @@
+{
+  "source_file": "ANDRIES (Franc╠ºois-Euge╠Çne).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:34:47.010458",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ANDRIES (François-Eugène), mathématicien, professeur à l'Université de Louvain, né à Malines, le 6 mars 1824, mort à Paris, le 21 avril 1848. Il entra comme élève à l'université de Louvain au mois d'octobre 1839, après avoir fait de brillantes études humanitaires au collège de sa ville natale. Porté par son génie naturel vers l'étude des sciences mathématiques, il subit avec grande distinction l'examen delà candidature au mois d'avril 1844. Parmi les questions proposées pour le concours universitaire de 1845, il s'en trouvait une qui présentait des difficultés particulières et qui était formulée comme suit : Rechercher les caractères qui servent à reconnaître la convergence et la divergence des séries. Andries rédigea un mémoire en réponse à cette question épineuse, et la palme académique lui fut unanimement adjugée. Son travail, qui brille par la sagacité autant que par l'érudition, a été imprimé dans les Annales des Universités de Belgique.",
+      "start_char": 0,
+      "end_char": 956,
+      "sentences": [
+        "ANDRIES (François-Eugène), mathématicien, professeur à l'Université de Louvain, né à Malines, le 6 mars 1824, mort à Paris, le 21 avril 1848.",
+        "Il entra comme élève à l'université de Louvain au mois d'octobre 1839, après avoir fait de brillantes études humanitaires au collège de sa ville natale.",
+        "Porté par son génie naturel vers l'étude des sciences mathématiques, il subit avec grande distinction l'examen delà candidature au mois d'avril 1844.",
+        "Parmi les questions proposées pour le concours universitaire de 1845, il s'en trouvait une qui présentait des difficultés particulières et qui était formulée comme suit : Rechercher les caractères qui servent à reconnaître la convergence et la divergence des séries.",
+        "Andries rédigea un mémoire en réponse à cette question épineuse, et la palme académique lui fut unanimement adjugée.",
+        "Son travail, qui brille par la sagacité autant que par l'érudition, a été imprimé dans les Annales des Universités de Belgique."
+      ],
+      "coherence_score": 0.7300235033035278
+    },
+    {
+      "text": "Nommé professeur agrégé à la faculté des sciences de l'Université de Louvain, le 2 août 1846, Andries fit preuve d'un talent hors ligne par la manière dont il donna le cours des mathématiques spéciales, en remplacement de Pagani. En septembre 1847,il fut nommé docteur en sciences physiques et mathématiques par acclamation et avec la plus grande distinction. Désirant entendre les grands maîtres de la science et se familiariser avec leurs méthodes d'enseignement, il aerendit à Paris,au mois de marsl848; mais la mort vint malheureusement l'y surprendre à l'âge de vingt-quatre ans : une rapide affection de poitrine le con-duisit au tombeau le 21 avril de la même année. Ainsi furent brisées tout à coup les espérances que la Belgique fondait sur un jeune savant destiné à se placer au premier rang parmi les mathématiciens modernes. J- Liagre. Annuaire de VUniversitécatholique de Louvain, 1849.",
+      "start_char": 957,
+      "end_char": 1856,
+      "sentences": [
+        "Nommé professeur agrégé à la faculté des sciences de l'Université de Louvain, le 2 août 1846, Andries fit preuve d'un talent hors ligne par la manière dont il donna le cours des mathématiques spéciales, en remplacement de Pagani.",
+        "En septembre 1847,il fut nommé docteur en sciences physiques et mathématiques par acclamation et avec la plus grande distinction.",
+        "Désirant entendre les grands maîtres de la science et se familiariser avec leurs méthodes d'enseignement, il aerendit à Paris,au mois de marsl848;",
+        "mais la mort vint malheureusement l'y surprendre à l'âge de vingt-quatre ans : une rapide affection de poitrine le con-duisit au tombeau le 21 avril de la même année.",
+        "Ainsi furent brisées tout à coup les espérances que la Belgique fondait sur un jeune savant destiné à se placer au premier rang parmi les mathématiciens modernes.",
+        "J- Liagre.",
+        "Annuaire de VUniversitécatholique de Louvain, 1849."
+      ],
+      "coherence_score": 0.6847468018531799
+    }
+  ]
+}

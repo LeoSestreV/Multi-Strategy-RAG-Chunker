@@ -1,0 +1,210 @@
+{
+  "source_file": "ADRIANSEN (Emmanuel).txt",
+  "strategy": "semantic_chunking",
+  "timestamp": "2026-02-23T10:21:37.584487",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "similarity_threshold": 0.5,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "split_ratio": 0.5,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "text": "ADRIANSEN (Emmanuel), luthiste fort habile, né à Anvers, vécut dans la seconde moitié du XVIe siècle. Aux titres de ses ouvrages, son nom est latinisé en celui de Hadrianus; mais ses épîtres dédicatoires sont signées Emanuel Adriansen, et non Adrianssens, comme on l'a quel quefois écrit. Cet artiste a publié deux suites de pièces pour un, deux, trois et quatre luths, à quatre et cinq parties, lesquelles sont arrangées d'après des compositions de Cyprien deRore, Roland de Lassus, Jachet de Berehem, Jacques de Waet, Philippe de Mons, Noé Paignent, Hubert Waelrant, Palestrina, Ferretti, Gabrieli, Gastoldi et Alexandre Striggio. Ces recueils ont pour titre: Pratum musicum longe amœnissimum, cujus spaiiosissimo eoque jucundissimo ambitu (præter varii generis axiomata seu pliantasias) comprehenduntur omnia ad testudinis tabulaturam fideliter redacta, per id genus musices experientissimum artificem Eman\\neïem",
+      "start_char": 0,
+      "end_char": 915,
+      "sentences": [
+        "ADRIANSEN (Emmanuel), luthiste fort habile, né à Anvers, vécut dans la seconde moitié du XVIe siècle.",
+        "Aux titres de ses ouvrages, son nom est latinisé en celui de Hadrianus;",
+        "mais ses épîtres dédicatoires sont signées Emanuel Adriansen, et non Adrianssens, comme on l'a quel quefois écrit.",
+        "Cet artiste a publié deux suites de pièces pour un, deux, trois et quatre luths, à quatre et cinq parties, lesquelles sont arrangées d'après des compositions de Cyprien deRore, Roland de Lassus, Jachet de Berehem, Jacques de Waet, Philippe de Mons, Noé Paignent, Hubert Waelrant, Palestrina, Ferretti, Gabrieli, Gastoldi et Alexandre Striggio.",
+        "Ces recueils ont pour titre: Pratum musicum longe amœnissimum, cujus spaiiosissimo eoque jucundissimo ambitu (præter varii generis axiomata seu pliantasias) comprehenduntur omnia ad testudinis tabulaturam fideliter redacta,",
+        "per id genus musices experientissimum artificem Eman\\neïem"
+      ],
+      "coherence_score": 0.6807915568351746
+    },
+    {
+      "text": "Hadrianum Antverpiensem. Antv. , Pet. Phalesius,1584; in fol Ibid. , 1592. Une troisième édition a été publiée par P. Phalèse, à Anvers, en 1600;",
+      "start_char": 916,
+      "end_char": 1059,
+      "sentences": [
+        "Hadrianum Antverpiensem.",
+        "Antv.",
+        ", Pet.",
+        "Phalesius,1584;",
+        "in",
+        "fol",
+        "Ibid.",
+        ", 1592.",
+        "Une troisième édition a été publiée par P. Phalèse, à Anvers, en 1600;"
+      ],
+      "coherence_score": 0.63734370470047
+    },
+    {
+      "text": "in fol Mon exemplaire est de cette édition. Dans sa dédicace à Balthasar de Robiano, bour geois et marchand d'Anvers, Adriansen dit qu'il a fait une étude approfondie de 85 ADRIANSEN - ADRIANUS DE VETERI BUSCO 86 la musique et qu'il a poussé aussi loin qu'il était possible l'art de jouer, non de la guitare,",
+      "start_char": 1060,
+      "end_char": 1369,
+      "sentences": [
+        "in",
+        "fol",
+        "Mon exemplaire est de cette édition.",
+        "Dans sa dédicace à Balthasar de Robiano, bour geois et marchand d'Anvers, Adriansen dit qu'il a fait une étude approfondie de 85 ADRIANSEN",
+        "- ADRIANUS DE VETERI",
+        "BUSCO",
+        "86 la musique et qu'il a poussé aussi loin qu'il était possible l'art de jouer, non de la guitare,"
+      ],
+      "coherence_score": 0.587399423122406
+    },
+    {
+      "text": "comme l'a dit le baron de Reiffenberg (Lettre à M. Fétis sur quel ques particularités de l'histoire musicale de la Belgique, dans le Recueil encyclo pédique belge, t. II, p. 67), mais du luth, dont le nom latin était testudo. Il n'y a rien qui ne soit vrai dans ce que dit ce musicien de lui-même; car non-seulement il fut évidemment le luthiste le plus habile de son temps, en Belgique, mais les virtuoses les plus renommés, au commencement du XVIIIe siècle, auraient eu quelque peine à jouer ses pièces. Sous le rapport de- l'art d'écrire, sa musique est également remarquable, et c'est vrai ment une merveille de combinaisons harmoniques que la fantaisie d'Adriansen pourquatre luths, sur la chanson flamande d'Hubert Waelrant: Als ick winde. La col lection des pièces de ce luthiste célèbre contient douze préludes, cinq fantaisies, trente-quatre madrigaux, cinq motets, dix chansons napolitaines, neuf ballets, cinq gagliardes, neuf passemèses, des alle mandes, courantes, branles, saltarelles et voltes. Le système de tablature de cette œuvre est identiquement celui des lu thistes italiens et français : il se compose d'une portée de six lignes sur laquelle les notes sont désignées par les lettres du système des hexacordes, surmontées des signes particuliers de la tablature pour les durées de ces notes. Ce système est en tièrement différent de la tablature alle mande sans portée, qu'on voit, à la même époque, dans les recueils de Matthieu Waisselins (Tablatura continens insignes et selectissimas quasque cantiones, etc.",
+      "start_char": 1370,
+      "end_char": 2903,
+      "sentences": [
+        "comme l'a dit le baron de Reiffenberg (Lettre à M. Fétis sur quel ques particularités de l'histoire musicale de la Belgique, dans le Recueil encyclo pédique belge, t. II, p. 67), mais du luth, dont le nom latin était testudo.",
+        "Il n'y a rien qui ne soit vrai dans ce que dit ce musicien de lui-même;",
+        "car non-seulement il fut évidemment le luthiste le plus habile de son temps, en Belgique, mais les virtuoses les plus renommés, au commencement du XVIIIe siècle, auraient eu quelque peine à jouer ses pièces.",
+        "Sous le rapport de- l'art d'écrire, sa musique est également remarquable, et c'est vrai ment une merveille de combinaisons harmoniques que la fantaisie d'Adriansen pourquatre luths, sur la chanson flamande d'Hubert Waelrant: Als ick winde.",
+        "La col lection des pièces de ce luthiste célèbre contient douze préludes, cinq fantaisies, trente-quatre madrigaux, cinq motets, dix chansons napolitaines, neuf ballets, cinq gagliardes, neuf passemèses, des alle mandes, courantes, branles, saltarelles et voltes.",
+        "Le système de tablature de cette œuvre est identiquement celui des lu thistes italiens et français : il se compose d'une portée de six lignes sur laquelle les notes sont désignées par les lettres du système des hexacordes, surmontées des signes particuliers de la tablature pour les durées de ces notes.",
+        "Ce système est en tièrement différent de la tablature alle mande sans portée, qu'on voit, à la même époque, dans les recueils de Matthieu Waisselins (Tablatura continens insignes et selectissimas quasque cantiones, etc."
+      ],
+      "coherence_score": 0.7569206357002258
+    },
+    {
+      "text": "Francofordiæ ad Viadrum, 1573 ; in- fol ), et de Benoît de Drusina (Tablatura continens prastantissimas et selectissimas quasque cantiones, etc. Ibid. , 1573;",
+      "start_char": 2904,
+      "end_char": 3060,
+      "sentences": [
+        "Francofordiæ ad Viadrum, 1573 ;",
+        "in-",
+        "fol",
+        "), et de Benoît de Drusina (Tablatura continens prastantissimas et selectissimas quasque cantiones, etc. Ibid.",
+        ", 1573;"
+      ],
+      "coherence_score": 0.4708481431007385
+    },
+    {
+      "text": "in fol F.-J. Fétis. ADRIANUS DE VETERI BUSCO, chroniqueur, historien, né à Oudenbosch. On possède peu de détails sur la vie de ce religieux. Cette vie se passa tout en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques. On a supposé que le frère Adrien naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant ; mais il est au moins aussi probable qu'il est natif ou origi naire des environs de Lokeren, dans la Flandre orientale. Quoi qu'il en soit, il dut voir le jour vers le commen cement de XVe siècle;",
+      "start_char": 3061,
+      "end_char": 3687,
+      "sentences": [
+        "in",
+        "fol",
+        "F.-J. Fétis.",
+        "ADRIANUS DE VETERI",
+        "BUSCO, chroniqueur, historien,",
+        "né à Oudenbosch.",
+        "On possède peu de détails sur la vie de ce religieux.",
+        "Cette vie se passa tout en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques.",
+        "On a supposé que le frère Adrien naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant ;",
+        "mais il est au moins aussi probable qu'il est natif ou origi naire des environs de Lokeren, dans la Flandre orientale.",
+        "Quoi qu'il en soit, il dut voir le jour vers le commen cement de XVe siècle;"
+      ],
+      "coherence_score": 0.6223277449607849
+    },
+    {
+      "text": "il prononça ses vœux dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége, maison qui s'était toujours distinguée par son amour pour les lettres et où l'on remar quait une bibliothèque nombreuse et choisie. Adrien de Veteri Busco fut le digne successeur de Jean de Stavelot, dont il a continué la tâche laborieuse. C'est lui qui termina la chronique de son frère en religion, en y ajoutant de courtes annales latines pour deux années, et qui nous fournit des renseignements sur la maladie et la mort de Jean de Stavelot. Sous un rapport, néanmoins, Adrien n'i mita point son confrère ; il semble avoir dédaigné la langue vulgaire et ne s'est servi que du latin pour la composition de ses ouvrages. Adrien de Veteri Busco mourut probablement vers 1483, année où finit sa chronique. On a de lui : 1o Chronicon Leodiense, ab anno 1449 ad annum 1483. Cette chronique est une des sources les plus importantes pour les dernières années du gouvernement de Jean de Heinsberg et pour le règne si agité de Louis de Bourbon. Le savant doyen Devaux, de Saint-Pierre, à Liége, a laissé, en manuscrit, une traduction française de cette chronique, accompagnée de notes. C'est un volume in-folio qui fait actuel lement partie de la collection de M. le chevalier Xavier de Theux, à Liège.",
+      "start_char": 3688,
+      "end_char": 4978,
+      "sentences": [
+        "il prononça ses vœux dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége, maison qui s'était toujours distinguée par son amour pour les lettres et où l'on remar quait une bibliothèque nombreuse et choisie.",
+        "Adrien de Veteri",
+        "Busco fut le digne successeur de Jean de Stavelot, dont il a continué la tâche laborieuse.",
+        "C'est lui qui termina la chronique de son frère en religion, en y ajoutant de courtes annales latines pour deux années, et qui nous fournit des renseignements sur la maladie et la mort de Jean de Stavelot.",
+        "Sous un rapport, néanmoins, Adrien n'i mita point son confrère ;",
+        "il semble avoir dédaigné la langue vulgaire et ne s'est servi que du latin pour la composition de ses ouvrages.",
+        "Adrien de Veteri Busco mourut probablement vers 1483, année où finit sa chronique.",
+        "On a de lui : 1o Chronicon Leodiense, ab anno 1449 ad annum 1483.",
+        "Cette chronique est une des sources les plus importantes pour les dernières années du gouvernement de Jean de Heinsberg et pour le règne si agité de Louis de Bourbon.",
+        "Le savant doyen Devaux, de Saint-Pierre, à Liége, a laissé, en manuscrit, une traduction française de cette chronique, accompagnée de notes.",
+        "C'est un volume in-folio qui fait actuel lement partie de la collection de M. le chevalier Xavier de Theux, à Liège."
+      ],
+      "coherence_score": 0.642931342124939
+    },
+    {
+      "text": "2° Brevis historia Ecclesia collegiata S. Petri Aicurensis, ad parochialem Ecclesiam S. Jacobi Lovanium translata",
+      "start_char": 4979,
+      "end_char": 5092,
+      "sentences": [
+        "2°",
+        "Brevis historia Ecclesia collegiata",
+        "S. Petri Aicurensis,",
+        "ad parochialem Ecclesiam S. Jacobi",
+        "Lovanium translata"
+      ],
+      "coherence_score": 0.5193866491317749
+    },
+    {
+      "text": "3o Historia Monasterii sui S. Laurentii conlinuatio. Ces trois ouvrages étaient demeurés inédits, lorsque les sa vants Marlène et Durand, bénédictins de la congrégation de Saint-Maure, les pu blièrent, en 1729, dans le tome IV de l'Amplissima",
+      "start_char": 5094,
+      "end_char": 5336,
+      "sentences": [
+        "3o Historia",
+        "Monasterii sui",
+        "S. Laurentii conlinuatio.",
+        "Ces trois ouvrages étaient demeurés inédits, lorsque les sa vants",
+        "Marlène et Durand, bénédictins de la congrégation de Saint-Maure, les pu blièrent, en 1729, dans le tome IV de l'Amplissima"
+      ],
+      "coherence_score": 0.5244399309158325
+    },
+    {
+      "text": "Collectie velerum Monutnentorum Helbig Foppens, Bibliotheca Belgica, I. I, p. 22 — Ca chet, Rapport trimestriel adressé à la Commission royale d'histoire de Belgique, du 10 janvier 1848.",
+      "start_char": 5337,
+      "end_char": 5528,
+      "sentences": [
+        "Collectie velerum",
+        "Monutnentorum",
+        "Helbig",
+        "Foppens, Bibliotheca Belgica, I. I, p. 22 —",
+        "Ca chet, Rapport trimestriel adressé à la Commission royale d'histoire de Belgique, du 10 janvier 1848."
+      ],
+      "coherence_score": 0.6438402533531189
+    },
+    {
+      "text": "87 ADRIEN VAN PEGHEM ADRIEN 88 ADRIEN VAN PEGHEM, peintre, né à Audenarde, vivait en 1496. Voir PEGHEM (Adrien VAN. ADRIEN LE CHARTREUX, écrivain ascétique, né dans le Brabant, au XIVe siècle. On ne le connaît que sous le nom d'Adrien le Chartreux et l'on sait seulement qu'il entra dans le couvent des chartreux de Gertruydenberg, en 1410. Bien qu'on lui attribue la composition de plusieurs ouvrages, on n'en connaît qu'un seul, dont le titre porte: Liber de remediis •utriusque fortnnœ, prospéra videlicet et adeer&ee per A... quondam poelam prœstantem necnon sacrée llieolot/iœ profes&orem. Cet ouvrage a eu assez de retentissement, parce que la similitude du titre l'avait fait confondre avec un traité de morale de Pétrarque, également intitulé Liber de remediis ulriusque fortunée. Si nous en croyons le titre que nous avons donné plus haut, Adrien le Chartreux aurait été en même temps poète distingué et professeur de théologie, mais on ne sait où. Ces deux points sont contestés. Cet ouvrage a eu trois éditions anciennes, également recherchées comme incunables par les amateurs, et publiées à Cologne, en 1470 et 1471, et à Louvain, par Jean de Westphalie, in-fol. Il»» de Saint-Gcnois. l'nppens, RM. Bclq. , t. I, p. 21. Kabricius, Rihliotlieca lalina medii wvi,",
+      "start_char": 5529,
+      "end_char": 6807,
+      "sentences": [
+        "87 ADRIEN",
+        "VAN PEGHEM",
+        "ADRIEN",
+        "88 ADRIEN",
+        "VAN PEGHEM, peintre, né à Audenarde,",
+        "vivait en 1496.",
+        "Voir",
+        "PEGHEM (Adrien VAN.",
+        "ADRIEN",
+        "LE CHARTREUX, écrivain ascétique, né dans le Brabant, au XIVe siècle.",
+        "On ne le connaît que sous le nom d'Adrien le Chartreux et l'on sait seulement qu'il entra dans le couvent des chartreux de Gertruydenberg, en 1410.",
+        "Bien qu'on lui attribue la composition de plusieurs ouvrages, on n'en connaît qu'un seul, dont le titre porte: Liber de remediis •utriusque fortnnœ, prospéra videlicet et adeer&ee per A... quondam poelam prœstantem necnon sacrée llieolot/iœ profes&orem.",
+        "Cet ouvrage a eu assez de retentissement, parce que la similitude du titre l'avait fait confondre avec un traité de morale de Pétrarque, également intitulé Liber de remediis ulriusque fortunée.",
+        "Si nous en croyons le titre que nous avons donné plus haut, Adrien le Chartreux aurait été en même temps poète distingué et professeur de théologie, mais on ne sait où.",
+        "Ces deux points sont contestés.",
+        "Cet ouvrage a eu trois éditions anciennes, également recherchées comme incunables par les amateurs, et publiées à Cologne, en 1470 et 1471, et à Louvain, par Jean de Westphalie, in-fol.",
+        "Il»» de Saint-Gcnois.",
+        "l'nppens, RM.",
+        "Bclq.",
+        ", t. I, p. 21.",
+        "Kabricius, Rihliotlieca lalina medii wvi,"
+      ],
+      "coherence_score": 0.6577945351600647
+    },
+    {
+      "text": "t. Illt p. 180.— Micliiiud , Uiographie universelle * ADRIEN VI, pape, professeur à Louvain, précepteur de Charles-Quint, né à Utrecht, en 1459. Voir BOEYENS.",
+      "start_char": 6808,
+      "end_char": 6966,
+      "sentences": [
+        "t. Illt p. 180.—",
+        "Micliiiud",
+        ", Uiographie universelle",
+        "* ADRIEN VI, pape, professeur à Louvain, précepteur de Charles-Quint, né à Utrecht, en 1459.",
+        "Voir BOEYENS."
+      ],
+      "coherence_score": 0.5843828916549683
+    }
+  ]
+}

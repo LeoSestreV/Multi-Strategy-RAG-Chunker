@@ -1,0 +1,453 @@
+{
+  "source_file": "ADRIANSEN (Emmanuel).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:53:47.406058",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 17,
+  "chunks": [
+    {
+      "text": "ADRIANSEN (Emmanuel), luthiste fort habile est né à Anvers. ADRIANSEN (Emmanuel), vécut dans la seconde moitié du XVIe siècle. Le nom d'ADRIANSEN (Emmanuel) est latinisé en Hadrianus dans ses titres de ses ouvrages. Les épîtres dédicatoires de ADRIANSEN (Emmanuel) sont signées Emanuel Adriansen, et non Adrianssens. ADRIANSEN (Emmanuel) a publié deux suites de pièces pour un, deux, trois et quatre luths. Lesquelles sont arrangées d'après des compositions de Cyprien deRore. Lesquelles sont arrangées d'après des compositions de Roland de Lassus. Lesquelles sont arrangées d'après des compositions de Jachet de Berehem. Lesquelles sont arrangées d'après des compositions de Jacques de Waet. Lesquelles sont arrangées d'après des compositions de Philippe de Mons.",
+      "start_char": 0,
+      "end_char": 288,
+      "sentences": [
+        "ADRIANSEN (Emmanuel), luthiste fort habile, né à Anvers, vécut dans la seconde moitié du XVIe siècle.",
+        "Aux titres de ses ouvrages, son nom est latinisé en celui de Hadrianus;",
+        "mais ses épîtres dédicatoires sont signées Emanuel Adriansen, et non Adrianssens, comme on l'a quel quefois écrit."
+      ],
+      "coherence_score": 0.7545417547225952,
+      "atomic_facts": [
+        "ADRIANSEN (Emmanuel), luthiste fort habile est né à Anvers.",
+        "ADRIANSEN (Emmanuel), vécut dans la seconde moitié du XVIe siècle.",
+        "Le nom d'ADRIANSEN (Emmanuel) est latinisé en Hadrianus dans ses titres de ses ouvrages.",
+        "Les épîtres dédicatoires de ADRIANSEN (Emmanuel) sont signées Emanuel Adriansen, et non Adrianssens.",
+        "ADRIANSEN (Emmanuel) a publié deux suites de pièces pour un, deux, trois et quatre luths.",
+        "Lesquelles sont arrangées d'après des compositions de Cyprien deRore.",
+        "Lesquelles sont arrangées d'après des compositions de Roland de Lassus.",
+        "Lesquelles sont arrangées d'après des compositions de Jachet de Berehem.",
+        "Lesquelles sont arrangées d'après des compositions de Jacques de Waet.",
+        "Lesquelles sont arrangées d'après des compositions de Philippe de Mons."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Lesquelles sont arrangées d'après des compositions de Noé Paignent. Lesquelles sont arrangées d'après des compositions de Hubert Waelrant. Lesquelles sont arrangées d'après des compositions de Palestrina. Lesquelles sont arrangées d'après des compositions de Ferretti. Lesquelles sont arrangées d'après des compositions de Gabrieli. Lesquelles sont arrangées d'après des compositions de Gastoldi. Lesquelles sont arrangées d'après des compositions d'Alexandre Striggio. ADRIANSEN recueils ont pour titre: Pratum musicum longe amœnissimum, cujus spaiiosissimo eoque jucundissimo ambitu (præter varii generis axiomata seu pliantasias) comprehenduntur omnia ad testudinis tabulaturam fideliter redacta, ADRIANSEN sont pour ce genre de musique un artificier expérimenté: Eman\\neïem ADRIANSEN sont Hadrianum Antverpiensem.",
+      "start_char": 174,
+      "end_char": 940,
+      "sentences": [
+        "mais ses épîtres dédicatoires sont signées Emanuel Adriansen, et non Adrianssens, comme on l'a quel quefois écrit.",
+        "Ces recueils ont pour titre: Pratum musicum longe amœnissimum, cujus spaiiosissimo eoque jucundissimo ambitu (præter varii generis axiomata seu pliantasias) comprehenduntur omnia ad testudinis tabulaturam fideliter redacta,",
+        "per id genus musices experientissimum artificem Eman\\neïem",
+        "Hadrianum Antverpiensem."
+      ],
+      "coherence_score": 0.5844542384147644,
+      "atomic_facts": [
+        "Lesquelles sont arrangées d'après des compositions de Noé Paignent.",
+        "Lesquelles sont arrangées d'après des compositions de Hubert Waelrant.",
+        "Lesquelles sont arrangées d'après des compositions de Palestrina.",
+        "Lesquelles sont arrangées d'après des compositions de Ferretti.",
+        "Lesquelles sont arrangées d'après des compositions de Gabrieli.",
+        "Lesquelles sont arrangées d'après des compositions de Gastoldi.",
+        "Lesquelles sont arrangées d'après des compositions d'Alexandre Striggio.",
+        "ADRIANSEN recueils ont pour titre: Pratum musicum longe amœnissimum, cujus spaiiosissimo eoque jucundissimo ambitu (præter varii generis axiomata seu pliantasias) comprehenduntur omnia ad testudinis tabulaturam fideliter redacta,",
+        "ADRIANSEN sont pour ce genre de musique un artificier expérimenté: Eman\\neïem",
+        "ADRIANSEN sont Hadrianum Antverpiensem."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIANSEN sont Antv. ADRIANSEN, Pet. ADRIANSEN est dans ADRIANSEN est sur une page ADRIANSEN est cité dans la même source. ADRIANSEN est de l'année 1592. Une troisième édition a été publiée par ADRIANSEN, à Anvers, en 1600. ADRIANSEN est dans. ADRIANSEN est de cette édition fol. Mon exemplaire est de cette édition ADRIANSEN.",
+      "start_char": 941,
+      "end_char": 1104,
+      "sentences": [
+        "Antv.",
+        ", Pet.",
+        "in",
+        "fol",
+        "Ibid.",
+        ", 1592.",
+        "Une troisième édition a été publiée par P. Phalèse, à Anvers, en 1600;",
+        "in",
+        "fol",
+        "Mon exemplaire est de cette édition."
+      ],
+      "coherence_score": 0.540602445602417,
+      "atomic_facts": [
+        "ADRIANSEN sont Antv.",
+        "ADRIANSEN, Pet.",
+        "ADRIANSEN est dans",
+        "ADRIANSEN est sur une page",
+        "ADRIANSEN est cité dans la même source.",
+        "ADRIANSEN est de l'année 1592.",
+        "Une troisième édition a été publiée par ADRIANSEN, à Anvers, en 1600.",
+        "ADRIANSEN est dans.",
+        "ADRIANSEN est de cette édition fol.",
+        "Mon exemplaire est de cette édition ADRIANSEN."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIANSEN est Phalesius,1584; ADRIANSEN est a Francofordiæ ad Viadrum en 1573 ADRIANSEN est dans ADRIANSEN est sur fol ADRIANSEN est dans Tablatura continens prastantissimas et selectissimas quasque cantiones, etc. ADRIANSEN est dans Ibid. ADRIANSEN est en 1573; ADRIANSEN est dans ADRIANSEN est sur fol ADRIANSEN est F.-J. Fétis.",
+      "start_char": 953,
+      "end_char": 3081,
+      "sentences": [
+        "Phalesius,1584;",
+        "Francofordiæ ad Viadrum, 1573 ;",
+        "in-",
+        "fol",
+        "), et de Benoît de Drusina (Tablatura continens prastantissimas et selectissimas quasque cantiones, etc. Ibid.",
+        ", 1573;",
+        "in",
+        "fol",
+        "F.-J. Fétis."
+      ],
+      "coherence_score": 0.5015115737915039,
+      "atomic_facts": [
+        "ADRIANSEN est Phalesius,1584;",
+        "ADRIANSEN est a Francofordiæ ad Viadrum en 1573",
+        "ADRIANSEN est dans",
+        "ADRIANSEN est sur fol",
+        "ADRIANSEN est dans Tablatura continens prastantissimas et selectissimas quasque cantiones, etc.",
+        "ADRIANSEN est dans Ibid.",
+        "ADRIANSEN est en 1573;",
+        "ADRIANSEN est dans",
+        "ADRIANSEN est sur fol",
+        "ADRIANSEN est F.-J. Fétis."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans sa dédicace à Balthasar de Robiano, bour geois et marchand d'Anvers, ADRIANSEN dit qu'il a fait une étude approfondie de 85 ADRIANSEN. ADRIANSEN dans sa dédicace à Balthasar de Robiano a fait une étude approfondie de 85 ADRIANSEN. 86 la musique et qu'il a poussé aussi loin qu'il était possible l'art de jouer, non de la guitare, comme l'a dit le baron de Reiffenberg (Lettre à M. Fétis sur quel ques particularités de l'histoire musicale de la Belgique, dans le Recueil encyclo pédique belge, t. II, p. 67), mais du luth, dont le nom latin était testudo. Il n'y a rien qui ne soit vrai dans ce que dit ce musicien de lui-même; ADRIANSEN est le luthiste le plus habile de son temps, en Belgique. Les virtuoses les plus renommés, au commencement du XVIIIe siècle, auraient eu quelque peine à jouer ses pièces. La musique d'ADRIANSEN est remarquable sous le rapport de l'art d'écrire. C'est vrai que la fantaisie d'ADRIANSEN pour quatre luths sur la chanson flamande d'Hubert Waelrant: Als ick winde, est une merveille de combinaisons harmoniques.",
+      "start_char": 1105,
+      "end_char": 2115,
+      "sentences": [
+        "Dans sa dédicace à Balthasar de Robiano, bour geois et marchand d'Anvers, Adriansen dit qu'il a fait une étude approfondie de 85 ADRIANSEN",
+        "BUSCO",
+        "86 la musique et qu'il a poussé aussi loin qu'il était possible l'art de jouer, non de la guitare,",
+        "comme l'a dit le baron de Reiffenberg (Lettre à M. Fétis sur quel ques particularités de l'histoire musicale de la Belgique, dans le Recueil encyclo pédique belge, t. II, p. 67), mais du luth, dont le nom latin était testudo.",
+        "car non-seulement il fut évidemment le luthiste le plus habile de son temps, en Belgique, mais les virtuoses les plus renommés, au commencement du XVIIIe siècle, auraient eu quelque peine à jouer ses pièces.",
+        "Sous le rapport de- l'art d'écrire, sa musique est également remarquable, et c'est vrai ment une merveille de combinaisons harmoniques que la fantaisie d'Adriansen pourquatre luths, sur la chanson flamande d'Hubert Waelrant: Als ick winde."
+      ],
+      "coherence_score": 0.6535699963569641,
+      "atomic_facts": [
+        "Dans sa dédicace à Balthasar de Robiano, bour geois et marchand d'Anvers, ADRIANSEN dit qu'il a fait une étude approfondie de 85 ADRIANSEN.",
+        "ADRIANSEN dans sa dédicace à Balthasar de Robiano a fait une étude approfondie de 85 ADRIANSEN.",
+        "86 la musique et qu'il a poussé aussi loin qu'il était possible l'art de jouer, non de la guitare,",
+        "comme l'a dit le baron de Reiffenberg (Lettre à M. Fétis sur quel ques particularités de l'histoire musicale de la Belgique, dans le Recueil encyclo pédique belge, t. II, p. 67),",
+        "mais du luth, dont le nom latin était testudo.",
+        "Il n'y a rien qui ne soit vrai dans ce que dit ce musicien de lui-même;",
+        "ADRIANSEN est le luthiste le plus habile de son temps, en Belgique.",
+        "Les virtuoses les plus renommés, au commencement du XVIIIe siècle, auraient eu quelque peine à jouer ses pièces.",
+        "La musique d'ADRIANSEN est remarquable sous le rapport de l'art d'écrire.",
+        "C'est vrai que la fantaisie d'ADRIANSEN pour quatre luths sur la chanson flamande d'Hubert Waelrant: Als ick winde, est une merveille de combinaisons harmoniques."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIANUS DE VETERI - ADRIANSEN ADRIANSEN BUSCO F.-J. Fétis. est ADRIANSEN. ADRIANUS DE VETERI est ADRIANSEN. ADRIANSEN est ADRIANUS DE VETERI. BUSCO est chroniqueur, historien, et ADRIANSEN. chroniqueur, historien, est BUSCO et ADRIANSEN. ADRIANSEN est chroniqueur, historien, et BUSCO. ADRIANSEN est né à Oudenbosch. ADRIANSEN possède peu de détails sur sa vie.",
+      "start_char": 1244,
+      "end_char": 3202,
+      "sentences": [
+        "- ADRIANUS DE VETERI",
+        "BUSCO",
+        "F.-J. Fétis.",
+        "ADRIANUS DE VETERI",
+        "BUSCO, chroniqueur, historien,",
+        "né à Oudenbosch.",
+        "On possède peu de détails sur la vie de ce religieux."
+      ],
+      "coherence_score": 0.7095697522163391,
+      "atomic_facts": [
+        "ADRIANUS DE VETERI - ADRIANSEN",
+        "ADRIANSEN BUSCO",
+        "F.-J. Fétis. est ADRIANSEN.",
+        "ADRIANUS DE VETERI est ADRIANSEN.",
+        "ADRIANSEN est ADRIANUS DE VETERI.",
+        "BUSCO est chroniqueur, historien, et ADRIANSEN.",
+        "chroniqueur, historien, est BUSCO et ADRIANSEN.",
+        "ADRIANSEN est chroniqueur, historien, et BUSCO.",
+        "ADRIANSEN est né à Oudenbosch.",
+        "ADRIANSEN possède peu de détails sur sa vie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "La collection des pièces de ce luthiste célèbre contient douze préludes. Cette collection contient cinq fantaisies. Cette collection contient trente-quatre madrigaux. Cette collection contient cinq motets. Cette collection contient dix chansons napolitaines. Cette collection contient neuf ballets. Cette collection contient cinq gagliardes. Cette collection contient neuf passemèses. Cette collection contient des alle mandes. Cette collection contient courantes.",
+      "start_char": 2116,
+      "end_char": 2379,
+      "sentences": [
+        "La col lection des pièces de ce luthiste célèbre contient douze préludes, cinq fantaisies, trente-quatre madrigaux, cinq motets, dix chansons napolitaines, neuf ballets, cinq gagliardes, neuf passemèses, des alle mandes, courantes, branles, saltarelles et voltes."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "La collection des pièces de ce luthiste célèbre contient douze préludes.",
+        "Cette collection contient cinq fantaisies.",
+        "Cette collection contient trente-quatre madrigaux.",
+        "Cette collection contient cinq motets.",
+        "Cette collection contient dix chansons napolitaines.",
+        "Cette collection contient neuf ballets.",
+        "Cette collection contient cinq gagliardes.",
+        "Cette collection contient neuf passemèses.",
+        "Cette collection contient des alle mandes.",
+        "Cette collection contient courantes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Cette collection contient branles. Cette collection contient saltarelles et voltes. Le système de tablature de cette œuvre est identiquement celui des luthistes italiens et français. Ce système se compose d'une portée de six lignes sur laquelle les notes sont désignées par les lettres du système des hexacordes. Surmontées des signes particuliers de la tablature pour les durées de ces notes. ADRIANSEN systeme est different de la tablature alle mande sans portee, qu'on voit, a la meme epoque, dans les recueils de Matthieu Waisselins (Tablatura continens insignes et selectissimas quasque cantiones, etc.) On possède peu de détails sur la vie de ADRIANSEN. ADRIANSEN se passa toute sa vie en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques. La vie d'ADRIANSEN se passa tout en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques. On a supposé que ADRIANSEN naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant.",
+      "start_char": 2116,
+      "end_char": 3491,
+      "sentences": [
+        "La col lection des pièces de ce luthiste célèbre contient douze préludes, cinq fantaisies, trente-quatre madrigaux, cinq motets, dix chansons napolitaines, neuf ballets, cinq gagliardes, neuf passemèses, des alle mandes, courantes, branles, saltarelles et voltes.",
+        "Le système de tablature de cette œuvre est identiquement celui des lu thistes italiens et français : il se compose d'une portée de six lignes sur laquelle les notes sont désignées par les lettres du système des hexacordes, surmontées des signes particuliers de la tablature pour les durées de ces notes.",
+        "Ce système est en tièrement différent de la tablature alle mande sans portée, qu'on voit, à la même époque, dans les recueils de Matthieu Waisselins (Tablatura continens insignes et selectissimas quasque cantiones, etc.",
+        "On possède peu de détails sur la vie de ce religieux.",
+        "Cette vie se passa tout en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques.",
+        "On a supposé que le frère Adrien naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant ;"
+      ],
+      "coherence_score": 0.7127751111984253,
+      "atomic_facts": [
+        "Cette collection contient branles.",
+        "Cette collection contient saltarelles et voltes.",
+        "Le système de tablature de cette œuvre est identiquement celui des luthistes italiens et français.",
+        "Ce système se compose d'une portée de six lignes sur laquelle les notes sont désignées par les lettres du système des hexacordes.",
+        "Surmontées des signes particuliers de la tablature pour les durées de ces notes.",
+        "ADRIANSEN systeme est different de la tablature alle mande sans portee, qu'on voit, a la meme epoque, dans les recueils de Matthieu Waisselins (Tablatura continens insignes et selectissimas quasque cantiones, etc.)",
+        "On possède peu de détails sur la vie de ADRIANSEN.",
+        "ADRIANSEN se passa toute sa vie en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques.",
+        "La vie d'ADRIANSEN se passa tout en tière dans le silence du cloître, dans l'occupation de transcrire des manuscrits, de composer ou, comme on le disait plus modestement alors, de compiler des chroniques.",
+        "On a supposé que ADRIANSEN naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il est supposé que ADRIANSEN naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant. mais il est au moins aussi probable qu'il est natif ou originaire des environs de Lokeren, dans la Flandre orientale. mais il est au moins aussi probable que ADRIANSEN est natif ou originaire des environs de Lokeren, dans la Flandre orientale. ADRIANSEN dut voir le jour vers le commencement de XVe siècle ADRIANSEN prononça ses vœux dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége Dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége, on remarquait une bibliothèque nombreuse et choisie Adrien est de Veteri Busco fut le digne successeur de Jean de Stavelot Busco a continué la tâche laborieuse de Jean de Stavelot ADRIANSEN termina la chronique de son frère en religion et y ajouta des annales latines pour deux années. ADRIANSEN fournit des renseignements sur la maladie et la mort de Jean de Stavelot.",
+      "start_char": 3399,
+      "end_char": 4227,
+      "sentences": [
+        "On a supposé que le frère Adrien naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant ;",
+        "mais il est au moins aussi probable qu'il est natif ou origi naire des environs de Lokeren, dans la Flandre orientale.",
+        "Quoi qu'il en soit, il dut voir le jour vers le commen cement de XVe siècle;",
+        "il prononça ses vœux dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége, maison qui s'était toujours distinguée par son amour pour les lettres et où l'on remar quait une bibliothèque nombreuse et choisie.",
+        "Adrien de Veteri",
+        "Busco fut le digne successeur de Jean de Stavelot, dont il a continué la tâche laborieuse.",
+        "C'est lui qui termina la chronique de son frère en religion, en y ajoutant de courtes annales latines pour deux années, et qui nous fournit des renseignements sur la maladie et la mort de Jean de Stavelot."
+      ],
+      "coherence_score": 0.6684594750404358,
+      "atomic_facts": [
+        "Il est supposé que ADRIANSEN naquit à Oudenbosch, près de Bréda, dans l'ancien Brabant.",
+        "mais il est au moins aussi probable qu'il est natif ou originaire des environs de Lokeren, dans la Flandre orientale.",
+        "mais il est au moins aussi probable que ADRIANSEN est natif ou originaire des environs de Lokeren, dans la Flandre orientale.",
+        "ADRIANSEN dut voir le jour vers le commencement de XVe siècle",
+        "ADRIANSEN prononça ses vœux dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége",
+        "Dans le monastère de Saint-Laurent, de l'ordre de Saint-Benoît, à Liége, on remarquait une bibliothèque nombreuse et choisie",
+        "Adrien est de Veteri",
+        "Busco fut le digne successeur de Jean de Stavelot",
+        "Busco a continué la tâche laborieuse de Jean de Stavelot",
+        "ADRIANSEN termina la chronique de son frère en religion et y ajouta des annales latines pour deux années. ADRIANSEN fournit des renseignements sur la maladie et la mort de Jean de Stavelot."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIEN ne mit pas son confrère dans un rapport. ADRIEN semble avoir dédaigné la langue vulgaire et s'est servi que du latin pour la composition de ses ouvrages. ADRIANSEN mourut probablement vers 1483, année où finit sa chronique. ADRIANSEN est de lui : 1o Chronicon Leodiense, ab anno 1449 ad annum 1483. Cette chronique est une des sources les plus importantes pour les dernières années du gouvernement de Jean de Heinsberg et pour le règne si agité de Louis de Bourbon pour ADRIANSEN Le savant doyen Devaux, de Saint-Pierre, à Liége, a laissé, en manuscrit, une traduction française de cette chronique, accompagnée de notes pour ADRIANSEN C'est un volume in-folio qui fait actuellement lement partie de la collection de M. le chevalier Xavier de Theux, à Liège pour ADRIANSEN ADRIANSEN est écrit dans une brève histoire de l'Église collégiale Sainte-Pierre d'Aix-la-Chapelle. Brevis historia Ecclesia collegiata est le titre de la source. L'Église collégiale Sainte-Pierre d'Aix-la-Chapelle appartient à l'Église paroissiale Sainte-Jacques.",
+      "start_char": 4228,
+      "end_char": 5038,
+      "sentences": [
+        "Sous un rapport, néanmoins, Adrien n'i mita point son confrère ;",
+        "il semble avoir dédaigné la langue vulgaire et ne s'est servi que du latin pour la composition de ses ouvrages.",
+        "Adrien de Veteri Busco mourut probablement vers 1483, année où finit sa chronique.",
+        "On a de lui : 1o Chronicon Leodiense, ab anno 1449 ad annum 1483.",
+        "Cette chronique est une des sources les plus importantes pour les dernières années du gouvernement de Jean de Heinsberg et pour le règne si agité de Louis de Bourbon.",
+        "Le savant doyen Devaux, de Saint-Pierre, à Liége, a laissé, en manuscrit, une traduction française de cette chronique, accompagnée de notes.",
+        "C'est un volume in-folio qui fait actuel lement partie de la collection de M. le chevalier Xavier de Theux, à Liège.",
+        "2°",
+        "Brevis historia Ecclesia collegiata",
+        "S. Petri Aicurensis,"
+      ],
+      "coherence_score": 0.5706495642662048,
+      "atomic_facts": [
+        "ADRIEN ne mit pas son confrère dans un rapport.",
+        "ADRIEN semble avoir dédaigné la langue vulgaire et s'est servi que du latin pour la composition de ses ouvrages.",
+        "ADRIANSEN mourut probablement vers 1483, année où finit sa chronique.",
+        "ADRIANSEN est de lui : 1o Chronicon Leodiense, ab anno 1449 ad annum 1483.",
+        "Cette chronique est une des sources les plus importantes pour les dernières années du gouvernement de Jean de Heinsberg et pour le règne si agité de Louis de Bourbon pour ADRIANSEN",
+        "Le savant doyen Devaux, de Saint-Pierre, à Liége, a laissé, en manuscrit, une traduction française de cette chronique, accompagnée de notes pour ADRIANSEN",
+        "C'est un volume in-folio qui fait actuellement lement partie de la collection de M. le chevalier Xavier de Theux, à Liège pour ADRIANSEN",
+        "ADRIANSEN est écrit dans une brève histoire de l'Église collégiale Sainte-Pierre d'Aix-la-Chapelle.",
+        "Brevis historia Ecclesia collegiata est le titre de la source.",
+        "L'Église collégiale Sainte-Pierre d'Aix-la-Chapelle appartient à l'Église paroissiale Sainte-Jacques."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'Église paroissiale Sainte-Jacques est la destination de l'Église collégiale Sainte-Pierre d'Aix-la-Chapelle. Lovanium est le lieu où ADRIANSEN fut transféré. 3o Historia est l'histoire écrite par ADRIANSEN. ADRIANSEN a écrit 3o Historia. Le monastère appartenait à ADRIANSEN. Monasterii sui est le monastère qui appartenait à ADRIANSEN. ADRIANSEN a continué à Saint-Laurent. Saint-Laurent est le lieu où ADRIANSEN a continué. ADRIANSEN's three works remained unpublished, when Marlène and Durand bliiert them The tome IV of the Amplissima Collectie velerum contains ADRIANSEN's bliiert works as Monumentorum",
+      "start_char": 5039,
+      "end_char": 5354,
+      "sentences": [
+        "ad parochialem Ecclesiam S. Jacobi",
+        "Lovanium translata",
+        "3o Historia",
+        "Monasterii sui",
+        "S. Laurentii conlinuatio.",
+        "Ces trois ouvrages étaient demeurés inédits, lorsque les sa vants",
+        "Collectie velerum"
+      ],
+      "coherence_score": 0.501019299030304,
+      "atomic_facts": [
+        "L'Église paroissiale Sainte-Jacques est la destination de l'Église collégiale Sainte-Pierre d'Aix-la-Chapelle.",
+        "Lovanium est le lieu où ADRIANSEN fut transféré.",
+        "3o Historia est l'histoire écrite par ADRIANSEN.",
+        "ADRIANSEN a écrit 3o Historia.",
+        "Le monastère appartenait à ADRIANSEN.",
+        "Monasterii sui est le monastère qui appartenait à ADRIANSEN.",
+        "ADRIANSEN a continué à Saint-Laurent.",
+        "Saint-Laurent est le lieu où ADRIANSEN a continué.",
+        "ADRIANSEN's three works remained unpublished, when Marlène and Durand bliiert them",
+        "The tome IV of the Amplissima Collectie velerum contains ADRIANSEN's bliiert works as Monumentorum"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIANSEN fut transféré à Lovanium. ADRIANSEN est né à Audenarde. ADRIANSEN Voir PEGHEM ADRIENSEN (Adrien VAN. ADRIENSEN est ADRIEN ADRIANSEN est un écrivain ascétique, né dans le Brabant, au XIVe siècle. ADRIANSEN est connu seulement sous le nom d'Adrien le Chartreux et on sait qu'il entra dans le couvent des chartreux de Gertruydenberg, en 1410. On lui attribue la composition de plusieurs ouvrages, mais on en connaît qu'un seul, dont le titre porte: Liber de remediis utriusque fortnnœ, prospéra videlicet et adeer&ee per A... quondam poelam prœstantem necnon sacrée llieolot/iœ profes&orem. Cet ouvrage a eu assez de retentissement, parce que la similitude du titre l'avait fait confondre avec un traité de morale de Pétrarque, également intitulé Liber de remediis ulriusque fortunée. ADRIANSEN fut poète distingué et professeur de théologie, mais on ne sait où.",
+      "start_char": 5074,
+      "end_char": 6489,
+      "sentences": [
+        "Lovanium translata",
+        "88 ADRIEN",
+        "Voir",
+        "PEGHEM (Adrien VAN.",
+        "ADRIEN",
+        "LE CHARTREUX, écrivain ascétique, né dans le Brabant, au XIVe siècle.",
+        "On ne le connaît que sous le nom d'Adrien le Chartreux et l'on sait seulement qu'il entra dans le couvent des chartreux de Gertruydenberg, en 1410.",
+        "Bien qu'on lui attribue la composition de plusieurs ouvrages, on n'en connaît qu'un seul, dont le titre porte: Liber de remediis •utriusque fortnnœ, prospéra videlicet et adeer&ee per A... quondam poelam prœstantem necnon sacrée llieolot/iœ profes&orem.",
+        "Cet ouvrage a eu assez de retentissement, parce que la similitude du titre l'avait fait confondre avec un traité de morale de Pétrarque, également intitulé Liber de remediis ulriusque fortunée.",
+        "Si nous en croyons le titre que nous avons donné plus haut, Adrien le Chartreux aurait été en même temps poète distingué et professeur de théologie, mais on ne sait où."
+      ],
+      "coherence_score": 0.7032210230827332,
+      "atomic_facts": [
+        "ADRIANSEN fut transféré à Lovanium.",
+        "ADRIANSEN est né à Audenarde.",
+        "ADRIANSEN Voir",
+        "PEGHEM ADRIENSEN (Adrien VAN.",
+        "ADRIENSEN est ADRIEN",
+        "ADRIANSEN est un écrivain ascétique, né dans le Brabant, au XIVe siècle.",
+        "ADRIANSEN est connu seulement sous le nom d'Adrien le Chartreux et on sait qu'il entra dans le couvent des chartreux de Gertruydenberg, en 1410.",
+        "On lui attribue la composition de plusieurs ouvrages, mais on en connaît qu'un seul, dont le titre porte: Liber de remediis utriusque fortnnœ, prospéra videlicet et adeer&ee per A... quondam poelam prœstantem necnon sacrée llieolot/iœ profes&orem.",
+        "Cet ouvrage a eu assez de retentissement, parce que la similitude du titre l'avait fait confondre avec un traité de morale de Pétrarque, également intitulé Liber de remediis ulriusque fortunée.",
+        "ADRIANSEN fut poète distingué et professeur de théologie, mais on ne sait où."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Marlène and Durand, benedictins of the congregation of Saint-Maure, bliiert ADRIANSEN's works in 1729, within the tome IV of the Amplissima Collectie velerum",
+      "start_char": 5213,
+      "end_char": 5336,
+      "sentences": [
+        "Marlène et Durand, bénédictins de la congrégation de Saint-Maure, les pu blièrent, en 1729, dans le tome IV de l'Amplissima"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Marlène and Durand, benedictins of the congregation of Saint-Maure, bliiert ADRIANSEN's works in 1729, within the tome IV of the Amplissima Collectie velerum"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ADRIANSEN est Helbig. Ca est écrit par ADRIANSEN, dans Bibliotheca Belgica, I. I, p. 22 —. Le 10 janvier 1848, ADRIANSEN a envoyé un rapport trimestriel à la Commission royale d'histoire de Belgique. ADRIANSEN est mort. Rapport trimestriel adressé par ADRIANSEN à la Commission royale d'histoire de Belgique le 10 janvier 1848. 87 est ADRIAN. ADRIANSEN est peintre. ADRIANSEN vivait en 1496. Ces deux points sont contestés. Cet ouvrage a eu trois éditions anciennes, également recherchées comme incunables par les amateurs, et publiées à Cologne, en 1470 et 1471, et à Louvain, par Jean de Westphalie.",
+      "start_char": 5373,
+      "end_char": 6707,
+      "sentences": [
+        "Helbig",
+        "Foppens, Bibliotheca Belgica, I. I, p. 22 —",
+        "Ca chet, Rapport trimestriel adressé à la Commission royale d'histoire de Belgique, du 10 janvier 1848.",
+        "87 ADRIEN",
+        "88 ADRIEN",
+        "vivait en 1496.",
+        "Ces deux points sont contestés.",
+        "Cet ouvrage a eu trois éditions anciennes, également recherchées comme incunables par les amateurs, et publiées à Cologne, en 1470 et 1471, et à Louvain, par Jean de Westphalie, in-fol."
+      ],
+      "coherence_score": 0.5410924553871155,
+      "atomic_facts": [
+        "ADRIANSEN est Helbig.",
+        "Ca est écrit par ADRIANSEN, dans Bibliotheca Belgica, I. I, p. 22 —.",
+        "Le 10 janvier 1848, ADRIANSEN a envoyé un rapport trimestriel à la Commission royale d'histoire de Belgique.",
+        "ADRIANSEN est mort.",
+        "Rapport trimestriel adressé par ADRIANSEN à la Commission royale d'histoire de Belgique le 10 janvier 1848.",
+        "87 est ADRIAN.",
+        "ADRIANSEN est peintre.",
+        "ADRIANSEN vivait en 1496.",
+        "Ces deux points sont contestés.",
+        "Cet ouvrage a eu trois éditions anciennes, également recherchées comme incunables par les amateurs, et publiées à Cologne, en 1470 et 1471, et à Louvain, par Jean de Westphalie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIANSEN est d'origine Saint-Gcnois. ADRIANSEN est l'nppens, RM. ADRIANSEN est Bclq. ADRIANSEN est dans le t. I, p. 21. ADRIANSEN est Kabricius, Rihliotlieca lalina medii wvi, ADRIANSEN est écrit sur la page 180. UIographie universelle ADRIANSEN est Micliiiud. Il n'est pas possible de déterminer une proposition atomique avec ce texte seul. ADRIANSEN est dans l'Universelle biographie.",
+      "start_char": 6708,
+      "end_char": 6858,
+      "sentences": [
+        "Il»» de Saint-Gcnois.",
+        "l'nppens, RM.",
+        "Bclq.",
+        ", t. I, p. 21.",
+        "Kabricius, Rihliotlieca lalina medii wvi,",
+        "t. Illt p. 180.—",
+        "Micliiiud",
+        ", Uiographie universelle"
+      ],
+      "coherence_score": 0.6051374077796936,
+      "atomic_facts": [
+        "ADRIANSEN est d'origine Saint-Gcnois.",
+        "ADRIANSEN est l'nppens, RM.",
+        "ADRIANSEN est Bclq.",
+        "ADRIANSEN est dans le t. I, p. 21.",
+        "ADRIANSEN est Kabricius, Rihliotlieca lalina medii wvi,",
+        "ADRIANSEN est écrit sur la page 180.",
+        "UIographie universelle",
+        "ADRIANSEN est Micliiiud.",
+        "Il n'est pas possible de déterminer une proposition atomique avec ce texte seul.",
+        "ADRIANSEN est dans l'Universelle biographie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il n'est pas possible de déterminer une proposition atomique avec ce texte seul. ADRIANSEN fut professeur à Louvain. ADRIANSEN fut précepteur de Charles-Quint. ADRIANSEN devint pape. ADRIANSEN voit BOEYENS.",
+      "start_char": 6834,
+      "end_char": 6966,
+      "sentences": [
+        ", Uiographie universelle",
+        "* ADRIEN VI, pape, professeur à Louvain, précepteur de Charles-Quint, né à Utrecht, en 1459.",
+        "Voir BOEYENS."
+      ],
+      "coherence_score": 0.5409998893737793,
+      "atomic_facts": [
+        "Il n'est pas possible de déterminer une proposition atomique avec ce texte seul.",
+        "ADRIANSEN fut professeur à Louvain.",
+        "ADRIANSEN fut précepteur de Charles-Quint.",
+        "ADRIANSEN devint pape.",
+        "ADRIANSEN voit BOEYENS."
+      ],
+      "proposition_count": 5
+    },
+    {
+      "text": "ADRIANSEN naquit à Utrecht en 1459.",
+      "start_char": 6860,
+      "end_char": 6952,
+      "sentences": [
+        "* ADRIEN VI, pape, professeur à Louvain, précepteur de Charles-Quint, né à Utrecht, en 1459."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADRIANSEN naquit à Utrecht en 1459."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

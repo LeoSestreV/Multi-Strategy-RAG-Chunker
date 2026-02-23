@@ -1,0 +1,43 @@
+{
+  "source_file": "AKEN (Se╠übastien VAN).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:23:55.224785",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AKEN (Sébastien VAN), peintre, né à Malines, vers 1656, mort dans cette ville, le 21 novembre 1722. Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret ne mentionnent ce peintre d'histoire dans les publications qu'ils ont consacrées à des biographies d'artistes. C'est, d'après M. Piron, à Malines qu'il aurait reçu le jour. Il fut élève de Luc Franchoys le jeune, qui lui enseigna le dessin et la peinture. Il se rendit à Rome et s'y perfectionna sous la conduite de Carlo Maratti. Ayant quitté cette ville, il visita l'Espagne et le Portugal, où il épousa une demoiselle Durand, originaire de Bruxelles. Une des productions de l'artiste orne l'église du village de Düffel, dans les environs de Malines.",
+      "start_char": 0,
+      "end_char": 716,
+      "sentences": [
+        "AKEN (Sébastien VAN), peintre, né à Malines, vers 1656, mort dans cette ville, le 21 novembre 1722.",
+        "Ni Immerseel, ni Kramm, son continuateur, ni M. A- dplphe Siret ne mentionnent ce peintre d'histoire dans les publications qu'ils ont consacrées à des biographies d'artistes.",
+        "C'est, d'après M. Piron, à Malines qu'il aurait reçu le jour.",
+        "Il fut élève de Luc Franchoys le jeune, qui lui enseigna le dessin et la peinture.",
+        "Il se rendit à Rome et s'y perfectionna sous la conduite de Carlo Maratti.",
+        "Ayant quitté cette ville, il visita l'Espagne et le Portugal, où il épousa une demoiselle Durand, originaire de Bruxelles.",
+        "Une des productions de l'artiste orne l'église du village de Düffel, dans les environs de Malines."
+      ],
+      "coherence_score": 0.696601152420044,
+      "char_count": 716
+    },
+    {
+      "text": "productions de l'artiste orne l'église du village de Düffel, dans les environs de Malines. Elle représente saint Norbert recevant des mains de la sainte Vierge le costume de l'ordre des Prémontrés. Clieir. L. de Burburc.",
+      "start_char": 626,
+      "end_char": 846,
+      "sentences": [
+        "Elle représente saint Norbert recevant des mains de la sainte Vierge le costume de l'ordre des Prémontrés.",
+        "Clieir.",
+        "L. de Burburc."
+      ],
+      "coherence_score": 0.6467459201812744,
+      "char_count": 220
+    }
+  ]
+}

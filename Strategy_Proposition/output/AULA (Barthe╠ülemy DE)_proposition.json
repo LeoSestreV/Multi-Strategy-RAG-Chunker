@@ -1,0 +1,33 @@
+{
+  "source_file": "AULA (Barthe╠ülemy DE).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:09:45.373355",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "AULA Barthélemy DE est écrivain ecclésiastique. AULA Barthélemy DE est né à Hal. AULA Barthélemy DE est décédé en 1575.",
+      "start_char": 0,
+      "end_char": 72,
+      "sentences": [
+        "AULA (Barthélemy DE), écrivain ecclésiastique, né à Hal, décédé en 1575."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AULA Barthélemy DE est écrivain ecclésiastique.",
+        "AULA Barthélemy DE est né à Hal.",
+        "AULA Barthélemy DE est décédé en 1575."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}

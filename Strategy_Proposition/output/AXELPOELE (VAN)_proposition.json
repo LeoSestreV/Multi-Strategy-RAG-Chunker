@@ -1,0 +1,116 @@
+{
+  "source_file": "AXELPOELE (VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:19:04.277291",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "text": "AXELPOELE (VAN) sont artistes à Gand, au XIVe et au XVe siècle. Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur. Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre. Gérard van Axpoele fut élu juré ou sousdoyen de la corporation en 1341. AXELPOELE troisième fils de Daniel van Axpoele fut affranchi en 1409. Un troisième fils de Daniel van Axpoele, AXELPOELE, fut affranchi en 1409. Ce fut sous le doyenné de Pierre van Beerevelde que s'effectua l'affranchissement d'AXELPOELE. L'affranchissement d'AXELPOELE eut lieu sous le doyenné de Pierre van Beerevelde. Il y a qu'un seul des artistes du nom patronymique de VAN AXPOELE que l'on doit s'occuper ici, et c'est AXELPOELE le peintre. Seul un artiste du nom patronymique de VAN AXPOELE nécessite notre attention ici, et ce sera AXELPOELE le peintre.",
+      "start_char": 0,
+      "end_char": 1209,
+      "sentences": [
+        "AXELPOELE (VAN), artistes à Gand, au XIVe et au XVe siècle.",
+        "Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur.",
+        "Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre, et il fut élu juré ou sousdoyen de la corporation en 13 41.",
+        "Vinrent ensuite Daniel van Axpoele, son fils, peintre affranchi en 1375, juré en 1379, doyen en 1381;",
+        "Dans les registres écheviuaux est cité l'affranchissement, en 1409, d'un troisième fils de Daniel van Axpoele : lepeintre Jean van Axpoele.",
+        "C'était sous le doyenné de Pierre van Beerevelde.",
+        "Il n'y a qu'un seul de ces artistes du nom patronymique de VAN AXPOELE dont on doive s'occuper ici, et c'est Guillaume van Axpoele, le peintre ;"
+      ],
+      "coherence_score": 0.7245216369628906,
+      "atomic_facts": [
+        "AXELPOELE (VAN) sont artistes à Gand, au XIVe et au XVe siècle.",
+        "Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur.",
+        "Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre.",
+        "Gérard van Axpoele fut élu juré ou sousdoyen de la corporation en 1341.",
+        "AXELPOELE troisième fils de Daniel van Axpoele fut affranchi en 1409.",
+        "Un troisième fils de Daniel van Axpoele, AXELPOELE, fut affranchi en 1409.",
+        "Ce fut sous le doyenné de Pierre van Beerevelde que s'effectua l'affranchissement d'AXELPOELE.",
+        "L'affranchissement d'AXELPOELE eut lieu sous le doyenné de Pierre van Beerevelde.",
+        "Il y a qu'un seul des artistes du nom patronymique de VAN AXPOELE que l'on doit s'occuper ici, et c'est AXELPOELE le peintre.",
+        "Seul un artiste du nom patronymique de VAN AXPOELE nécessite notre attention ici, et ce sera AXELPOELE le peintre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les notions biographiques nous font absolument défaut pour les autres que Guillaume van Axpoele. Pour les autres que Guillaume van Axpoele, nous avons absolument défaut de notions biographiques. AXELPOELE est un expert. AXELPOELE est en linguistique. AXELPOELE est en biographies historiques. AXELPOELE est un expert en biographies historiques. Le sujet principal de ce texte est AXELPOELE. Ce texte traite de AXELPOELE. MISSION : Décompose les phrases suivantes en propositions atomiques indépendantes. AXELPOELE doit décomposer les phrases suivantes en propositions atomiques indépendantes.",
+      "start_char": 60,
+      "end_char": 1280,
+      "sentences": [
+        "Le livre de la corporation gantoise des peintres et des sculpteurs mentionne six artistes de ce nom, cinq peintres et un sculpteur.",
+        "Dès 1339, époque où le métier plastique de Gand fut établi sur des bases fixes et réglementé par ordonnance scabinale, Gérard van Axpoele était franc maître peintre, et il fut élu juré ou sousdoyen de la corporation en 13 41.",
+        "Vinrent ensuite Daniel van Axpoele, son fils, peintre affranchi en 1375, juré en 1379, doyen en 1381;",
+        "Guillaume van Axpoele, fils de Daniel, peintre affilié au métier, maître en 1387, choisi doyen en 1399 et en 1418 ;",
+        "les notions biographiques nous font absolument défaut pour les autres."
+      ],
+      "coherence_score": 0.7216722965240479,
+      "atomic_facts": [
+        "Les notions biographiques nous font absolument défaut pour les autres que Guillaume van Axpoele.",
+        "Pour les autres que Guillaume van Axpoele, nous avons absolument défaut de notions biographiques.",
+        "AXELPOELE est un expert.",
+        "AXELPOELE est en linguistique.",
+        "AXELPOELE est en biographies historiques.",
+        "AXELPOELE est un expert en biographies historiques.",
+        "Le sujet principal de ce texte est AXELPOELE.",
+        "Ce texte traite de AXELPOELE.",
+        "MISSION : Décompose les phrases suivantes en propositions atomiques indépendantes.",
+        "AXELPOELE doit décomposer les phrases suivantes en propositions atomiques indépendantes."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "RÈGLES CRITIQUES : Les règles critiques sont : 1. RÉSOLUTION NOMINALE : Remplace SYSTEMATIQUEMENT tous les pronoms (il, elle, celui-ci, le, lui, son, etc.) par 'AXELPOELE'. Remplacement systématique des pronoms par AXELPOELE est la première règle critique. 2. AUTONOMIE : Chaque proposition doit être compréhensible si on la lit seule. Chaque proposition doit pouvoir être comprise seule, c'est la deuxième règle critique. 3. FIDÉLITÉ : Garde le vocabulaire exact de l'auteur, ne résume pas. La troisième règle critique est de conserver le vocabulaire exact de l'auteur et ne pas résumer. 4. STRUCTURE : [Sujet] + [Verbe] + [Complément]. La quatrième règle critique est la structure [Sujet] + [Verbe] + [Complément].",
+      "start_char": 635,
+      "end_char": 1064,
+      "sentences": [
+        "Jacques van Axpoele, son frère, reçu franc peintre en 1399, juré en 1405, doyen en 1415 ;",
+        "Henri van Axpoele, fils de Jacques, peintre affranchi en 1408, juré en 1414;",
+        "Guillaume van Axpoele, fils de Henri et sculpteur, franc maître en 1415.",
+        "Dans les registres écheviuaux est cité l'affranchissement, en 1409, d'un troisième fils de Daniel van Axpoele : lepeintre Jean van Axpoele.",
+        "C'était sous le doyenné de Pierre van Beerevelde."
+      ],
+      "coherence_score": 0.7860768437385559,
+      "atomic_facts": [
+        "RÈGLES CRITIQUES :",
+        "Les règles critiques sont :",
+        "1. RÉSOLUTION NOMINALE : Remplace SYSTEMATIQUEMENT tous les pronoms (il, elle, celui-ci, le, lui, son, etc.) par 'AXELPOELE'.",
+        "Remplacement systématique des pronoms par AXELPOELE est la première règle critique.",
+        "2. AUTONOMIE : Chaque proposition doit être compréhensible si on la lit seule.",
+        "Chaque proposition doit pouvoir être comprise seule, c'est la deuxième règle critique.",
+        "3. FIDÉLITÉ : Garde le vocabulaire exact de l'auteur, ne résume pas.",
+        "La troisième règle critique est de conserver le vocabulaire exact de l'auteur et ne pas résumer.",
+        "4. STRUCTURE : [Sujet] + [Verbe] + [Complément].",
+        "La quatrième règle critique est la structure [Sujet] + [Verbe] + [Complément]."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Phrase : 'Il mourut à Paris.' -> Propositions : ['AXELPOELE mourut à Paris.'] L'exemple est : Phrase : 'Il mourut à Paris.' -> Propositions : ['AXELPOELE mourut à Paris.'] DONNÉES À TRAITER : Les données à traiter sont : {\"12\": \"AXPOELE\", \"13\": \"ou\"} Les données à traiter sont : {\"12\": \"AXPOELE\", \"13\": \"ou\"}",
+      "start_char": 1210,
+      "end_char": 1280,
+      "sentences": [
+        "les notions biographiques nous font absolument défaut pour les autres."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Phrase : 'Il mourut à Paris.' -> Propositions : ['AXELPOELE mourut à Paris.']",
+        "L'exemple est : Phrase : 'Il mourut à Paris.' -> Propositions : ['AXELPOELE mourut à Paris.']",
+        "DONNÉES À TRAITER :",
+        "Les données à traiter sont :",
+        "{\"12\": \"AXPOELE\", \"13\": \"ou\"}",
+        "Les données à traiter sont : {\"12\": \"AXPOELE\", \"13\": \"ou\"}"
+      ],
+      "proposition_count": 6
+    }
+  ]
+}

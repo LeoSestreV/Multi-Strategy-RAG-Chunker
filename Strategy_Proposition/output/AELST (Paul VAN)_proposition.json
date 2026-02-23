@@ -1,0 +1,58 @@
+{
+  "source_file": "AELST (Paul VAN).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:00:31.233643",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AELST (Paul VAN) est peintre. AELST (Paul VAN) florissait dans le XVIe siècle. AELST (Paul VAN) était fils naturel de Pierre Coucke. Pierre Coucke fut l'élève d'AELST (Paul VAN). AELST (Paul VAN) peignait les fleurs. AELST (Paul VAN) peignait la nature morte. AELST (Paul VAN) déploya un grand fini dans les genres des fleurs et de la nature morte. AELST (Paul VAN) est également connu par ses excellentes copies des tableaux de Mabuse ou Jean de Maubeuge. AELST's works are found in the museums of London and Florence.",
+      "start_char": 0,
+      "end_char": 371,
+      "sentences": [
+        "AELST (Paul VAN), peintre, qui florissait dans le XVIe siècle",
+        ", était fils naturel de Pierre Coucke, dont il fut l'élève.",
+        "Il peignait les fleurs et la nature morte, genres dans lesquels il déploya un grand fini.",
+        "Il est également connu par ses excellentes copies des tableaux de Mabuse ou Jean de Maubeuge.",
+        "On trouve de ses œuvres dans les musées de Londres et de Florence."
+      ],
+      "coherence_score": 0.7555040717124939,
+      "atomic_facts": [
+        "AELST (Paul VAN) est peintre.",
+        "AELST (Paul VAN) florissait dans le XVIe siècle.",
+        "AELST (Paul VAN) était fils naturel de Pierre Coucke.",
+        "Pierre Coucke fut l'élève d'AELST (Paul VAN).",
+        "AELST (Paul VAN) peignait les fleurs.",
+        "AELST (Paul VAN) peignait la nature morte.",
+        "AELST (Paul VAN) déploya un grand fini dans les genres des fleurs et de la nature morte.",
+        "AELST (Paul VAN) est également connu par ses excellentes copies des tableaux de Mabuse ou Jean de Maubeuge.",
+        "AELST's works are found in the museums of London and Florence."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Ad. is a title. Siret. is a title.",
+      "start_char": 372,
+      "end_char": 381,
+      "sentences": [
+        "Ad.",
+        "Siret."
+      ],
+      "coherence_score": 0.9999998211860657,
+      "atomic_facts": [
+        "Ad. is a title.",
+        "Siret. is a title."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

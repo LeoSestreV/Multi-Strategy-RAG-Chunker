@@ -1,0 +1,51 @@
+{
+  "source_file": "ANTHEUNIS (Jacques-Jean).txt",
+  "strategy": "recursive_character_chunking",
+  "timestamp": "2026-02-23T10:40:24.254483",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "target_chunk_size": 1000,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " "
+    ],
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ANTHEUNIS (Jacques-Jean), écrivain polémiste, né à Gand, en 1758. Il achevait ses études à l'université de Douai, quand la révolution Brabançonne éclata. Partisan des principes de l'avocat Vonck et opposé au parti dominant de Vander Noot et de Van Eupen, il prit une part active au mouvement populaire, dirigé contre les tendances absolutistes de Joseph II. ' Après la défaite des Français à Neerwinden, sous Dumouriez, le 18 mars 1793, Antheunis se réfugia en France et résida quelque temps à Paris, à Maubeuge et à Lille",
+      "start_char": 0,
+      "end_char": 522,
+      "sentences": [
+        "ANTHEUNIS (Jacques-Jean), écrivain polémiste, né à Gand, en 1758.",
+        "Il achevait ses études à l'université de Douai, quand la révolution Brabançonne éclata.",
+        "Partisan des principes de l'avocat Vonck et opposé au parti dominant de Vander Noot et de Van Eupen, il prit une part active au mouvement populaire, dirigé contre les tendances absolutistes de Joseph II."
+      ],
+      "coherence_score": 0.639378547668457,
+      "split_depth": 2
+    },
+    {
+      "text": "Il approuvait de tout cœur les réformes introduites par le gouvernement de la république française; mais, homme droit et loyal, il ne put souffrir les exactions commises par les commissaires et agents du pouvoir exécutif, et ce fut dans le but de les flétrir et d'arrêter le mal qu'il prit la plume et publia la légende des Concussionnaires Belges (Legende der Nederlandsche roßanen en stroopers), dans un ouvrage périodique qui parut par ses soins et sous sa direction, intitulé : De Protocole Jacobs, sone Johans, sone Balthasars, die de vryheid der Gäulen ende de goede vytvoering 7mnner teetten lief Iweft. Tot Gend, by Emm. Servrancx; in-8°. Cet ouvrage parut après la chute du directoire en 1799, en trois volumes respectivement de 211, 212 et 184 pages. ' Pli. Fllommaerl.",
+      "start_char": 523,
+      "end_char": 1302,
+      "sentences": [
+        "Il approuvait de tout cœur les réformes introduites par le gouvernement de la république française;",
+        "mais, homme droit et loyal, il ne put souffrir les exactions commises par les commissaires et agents du pouvoir exécutif, et ce fut dans le but de les flétrir et d'arrêter le mal qu'il prit la plume et publia la légende des Concussionnaires Belges (Legende der Nederlandsche roßanen en stroopers), dans un ouvrage périodique qui parut par ses soins et sous sa direction, intitulé : De Protocole Jacobs, sone Johans, sone Balthasars, die de vryheid der Gäulen ende de goede vytvoering 7mnner teetten lief Iweft.",
+        "Tot Gend, by Emm.",
+        "Servrancx;",
+        "in-8°.",
+        "Cet ouvrage parut après la chute du directoire en 1799, en trois volumes respectivement de 211, 212 et 184 pages.",
+        "' Pli.",
+        "Fllommaerl."
+      ],
+      "coherence_score": 0.6033145189285278,
+      "split_depth": 2
+    }
+  ]
+}

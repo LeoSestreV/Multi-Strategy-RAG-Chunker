@@ -1,0 +1,450 @@
+{
+  "source_file": "BACKHUYSEN (Tilman- Guillaume).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T13:44:26.768172",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 17,
+  "chunks": [
+    {
+      "text": "BACKHUYSEN, connu sous le nom de Backhusius, est né à Ostende le 16 juin 1687. BACKHUYSEN est mort à Bruges le 27 avril 1779. BACKHUYSEN appartenait, par son père et par sa mère Barbe Bauwens, à une des familles les plus honorables de sa ville natale. BACKHUYSEN était destiné à la carrière des belleslettres. BACKHUYSEN fut envoyé, jeune encore, à Boulogne-sur-Mer. À Boulogne-sur-Mer, BACKHUYSEN fit ses humanités et acquit, en même temps, la connaissance et l'usage de la langue française. BACKHUYSEN s' rendit ensuite à l'Université de Louvain. À l'Université de Louvain, BACKHUYSEN suivit les leçons de la faculté des Arts, au collége du Porc. BACKHUYSEN avait l'intention de s'appliquer ensuite à l'étude du droit. BACKHUYSEN croyait être appelé à la vie religieuse",
+      "start_char": 0,
+      "end_char": 871,
+      "sentences": [
+        "BACKHUYSEN (Tilman- Guillaume), connu sous le nom de Backhusius, écri vain polémiste, né à Ostende le 16 juin 1687 , et mort à Bruges le 27 avril 1779.",
+        "Il appartenait, par son père et par sa mère Barbe Bauwens, à une des familles les plus honorables de sa ville natale.",
+        "Destiné à la carrière des belleslettres, il fut envoyé, jeune encore, à Boulogne-sur-Mer, pour y faire ses hu manités et acquérir, en même temps, la connaissance et l'usage de la langue fran çaise.",
+        "Il se rendit.ensuite à l'Université de Louvain, et y suivit les leçons de la faculté des Arts, au collége du Porc, avec l'intention de s'appliquer ensuite à l'étude du droit.",
+        "Mais se croyant appelé à la vie religieuse, il quitta l'Université avant d'avoir achevé son cours de philo sophie, et entra, comme novice, à l'ab baye d'Orval (Luxembourg), où l'on sui vait la règle sévère de l'ordre de Citeaux."
+      ],
+      "coherence_score": 0.7156667709350586,
+      "atomic_facts": [
+        "BACKHUYSEN, connu sous le nom de Backhusius, est né à Ostende le 16 juin 1687.",
+        "BACKHUYSEN est mort à Bruges le 27 avril 1779.",
+        "BACKHUYSEN appartenait, par son père et par sa mère Barbe Bauwens, à une des familles les plus honorables de sa ville natale.",
+        "BACKHUYSEN était destiné à la carrière des belleslettres.",
+        "BACKHUYSEN fut envoyé, jeune encore, à Boulogne-sur-Mer.",
+        "À Boulogne-sur-Mer, BACKHUYSEN fit ses humanités et acquit, en même temps, la connaissance et l'usage de la langue française.",
+        "BACKHUYSEN s' rendit ensuite à l'Université de Louvain.",
+        "À l'Université de Louvain, BACKHUYSEN suivit les leçons de la faculté des Arts, au collége du Porc.",
+        "BACKHUYSEN avait l'intention de s'appliquer ensuite à l'étude du droit.",
+        "BACKHUYSEN croyait être appelé à la vie religieuse"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN quitta l'Université avant d'achever son cours de philosophie BACKHUYSEN entra comme novice à l'abbaye d'Orval (Luxembourg) Dans l'abbaye d'Orval, on suivait la règle sévère de l'ordre de Citeaux. Les austérités continuelles s'y pratiquaient ébranlèrent en peu de temps la santé du jeune novice La santé du jeune novice fut obligée de renoncer à la vocation religieuse BACKHUYSEN quitta Orval après un séjour d'une année BACKHUYSEN voulut d'abord entrer dans la congrégation de l'Oratoire À Louvain, BACKHUYSEN étudia la théologie au collège de Sainte-Pulchérie ou de Hollande. APRES QUEQUE TEMPS, Backhusius abandonna de nouveau les études BACKHUYSEN se retira à l'abbaye cistercienne de Beaupré, en Lorraine",
+      "start_char": 643,
+      "end_char": 1410,
+      "sentences": [
+        "Mais se croyant appelé à la vie religieuse, il quitta l'Université avant d'avoir achevé son cours de philo sophie, et entra, comme novice, à l'ab baye d'Orval (Luxembourg), où l'on sui vait la règle sévère de l'ordre de Citeaux.",
+        "Les austérités continuelles qui s'y prati quaient ébranlèrent en peu de temps la santé du jeune novice, et l'obligèrent à renoncer à la vocation religieuse.",
+        "Il quitta Orval après un séjour d'une an née, et voulut d'abord entrer dans la congrégation de l'Oratoire, puis re tourna à Louvain, où il étudia la théolo gie , au collége de Sainte-Pulchérie ou de Hollande.",
+        "Après quelque temps, Backhusius abandonna de nouveau les études, et se retira à l'abbaye cister cienne de Beaupré, en Lorraine, sans ce pendant y prendre l'habit religieux."
+      ],
+      "coherence_score": 0.7723510265350342,
+      "atomic_facts": [
+        "BACKHUYSEN quitta l'Université avant d'achever son cours de philosophie",
+        "BACKHUYSEN entra comme novice à l'abbaye d'Orval (Luxembourg)",
+        "Dans l'abbaye d'Orval, on suivait la règle sévère de l'ordre de Citeaux.",
+        "Les austérités continuelles s'y pratiquaient ébranlèrent en peu de temps la santé du jeune novice",
+        "La santé du jeune novice fut obligée de renoncer à la vocation religieuse",
+        "BACKHUYSEN quitta Orval après un séjour d'une année",
+        "BACKHUYSEN voulut d'abord entrer dans la congrégation de l'Oratoire",
+        "À Louvain, BACKHUYSEN étudia la théologie au collège de Sainte-Pulchérie ou de Hollande.",
+        "APRES QUEQUE TEMPS, Backhusius abandonna de nouveau les études",
+        "BACKHUYSEN se retira à l'abbaye cistercienne de Beaupré, en Lorraine"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN revint à Louvain BACKHUYSEN revint de nouveau à Louvain vers l'année 1710. BACKHUYSEN retourna à Louvain vers l'année 1710. Un voyage en Hollande mit BACKHUYSEN en rapport rapide avec le père Quesnel, qui se trouvait à Amsterdam pour se soustraire aux poursuites dirigées contre sa personne. BACKHUYSEN et une étroite amitié s'établit entre eux. BACKHUYSEN prit rang parmi le clergé schismatique de l'Église d'Utrecht. BACKHUYSEN exerça les fonctions de vicaire jusqu'en l'année 1723, lorsqu'il fut nommé curé à Vianen, en Gueldre. Ce fut vers cette époque que BACKHUYSEN commença à avoir des doutes sur la légitimité du chapitre et de la hiérarchie ecclésiastique de la prétendue Église d'Utrecht. Un débat sur cette question, qui eut lieu entre quelques adeptes,et auquel BACKHUYSEN assista chez Erkelius, au béguinage de Delft, éveilla en lui le désir d'examiner de quel côté se trouvaient la vérité et le droit. Il ne tarda pas, grâce à la droiture de son caractère, à reconnaître qu'il s'était trompé en s'attachant au parti janséniste .",
+      "start_char": 1029,
+      "end_char": 3248,
+      "sentences": [
+        "Il quitta Orval après un séjour d'une an née, et voulut d'abord entrer dans la congrégation de l'Oratoire, puis re tourna à Louvain, où il étudia la théolo gie , au collége de Sainte-Pulchérie ou de Hollande.",
+        "Il revint de nou veau à Louvain, vers l'année 1710;",
+        "puis un voyage en Hollande le mit en rap port avec le père Quesnel, qui se trou vait à Amsterdam pour se soustraire aux poursuites dirigées contre sa per sonne.",
+        "Une étroite amitié s'établit entre eux, et Backhusius prit rang parmi le clergé schismatique de l'Église d'Utrecht.",
+        "Il y exerça les fonctions de vicaire jusqu'en l'année 1723, lorsqu'il fut nommé curé à Vianen, en Gueldre.",
+        "Ce fut vers cette époque qu'il commença à avoir des dou tes sur la légitimité du chapitre et de la hiérarchie ecclésiastique de la prétendue Église d'Utrecht.",
+        "Un débat sur cette question, qui eut lieu entre quelques adeptes,et auquel Backhusius assista chez Erkelius, au béguinage de Delft, éveilla en lui le désir d'examiner de quel côté se trouvaient la vérité et le droit.",
+        "Il ne tarda pas, grâce à la droiture de son ca ractère, à reconnaître qu'il s'était four voyé en s'attachant au parti janséniste ;"
+      ],
+      "coherence_score": 0.6927012205123901,
+      "atomic_facts": [
+        "BACKHUYSEN revint à Louvain",
+        "BACKHUYSEN revint de nouveau à Louvain vers l'année 1710.",
+        "BACKHUYSEN retourna à Louvain vers l'année 1710.",
+        "Un voyage en Hollande mit BACKHUYSEN en rapport rapide avec le père Quesnel, qui se trouvait à Amsterdam pour se soustraire aux poursuites dirigées contre sa personne.",
+        "BACKHUYSEN et une étroite amitié s'établit entre eux.",
+        "BACKHUYSEN prit rang parmi le clergé schismatique de l'Église d'Utrecht.",
+        "BACKHUYSEN exerça les fonctions de vicaire jusqu'en l'année 1723, lorsqu'il fut nommé curé à Vianen, en Gueldre.",
+        "Ce fut vers cette époque que BACKHUYSEN commença à avoir des doutes sur la légitimité du chapitre et de la hiérarchie ecclésiastique de la prétendue Église d'Utrecht.",
+        "Un débat sur cette question, qui eut lieu entre quelques adeptes,et auquel BACKHUYSEN assista chez Erkelius, au béguinage de Delft, éveilla en lui le désir d'examiner de quel côté se trouvaient la vérité et le droit.",
+        "Il ne tarda pas, grâce à la droiture de son caractère, à reconnaître qu'il s'était trompé en s'attachant au parti janséniste ."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans cette abbaye, BACKHUYSEN ne prit pas l'habit religieux BACKHUYSEN fut reçu à la cour de Nancy pendant qu'il résidait à Beaupré. Le séjour de BACKHUYSEN n'y fut pas long à Nancy. BACKHUYSEN vigoureusement répliqua à toutes ces attaques, et fit paraître presque immédiatement BACKHUYSEN, pour sa défense, publia trois ouvrages. L'année même de son abjuration (1725), BACKHUYSEN publia, sous le titre de : Ple naria Sedis Apostolica: in Missionem Batavam asserla jurisdictie, un écrit ayant pour but de prouver que le chapitre d'Utrecht n'avait aucune existence légale ou canonique. L'année suivante parut la Responsio Apologetica, mémoire dans lequel BACKHUYSEN justifie péremptoirement la conduite qu'il a tenue, et expose les motifs qui ont déterminé son retour à l'Église. BACKHUYSEN troisième écrit apologétique, portant le titre de Bewysschrift, imprimé à Utrecht, traite le même sujet que le premier, mais d'une manière beaucoup plus étendue. APRES SA CONVERSION, BACKHUYSEN se fixa d'abord à Malines BACKHUYSEN trouva deux protecteurs : le cardinal Thomas-Phi lippe, et son secrétaire Hoynck van Papendrecht",
+      "start_char": 1238,
+      "end_char": 4637,
+      "sentences": [
+        "Après quelque temps, Backhusius abandonna de nouveau les études, et se retira à l'abbaye cister cienne de Beaupré, en Lorraine, sans ce pendant y prendre l'habit religieux.",
+        "Pendant qu'il résidait à Beaupré, il fut reçu à la cour de Nancy.",
+        "Son sé jour n'y fut pas long.",
+        "vigoureusement à toutes ces attaques, et fit paraître, presque immé diatement",
+        ", pour sa défense, trois ou vrages.",
+        "L'année même de son abjuration (1725), il publia, sous le titre de : Ple naria Sedis Apostolica: in Missionem Batavam asserla jurisdictie, un écrit ayant pour but de prouver que le chapitre d'Utrecht n'avait aucune existence légale ou canonique.",
+        "L'année suivante parut la Responsio Apologetica, mémoire dans le quel il justifie péremptoirement la con duite qu'il a tenue, et expose les motifs qui ont déterminé son retour à l'Église.",
+        "Le troisième écrit apologétique de Back husius , portant le titre de : Bewysschrift, et imprimé à Utrecht, en trois volumes, de 1726 à 1732, traite le même sujet que le premier, mais d'une manière beaucoup plus étendue.",
+        "Après sa conversion , Backhusius se fixa d'abord à Malines, où il trouva deux protecteurs : le cardinal Thomas-Phi lippe, et son secrétaire Hoynck van Papendrecht, qui lui firent un accueil des plus bienveillants."
+      ],
+      "coherence_score": 0.6897624135017395,
+      "atomic_facts": [
+        "Dans cette abbaye, BACKHUYSEN ne prit pas l'habit religieux",
+        "BACKHUYSEN fut reçu à la cour de Nancy pendant qu'il résidait à Beaupré.",
+        "Le séjour de BACKHUYSEN n'y fut pas long à Nancy.",
+        "BACKHUYSEN vigoureusement répliqua à toutes ces attaques, et fit paraître presque immédiatement",
+        "BACKHUYSEN, pour sa défense, publia trois ouvrages.",
+        "L'année même de son abjuration (1725), BACKHUYSEN publia, sous le titre de : Ple naria Sedis Apostolica: in Missionem Batavam asserla jurisdictie, un écrit ayant pour but de prouver que le chapitre d'Utrecht n'avait aucune existence légale ou canonique.",
+        "L'année suivante parut la Responsio Apologetica, mémoire dans lequel BACKHUYSEN justifie péremptoirement la conduite qu'il a tenue, et expose les motifs qui ont déterminé son retour à l'Église.",
+        "BACKHUYSEN troisième écrit apologétique, portant le titre de Bewysschrift, imprimé à Utrecht, traite le même sujet que le premier, mais d'une manière beaucoup plus étendue.",
+        "APRES SA CONVERSION, BACKHUYSEN se fixa d'abord à Malines",
+        "BACKHUYSEN trouva deux protecteurs : le cardinal Thomas-Phi lippe, et son secrétaire Hoynck van Papendrecht"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN was put into action to make him enter, as soon as possible, into the sacred orders.",
+      "start_char": 1953,
+      "end_char": 2051,
+      "sentences": [
+        "Aussi tout fut-il mis en œuvre pour le faire entrer, le plus tôt possible, dans les ordres sacrés."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BACKHUYSEN was put into action to make him enter, as soon as possible, into the sacred orders."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "In 1719, BACKHUYSEN was among those who were ordained priests, in France, by Bishop I of Senez, in accordance with letters dimissoriales delivered by the supposed vicars general of Utrecht. Upon returning to Holland, he was first named chaplain or vicar at the Helder, a small village located at the north end of Holland, opposite the island of Texel. Nineteen months later, he passed, in the same capacity, to the island of Nordstrand, a Danish dependency, which, for approximately half a century, had served as a refuge for the most exalted Jansenists. BACKHUYSEN abandoned the schism in the year 1725 to enter into the circle of the Catholic Church. BACKHUYSEN's unexpected conversion greatly shocked his former friends, and filled their hearts with sorrow and hatred. BACKHUYSEN's former friends immediately launched numerous pamphlets against him, in which they denigrated him in all ways, but especially by reproaching his betrayal and inconsistency. Pendant les premières années de son séjour en Belgique, BACKHUYSEN fut chargé par ses bienfaiteurs de plusieurs missions relatives aux affaires des jansénistes de Hollande. Personne n'était en état de fournir sur ces affaires des renseignements exacts comme BACKHUYSEN. BACKHUYSEN connaissait parfaitement les intrigues de ses anciens amis. Par cette raison, BACKHUYSEN parvenait facilement à dé couvrir leurs nouveaux projets.",
+      "start_char": 2052,
+      "end_char": 5050,
+      "sentences": [
+        "En 1719, il se trouvait au nombre de ceux qui furent ordonnés prêtres, en France, par l'évêque I de Senez, en vertu de lettres dimisso-605 BACKHUYSEN 606 riales délivrées par les prétendus vicaires généraux d'Utrecht.",
+        "De retour en Hol lande, il fut d'abord nommé chapelain ou vicaire au Helder, petit village situé à l'extrémité nord de la Hollande, vis-à- vis de l'île de Texel.",
+        "Dix-neuf mois après, il passa, en la même qualité, à l'île de Nordstrand , dépendance du Danemark, et qui, pendant environ un demi-siècle, avait servi de lieu de refuge aux jansénistes les plus exaltés.",
+        "et, dès l'année 1725, il abandonna le schisme pour rentrer dans le giron de l'Église catholique.",
+        "Cette conversion inattendue déconcerta vivement ses an ciens amis, et remplit leurs cœurs de dé pit et de haine.",
+        "Ils lancèrent aussitôt contre lui de nombreux pamphlets, dans lesquels ils le dénigraient de toutes les manières, mais surtout en lui reprochant sa trahison et son inconstance.",
+        "Pendant les premières an nées de son séjour en Belgique,",
+        "Personne mieux que lui n'était en état de fournir sur ces affaires des renseignements exacts ;",
+        "il connaissait parfaitement les intrigues de ses anciens amis, et, par cette raison, parvenait facilement à dé couvrir leurs nouveaux projets."
+      ],
+      "coherence_score": 0.681728184223175,
+      "atomic_facts": [
+        "In 1719, BACKHUYSEN was among those who were ordained priests, in France, by Bishop I of Senez, in accordance with letters dimissoriales delivered by the supposed vicars general of Utrecht.",
+        "Upon returning to Holland, he was first named chaplain or vicar at the Helder, a small village located at the north end of Holland, opposite the island of Texel.",
+        "Nineteen months later, he passed, in the same capacity, to the island of Nordstrand, a Danish dependency, which, for approximately half a century, had served as a refuge for the most exalted Jansenists.",
+        "BACKHUYSEN abandoned the schism in the year 1725 to enter into the circle of the Catholic Church.",
+        "BACKHUYSEN's unexpected conversion greatly shocked his former friends, and filled their hearts with sorrow and hatred.",
+        "BACKHUYSEN's former friends immediately launched numerous pamphlets against him, in which they denigrated him in all ways, but especially by reproaching his betrayal and inconsistency.",
+        "Pendant les premières années de son séjour en Belgique, BACKHUYSEN fut chargé par ses bienfaiteurs de plusieurs missions relatives aux affaires des jansénistes de Hollande.",
+        "Personne n'était en état de fournir sur ces affaires des renseignements exacts comme BACKHUYSEN.",
+        "BACKHUYSEN connaissait parfaitement les intrigues de ses anciens amis.",
+        "Par cette raison, BACKHUYSEN parvenait facilement à dé couvrir leurs nouveaux projets."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN replied BACKHUYSEN, dilacerated the Mission of Batavia. BACKHUYSEN, as a fugitive, took refuge in Lovanio, Holland. BACKHUYSEN, among the Schismatics, was known by some voice or writings. BACKHUYSEN docuerat censuras. BACKHUYSEN spernere Ecclesiasticas. anno 1728, Schismati immortuus BACKHUYSEN. BACKHUYSEN Authore W.(ilhelmo) B.(ackhusio) BACKHUYSEN S. (aeræ) E. (omanæ) BACKHUYSEN C.(atholicœ) et E.(cclesise)",
+      "start_char": 3636,
+      "end_char": 7603,
+      "sentences": [
+        "Backhu sius riposta",
+        "Missionen Batavicam per turbami",
+        "ac diro Schismate dilaceravit, et Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, Belgium Austriacum (eterna cum laude moderante, a legitime judice damnas",
+        "Lovanio in Hollandiam profugus, Amersfordiœ inter Schismaticos, quos qua voce qua scriptis",
+        "Censuras",
+        "Ecclesiasticas spernere",
+        "anno 1728, Schismati immortuus",
+        "Authore W.(ilhelmo) B.(ackhusio)",
+        "S. (aeræ) E. (omanæ)",
+        "C.(atholicœ), E.(cclesise), P.(presbytero) et E. (celesiæ)"
+      ],
+      "coherence_score": 0.5599536895751953,
+      "atomic_facts": [
+        "BACKHUYSEN replied",
+        "BACKHUYSEN, dilacerated the Mission of Batavia.",
+        "BACKHUYSEN, as a fugitive, took refuge in Lovanio, Holland.",
+        "BACKHUYSEN, among the Schismatics, was known by some voice or writings.",
+        "BACKHUYSEN docuerat censuras.",
+        "BACKHUYSEN spernere Ecclesiasticas.",
+        "anno 1728, Schismati immortuus BACKHUYSEN.",
+        "BACKHUYSEN Authore W.(ilhelmo) B.(ackhusio)",
+        "BACKHUYSEN S. (aeræ) E. (omanæ)",
+        "BACKHUYSEN C.(atholicœ) et E.(cclesise)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN fournit sur ces affaires des renseignements exacts le mieux que personne. BACKHUYSEN connaissait parfaitement les nouvelles projets de ses anciens amis. BACKHUYSEN fut attaché en qualité de chapelain, à la maison du comte Frédéric de Harrach. Le comte Frédéric de Harrach était premier ministre de Marie-Élisabeth, gouvernante des Pays-Bas autrichiens. BACKHUYSEN résida pendant quelques années à Bruxelles. Marie-Élisabeth était la gouvernante des Pays-Bas autrichiens. BACKHUYSEN fut nommé par le souverain pontife Clément XII, chanoine à la cathédrale de St-Donat à Bruges. La cathédrale de St-Donat se trouve à Bruges. BACKHUYSEN mourut dans cette ville. Dans cette ville, BACKHUYSEN mourut à l'âge de quatre-vingt-douze ans.",
+      "start_char": 4813,
+      "end_char": 5448,
+      "sentences": [
+        "Personne mieux que lui n'était en état de fournir sur ces affaires des renseignements exacts ;",
+        "il connaissait parfaitement les intrigues de ses anciens amis, et, par cette raison, parvenait facilement à dé couvrir leurs nouveaux projets.",
+        "Attaché, plus tard, en qualité de chapelain, à la maison du comte Frédéric de Harrach, premier ministre de Marie-Élisabeth, gouvernante des Pays-Bas autrichiens, il résida pendant quelques années à Bruxel les, jusqu'en 1739, époque où il fut nommé, par le souverain pontife Clé ment XII, chanoine à la cathédrale de St-Donat à Bruges.",
+        "Il mourut dans cette ville, à l'âge de quatre-vingt-douze ans."
+      ],
+      "coherence_score": 0.7022598385810852,
+      "atomic_facts": [
+        "BACKHUYSEN fournit sur ces affaires des renseignements exacts le mieux que personne.",
+        "BACKHUYSEN connaissait parfaitement les nouvelles projets de ses anciens amis.",
+        "BACKHUYSEN fut attaché en qualité de chapelain, à la maison du comte Frédéric de Harrach.",
+        "Le comte Frédéric de Harrach était premier ministre de Marie-Élisabeth, gouvernante des Pays-Bas autrichiens.",
+        "BACKHUYSEN résida pendant quelques années à Bruxelles.",
+        "Marie-Élisabeth était la gouvernante des Pays-Bas autrichiens.",
+        "BACKHUYSEN fut nommé par le souverain pontife Clément XII, chanoine à la cathédrale de St-Donat à Bruges.",
+        "La cathédrale de St-Donat se trouve à Bruges.",
+        "BACKHUYSEN mourut dans cette ville.",
+        "Dans cette ville, BACKHUYSEN mourut à l'âge de quatre-vingt-douze ans."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN a publié tous les ouvrages qui tentent de l'histoire du jansénisme en Hollande, au commencement du xviiie siècle. Il a publié un ouvrage intitulé 'lo Plenaria Sedie Apostolica in Missionem Batavam'. BACKHUYSEN a prétendu à la jurisdiction. BACKHUYSEN a affirmé sa juridiction. BACKHUYSEN a prétendu à la jurisdiction. Il a publié un ouvrage intitulé 'ac pratensi'. BACKHUYSEN a publié un ouvrage intitulé 'ac pratensi'. BACKHUYSEN Trajectensis capituli inanitas. BACKHUYSEN Sans lieu d'impression, ni nom d'im primeur, MDCCXXV; Un volume appartient à BACKHUYSEN.",
+      "start_char": 5449,
+      "end_char": 5764,
+      "sentences": [
+        "Tous les ouvrages qu'il a publiés trai tent de l'histoire du jansénisme en Hol lande, au commencement du xviiie siè cle.",
+        "En voici les titres : lo Plenaria Sedie Apostolica in Missionem Batavam",
+        "asserta jurisdictie",
+        "ac pratensi",
+        "Trajectensis capituli inanitas.",
+        "Sans lieu d'impression, ni nom d'im primeur, MDCCXXV;",
+        "vol."
+      ],
+      "coherence_score": 0.5345768928527832,
+      "atomic_facts": [
+        "BACKHUYSEN a publié tous les ouvrages qui tentent de l'histoire du jansénisme en Hollande, au commencement du xviiie siècle.",
+        "Il a publié un ouvrage intitulé 'lo Plenaria Sedie Apostolica in Missionem Batavam'.",
+        "BACKHUYSEN a prétendu à la jurisdiction.",
+        "BACKHUYSEN a affirmé sa juridiction.",
+        "BACKHUYSEN a prétendu à la jurisdiction.",
+        "Il a publié un ouvrage intitulé 'ac pratensi'.",
+        "BACKHUYSEN a publié un ouvrage intitulé 'ac pratensi'.",
+        "BACKHUYSEN Trajectensis capituli inanitas.",
+        "BACKHUYSEN Sans lieu d'impression, ni nom d'im primeur, MDCCXXV;",
+        "Un volume appartient à BACKHUYSEN."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN a affirmé sa juridiction. BACKHUYSEN a des Mitsgaders de Nietig heid en meenigvuldige Buitenspoorigheden. BACKHUYSEN a des pittel in drie deelen verdeelt. BACKX appartient à BACKHUYSEN - Le travail de BACKHUYSEN est divisé en 3 volumes. BACKHUYSEN est divisé en 3 volumes. Le format du premier volume de BACKHUYSEN est in-16. Le premier volume de BACKHUYSEN a un format in-16. Le premier volume de BACKHUYSEN comporte 133 pages à partir de xvi. Le premier volume de BACKHUYSEN contient 133 pages à partir de xvi.",
+      "start_char": 5570,
+      "end_char": 6529,
+      "sentences": [
+        "En voici les titres : lo Plenaria Sedie Apostolica in Missionem Batavam",
+        "Mitsgaders de Nietig heid en meenigvuldige Buitenspoorigheden van het onlangs",
+        "verzonne Utregtsche Ka-607 BACKHUYSEN —",
+        "3 vol.",
+        "in-16 : vol.",
+        "I (1726) de xvi- 133 pp., vol."
+      ],
+      "coherence_score": 0.5628789663314819,
+      "atomic_facts": [
+        "BACKHUYSEN a affirmé sa juridiction.",
+        "BACKHUYSEN a des Mitsgaders de Nietig heid en meenigvuldige Buitenspoorigheden.",
+        "BACKHUYSEN a des pittel in drie deelen verdeelt.",
+        "BACKX appartient à BACKHUYSEN -",
+        "Le travail de BACKHUYSEN est divisé en 3 volumes.",
+        "BACKHUYSEN est divisé en 3 volumes.",
+        "Le format du premier volume de BACKHUYSEN est in-16.",
+        "Le premier volume de BACKHUYSEN a un format in-16.",
+        "Le premier volume de BACKHUYSEN comporte 133 pages à partir de xvi.",
+        "Le premier volume de BACKHUYSEN contient 133 pages à partir de xvi."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN possède un livre in-16 de 237 pages. BACKHUYSEN est à Amstelodami, J. van Septeren en l'année 1726. BACKHUYSEN est dans un livre vol. Le livre de BACKHUYSEN est in-16. Le livre de BACKHUYSEN compte 119 pages. BACKHUYSEN fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme dans cet ouvrage divisé en trois parties.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk BACKHUYSEN a fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme dans cet ouvrage divisé en trois parties.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk UTREGTSCHE Ka-607 est verzonne par BACKHUYSEN - BACKX est BACKHUYSEN - BACKHUYSEN est publié à Tot Utregt par Harmanus Beszeling entre 1726-1732.",
+      "start_char": 5765,
+      "end_char": 6478,
+      "sentences": [
+        "in-16 de 237 pp. —",
+        "Amstelodami, J. van Septeren, 1726;",
+        "vol.",
+        "in-16 de 119 pp.",
+        "Dans cet ouvrage, divisé en trois parties, l'auteur fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk",
+        "verzonne Utregtsche Ka-607 BACKHUYSEN —",
+        "BACKX",
+        "Tot Utregt, by Harmanus Beszeling, 1726-1732;"
+      ],
+      "coherence_score": 0.5360661149024963,
+      "atomic_facts": [
+        "BACKHUYSEN possède un livre in-16 de 237 pages.",
+        "BACKHUYSEN est à Amstelodami, J. van Septeren en l'année 1726.",
+        "BACKHUYSEN est dans un livre vol.",
+        "Le livre de BACKHUYSEN est in-16.",
+        "Le livre de BACKHUYSEN compte 119 pages.",
+        "BACKHUYSEN fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme dans cet ouvrage divisé en trois parties.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk",
+        "BACKHUYSEN a fait l'histoire de sa vie jusqu'au moment où il abandonna le schisme dans cet ouvrage divisé en trois parties.— 3° Bewysschrift, aantoonende dat den Apostolische Stoel het volle geestelyk",
+        "UTREGTSCHE Ka-607 est verzonne par BACKHUYSEN -",
+        "BACKX est BACKHUYSEN -",
+        "BACKHUYSEN est publié à Tot Utregt par Harmanus Beszeling entre 1726-1732."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN écrivit une réponse apologétique BACKHUYSEN non. BACKHUYSEN etc. Deux éditions en furent faites en une seule année par BACKHUYSEN. BACKHUYSEN traduction hollandaise fut publiée par Mgr Van Vree, évêque de Haerlem, lorsqu'il était encore vicaire à Amersfoort. Mgr Van Vree, évêque de Haerlem, publia une traduction hollandaise de l'opuscule de BACKHUYSEN lorsqu'il était encore vicaire à Amersfoort. BACKHUYSEN est E. H. E. H. est BACKHUYSEN BACKHUYSEN fut publié par Reusens.",
+      "start_char": 5784,
+      "end_char": 8481,
+      "sentences": [
+        "2o Besponsio apologetica",
+        "Ca non.",
+        "olim professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam, etc.",
+        "Deux éditions en furent faites en une seule année.",
+        "Mgr Van Vree, évêque de Haerlem, lorsqu'il était encore vicaire à Amersfoort, publia une traduction hollandaise de l'opuscule de Backhusius.",
+        "E. H. i.",
+        "Reusens."
+      ],
+      "coherence_score": 0.5954868197441101,
+      "atomic_facts": [
+        "BACKHUYSEN écrivit une réponse apologétique",
+        "BACKHUYSEN non.",
+        "BACKHUYSEN etc.",
+        "Deux éditions en furent faites en une seule année par BACKHUYSEN.",
+        "BACKHUYSEN traduction hollandaise fut publiée par Mgr Van Vree, évêque de Haerlem, lorsqu'il était encore vicaire à Amersfoort.",
+        "Mgr Van Vree, évêque de Haerlem, publia une traduction hollandaise de l'opuscule de BACKHUYSEN lorsqu'il était encore vicaire à Amersfoort.",
+        "BACKHUYSEN est E. H.",
+        "E. H. est BACKHUYSEN",
+        "BACKHUYSEN fut publié par Reusens."
+      ],
+      "proposition_count": 9
+    },
+    {
+      "text": "Ce travail est de Tilmann W. Backhusii, contre le schisme Jansénien BACKHUYSEN retourna à la paix catholique BACKHUYSEN s'opposa aux turbulents BACKHUYSEN est criminaire pour sa secession. BACKHUYSEN est de 254 pages, c'est un volume. BACKHUYSEN est de 254 pages. BACKHUYSEN est de IV pages. Il y a IV pages pour BACKHUYSEN. Il y a des pages -VIII-226 pour BACKHUYSEN. -VIII-226 sont les pages pour BACKHUYSEN.",
+      "start_char": 5809,
+      "end_char": 6570,
+      "sentences": [
+        "Tilmanni W. Backhusii, e schismate Janseniano",
+        "in pacem catholicam reversi",
+        ", adversus turbulentes",
+        "secessionis sua criminaiores.",
+        "II, de 254 pp., vol.",
+        "Ill, de IV",
+        "-VIII-226"
+      ],
+      "coherence_score": 0.5477215647697449,
+      "atomic_facts": [
+        "Ce travail est de Tilmann W. Backhusii, contre le schisme Jansénien",
+        "BACKHUYSEN retourna à la paix catholique",
+        "BACKHUYSEN s'opposa aux turbulents",
+        "BACKHUYSEN est criminaire pour sa secession.",
+        "BACKHUYSEN est de 254 pages, c'est un volume.",
+        "BACKHUYSEN est de 254 pages.",
+        "BACKHUYSEN est de IV pages.",
+        "Il y a IV pages pour BACKHUYSEN.",
+        "Il y a des pages -VIII-226 pour BACKHUYSEN.",
+        "-VIII-226 sont les pages pour BACKHUYSEN."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN a 119 pages.",
+      "start_char": 5971,
+      "end_char": 5975,
+      "sentences": [
+        "vol."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "BACKHUYSEN a 119 pages."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Il y a des pages pour BACKHUYSEN. BACKHUYSEN est de certaines pages. Imprimé en format in-8°, 92 pages sans date, sans nom d'imprimeur ni lieu d'impression. BACKHUYSEN composa et publia ce petit volume, d'une rareté excessive, vers l'année 1770. BACKHUYSEN parla, dans une note, du prélat intrus d'Utrecht, BACKHUYSEN modo defunctus. BACKHUYSEN dit que le prélat intrus d'Utrecht est mort. Le prélat est mort en 1768. En 1827, cet ouvrage fut réédité à Malines par les soins de Mgr de Ram. Cet ouvrage fut publié sous le titre de : Acta Zegeri Bernardi Van Espen, in Universitate Lovaniensi J. U. doctoris et SS. BACKHUYSEN professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam.",
+      "start_char": 6571,
+      "end_char": 8240,
+      "sentences": [
+        "pp.",
+        "in-8°de 92 pp., sans date, nom d'imprimeur ni lieu d'impression.",
+        "Ce petit volume, d'une rareté excessive, a été composé et publié par Backhusius vers l'année 1770.",
+        "En parlant, dans une note, de l'évèque intrus d'Utrecht, Pierre-Jean Meindaerts, il le dit modo defunctus.",
+        "Or ce prélat est mort en 1768.",
+        "En 1827, cet ouvrage fut réédité à Malines par les soins de Mgr de Ram, sous le titre de : Acta Zegeri Bernardi Van Espen, in Universitate Lovaniensi J. U. doctoris et SS.",
+        "olim professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam, etc."
+      ],
+      "coherence_score": 0.6090997457504272,
+      "atomic_facts": [
+        "Il y a des pages pour BACKHUYSEN.",
+        "BACKHUYSEN est de certaines pages.",
+        "Imprimé en format in-8°, 92 pages sans date, sans nom d'imprimeur ni lieu d'impression.",
+        "BACKHUYSEN composa et publia ce petit volume, d'une rareté excessive, vers l'année 1770.",
+        "BACKHUYSEN parla, dans une note, du prélat intrus d'Utrecht, BACKHUYSEN modo defunctus.",
+        "BACKHUYSEN dit que le prélat intrus d'Utrecht est mort.",
+        "Le prélat est mort en 1768.",
+        "En 1827, cet ouvrage fut réédité à Malines par les soins de Mgr de Ram.",
+        "Cet ouvrage fut publié sous le titre de : Acta Zegeri Bernardi Van Espen, in Universitate Lovaniensi J. U. doctoris et SS.",
+        "BACKHUYSEN professons, Paschasii item Quesnellii et Christiani Erkelii circa Missionem Hollandicam."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "BACKHUYSEN's work bearing the same year and the same printer's name on the title sometimes belongs to different editions. BACKHUYSEN's work is in 4° format. From Zegero Bernardo Van Espen, Doctor of the University of Louvain Academy, and others. BACKHUYSEN, Professor, born to overthrow ecclesiastic power, with Paschasio Quenello and Erkelio collaborating, dilacerated the flourishing Mission of Batavia through turbulent times and the infamous Schism. Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, condemned Belgium Austriacum (eterna cum laude moderating, from a legitimate judge). BACKHUYSEN P.(presbytero) BACKHUYSEN E. (celesiæ) BACKHUYSEN (athedralis), BACKHUYSEN (rugensis) C. (anonico) suivi de BACKHUYSEN. BACKHUYSEN Mechliniæ, P.-J. Hanicq, 1827.",
+      "start_char": 6575,
+      "end_char": 8271,
+      "sentences": [
+        "Des exemplaires de cet ouvrage portant le même millésime et le nom du même imprimeur au titre, appartiennent cependant parfois à des éditions différentes.",
+        "4°",
+        "De Zegero Bernardo Van Espen, in Academia Lovaniensi J. U. Doctore, et SS",
+        "Canonum Professore, qui, ad evertendam potestatem ecclesiasticam natus, pessimis suis consiliis scriptisque perniciosissimis, Paschasio Quenello ac Erkelio collaborantibus, florentissimam",
+        "ac diro Schismate dilaceravit, et Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, Belgium Austriacum (eterna cum laude moderante, a legitime judice damnas",
+        "C.(atholicœ), E.(cclesise), P.(presbytero) et E. (celesiæ)",
+        "C. (athedralis), B.(rugensis)",
+        ") C. (anonico);",
+        "Mechliniæ, P.-J. Hanicq, 1827."
+      ],
+      "coherence_score": 0.5542150735855103,
+      "atomic_facts": [
+        "BACKHUYSEN's work bearing the same year and the same printer's name on the title sometimes belongs to different editions.",
+        "BACKHUYSEN's work is in 4° format.",
+        "From Zegero Bernardo Van Espen, Doctor of the University of Louvain Academy, and others.",
+        "BACKHUYSEN, Professor, born to overthrow ecclesiastic power, with Paschasio Quenello and Erkelio collaborating, dilacerated the flourishing Mission of Batavia through turbulent times and the infamous Schism.",
+        "Serenissima Maria Elizabetha, Archiduce Austriæ, catholicæ religionis clarissima vindice, condemned Belgium Austriacum (eterna cum laude moderating, from a legitimate judge).",
+        "BACKHUYSEN P.(presbytero)",
+        "BACKHUYSEN E. (celesiæ)",
+        "BACKHUYSEN (athedralis), BACKHUYSEN (rugensis)",
+        "C. (anonico) suivi de BACKHUYSEN.",
+        "BACKHUYSEN Mechliniæ, P.-J. Hanicq, 1827."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "At the end of the third part, the author promises a fourth part, which has not been published.",
+      "start_char": 6730,
+      "end_char": 6823,
+      "sentences": [
+        "A la fin de la troi sième partie, l'auteur en promet une qua trième, qui n'a pas été publiée."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "At the end of the third part, the author promises a fourth part, which has not been published."
+      ],
+      "proposition_count": 1
+    }
+  ]
+}

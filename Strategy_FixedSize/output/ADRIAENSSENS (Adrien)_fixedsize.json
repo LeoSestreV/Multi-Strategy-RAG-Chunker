@@ -1,0 +1,31 @@
+{
+  "source_file": "ADRIAENSSENS (Adrien).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T10:20:22.192010",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 1,
+  "chunks": [
+    {
+      "text": "ADRIAENSSENS (Adrien), nomme aussi ADRIANI ou AB ADRIANO, écrivain ecclésiastique, né à Anvers vers 1530, entra, en 1547, dans la Compagnie de Jésus, à Louvain, et y mourut le 18 octobre 1581. Les ouvrages flamands qu'il composa sont au nombre de onze; ils sont exactement indiqués dans la Bibliotlièque des écrivains de la Compagnie de Jésus, par les frères De Bäcker. Quoique ne traitant que de sujets ascétiques, ces publications ont dû avoir quelque célébrité: car quelques-unes ont eu jusqu'à trois éditions; d'autres ont été traduites en latin et en français. P.-D. Kujl.",
+      "start_char": 0,
+      "end_char": 577,
+      "sentences": [
+        "ADRIAENSSENS (Adrien), nomme aussi ADRIANI ou AB ADRIANO, écrivain ecclésiastique, né à Anvers vers 1530, entra, en 1547, dans la Compagnie de Jésus, à Louvain, et y mourut le 18 octobre 1581.",
+        "Les ouvrages flamands qu'il composa sont au nombre de onze;",
+        "ils sont exactement indiqués dans la Bibliotlièque des écrivains de la Compagnie de Jésus, par les frères De Bäcker.",
+        "Quoique ne traitant que de sujets ascétiques, ces publications ont dû avoir quelque célébrité: car quelques-unes ont eu jusqu'à trois éditions;",
+        "d'autres ont été traduites en latin et en français.",
+        "P.-D.",
+        "Kujl."
+      ],
+      "coherence_score": 0.7431805729866028,
+      "char_count": 577
+    }
+  ]
+}

@@ -1,0 +1,1756 @@
+{
+  "source_file": "ADE╠üLARD (Saint).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:43:13.201316",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 65,
+  "chunks": [
+    {
+      "text": "ADÉLARD est issu d'une race illustre. ADÉLARD avait pour père le comte Bernard. ADÉLARD était abbé de Corbie. La vie de saint Adélard a été composée par saint Gérard. Saint Gérard était abbé de Sauve-Majeure. Voyez liaillet et Duller, under 2 jan vier; Dom Rivet, Hist., writes about ADÉLARD. The book 'lilt' from France, in volume IV, page 484, mentions ADÉLARD. ADÉLARD est Molanus,Nat. ADÉLARD appartient aux SS Belg.",
+      "start_char": 0,
+      "end_char": 583,
+      "sentences": [
+        "ADÉLARD (Saint), OU ADALARD (2), abbé de Corbie, en Picardie, était issu d'une race illustre, puisqu'il avait pour père le comte Bernard, fils de Charles bliée par Bollandus, Januarii, 1.1, p. 95, cl d'une maniere plus complète par Mabillon, Acta SS.",
+        "Ord.",
+        "S. Benedicti, t. V, p. 50b.",
+        "Ces savants donnent aussi la vie de saint Adélard, composée par saint Gérard, abbé de Sauve-Majeure;",
+        "Voyez liaillet et Duller, sous le 2 jan vier;",
+        "Dom Rivet, Hist.",
+        "lilt, de la France, t. IV, p. 484;",
+        "et Molanus,Nat.",
+        "SS Belg."
+      ],
+      "coherence_score": 0.6505734324455261,
+      "atomic_facts": [
+        "ADÉLARD est issu d'une race illustre.",
+        "ADÉLARD avait pour père le comte Bernard.",
+        "ADÉLARD était abbé de Corbie.",
+        "La vie de saint Adélard a été composée par saint Gérard.",
+        "Saint Gérard était abbé de Sauve-Majeure.",
+        "Voyez liaillet et Duller, under 2 jan vier;",
+        "Dom Rivet, Hist., writes about ADÉLARD.",
+        "The book 'lilt' from France, in volume IV, page 484, mentions ADÉLARD.",
+        "ADÉLARD est Molanus,Nat.",
+        "ADÉLARD appartient aux SS Belg."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD's abridged version is a historical style of the first, but the style is more historical. ADÉLARD, king, in the XII century. ADÉLARD of the Gallorum. ADÉLARD sentit la théorie ADÉLARD a prouvé cette théorie Le Pape Léon l'a jugé Ce n'est pas fait par ADÉLARD, il est convaincu que rien de maléfique ne peut être réalisé en dehors de l'Église ADÉLARD définit le symbole de la foi dans le symbole des trois conciles. ADÉLARD présente le symbole de la foi selon les trois conciles. ADÉLARD écrit le Harlzheim, Concile.",
+      "start_char": 385,
+      "end_char": 7599,
+      "sentences": [
+        "ce n'est qu'un abrégé de la première, mais le style en est plus historique.",
+        "Insiti, regis, e. XII.",
+        "Gallorum",
+        "sententiam",
+        "probavit",
+        "Leo PP.",
+        "IlI, non factum, ratus nefas quidquam citra Ecclesia;",
+        "universœ definitionemin fìdei symbolum adinitterc.",
+        "(Vovez Harlzheim, Conc."
+      ],
+      "coherence_score": 0.5158822536468506,
+      "atomic_facts": [
+        "ADÉLARD's abridged version is a historical style of the first, but the style is more historical.",
+        "ADÉLARD, king, in the XII century.",
+        "ADÉLARD of the Gallorum.",
+        "ADÉLARD sentit la théorie",
+        "ADÉLARD a prouvé cette théorie",
+        "Le Pape Léon l'a jugé",
+        "Ce n'est pas fait par ADÉLARD, il est convaincu que rien de maléfique ne peut être réalisé en dehors de l'Église",
+        "ADÉLARD définit le symbole de la foi dans le symbole des trois conciles.",
+        "ADÉLARD présente le symbole de la foi selon les trois conciles.",
+        "ADÉLARD écrit le Harlzheim, Concile."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD est sur page 1. Ce lieu de plaisirs fut pour le jeune ADÉLARD, prévenu par la grâce di vine, une école où il apprit à aimer la vertu avec les lettres. ADÉLARD fit ses vœux après une année de no viciat passée dans la plus grande ferveur. ADÉLARD fut chargé d'abord de l'entretien du jardin, emploi dont il s'acquitta avec autant de zèle que d'humilité. Cette der nière vertu, jointe à l'amour de la solitude, fit demander par ADÉLARD la permission de se retirer au Mont-Cassin. ADÉLARD demanda la permission de se retirer au Mont-Cassin. ADÉLARD avait choisi ce monastère dans l'espérance d'y rester entièrement inconnu aux hommes. ADÉLARD fut accordée la permission de se rendre en Italie. La permission de se rendre en Italie fut accordée à ADÉLARD. ADÉLARD n'y trouva point pour longtemps la paisible et profonde retraite qu'il y avait cherchée.",
+      "start_char": 583,
+      "end_char": 2083,
+      "sentences": [
+        ", p. 1.",
+        "Ce lieu de plaisirs fut pour le jeune Adélard, prévenu par la grâce di vine, une école où il apprit à aimer la vertu avec les lettres.",
+        "Il y fit ses vœux après une année de no viciat passée dans la plus grande ferveur.",
+        "On le chargea d'abord de l'entretien du jardin, emploi dont il s'acquitta avec autant de zèle que d'humilité.",
+        "Cette der nière vertu, jointe à l'amour de la soli tude, lui fit demander la permission de se retirer au Mont-Cassin.",
+        "Il avait choisi ce monastère dans l'espérance d'y rester entièrement inconnu aux hommes.",
+        "La permission de se rendre en Italie lui fut accordée ;",
+        "mais il n'y trouva point pour longtemps la paisible et profonde retraite qu'il y avait cherchée."
+      ],
+      "coherence_score": 0.6796312928199768,
+      "atomic_facts": [
+        "ADÉLARD est sur page 1.",
+        "Ce lieu de plaisirs fut pour le jeune ADÉLARD, prévenu par la grâce di vine, une école où il apprit à aimer la vertu avec les lettres.",
+        "ADÉLARD fit ses vœux après une année de no viciat passée dans la plus grande ferveur.",
+        "ADÉLARD fut chargé d'abord de l'entretien du jardin, emploi dont il s'acquitta avec autant de zèle que d'humilité.",
+        "Cette der nière vertu, jointe à l'amour de la solitude, fit demander par ADÉLARD la permission de se retirer au Mont-Cassin.",
+        "ADÉLARD demanda la permission de se retirer au Mont-Cassin.",
+        "ADÉLARD avait choisi ce monastère dans l'espérance d'y rester entièrement inconnu aux hommes.",
+        "ADÉLARD fut accordée la permission de se rendre en Italie.",
+        "La permission de se rendre en Italie fut accordée à ADÉLARD.",
+        "ADÉLARD n'y trouva point pour longtemps la paisible et profonde retraite qu'il y avait cherchée."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD est 40 Martel et frère du roi Pepin Charlemagne, dont ADÉLARD était le cousin germain, le fit venir, dès son enfance, à la cour et le nomma comte du palais. Il n'y trouva point pour longtemps la paisible et profonde retraite qu'ADÉLARD avait cherchée en Italie. Le mé li joue un grand rôle dans les an ciennes mutilions de Berthem. Son mé li joue un grand rôle dans les an ciennes mutilions de Berthem dues à ADÉLARD. ADÉLARD habite Berthem signifie cheval, et ce nom vient de cheval liayard. Le village a ADÉLARD dans ses armoiries, et l'on prétend qu'on montrait autrefois la crèche, ainsi qu'une pierre avec l'empreinte des pieds du cheval, dans la forêt de Meerdael, c'est-à-dire, selon le mênie écrivain, la vallée d'ADÉLARD. Cette forêt fait pallie de celle des Ardennes, où l'on place les domaines d'Aymon. ADÉLARD habite dans cette forêt fait pallie de celle des Ardennes Alani, le cadet de ses fils, l'aillé ADÉLARD d'autres, aurait fait présent de la seigneurie de Berthem, qui lui était échue en partage, ou l'abhaye de Corbie, lorsqu'il re nonça nu monde.",
+      "start_char": 591,
+      "end_char": 2845,
+      "sentences": [
+        "39 ADÉLARD 40 Martel et frère du roi Pepin",
+        "Charlemagne, dont il était le cousin germain, le fit venir, dès son enfance, à la cour et le nomma comte du palais.",
+        "mais il n'y trouva point pour longtemps la paisible et profonde retraite qu'il y avait cherchée.",
+        "Son mé li) La légende des quatre fils Aymon et du cheval Ilayard joue un grand rôle dans les an ciennes mutilions de Berthem.",
+        "que Berthem signifie ta demeure du cheval, et que ce nom vient du cheval liayard.",
+        "En effel le village a ce cheval dans ses armoiries, el l'on prétend qu'on montrait autrefois la crèche, ainsi qu'une pierre avec l'empreinte des pieds du cheval, dans la forêt de Meerdael,c'est-a-dirc, sui vant le mênie écrivain, la vallée du cheval.",
+        "Celte forêt faisait pallie de celle des Ardennes, où l'on place les domaines d'Aymon.",
+        "Alani, le cadet de ses fils, l'aillé sellili d'autres, aurait fait présent de la seigneurie de Berthem, qui lui était échue en partage, ή l'abhaye de Corbie, lorsqu'il re nonça nu monde."
+      ],
+      "coherence_score": 0.7089834213256836,
+      "atomic_facts": [
+        "ADÉLARD est 40 Martel et frère du roi Pepin",
+        "Charlemagne, dont ADÉLARD était le cousin germain, le fit venir, dès son enfance, à la cour et le nomma comte du palais.",
+        "Il n'y trouva point pour longtemps la paisible et profonde retraite qu'ADÉLARD avait cherchée en Italie.",
+        "Le mé li joue un grand rôle dans les an ciennes mutilions de Berthem.",
+        "Son mé li joue un grand rôle dans les an ciennes mutilions de Berthem dues à ADÉLARD.",
+        "ADÉLARD habite Berthem signifie cheval, et ce nom vient de cheval liayard.",
+        "Le village a ADÉLARD dans ses armoiries, et l'on prétend qu'on montrait autrefois la crèche, ainsi qu'une pierre avec l'empreinte des pieds du cheval, dans la forêt de Meerdael, c'est-à-dire, selon le mênie écrivain, la vallée d'ADÉLARD.",
+        "Cette forêt fait pallie de celle des Ardennes, où l'on place les domaines d'Aymon.",
+        "ADÉLARD habite dans cette forêt fait pallie de celle des Ardennes",
+        "Alani, le cadet de ses fils, l'aillé ADÉLARD d'autres, aurait fait présent de la seigneurie de Berthem, qui lui était échue en partage, ou l'abhaye de Corbie, lorsqu'il re nonça nu monde."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD naquit, vers l'an 753, à Huysse ou Huysche, près d'Audenarde, village qui devint, à ce qu'on assure, son patrimoine ainsi que celui de Berthem ou Beerthem, près de Louvain(1). Molanus (Op.) ajoute que Adélard avait dans leur église un tableau où saint Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon. cit, p. 2 ajoute que Adélard avait dans leur église un tableau où saint Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon. Ceux de Berthem avaient dans leur église un tableau où Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon. Parite et ses vertus mirent bientôt Adélard en évidence, et on l'obligea de revenir au monastère de Corbie où, quelque temps après son retour, il fut élu abbé. Charlemagne knew the great qualities of Adélard, Charlemagne appreciated the brilliance of Adélard's spirit, his intelligence for affairs, his skill in handling them successfully. Having established Pépin, his son, as king of Italy, he gave Adélard to Pépin as advisor and first minister (796). In such an important position, Adélard proposed only one goal: the glory of God and the happiness of the peoples. ADÉLARD s'appliquait à conserver le re cueillement intérieur de l'âme au milieu de la direction des affaires publiques et de la dissipation de la cour.",
+      "start_char": 643,
+      "end_char": 4337,
+      "sentences": [
+        "Il naquit, vers l'an 753, à Huysse ou Huysche, près d'Audenarde, village qui devint, à ce qu'on assure, son patrimoine ainsi que celui de Berthem ou Beerthem, près de Louvain(1).",
+        "Molanus (Op.",
+        "cit",
+        ", p. 2) ajoute que ceux de Berthem avaient dans leur église un tableau où saint Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon.",
+        "Parite et ses vertus le mirent bientôt en évidence, et on l'obligea de revenir au monastère de Corbie où, quelque temps après son retour, il fut élu abbé.",
+        "Charlemagne connaissait les grandes qualités d'Adélard ;",
+        "il appréciait l'éten due de son esprit, son intelligence pour les affaires, son habileté à les manier avec succès.",
+        "Ayant établi Pépin, son fils puîné, roi d'Italie, il lui donna Adélard pour conseiller et premier ministre (796).",
+        "Dans une place aussi importante, Adé lard se proposa uniquement pour but la gloire de Dieu et le bonheur des peuples.",
+        "Il s'appliquait à conserver le re cueillement intérieur de l'âme au milieu de la direction des affaires publiques et de la dissipation de la cour."
+      ],
+      "coherence_score": 0.6164942383766174,
+      "atomic_facts": [
+        "ADÉLARD naquit, vers l'an 753, à Huysse ou Huysche, près d'Audenarde, village qui devint, à ce qu'on assure, son patrimoine ainsi que celui de Berthem ou Beerthem, près de Louvain(1).",
+        "Molanus (Op.) ajoute que Adélard avait dans leur église un tableau où saint Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon.",
+        "cit, p. 2 ajoute que Adélard avait dans leur église un tableau où saint Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon.",
+        "Ceux de Berthem avaient dans leur église un tableau où Adélard était peint aussi bien que le cheval gigantesque qu'ils prétendaient avoir été nourri chez eux, comme aussi le saint abbé qu'on transforme en fils cadet d'Aymon.",
+        "Parite et ses vertus mirent bientôt Adélard en évidence, et on l'obligea de revenir au monastère de Corbie où, quelque temps après son retour, il fut élu abbé.",
+        "Charlemagne knew the great qualities of Adélard,",
+        "Charlemagne appreciated the brilliance of Adélard's spirit, his intelligence for affairs, his skill in handling them successfully.",
+        "Having established Pépin, his son, as king of Italy, he gave Adélard to Pépin as advisor and first minister (796).",
+        "In such an important position, Adélard proposed only one goal: the glory of God and the happiness of the peoples.",
+        "ADÉLARD s'appliquait à conserver le re cueillement intérieur de l'âme au milieu de la direction des affaires publiques et de la dissipation de la cour."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD was alarmed by the abuses and pernicious examples he saw, which eventually troubled his conscience and inspired him with a disdain for the world. ADÉLARD's sacrifice was all the more meritorious because he possessed brilliant qualities of mind and body, and he was at the height of his youth. ADÉLARD took monastic vows at Corbie in Picardie when he was barely twenty years old. ADÉLARD became the object and victim of the jealousy of some courtisans after the death of Charlemagne. ADÉLARD was accused before the new emperor, Louis the Debonair, as having formed pretensions to the imperial crown, or at least as having ill-intentions towards it. ADÉLARD was not blinded by the empty glory of human greatness. ADÉLARD knew too well the emptiness of worldly grandeur; therefore, he remained the same man at court as in the cloister, in adversity as in prosperity. Badbert's contempt is found in Mabillon, 07. ADÉLARD's sister Gondrade was banished to Poitiers, in the monastery of Saint-Croix, where she lived a very edifying life. A nun named Theodrade remained in the monastery of Soissons, where she took her vows.",
+      "start_char": 1073,
+      "end_char": 9853,
+      "sentences": [
+        "Mais les abus et les pernicieux exemples qu'il y voyait, alarmèrent à la fin sa conscience et lui inspirèrent le dégoût du monde.",
+        "Son sacrifice fut d'autant plus méritoire qu'il possédait les plus bril lantes qualités de l'esprit et du corps et qu'il était à la fleur de l'âge.",
+        "Il avait vingt ans à peine lorsqu'il prit l'habit monastique à Corbie, en Picardie (3).",
+        ", ne tardèrent pas, après la mort de Char lemagne, à devenir l'objet et la victime de la jalousie de quelques courtisans.",
+        "Le roi Bernard fut accusé auprès du nouvel empereur, Louis le Débonnaire, comme ayant formé des prétentions à la couronne impériale, ou au moins comme ayant l'in- (1) Lib.",
+        "Le serviteur de Dieu ne fut point ébloui du vain éclat des grandeurs humaines;",
+        "il en connaissait trop le vide : aussi fut-il toujours le même homme à la cour comme dans le cloître, dans l'adver sité comme dans la prospérité.",
+        "Le mépris Badbert, se trouve dans Mabillon, 07).",
+        "(i) Gondrade, leur sœur, fui reléguée A Poi tiers, dans le monaslcre de Süinle-Croix, où elle mena une vie très-édifiante.",
+        "Une unire steur, nom mée Théodrade, pul rester dans le monastère de Soissons, où elle avait pris le voile."
+      ],
+      "coherence_score": 0.7223694920539856,
+      "atomic_facts": [
+        "ADÉLARD was alarmed by the abuses and pernicious examples he saw, which eventually troubled his conscience and inspired him with a disdain for the world.",
+        "ADÉLARD's sacrifice was all the more meritorious because he possessed brilliant qualities of mind and body, and he was at the height of his youth.",
+        "ADÉLARD took monastic vows at Corbie in Picardie when he was barely twenty years old.",
+        "ADÉLARD became the object and victim of the jealousy of some courtisans after the death of Charlemagne.",
+        "ADÉLARD was accused before the new emperor, Louis the Debonair, as having formed pretensions to the imperial crown, or at least as having ill-intentions towards it.",
+        "ADÉLARD was not blinded by the empty glory of human greatness.",
+        "ADÉLARD knew too well the emptiness of worldly grandeur; therefore, he remained the same man at court as in the cloister, in adversity as in prosperity.",
+        "Badbert's contempt is found in Mabillon, 07.",
+        "ADÉLARD's sister Gondrade was banished to Poitiers, in the monastery of Saint-Croix, where she lived a very edifying life.",
+        "A nun named Theodrade remained in the monastery of Soissons, where she took her vows."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD left the court and human interactions to live in seclusion.",
+      "start_char": 1203,
+      "end_char": 1294,
+      "sentences": [
+        "Il s'é loigna donc de la cour et du commerce des hommes, pour aller vivre dans la retraite."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADÉLARD left the court and human interactions to live in seclusion."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Gramaye (Lovanium, p. 59) dil Voyez de Reiffenberg, Chronique de Philippe Mouskes, t. ADÉLARD, p. 205. La reine Balhilde fonda ce monastère à G62. ADÉLARD donna des donations considérables à cet établissement, parmi lesquelles se trouvait son domaine de Berthem que les religieux de Corbie possédèrent jusqu'en 1562. D'après Van Gestel (Hist.) ADÉLARD avait un prieuré à Mechliniensis. Dans le livre premier. ADÉLARD avait un prieuré dans le livre premier. Sur la page 200.",
+      "start_char": 2210,
+      "end_char": 5144,
+      "sentences": [
+        "Gramaye (Lovanium, p. 59) dil",
+        "Voyez de Reiffenberg, Chronique de Philippe Mouskes, t.",
+        "Il, p. 205.",
+        "Ce monastère avait été fondé en G62, par la reine Balhilde.",
+        "Adélard fila cet établissement des donations considérables,parmi lesquelles se trou vait son domaine de Berthem que les religieux de Corbie possédèrent jusqu'en 1562.",
+        "D'après Van Gestel (Hist.",
+        "Arch, Mechliniensis,",
+        "t. I.",
+        "p. 200)"
+      ],
+      "coherence_score": 0.6474986672401428,
+      "atomic_facts": [
+        "Gramaye (Lovanium, p. 59) dil",
+        "Voyez de Reiffenberg, Chronique de Philippe Mouskes, t.",
+        "ADÉLARD, p. 205.",
+        "La reine Balhilde fonda ce monastère à G62.",
+        "ADÉLARD donna des donations considérables à cet établissement, parmi lesquelles se trouvait son domaine de Berthem que les religieux de Corbie possédèrent jusqu'en 1562.",
+        "D'après Van Gestel (Hist.)",
+        "ADÉLARD avait un prieuré à Mechliniensis.",
+        "Dans le livre premier.",
+        "ADÉLARD avait un prieuré dans le livre premier.",
+        "Sur la page 200."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD se renfermait souvent dans ses appartements ou dans la chapelle du palais. ADÉLARD vaquait librement à la prière. ADÉLARD ranimait sa ferveur par la méditation sur les misères de l'homme et sur la grandeur infinie de Dieu. Les larmes qui coulaient alors de ADÉLARD assuraient avoir lu dans un registre manuscrit qu'avant les troubles du XVIe siècle. ADÉLARD voyait les quatre fils Aymon représentés à genoux devant un crucifix. ADÉLARD regardait ce spectacle sur le maitre-autel de lierlhcm. ADÉLARD avait un prieuré sur la page 200. Il y avait autrefois un prieuré à Mechliniensis où ADÉLARD était. ADÉLARD céda la seigneurie de Iterthem aux seigneurs de Heverlé qui étaient avoués de Corbie. France dit, sois sûr, car si je trouve autre chose que toi crois, il n'est pas nécessaire qu'un Francais vienne ici, à qui je dois croire.",
+      "start_char": 4338,
+      "end_char": 5454,
+      "sentences": [
+        "Souvent il se renfermait dans ses appartements ou dans la chapelle du palais, afin de vaquer librement à la prière et de ranimer sa ferveur par la méditation sur les misères de l'homme et sur la grandeur infinie de Dieu.",
+        "Les larmes qui coulaient alors de quot assure avoir lu dans un registre manuscrit qu'avant les troubles du XVIe siècle, ou voyait les quatre fils Aymon représentés à genoux de vant un crucifix, sur le maitre-autel de lierlhcm.",
+        "p. 200)",
+        ", ils y eurent même autrefois un prieuré.",
+        "Par suite d'un arrangement, la seigneurie de Iterthem fut cédée aux seigneurs de Heverlé, qui étaient avoués de Corbie. (3) France, inquit, sciendo scias, quia si le aliud invenero, quam te credo, non ultra necesse est Francorum aliquem hue venire, cui credere debeam."
+      ],
+      "coherence_score": 0.5421319007873535,
+      "atomic_facts": [
+        "ADÉLARD se renfermait souvent dans ses appartements ou dans la chapelle du palais.",
+        "ADÉLARD vaquait librement à la prière.",
+        "ADÉLARD ranimait sa ferveur par la méditation sur les misères de l'homme et sur la grandeur infinie de Dieu.",
+        "Les larmes qui coulaient alors de ADÉLARD assuraient avoir lu dans un registre manuscrit qu'avant les troubles du XVIe siècle.",
+        "ADÉLARD voyait les quatre fils Aymon représentés à genoux devant un crucifix.",
+        "ADÉLARD regardait ce spectacle sur le maitre-autel de lierlhcm.",
+        "ADÉLARD avait un prieuré sur la page 200.",
+        "Il y avait autrefois un prieuré à Mechliniensis où ADÉLARD était.",
+        "ADÉLARD céda la seigneurie de Iterthem aux seigneurs de Heverlé qui étaient avoués de Corbie.",
+        "France dit, sois sûr, car si je trouve autre chose que toi crois, il n'est pas nécessaire qu'un Francais vienne ici, à qui je dois croire."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Paschase Radbert est cité dans Mabillon. cit est utilisé pour citer une source. ... t. V est un abréviation pour 'tomus V' qui signifie le tome 5. ADÉLARD est cité sur la page 515. Les yeux d'ADÉLARD annonçaient combien sa foi était vive. Quelque nécessaire que fût la présence d'ADÉLARD en Italie, Charlemagne ne laissait pas de le rappeler quelquefois près de lui pour se servir de ses lumières. Hincmar témoigne avoir vu ADÉLARD tenir le premier rang parmi les conseillers de l'Empereur dans sa jeunesse. Selon Hincmar, personne ne pouvait être comparé à ADÉLARD parmi ceux qui composaient le conseil impérial. ADÉLARD fut dépêché à Rome par l'Empereur, avec Bernhaire, évêque de Worms, Jessé, évêque d'Amiens, et Smaragde, abbé de Saint-Michel, pour consulter le pape sur cette question. Léon III fut le pape.",
+      "start_char": 5455,
+      "end_char": 6414,
+      "sentences": [
+        "Paschase Radbert, dans Mabillon, op.",
+        "cit",
+        ".. t. V,",
+        "p. 515.",
+        "41 ADÉLARD 42 ses yeux annonçaient combien sa foi était vive.",
+        "Quelque nécessaire que fût la pré sence d'Adélard en Italie, Charlemagne ne laissait pas de le rappeler quelquefois près de lui, pour se servir de ses lumières.",
+        "Hincmar témoigne l'avoir vu dans sa jeu nesse tenir auprès de l'Empereur le pre mier rang parmi ses conseillers, et il as sure que de tous ceux qui composaient le conseil impérial, personne ne pouvait lui être comparé (1)· Le pieux abbé se trou vait à la cour de l'Empereur, en 809, lorsqu'on tint à Aix-la-Chapelle un con cile, où fut agitée la question de savoir si l'on devait ajouter au symbole les mots filioque, afin d'exprimer plus clairement que le Saint Espri t procède du Fils comme du Père.",
+        "L'Empereur députa Adélard à Rome, avec Bernhaire, évêque de Worms, Jessé,évêque d'Amiens, et Smaragde,abbé de Saint-Michel, pour consulter le pape sur cette question.",
+        "Léon III"
+      ],
+      "coherence_score": 0.5561156272888184,
+      "atomic_facts": [
+        "Paschase Radbert est cité dans Mabillon.",
+        "cit est utilisé pour citer une source.",
+        "... t. V est un abréviation pour 'tomus V' qui signifie le tome 5.",
+        "ADÉLARD est cité sur la page 515.",
+        "Les yeux d'ADÉLARD annonçaient combien sa foi était vive.",
+        "Quelque nécessaire que fût la présence d'ADÉLARD en Italie, Charlemagne ne laissait pas de le rappeler quelquefois près de lui pour se servir de ses lumières.",
+        "Hincmar témoigne avoir vu ADÉLARD tenir le premier rang parmi les conseillers de l'Empereur dans sa jeunesse.",
+        "Selon Hincmar, personne ne pouvait être comparé à ADÉLARD parmi ceux qui composaient le conseil impérial.",
+        "ADÉLARD fut dépêché à Rome par l'Empereur, avec Bernhaire, évêque de Worms, Jessé, évêque d'Amiens, et Smaragde, abbé de Saint-Michel, pour consulter le pape sur cette question.",
+        "Léon III fut le pape."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Léon III leur répondit que, cette addition étant un sujet de discussion avec les Grecs, il serait plus sage d'abstenir-se pour le moment. Pépins mourut l'année suivante à Rome à l'âge d'environ trente-quatre ans. ADÉLARD son fils ADÉLARD fut pourvu de ses Etats seulement au mois d'octobre 812. Depuis la mort de Pepin jusqu'à l'avénement de son fils ADÉLARD exerça, de concert avec son frère ADÉLARD les fonctions de régent en Italie. ADÉLARD conserva le rang de ministre auprès de Bernard dont Wala l'un des hommes les plus éminents de cette époque avait été particulièrement chargé de diriger la jeunesse (3). Ces deux illustres frères ADÉLARD qui avaient rendu des services signalés à l'État ADÉLARD est l'auteur du Harlzheim, Concile. Le livre La vie de Wala est publié dans Germaniæ, tome I, page 390. La vie de Wala est publiée dans le tome I de Germaniæ, à la page 390. ADÉLARD écrit La vie de Wala.",
+      "start_char": 6415,
+      "end_char": 7647,
+      "sentences": [
+        "leur répon dit que, cette addition étant un sujet de discussion avec les Grecs, il serait plus sage de s'en abstenir pour le moment (2).",
+        "L'année suivante (810) Pépin, roi d'Ita lie, mourutà l'âge d'environ trente-quatre aus.",
+        "Bernard, son fils, ne fut pourvu de ses Etats qu'au mois d'octobre 812.",
+        "De puis la mort de Pepin j usqu'à l'avénement de son fils, Adélard exerça, de concert avec son frère, le comte Wala, les fonc tions de régent en Italie.",
+        "Il conserva le rang de ministre auprès de Bernard, dont Wala, l'un des hommes les plus éminents decetteépoque, avait été particulièrement chargé de diriger la jeunesse (3).",
+        "Ces deux illustres frères, qui avaient rendu des services signalés à l'État",
+        "(Vovez Harlzheim, Conc.",
+        "Germaniæ,, t. I, p. 390.",
+        "La vie de Wala;"
+      ],
+      "coherence_score": 0.6705558896064758,
+      "atomic_facts": [
+        "Léon III leur répondit que, cette addition étant un sujet de discussion avec les Grecs, il serait plus sage d'abstenir-se pour le moment.",
+        "Pépins mourut l'année suivante à Rome à l'âge d'environ trente-quatre ans.",
+        "ADÉLARD son fils ADÉLARD fut pourvu de ses Etats seulement au mois d'octobre 812.",
+        "Depuis la mort de Pepin jusqu'à l'avénement de son fils ADÉLARD exerça, de concert avec son frère ADÉLARD les fonctions de régent en Italie.",
+        "ADÉLARD conserva le rang de ministre auprès de Bernard dont Wala l'un des hommes les plus éminents de cette époque avait été particulièrement chargé de diriger la jeunesse (3).",
+        "Ces deux illustres frères ADÉLARD qui avaient rendu des services signalés à l'État",
+        "ADÉLARD est l'auteur du Harlzheim, Concile.",
+        "Le livre La vie de Wala est publié dans Germaniæ, tome I, page 390.",
+        "La vie de Wala est publiée dans le tome I de Germaniæ, à la page 390.",
+        "ADÉLARD écrit La vie de Wala."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD ecrivit pur son ami, Paschase V, tension de se déclarer indépendant de l'Empire. ADÉLARD fut mandé à la cour en 814, il se purgea par serment des soupçons qu'on avait fait naître. Bernard trouva grâce auprès de l'Empereur, ADÉLARD se reconnut son vassal et retourna en Italie; néanmoins, la calomnie continua à faire soupçonner les deux frères comme favorisant sourde ment les prétentions du jeune roi. ADÉLARD fut exilé à l'île d'Her ou de Seria, en Aquitaine, au mo nastère de Saint-Philibert, appelé autrefois Hermoutiers et depuis Noirmoutiers. Louis le Débonnaire prononça la peine de l'exil contre ADÉLARD. ADÉLARD se retira dans l'île d'Her ou de Seria, en Aquitaine, au mo nastère de Saint-Philibert, appelé autrefois Hermoutiers et depuis Noirmoutiers. Le comte Wala fut contraint de se faire moine à Corbie. Leur frère Bernaire fut exilé à Lerins. Toute la famille enve loppée dans la même disgrâce. ADÉLARD adora avec soumission les décrets de Dieu.",
+      "start_char": 7648,
+      "end_char": 8560,
+      "sentences": [
+        "écrite pur son ami,Paschase V, tention de se déclarer indépendant de l'Empire.",
+        "Mandé à la cour, en 814, il se purgea par serment des soupçons qu'on avait fait naître.",
+        "Bernard trouva grâce auprès de l'Empereur, il se reconnut son vassal et retourna en Italie;",
+        "néanmoins, la calomnie continua à faire soupçonner les deux frères comme favorisant sourde ment les prétentions du jeune roi.",
+        "Sous l'empire de ces préventions, Louis le Débonnaire prononça la peine de l'exil contre Adélard, qui se retira dans l'île d'Her ou de Seria, en Aquitaine, au mo nastère de Saint-Philibert, appelé autre fois Hermoutiers et depuis Noirmoutiers.",
+        "Le comte Wala fut contraint de se faire moine à Corbie.",
+        "Leur frère Bernaire fut exilé à Lerins, et toute la famille enve loppée dans la même disgrâce (4).",
+        "Adélard adora avec soumission les décrets de Dieu, qui se servait de cette épreuve pour perfectionner la vertu de son serviteur."
+      ],
+      "coherence_score": 0.7251898646354675,
+      "atomic_facts": [
+        "ADÉLARD ecrivit pur son ami, Paschase V, tension de se déclarer indépendant de l'Empire.",
+        "ADÉLARD fut mandé à la cour en 814, il se purgea par serment des soupçons qu'on avait fait naître.",
+        "Bernard trouva grâce auprès de l'Empereur, ADÉLARD se reconnut son vassal et retourna en Italie;",
+        "néanmoins, la calomnie continua à faire soupçonner les deux frères comme favorisant sourde ment les prétentions du jeune roi.",
+        "ADÉLARD fut exilé à l'île d'Her ou de Seria, en Aquitaine, au mo nastère de Saint-Philibert, appelé autrefois Hermoutiers et depuis Noirmoutiers. Louis le Débonnaire prononça la peine de l'exil contre ADÉLARD.",
+        "ADÉLARD se retira dans l'île d'Her ou de Seria, en Aquitaine, au mo nastère de Saint-Philibert, appelé autrefois Hermoutiers et depuis Noirmoutiers.",
+        "Le comte Wala fut contraint de se faire moine à Corbie.",
+        "Leur frère Bernaire fut exilé à Lerins.",
+        "Toute la famille enve loppée dans la même disgrâce.",
+        "ADÉLARD adora avec soumission les décrets de Dieu."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dieu se servait de cette épreuve pour perfectionner la vertu de son serviteur ADÉLARD. ADÉLARD goûtait une joie et une tranquillité d'âme inaltérables dans son exil. ADÉLARD était uniquement occupé de sa sanctification. Le jeune Bernard conçut réellement les mauvaises intentions qu'on lui avait prêtées autrefois. Dans l'inter valle, le jeune Bernard était privé des deux conseillers qui lui avaient toujours inspiré dans son administration la fermeté et la prudence d'un vieux roi. Sa révolte, qui lui coûta le royaume et la vie (818), contribua peut-être à faire revenir l'Empereur de ses préventions contre Adélard. Adélard reconnut enfin son innocence et fut rappelé à la cour vers la fin de l'an née 821. L'Empereur fit une espèce de réparation de l'injustice qu'il avait commise à l'égard d'Adélard. Adélard accumula sur sa tête de nouvelles faveurs et de nouveaux honneurs. ADÉLARD was characterized by 43 earthly possessions, love for prayer, tender charity towards all men, and ardent zeal to serve the unfortunate.",
+      "start_char": 8432,
+      "end_char": 10088,
+      "sentences": [
+        "Adélard adora avec soumission les décrets de Dieu, qui se servait de cette épreuve pour perfectionner la vertu de son serviteur.",
+        "Uniquement occupé de sa sanctification, il ne pouvait manquer de goûter dans son exil une joie et une tran quillité d'âme inaltérables.",
+        "Dans l'inter valle, le jeune Bernard, privé des deux conseillers qui lui avaient toujours in spiré, dans son administration, la fer meté et la prudence d'un vieux roi, con çut réellement les mauvaises intentions qu'on lui avait prêtées autrefois.",
+        "Sa ré volte, qui lui coûta le royaume et la vie (818), contribua peut-être à faire reve nir l'Empereur de ses préventions contre Adélard : il reconnut enfin son innocence et le rappela à la cour vers la fin de l'an née 821;",
+        "il lui fit même une espèce de réparation de l'injustice qu'il avait com mise à son égard, en accumulant sur sa tète de nouvelles faveurs et de nouveaux honneurs.",
+        "43 ADÉLARD 44 des biens terrestres, l'amour de la prière, une tendre charité envers tous les hom mes, un zèle ardent à servir les malheu reux, tels furent les traits qui le carac térisèrent dans les diverses positions où il se trouva."
+      ],
+      "coherence_score": 0.7207339406013489,
+      "atomic_facts": [
+        "Dieu se servait de cette épreuve pour perfectionner la vertu de son serviteur ADÉLARD.",
+        "ADÉLARD goûtait une joie et une tranquillité d'âme inaltérables dans son exil.",
+        "ADÉLARD était uniquement occupé de sa sanctification.",
+        "Le jeune Bernard conçut réellement les mauvaises intentions qu'on lui avait prêtées autrefois.",
+        "Dans l'inter valle, le jeune Bernard était privé des deux conseillers qui lui avaient toujours inspiré dans son administration la fermeté et la prudence d'un vieux roi.",
+        "Sa révolte, qui lui coûta le royaume et la vie (818), contribua peut-être à faire revenir l'Empereur de ses préventions contre Adélard.",
+        "Adélard reconnut enfin son innocence et fut rappelé à la cour vers la fin de l'an née 821.",
+        "L'Empereur fit une espèce de réparation de l'injustice qu'il avait commise à l'égard d'Adélard.",
+        "Adélard accumula sur sa tête de nouvelles faveurs et de nouveaux honneurs.",
+        "ADÉLARD was characterized by 43 earthly possessions, love for prayer, tender charity towards all men, and ardent zeal to serve the unfortunate."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD fut comblé des marques publiques de l'affection de l'Empereur à la diète d'Attigny de l'an 822. L'abbé de Corbie parut encore avec distinction à l'assemblée des états qui se tint à Compiègne dans l'année suivante. ADÉLARD fut l'âme de cette réunion. Agobard s'y trouva et, à cette occasion , parla avec éloge du zèle d'ADÉLARD quand il se trouvait là. ADÉLARD fut l'objet d'éloges de la part de Agobard pour son zèle lorsqu'il se trouvait là. ADÉLARD n'a pas été écouté dans tout ce qu'il proposa pour le bien de l'Église à cette réunion. ADÉLARD se croyant déplacé à la cour, obtint enfin, à force d'instances, la permission de retourner à Corbie. ADÉLARD fut pas plus tôt rentré dans son couvent, qu'il y reprit les pratiques de la vie monastique avec une nouvelle ferveur. ADÉLARD était souvent vu, malgré sa dignité d'abbé, s'assujettir aux plus humbles fonctions de la communauté. ADÉLARD écoutait avec docilite les avis du dernier de ses moines.",
+      "start_char": 10089,
+      "end_char": 10852,
+      "sentences": [
+        "A la diète d'Attigny de l'an 822, l'Empereur combla Adélard des marques publiques de son affection.",
+        "L'année sui vante, l'abbé de Corbie parut encore avec distinction à l'assemblée des états, qui se tint à Compiègne ;",
+        "il fut l'âme de cette réunion, quoique, selon Agobard, qui s'y trouva et qui, à cette occasion , parle avec éloge du zèle d'Adélard",
+        ", il n'ait pas été écouté dans tout ce qu'il proposa pour le bien de l'Église.",
+        "Se croyant dé placé à la cour, il obtint enfin, à force d'instances, la permission de retourner à Corbie.",
+        "Il ne fut pas plus tôt rentré dans son couvent, qu'il y reprit les pratiques de la vie monastique avec une nouvelle ferveur.",
+        "Souvent on le voyait, malgré sa dignité d'abbé, s'assujettir aux plus humbles fonctions de la communauté."
+      ],
+      "coherence_score": 0.7296236157417297,
+      "atomic_facts": [
+        "ADÉLARD fut comblé des marques publiques de l'affection de l'Empereur à la diète d'Attigny de l'an 822.",
+        "L'abbé de Corbie parut encore avec distinction à l'assemblée des états qui se tint à Compiègne dans l'année suivante.",
+        "ADÉLARD fut l'âme de cette réunion.",
+        "Agobard s'y trouva et, à cette occasion , parla avec éloge du zèle d'ADÉLARD quand il se trouvait là.",
+        "ADÉLARD fut l'objet d'éloges de la part de Agobard pour son zèle lorsqu'il se trouvait là.",
+        "ADÉLARD n'a pas été écouté dans tout ce qu'il proposa pour le bien de l'Église à cette réunion.",
+        "ADÉLARD se croyant déplacé à la cour, obtint enfin, à force d'instances, la permission de retourner à Corbie.",
+        "ADÉLARD fut pas plus tôt rentré dans son couvent, qu'il y reprit les pratiques de la vie monastique avec une nouvelle ferveur.",
+        "ADÉLARD était souvent vu, malgré sa dignité d'abbé, s'assujettir aux plus humbles fonctions de la communauté.",
+        "ADÉLARD écoutait avec docilite les avis du dernier de ses moines."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD était quoique avancé en âge ADÉLARD pratiquait d'abord lui-même ce qu'il enseignait aux autres. Ses instructions étaient peu soutenues sans l'exemple. La sollicitude d'ADÉLARD s'étendait aussi à tous ceux qui habitaient dans le voisinage du moi-même. ADÉLARD s'occupait également de tous ceux qui habitaient dans le voisinage de sa maison. Les pauvres étaient sûrs de trouver en ADÉLARD un père compatissant. Le fait d'être pauvre était assuré de trouver en ADÉLARD un père sympathique. La Nouvelle-Corbie, Corbeia Λ'ονα, connue sous le nom de Corvei ou Corwey, devint, dans la suite, la principale abbaye impériale du cercle de Westphalic. Dans la suite, la Nouvelle-Corbie, Corbeia Λ'ονα, connue sous le nom de Corvei ou Corwey, devint la principale abbaye impériale du cercle de Westphalic. ADÉLARD placed colonies agriculturales a côté du cloître, et des ouvriers, originaires, à ce qu'il paraît, des environs d'Audenarde, aidèrent ADÉLARD to monks to defricher les terres qui entouraient le couvent.",
+      "start_char": 10853,
+      "end_char": 13542,
+      "sentences": [
+        "Quoique avancé en âge, il écoutait avec docilité les avis du dernier de ses moines.",
+        "Mais, comme les instructions ser vent peu si elles ne sont pas soutenues par l'exemple, il pratiquait d'abord luimême ce qu'il enseignait aux autres.",
+        "Sa sollicitude s'étendait aussi à tous ceux qui habitaient dans le voisinage du mo nastère.",
+        "Les pauvres étaient sûrs de trou ver en lui un père compatissant;",
+        "il leur (I) La Nouvelle-Corbie, Corbeia Λ'ονα, connue sous le nom de Corvei ou Corwey, devint,dans la suite, la principale abbaye impériale du cercle de Westphalic.",
+        "A côté du cloître, il plaça des co lonies agricoles, et des ouvriers, origi naires, à ce qu'il paraît, des environs d'Audenarde, aidèrent les moines à défricher les terres qui entouraient le couvent."
+      ],
+      "coherence_score": 0.7061163187026978,
+      "atomic_facts": [
+        "ADÉLARD était quoique avancé en âge",
+        "ADÉLARD pratiquait d'abord lui-même ce qu'il enseignait aux autres.",
+        "Ses instructions étaient peu soutenues sans l'exemple.",
+        "La sollicitude d'ADÉLARD s'étendait aussi à tous ceux qui habitaient dans le voisinage du moi-même.",
+        "ADÉLARD s'occupait également de tous ceux qui habitaient dans le voisinage de sa maison.",
+        "Les pauvres étaient sûrs de trouver en ADÉLARD un père compatissant.",
+        "Le fait d'être pauvre était assuré de trouver en ADÉLARD un père sympathique.",
+        "La Nouvelle-Corbie, Corbeia Λ'ονα, connue sous le nom de Corvei ou Corwey, devint, dans la suite, la principale abbaye impériale du cercle de Westphalic.",
+        "Dans la suite, la Nouvelle-Corbie, Corbeia Λ'ονα, connue sous le nom de Corvei ou Corwey, devint la principale abbaye impériale du cercle de Westphalic.",
+        "ADÉLARD placed colonies agriculturales a côté du cloître, et des ouvriers, originaires, à ce qu'il paraît, des environs d'Audenarde, aidèrent ADÉLARD to monks to defricher les terres qui entouraient le couvent."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLAR Nouvelle-Corbie, ce foyer de la civilisation chrétienne au IXe siècle, doit être considérée comme le premier type des colonies flamandes qui se multiplièrent pendant le moyen âge dans le nord de l'Allemagne. ADÉLARD was never more exemplary than the fervor with which one lived in the two monastères, soumis à la direction pire and had, at the diète, the last voice parmi les princes-abbés. This monastère eut une école célèbre. ADÉLARD produisit un grand nombre d'hommes illustres qui portèrent le flambeau de la civilisation chrétienne dans le nord de l'Allemagne. ADÉLARD avait une bibliothèque riche en anciens manuscrits. On trouva sous Léon X, dans la bibliothèque d'ADÉLARD, un des plus anciens manuscrits de Tacite. Ce manuscrit fournit les premiers livres des Annales et se trouve aujourd'hui à Florence. 45 ADÉLARD était suprême d'Adélard. Tous les points de la règle de Saint-Benoît s'y observaient avec autant d'exactitude que de ferveur. ADÉLARD composed his book of Statutes for the direction of two monasteries to prevent relaxation after his death among his disciples.",
+      "start_char": 13543,
+      "end_char": 14693,
+      "sentences": [
+        "C'est à ce titre que la Nou velle-Corbie , ce foyer de la civilisation chrétienne au IXe siècle, doit être consi dérée comme le premier type des co lonies flamandes qui se multiplièrent pendant le moyen âge dans le nord de l'Allemagne.",
+        "Eien n'était plus exemplaire que la ferveur avec laquelle on vivait dans les deux monastères, soumis à la direction pire et avait, à la diète, la dernière voix parmi les princes-abbés.",
+        "Ce monastère eut une école cé lèbre;",
+        "il a produit un grand nombre d'hommes illustres qui portèrent le flambeau de la civilisa tion chrétienne dans le nord de l'Allemagne.",
+        "Sa bibliothèque était riche en anciens manuscrits, et c'est là qu'on trouva, sous Léon X, un des plus anciens manuscrits de Tacite, qui a fourni les premiers livres des Annales et qui se trouve au jourd'hui à Florence.",
+        "45 ADÉLARD i6 suprême d'Adélard.",
+        "Tous les points de la règle de Saint-Benoît s'y observaient avec autant d'exactitude que de ferveur.",
+        "Adélard, qui craignait que le relâche ment ne s'introduisît peu à peu après sa mort parmi ses disciples, tâcha de le prévenir en composant son livre des Sta tuts pour la direction des deux monas tères (1)."
+      ],
+      "coherence_score": 0.6192032098770142,
+      "atomic_facts": [
+        "ADÉLAR Nouvelle-Corbie, ce foyer de la civilisation chrétienne au IXe siècle, doit être considérée comme le premier type des colonies flamandes qui se multiplièrent pendant le moyen âge dans le nord de l'Allemagne.",
+        "ADÉLARD was never more exemplary than the fervor with which one lived in the two monastères, soumis à la direction pire and had, at the diète, the last voice parmi les princes-abbés.",
+        "This monastère eut une école célèbre.",
+        "ADÉLARD produisit un grand nombre d'hommes illustres qui portèrent le flambeau de la civilisation chrétienne dans le nord de l'Allemagne.",
+        "ADÉLARD avait une bibliothèque riche en anciens manuscrits.",
+        "On trouva sous Léon X, dans la bibliothèque d'ADÉLARD, un des plus anciens manuscrits de Tacite.",
+        "Ce manuscrit fournit les premiers livres des Annales et se trouve aujourd'hui à Florence.",
+        "45 ADÉLARD était suprême d'Adélard.",
+        "Tous les points de la règle de Saint-Benoît s'y observaient avec autant d'exactitude que de ferveur.",
+        "ADÉLARD composed his book of Statutes for the direction of two monasteries to prevent relaxation after his death among his disciples."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD fell ill at Ancienne-Corbie, two days before Christmas. Après Gelava. ADÉLARD i rard de Sauve ADÉLARD est écrit par MAJEURE dans l'histoire de cette traduction. ADÉLARD composa un office particulier en son honneur. ADÉLARD se croyait rede vable de la guérison d'une longue et violente migraine à l'intercession de lui-même. Les reliques de saint ADÉLARD, à l'exception d'une petite partie, se conservent aujourd'hui dans l'église paroissiale de la ville de Corbie. Le nom de saint ADÉLARD ne se trouve pas dans le martyrologe romain. ADÉLARD est le patron principal d'un grand nombre d'églises paroissiales et est honoré en France, en Belgique et dans plusieurs villes sur les bords du Rhin. ADÉLARD culte était autrefois très célèbre à Huyse. On voit une fontaine qui porte le nom de Saint-Adélard à Huyse. Ancien monastère de Corbie fut plusieurs fois ravagé pendant les troubles du IXe et du xe siècle.",
+      "start_char": 14694,
+      "end_char": 20319,
+      "sentences": [
+        "Le saint abbé, épuisé de travaux, tomba malade à l'Ancienne-Corbie, deux jours avant la Noël.",
+        "Nam post Gelava",
+        ", Succedente die astra pelivil ovans.",
+        "-Majeure a écrit l'histoire de cette translation.",
+        "Il composa aussi un office particulier en l'honneur d'Adélard, à l'intercession duquel il se croyait rede vable de la guérison d'une longue et vio lente migraine (1).",
+        "Les reliques de saint Adélard, à l'exception d'une petite partie, se conservent aujourd'hui dans l'église paroissiale de la ville de Corbie.",
+        "Son nom ne se trouve pas dans le martyrologe ro main, quoiqu'il soit le patron principal d'un grand nombre d'églises paroissiales et qu'il soit honoré en France, en Bel gique et dans plusieurs villes sur les bords du Rhin.",
+        "Selon le témoignage de Molanus, son culte était autrefois très",
+        "-célèbre à Huyse,",
+        "où l'on voit une fontaine qui porte le nom de Saint-Adélard."
+      ],
+      "coherence_score": 0.6459023952484131,
+      "atomic_facts": [
+        "ADÉLARD fell ill at Ancienne-Corbie, two days before Christmas.",
+        "Après Gelava.",
+        "ADÉLARD i rard de Sauve",
+        "ADÉLARD est écrit par MAJEURE dans l'histoire de cette traduction.",
+        "ADÉLARD composa un office particulier en son honneur. ADÉLARD se croyait rede vable de la guérison d'une longue et violente migraine à l'intercession de lui-même.",
+        "Les reliques de saint ADÉLARD, à l'exception d'une petite partie, se conservent aujourd'hui dans l'église paroissiale de la ville de Corbie.",
+        "Le nom de saint ADÉLARD ne se trouve pas dans le martyrologe romain. ADÉLARD est le patron principal d'un grand nombre d'églises paroissiales et est honoré en France, en Belgique et dans plusieurs villes sur les bords du Rhin.",
+        "ADÉLARD culte était autrefois très célèbre à Huyse.",
+        "On voit une fontaine qui porte le nom de Saint-Adélard à Huyse.",
+        "Ancien monastère de Corbie fut plusieurs fois ravagé pendant les troubles du IXe et du xe siècle."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Hildeman, ADÉLARD's disciple and bishop of Beauvais, administered the last sacraments to ADÉLARD and assisted him until the hour of his death. ADÉLARD died on 2 January 826 or 827, according to the new style. ADÉLARD's history of this translation, with the relation of eight miracles operated by the saint, is found in Bollandus and Alabillon. Saint Gérard was ADÉLARD himself a monk of Corbie. ADÉLARD became abbé of the monastery of Sauve-Majeure (Salva Major), situated in Guienne, at the diocese of Bordeaux, and founded in 1080 by Guillaume VIII, duke of Aquitaine and count of Poitiers. ADÉLARD died on the 5th of April 1095 and was canonized by Célestin III, in 1197. ADÉLARD reste aujourd'hui des ruines est de grande magnificence. Le seigneur de Eouilloy se rendait à l'abbaye la veille de la fête de saint Pierre. Le seigneur de Eouilloy y gardait les reliques la veille de la fête de saint Pierre. Le seigneur de Eouilloy au jour du saint sacrement offrait un chapeau de roses à deux rangs à la châsse de saint Adé lard. NOTICE DES ÉCRITS DE ADÉLARD.",
+      "start_char": 14788,
+      "end_char": 22310,
+      "sentences": [
+        "Son disciple Hildeman, évêque de Beauvais, lui administra les derniers sacrements et l'assista jusqu'à l'heure de sa mort, qui arriva le 2 jan vier 826 ou 827, selon le nouveau style.",
+        "L'histoire de cette translation, avec la rela tion de huit miracles opérés par l'intercession du saint, se trouve dans Bollandus et Alabillon.",
+        "Saint Gérard était lui-même moine de Corbie.",
+        "Il devint abbé du monastère de Sauve-Majeure (Salva Major), situé en Guienne, au diocèse de Bordeaux, et fondé en 1080 par Guillaume VIII, duc d'Aqui taine et comte de Poitiers.",
+        "Il mourut le 5 avril 1095 et fut canonisé par Célestin III, en 1197.",
+        "Mabillon ne reste plus aujourd'hui que des ruines, était d'une grande magnificence(2).",
+        "Parmi les redevances imposées aux vassaux de Corbie, on remarque celle du seigneur de Eouilloy : la veille de la fête de saint Pierre, il se rendait à l'abbaye pour y garder les reliques, et au jour du saint sacrement il offrait un chapeau de roses à deux rangs à la châsse de saint Adé lard (3).",
+        "NOTICE DES ÉCRITS DE SAINT ADÉLARD."
+      ],
+      "coherence_score": 0.6668024063110352,
+      "atomic_facts": [
+        "Hildeman, ADÉLARD's disciple and bishop of Beauvais, administered the last sacraments to ADÉLARD and assisted him until the hour of his death. ADÉLARD died on 2 January 826 or 827, according to the new style.",
+        "ADÉLARD's history of this translation, with the relation of eight miracles operated by the saint, is found in Bollandus and Alabillon.",
+        "Saint Gérard was ADÉLARD himself a monk of Corbie.",
+        "ADÉLARD became abbé of the monastery of Sauve-Majeure (Salva Major), situated in Guienne, at the diocese of Bordeaux, and founded in 1080 by Guillaume VIII, duke of Aquitaine and count of Poitiers.",
+        "ADÉLARD died on the 5th of April 1095 and was canonized by Célestin III, in 1197.",
+        "ADÉLARD reste aujourd'hui des ruines est de grande magnificence.",
+        "Le seigneur de Eouilloy se rendait à l'abbaye la veille de la fête de saint Pierre.",
+        "Le seigneur de Eouilloy y gardait les reliques la veille de la fête de saint Pierre.",
+        "Le seigneur de Eouilloy au jour du saint sacrement offrait un chapeau de roses à deux rangs à la châsse de saint Adé lard.",
+        "NOTICE DES ÉCRITS DE ADÉLARD."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD's brother AVala F. Henneberl était là ADÉLARD était avec F. Henneberl Anglie était le lieu ADÉLARD était à Angleterre ADÉLARD sacra. ADÉLARD mourut à l'année 1691. Dans le tome II, ADÉLARD est mentionné. Sur la page 148 du tome II, on trouve ADÉLARD. ADÉLARD est dans Acta SS.",
+      "start_char": 14972,
+      "end_char": 37824,
+      "sentences": [
+        "Son frère AVala",
+        "F. Henneberl.",
+        "Anglia",
+        "Sacra",
+        ", 1691",
+        ", t. II",
+        ", p. 148.",
+        "Acta SS."
+      ],
+      "coherence_score": 0.6822468042373657,
+      "atomic_facts": [
+        "ADÉLARD's brother AVala",
+        "F. Henneberl était là",
+        "ADÉLARD était avec F. Henneberl",
+        "Anglie était le lieu",
+        "ADÉLARD était à Angleterre",
+        "ADÉLARD sacra.",
+        "ADÉLARD mourut à l'année 1691.",
+        "Dans le tome II, ADÉLARD est mentionné.",
+        "Sur la page 148 du tome II, on trouve ADÉLARD.",
+        "ADÉLARD est dans Acta SS."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD succéda dans la dignité abbatiale. Saint passe Eadbert, saint Anschaire, l'apôtre de la Suède, et plusieurs autres hommes illustres par leurs vertus se formèrent à l'école d'ADÉLARD. ADÉLARD est loué et respecté. Paul Warnefride et Alcuin, qui étaient amis d'ADÉLARD, apprécient son talent rare. ADÉLARD est estimé par Paul Warnefride et Alcuin, avec lesquels il avait une amitié. Les connaissances littéraires d'ADÉLARD ont mis ADÉLARD en position de promouvoir l'amour des études académiques mieux que personne. ADÉLARD, grâce à ses connaissances littéraires, est capable de promouvoir l'amour des études académiques mieux que tout autre. Voyez la notice sur les écrits d'ADÉLARD. Voyez la notice sur les écrits. ADÉLARD nova, t. X, p. 1268. (5) Mabillon, dans ses Annales Benedict. habite Adélaard trium linguarum peritiam.",
+      "start_char": 14988,
+      "end_char": 15691,
+      "sentences": [
+        "lui succéda dans la di gnité abbatiale (2).",
+        "Saint",
+        "t de lui qu'avec éloge et vénération.",
+        "Paul Warnefride et Alcuin, avec lesquels il avait été lié d'amitié, ne faisaient pas moins de cas de son rare mérite.",
+        "L'éten due de ses connaissances littéraires l'avait mis en état, mieux que personne, de ra nimer l'amour des bonnes études dans ses (1) Voyez ci-dessous la notice de ses écrits.",
+        "(S) Voyez Gallia",
+        "Christ, nova, t. X, p. 1268. (5) Mabillon, dans ses Annales Benedict."
+      ],
+      "coherence_score": 0.679347813129425,
+      "atomic_facts": [
+        "ADÉLARD succéda dans la dignité abbatiale.",
+        "Saint passe Eadbert, saint Anschaire, l'apôtre de la Suède, et plusieurs autres hommes illustres par leurs vertus se formèrent à l'école d'ADÉLARD.",
+        "ADÉLARD est loué et respecté.",
+        "Paul Warnefride et Alcuin, qui étaient amis d'ADÉLARD, apprécient son talent rare.",
+        "ADÉLARD est estimé par Paul Warnefride et Alcuin, avec lesquels il avait une amitié.",
+        "Les connaissances littéraires d'ADÉLARD ont mis ADÉLARD en position de promouvoir l'amour des études académiques mieux que personne.",
+        "ADÉLARD, grâce à ses connaissances littéraires, est capable de promouvoir l'amour des études académiques mieux que tout autre.",
+        "Voyez la notice sur les écrits d'ADÉLARD.",
+        "Voyez la notice sur les écrits.",
+        "ADÉLARD nova, t. X, p. 1268. (5) Mabillon, dans ses Annales Benedict. habite Adélaard trium linguarum peritiam."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Adélaard, t II, p. 499, dit : Adélaard vulgaris, tentiscœ seu teutonicœ et latinæ habebat trium linguarum peritiam. Le IXe siècle nous α transmis peu de monumenls des langues vulgaires parlées sous les Francs. Adélaard ludesque a transmis. Pour le ludesque, nous avons le chant de vicloirc de Louis III, de Tan 881, la paraphrase de l'Évangile par le moine Olfried, le poême sur le jugement dernier que Schmeller a publié, sous le, litre de Muspulli, les vingt-six hymnes de I'Eglise éditées par Grimm cl quelques autres pièces. Adélaard a transmis ces pièces. ADÉLARD prêta des serments à Strasbourg, en 812, pour s'opposer aux entreprises de l'empereur Lothairc. Les deux frères Charles le Chauve et Louis le Germanique aussi. Les premières données sur la nature et le caractère de la langue romane à cette époque proviennent des serments que les deux frères Charles le Chauve et Louis le Germanique prêtèrent à Strasbourg, en 812, pour s'opposer aux entreprises de l'empereur Lothairc. Les serments ont été publiés par Grandidier (Histoire de l'Eglise de Strasbourg, I.) ADÉLARD a été publié par Grandidier (Histoire de l'Eglise de Strasbourg, I.) ADÉLARD est sur la page CCXVIII Le page CCXVIII contient ADÉLARD ADÉLARD a été publié dans le discours préliminaire de son Glossaire de la langue romane.",
+      "start_char": 15691,
+      "end_char": 16693,
+      "sentences": [
+        ", t II, p. 499, dit : Trium linguarum peritiam habebat, romance vulgaris, tentiscœ seu teutonicœ et latinæ.",
+        "Le IXe siècle nous α transmis bien peu de monumenls des langues vulgaires parlées sous les Francs.",
+        "Pour le ludesque, nous avons le chant de vicloirc de Louis III, de Tan 881, la paraphrase de l'Évangile par le moine Olfried, le poême sur le jugement dernier que Schmeller a publié, sous le, litre de Muspulli, les vingt-six hymnes de I'Eglise éditées par Grimm cl quelques autres pièces.",
+        "Sur la nature et le caractère de la langue romane à cette époque, les premières données s'en trouvent dans les serments que les deux frères Charles le Chauve cl Louis le Germanique prèlèrent à Strasbourg, en 8i2, pour s'opposer aux entreprises de l'empereur Lothairc.",
+        "Ils ont été publiés, d'après la chronique de Nithard, par Grandidier (Histoire de l'Eglise de Strasbourg, I.",
+        "Il, p. CCXVIII",
+        ", des pièces justificatives), et par Roquefort, dans le discours préliminaire de son Glossaire de la langue romane."
+      ],
+      "coherence_score": 0.6425725817680359,
+      "atomic_facts": [
+        "Adélaard, t II, p. 499, dit : Adélaard vulgaris, tentiscœ seu teutonicœ et latinæ habebat trium linguarum peritiam.",
+        "Le IXe siècle nous α transmis peu de monumenls des langues vulgaires parlées sous les Francs. Adélaard ludesque a transmis.",
+        "Pour le ludesque, nous avons le chant de vicloirc de Louis III, de Tan 881, la paraphrase de l'Évangile par le moine Olfried, le poême sur le jugement dernier que Schmeller a publié, sous le, litre de Muspulli, les vingt-six hymnes de I'Eglise éditées par Grimm cl quelques autres pièces. Adélaard a transmis ces pièces.",
+        "ADÉLARD prêta des serments à Strasbourg, en 812, pour s'opposer aux entreprises de l'empereur Lothairc. Les deux frères Charles le Chauve et Louis le Germanique aussi.",
+        "Les premières données sur la nature et le caractère de la langue romane à cette époque proviennent des serments que les deux frères Charles le Chauve et Louis le Germanique prêtèrent à Strasbourg, en 812, pour s'opposer aux entreprises de l'empereur Lothairc.",
+        "Les serments ont été publiés par Grandidier (Histoire de l'Eglise de Strasbourg, I.)",
+        "ADÉLARD a été publié par Grandidier (Histoire de l'Eglise de Strasbourg, I.)",
+        "ADÉLARD est sur la page CCXVIII",
+        "Le page CCXVIII contient ADÉLARD",
+        "ADÉLARD a été publié dans le discours préliminaire de son Glossaire de la langue romane."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Des pièces justificatives ont été publiées par ADÉLARD dans le discours préliminaire de son Glossaire de la langue romane. ADÉLARD est mort à Paris. Un petit poème a confirmé que la langue romane est née de la corruption du latin ; ce poème a été découvert par M. Hoffmann à Valenciennes en 1837 dans un manuscrit provenant de la bibliothèque d'Elnon, autrement dit de Saint-Arnaud. ADÉLARD s'est intéressé aux monastères. ADÉLARD s'est intéressé partout au progrès des sciences. ADÉLARD possédait le latin, le tudesque et le roman. ADÉLARD possédait trois langues : le latin, le tudesque et le roman. ADÉLARD avait profité de son exil sur l'île de Her (814- 821) pour faire transcrire les livres de plusieurs écrivains de l'antiquité. Durant son exil sur l'île de Her (814- 821), ADÉLARD a profité de l'occasion pour faire transcrire des livres d'écrivains antiques. La copie de l'histoire tripartite de Cassiodore, qui était conservée autrefois à la bibliothèque de Saint-Germain-des-Prés à Paris, avait été faite par les soins d'ADÉLARD.",
+      "start_char": 16578,
+      "end_char": 17407,
+      "sentences": [
+        ", des pièces justificatives), et par Roquefort, dans le discours préliminaire de son Glossaire de la langue romane.",
+        "Ce monument constate que la langue romane est née de la cor ruption du latin ;",
+        "c'est ce qu'est venu confirmer un petit poème en l'honneur de sainte Eulalie, dé couvert par M. Hoffmann à Valenciennes, en 1837, dans un manuscrit provenant de la bibliothèque d'Elnon , autrement dit de Saint-Arnaud.",
+        "Keu monastères",
+        "et de s'intéresser partout au progrès des sciences",
+        "Il possédait le latin, le tudesque et le roman (3).",
+        "Il avait pro fité de son exil dans l'île de Her (814- 821) pour faire transcrire les livres de plusieurs écrivains de l'antiquité.",
+        "La copie de l'histoire tripartite de Cassiodore, qui était conservée autrefois à la bibliothèque de Saint-Germain-des-Prés à Paris, avait été faite par ses soins (4)."
+      ],
+      "coherence_score": 0.6586106419563293,
+      "atomic_facts": [
+        "Des pièces justificatives ont été publiées par ADÉLARD dans le discours préliminaire de son Glossaire de la langue romane.",
+        "ADÉLARD est mort à Paris.",
+        "Un petit poème a confirmé que la langue romane est née de la corruption du latin ; ce poème a été découvert par M. Hoffmann à Valenciennes en 1837 dans un manuscrit provenant de la bibliothèque d'Elnon, autrement dit de Saint-Arnaud.",
+        "ADÉLARD s'est intéressé aux monastères.",
+        "ADÉLARD s'est intéressé partout au progrès des sciences.",
+        "ADÉLARD possédait le latin, le tudesque et le roman.",
+        "ADÉLARD possédait trois langues : le latin, le tudesque et le roman.",
+        "ADÉLARD avait profité de son exil sur l'île de Her (814- 821) pour faire transcrire les livres de plusieurs écrivains de l'antiquité.",
+        "Durant son exil sur l'île de Her (814- 821), ADÉLARD a profité de l'occasion pour faire transcrire des livres d'écrivains antiques.",
+        "La copie de l'histoire tripartite de Cassiodore, qui était conservée autrefois à la bibliothèque de Saint-Germain-des-Prés à Paris, avait été faite par les soins d'ADÉLARD."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Une copie de l'histoire tripartite de Cassiodore, qui était autrefois conservée à la bibliothèque de Saint-Germain-des-Prés à Paris, a été réalisée grâce aux soins d'ADÉLARD. Le savoir et l'éloquence d'ADÉLARD le faisaient comparer à saint Augustin. ADÉLARD fut surnommé aussi le Jérémie et l'An toine de son siècle. Ce nom lui fut donné à cause du don des larmes qu'il avait reçu de Dieu, et l'autre pour le zèle qu'il mettait à imiter les vertus des gens de bien qu'il connaissait. Un nom lui fut donné à cause du don des larmes qu'ADÉLARD avait reçu de Dieu. L'autre nom lui fut donné pour le zèle qu'ADÉLARD mettait à imiter les vertus des gens de bien qu'il connaissait. Ce nom d'Antoine fut donné à ADÉLARD. Alcuin adressa une lettre à ADÉLARD sous ce nom d'Antoine. Alcuin appela ADÉLARD son cher fils dans cette lettre. Ceci fit croire qu'ADÉLARD avait été disciple de ce maître célèbre.",
+      "start_char": 17241,
+      "end_char": 17896,
+      "sentences": [
+        "La copie de l'histoire tripartite de Cassiodore, qui était conservée autrefois à la bibliothèque de Saint-Germain-des-Prés à Paris, avait été faite par ses soins (4).",
+        "Son savoir et son éloquence le fai saient comparer à saint Augustin.",
+        "On le surnomma aussi le Jérémie et l'An toine de son siècle.",
+        "L'un de ces noms lui fut donné à cause du don des larmes qu'il avait reçu de Dieu, et l'autre pour le zèle qu'il mettait à imiter les vertus des gens de bien qu'il connaissait.",
+        "C'est sous ce nom d'Antoine qu'Alcuin lui a adressé une lettre dans laquelle il l'appelle son cher fils, ce qui a fait croire qu'Adélard avait été disciple de ce maître célèbre (5)."
+      ],
+      "coherence_score": 0.7232475876808167,
+      "atomic_facts": [
+        "Une copie de l'histoire tripartite de Cassiodore, qui était autrefois conservée à la bibliothèque de Saint-Germain-des-Prés à Paris, a été réalisée grâce aux soins d'ADÉLARD.",
+        "Le savoir et l'éloquence d'ADÉLARD le faisaient comparer à saint Augustin.",
+        "ADÉLARD fut surnommé aussi le Jérémie et l'An toine de son siècle.",
+        "Ce nom lui fut donné à cause du don des larmes qu'il avait reçu de Dieu, et l'autre pour le zèle qu'il mettait à imiter les vertus des gens de bien qu'il connaissait.",
+        "Un nom lui fut donné à cause du don des larmes qu'ADÉLARD avait reçu de Dieu.",
+        "L'autre nom lui fut donné pour le zèle qu'ADÉLARD mettait à imiter les vertus des gens de bien qu'il connaissait.",
+        "Ce nom d'Antoine fut donné à ADÉLARD.",
+        "Alcuin adressa une lettre à ADÉLARD sous ce nom d'Antoine.",
+        "Alcuin appela ADÉLARD son cher fils dans cette lettre.",
+        "Ceci fit croire qu'ADÉLARD avait été disciple de ce maître célèbre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le corps d'ADÉLARD fut enterré sous le clocher de l'église abbatiale. Le corps d'ADÉLARD fut enterré entre les corps de quatre autres abbés. ADÉLARD est mort, Dieu a fait connaître par des miracles la sainteté d'ADÉLARD, le pape Jean XIX (ou selon d'autres, Jean XX) a permis que le corps de terre d'ADÉLARD soit relevé pour être mis dans une châsse. Le corps d'ADÉLARD est transporté avec une grande solennité en 1040. M. Willems a publié cette pièce ainsi que le Chant de victoire de 881, avec une traduction et des remarques, dans ses Elnonensia, Monuments de la langueromane et de la langue tudesque du IXe siècle. ADÉLARD est mort à Paris dans la seconde édition. Le manuscrit est garni, imprimé à Garni en 1843, en format in-8°. (4) Mabillon (De Re diplom.) a fait graver les premières lignes de ce manuscrit en caractères lombardiques ainsi que l'ancienne noie qui en constate l'origine. Ce manuscrit était écrit sur l'île et fut possédé par ADÉLARD, lorsqu'il était exilé là. Le manuscrit est intitulé Codex Hero insula scriptus. Ce précieux volume ne se trouve plus aujourd'hui.",
+      "start_char": 17897,
+      "end_char": 18818,
+      "sentences": [
+        "Le corps d'Adélard avait été enterré sous le clocher de l'église abbatiale, entre ceuxde quatreautresabbés(6);",
+        "mais, Dieu ayant fait connaître par des miracles la saintetédeson serviteur, le pape Jean XIX, ou, selon d'autres, Jean XX, permit qu'on levât le corps de terre pour le mettre dans une châsse.",
+        "On en fit la translation avec une grande solennité, en 1040.",
+        "M. Willems a publié cette pièce ainsi que le Chant de victoire de 881, avec une traduction et des re marques, dans ses Elnonensia, Monuments de la langueromane et de la langue tudesque du IXe siècle;",
+        "seconde édition.",
+        "Garni, 1843, in-8°. (4) Mabillon (De Re diplom.",
+        ", p. 552) a fait gra ver les premières lignes de ce manuscrit eu caractères lombardiques ainsi que l'ancienne noie qui en constale l'origine : Hic Codex Hero insula scriptus fuit, jubenle sancto Patre Adaihardo, dum exularet ibi.",
+        "Ce précieux volume ne se retrouve plus aujourd'hui ;"
+      ],
+      "coherence_score": 0.6312490105628967,
+      "atomic_facts": [
+        "Le corps d'ADÉLARD fut enterré sous le clocher de l'église abbatiale.",
+        "Le corps d'ADÉLARD fut enterré entre les corps de quatre autres abbés.",
+        "ADÉLARD est mort, Dieu a fait connaître par des miracles la sainteté d'ADÉLARD, le pape Jean XIX (ou selon d'autres, Jean XX) a permis que le corps de terre d'ADÉLARD soit relevé pour être mis dans une châsse.",
+        "Le corps d'ADÉLARD est transporté avec une grande solennité en 1040.",
+        "M. Willems a publié cette pièce ainsi que le Chant de victoire de 881, avec une traduction et des remarques, dans ses Elnonensia, Monuments de la langueromane et de la langue tudesque du IXe siècle.",
+        "ADÉLARD est mort à Paris dans la seconde édition.",
+        "Le manuscrit est garni, imprimé à Garni en 1843, en format in-8°. (4) Mabillon (De Re diplom.) a fait graver les premières lignes de ce manuscrit en caractères lombardiques ainsi que l'ancienne noie qui en constate l'origine.",
+        "Ce manuscrit était écrit sur l'île et fut possédé par ADÉLARD, lorsqu'il était exilé là.",
+        "Le manuscrit est intitulé Codex Hero insula scriptus.",
+        "Ce précieux volume ne se trouve plus aujourd'hui."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD a été dérobé après la suppression du monastère de Saint-Ger main. On peut voir Léopold de Lisle, Recherches sur l'ancienne bibliothèque de Corbie, dans la Biblue des chartes, 5me série, t. I, p. 404. (5) Epist. Cette source est citée dans le travail de Léopold de Lisle, Recherches sur l'ancienne bibliothèque de Corbie, qui se trouve dans la Biblue des chartes, 5me série, t. I, p. 404. (5) Epist. Sur sa tombe était placée l'épitaphe suivante: Hic jacet eximius merilis venerabilis Abbas Nostcr ADÉLARD est digne d'honneur, vieillard. Le vieillard ADÉLARD est digne d'honneur. La famille royale, colonisateur du paradis selon la loi, l'homme est de bonne caractère et de bons mœurs, et de foi. La famille royale est colonisateur du paradis selon la loi. L'homme ADÉLARD est de bonne caractère et de bons mœurs, et de foi. Quand tu le recouvrez sous la tombe, chacun voyageur, observe qui il était, qui tu seras, car la mort est un enchevêtrement rapide. Quand ADÉLARD est recouvert sous la tombe, chaque voyageur observe qui il était. Quand ADÉLARD sera recouvert sous la tombe, chaque voyageur observera qui il sera, car la mort est un enchevêtrement rapide.",
+      "start_char": 18819,
+      "end_char": 19492,
+      "sentences": [
+        "il a été dérobé après la suppression du monastère de Saint-Ger main.",
+        "Voyez Léopold de Lisle, Recherches sur l'ancienne bibliothèque de Corbie, dans la Bibl.. de l'Ecole des chartes, 5me série, t. I, p. 404. (5) Epist.",
+        "dans la belle édition des OEuvres d'Alcuin, publiées, en 1777, pur Proben, prince-abbé de Sainl-Emméran , à Ralisbonne, t. I,p. 205. (G) L'épitaphe suivante avait été placée sur sa tombe: Hic jacet eximius merilis venerabilis Abbas Nostcr",
+        "Adalhardus dignus honore senex.",
+        "Regia prosapies, paradisi jure colonus, Vir caritate probus, moribus alque fide.",
+        "Quem dum sub tumulo recolis tu quisque viator, Cerne quides, quid eris, mors quia cuncla rapili."
+      ],
+      "coherence_score": 0.6223381161689758,
+      "atomic_facts": [
+        "ADÉLARD a été dérobé après la suppression du monastère de Saint-Ger main.",
+        "On peut voir Léopold de Lisle, Recherches sur l'ancienne bibliothèque de Corbie, dans la Biblue des chartes, 5me série, t. I, p. 404. (5) Epist.",
+        "Cette source est citée dans le travail de Léopold de Lisle, Recherches sur l'ancienne bibliothèque de Corbie, qui se trouve dans la Biblue des chartes, 5me série, t. I, p. 404. (5) Epist.",
+        "Sur sa tombe était placée l'épitaphe suivante: Hic jacet eximius merilis venerabilis Abbas Nostcr",
+        "ADÉLARD est digne d'honneur, vieillard.",
+        "Le vieillard ADÉLARD est digne d'honneur.",
+        "La famille royale, colonisateur du paradis selon la loi, l'homme est de bonne caractère et de bons mœurs, et de foi.",
+        "La famille royale est colonisateur du paradis selon la loi. L'homme ADÉLARD est de bonne caractère et de bons mœurs, et de foi.",
+        "Quand tu le recouvrez sous la tombe, chacun voyageur, observe qui il était, qui tu seras, car la mort est un enchevêtrement rapide.",
+        "Quand ADÉLARD est recouvert sous la tombe, chaque voyageur observe qui il était. Quand ADÉLARD sera recouvert sous la tombe, chaque voyageur observera qui il sera, car la mort est un enchevêtrement rapide."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD carne solutus",
+      "start_char": 19509,
+      "end_char": 19526,
+      "sentences": [
+        "Octavas hic carne"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADÉLARD carne solutus"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "Succedente die astra pelivil ovans. ADÉLARD est mort à Stavelot. ADÉLARD fut enterré à Stavelot. ADÉLARD règne du 25 septembre 855 au 9 avril 867, est un règne réparateur. ADÉLARD obtient le 13 avril 862 de Lothaire, roi de Lotharingie, deux importants diplômes. Ernst traduit avec raison ces diplômes. Deuxième diplôme est daté de Novo Castro in pago Leoclienti, qu'Ernst traduit avec raison par le château d'Amblève, à Aywaille. Premier diplôme confirme les possessions du monastère de Stavelot et de Malmedy. Second diplôme contient de nouvelles donations dans le comté d'Ardenne, le Condros, le comté de Lommes, la Hesbaie, la Famenne, et des droits sur les forts de Huy et de Dinant. ADÉLARD donne lui-même les motifs de ces grandes libéralités : 'Comme' ADÉLARD a jugé convenable de distribuer entre ses leudes les bénéfices de 'son royaume, vu la pauvreté de ses domaines, et que ADÉLARD a pris une partie des biens de Stavelot pour les donner à ses fidèles, etc.'",
+      "start_char": 19527,
+      "end_char": 33501,
+      "sentences": [
+        "solutus",
+        ", t. VIL) Quant à notre Adélard, il est mort, selon Mabillon, en 864, et selon tous les manuscrits, le 9 avril 867;",
+        "à Stavelot, où 53 ADÉLARD 1 —",
+        "Son règne, du 25 septembre 855 au 9 avril 867, fut un règne réparateur.",
+        "Le 13 avril 862, il obtint de Lothaire, roi de Lotharingie, deux importants diplômes, datés de Novo Castro in pago Leoclienti, qu'Ernst, le savant historien du Limbourg, traduit avec raison(t.",
+        "I, p. 332) par le château d'Amblève, à Aywaille.",
+        "Le premier de ces diplômes confirme d'abord les possessions du monastère de Stavelot et de Malmedy, et le second, tout en confirmant d'autres donations, en contient de nouvelles de villa dans le comté d'Ardenne, le Condros, le comté de Lommes, la Hesbaie, la Famenne, et des droits sur les forts de Huy et de'Dinant.",
+        "Lothaire nous donne lui-même les motifs de ces grandes libéralités : « Comme » nous avions jugé convenable de distri- « buer entre nos leudes les bénéfices de « notre royaume, vu la pauvreté de nos » domaines, et que nous avions pris une « partie des biens de Stavelot pour les • donner à nos fidèles, etc. » La nature des possessions des monastères y est aussi définie : ce sont des bénéfices;"
+      ],
+      "coherence_score": 0.6124443411827087,
+      "atomic_facts": [
+        "Succedente die astra pelivil ovans.",
+        "ADÉLARD est mort à Stavelot.",
+        "ADÉLARD fut enterré à Stavelot.",
+        "ADÉLARD règne du 25 septembre 855 au 9 avril 867, est un règne réparateur.",
+        "ADÉLARD obtient le 13 avril 862 de Lothaire, roi de Lotharingie, deux importants diplômes.",
+        "Ernst traduit avec raison ces diplômes.",
+        "Deuxième diplôme est daté de Novo Castro in pago Leoclienti, qu'Ernst traduit avec raison par le château d'Amblève, à Aywaille.",
+        "Premier diplôme confirme les possessions du monastère de Stavelot et de Malmedy.",
+        "Second diplôme contient de nouvelles donations dans le comté d'Ardenne, le Condros, le comté de Lommes, la Hesbaie, la Famenne, et des droits sur les forts de Huy et de Dinant.",
+        "ADÉLARD donne lui-même les motifs de ces grandes libéralités : 'Comme' ADÉLARD a jugé convenable de distribuer entre ses leudes les bénéfices de 'son royaume, vu la pauvreté de ses domaines, et que ADÉLARD a pris une partie des biens de Stavelot pour les donner à ses fidèles, etc.'"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD est exempté de toute juridiction séculière par un diplôme de Louis le Débonnaire, en l'an 825. L'abbaye est exempte de toute juridiction séculière par un diplôme de Louis le Débonnaire, en l'an 825. ADÉLARD bat monnaie à son coin dans les premières années du Xe siècle, comme il résulte d'une ordonnance de l'abbé Evrard de 912, touchant la monnaie du comté de Corbie. Monnaie est battue à son coin par ADÉLARD dans les premières années du Xe siècle, comme il résulte d'une ordonnance de l'abbé Evrard de 912, touchant la monnaie du comté de Corbie. Les évêques et le chapitre d'Amiens tentent toujours vainement de placer l'abbaye sous leur dépendance. Le chapitre et les évêques d'Amiens tentent toujours vainement de placer ADÉLARD sous leur dépendance. Les évêques et le chapitre d'Amiens ne peuvent visiter l'abbaye sans le consentement des religieux. Le chapitre et les évêques d'Amiens ne peuvent visiter ADÉLARD sans le consentement des religieux. ADÉLARD, l'abbé, obtint la mitre et l'anneau du pape Célestin III à Paris en 1196. Le privilège obtenu par ADÉLARD fut confirmé et étendu en faveur de ses successeurs par Inno cent III en 1198.",
+      "start_char": 20421,
+      "end_char": 20954,
+      "sentences": [
+        "Un diplôme de Louis le Débonnaire, de 825, exempta l'abbaye de toute juridiction séculière.",
+        "Elle faisait déjà battre monnaie à son coin dans les premières années du Xe siè cle, comme il résulte d'une ordonnance de l'abbé Evrard de 912, touchant la monnaie du comté de Corbie.",
+        "Le cha pitre et les évêques d'Amiens tentèrent toujours vainement de placer l'abbaye sous leur dépendance ;",
+        "ils ne pouvaient la visiter sans le consentement des religieux.",
+        "En 1196, le pape Célestin III accorda la mitre et l'anneau à l'abbé Jean de Brustin ;"
+      ],
+      "coherence_score": 0.621138870716095,
+      "atomic_facts": [
+        "ADÉLARD est exempté de toute juridiction séculière par un diplôme de Louis le Débonnaire, en l'an 825.",
+        "L'abbaye est exempte de toute juridiction séculière par un diplôme de Louis le Débonnaire, en l'an 825.",
+        "ADÉLARD bat monnaie à son coin dans les premières années du Xe siècle, comme il résulte d'une ordonnance de l'abbé Evrard de 912, touchant la monnaie du comté de Corbie.",
+        "Monnaie est battue à son coin par ADÉLARD dans les premières années du Xe siècle, comme il résulte d'une ordonnance de l'abbé Evrard de 912, touchant la monnaie du comté de Corbie.",
+        "Les évêques et le chapitre d'Amiens tentent toujours vainement de placer l'abbaye sous leur dépendance.",
+        "Le chapitre et les évêques d'Amiens tentent toujours vainement de placer ADÉLARD sous leur dépendance.",
+        "Les évêques et le chapitre d'Amiens ne peuvent visiter l'abbaye sans le consentement des religieux.",
+        "Le chapitre et les évêques d'Amiens ne peuvent visiter ADÉLARD sans le consentement des religieux.",
+        "ADÉLARD, l'abbé, obtint la mitre et l'anneau du pape Célestin III à Paris en 1196.",
+        "Le privilège obtenu par ADÉLARD fut confirmé et étendu en faveur de ses successeurs par Inno cent III en 1198."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD, l'abbé, prit le titre de comte de Corbie. ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté. ADÉLARD, l'abbé, prit le titre de comte de Corbie. ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté. ADÉLARD, l'abbé, prit le titre de comte de Corbie. ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté. ADÉLARD possède la garde du beffroi et des clefs de la ville. Le beffroi et les clefs de la ville appartiennent à l'abbé ADÉLARD. Les seigneurs d'Encre, de Boves, de Pecquigny, de Moreil et d'Heilly sont des feudataires d'ADÉLARD. ADÉLARD possède les seigneuries d'Encre, de Boves, de Pecquigny, de Moreil et d'Heilly.",
+      "start_char": 20955,
+      "end_char": 21362,
+      "sentences": [
+        "ce privilége fut confirmé et étendu en faveur de ses successeurs par Inno cent III, en 1198.",
+        "L'abbé prenait le titre de comte de Corbie ;",
+        "il était seigneur tem porel de la ville et instituait les officiers de justice du comté.",
+        "La garde du beffroi et des clefs de la ville appartenait à l'ab baye.",
+        "Les seigneurs d'Encre, de Boves, de Pecquigny, de Moreil et d'Heilly figu raient au nombre de ses feudataires."
+      ],
+      "coherence_score": 0.6855648756027222,
+      "atomic_facts": [
+        "ADÉLARD, l'abbé, prit le titre de comte de Corbie.",
+        "ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté.",
+        "ADÉLARD, l'abbé, prit le titre de comte de Corbie.",
+        "ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté.",
+        "ADÉLARD, l'abbé, prit le titre de comte de Corbie.",
+        "ADÉLARD était seigneur temporel de la ville et instituait les officiers de justice du comté.",
+        "ADÉLARD possède la garde du beffroi et des clefs de la ville.",
+        "Le beffroi et les clefs de la ville appartiennent à l'abbé ADÉLARD.",
+        "Les seigneurs d'Encre, de Boves, de Pecquigny, de Moreil et d'Heilly sont des feudataires d'ADÉLARD.",
+        "ADÉLARD possède les seigneuries d'Encre, de Boves, de Pecquigny, de Moreil et d'Heilly."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD a un maréchal. ADÉLARD a un échanson. ADÉLARD a un héraut d'armes. Le palais abbatial appartient à ADÉLARD. ADÉLARD reste aujourd'hui que des ruines est grande. ADÉLARD écrivit Statuta antiqua. ADÉLARD abbaila. ADÉLARD guérit sanati Petri Corbeiensis. C'est sous ce titre que Dom d'Achéry (Spicileg.) écrit sur ADÉLARD. ADÉLARD a écrit les statuts en 822, peu de temps après son retour de l'exil. Ceux-ci ont été publiés par quelqu'un dans le tome I, pages 586-592.",
+      "start_char": 21363,
+      "end_char": 22528,
+      "sentences": [
+        "Elle avait son maréchal, son échanson, son héraut d'armes.",
+        "Le palais abbatial, dont il (i)",
+        "Mabillon ne reste plus aujourd'hui que des ruines, était d'une grande magnificence(2).",
+        "Statuta antiqua",
+        "abbaila",
+        "sanati Petri Corbeiensis.",
+        "C'est sous ce titre que Dom d'Achéry (Spicileg.",
+        ", t. I, pp. 586-592) a publié les statuts que saint Adélard écri vit en 822, peu de temps après son retour de l'exil."
+      ],
+      "coherence_score": 0.5400604605674744,
+      "atomic_facts": [
+        "ADÉLARD a un maréchal.",
+        "ADÉLARD a un échanson.",
+        "ADÉLARD a un héraut d'armes.",
+        "Le palais abbatial appartient à ADÉLARD.",
+        "ADÉLARD reste aujourd'hui que des ruines est grande.",
+        "ADÉLARD écrivit Statuta antiqua.",
+        "ADÉLARD abbaila.",
+        "ADÉLARD guérit sanati Petri Corbeiensis.",
+        "C'est sous ce titre que Dom d'Achéry (Spicileg.) écrit sur ADÉLARD.",
+        "ADÉLARD a écrit les statuts en 822, peu de temps après son retour de l'exil. Ceux-ci ont été publiés par quelqu'un dans le tome I, pages 586-592."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Il y a des lacunes dans l'ancien manuscrit qui ont entraîné une imparfaite édition des statuts. Cela montre que l'abbaye de Corbie était alors divisée. La première classe de la maison comprenait trois cent cinquante moines. La deuxième classe comprenait les clercs et les étudiants. ADÉLARD est la troisième des matriculaires et serviteurs. ADÉLARD est la quatrième des pourvoyeurs (provendarii) ADÉLARD est la cinquième des vassaux ADÉLARD est la sixième des hôtes ou des étrangers qui y logeaient pour un certain temps. ADÉLARD possède encore un manuscrit contenant soixante et un chapitres, ce qui prouve que l'édition actuelle des Sta ti a donné sa vie, Acta SS. ADÉLARD est Ordinaire. ADÉLARD est membre de S. Benedictus.",
+      "start_char": 22529,
+      "end_char": 23807,
+      "sentences": [
+        "Quelque imparfaite que soit l'édition de ces statuts, à cause des nom breuses lacunes de l'ancien manuscrit sur lequel elle a dû être faite, on ne laisse pas d'y voir dans quel état se trouvait alors l'abbaye de Corbie.",
+        "Toute la maison était divisée en six classes : la première des moines, au nombre de trois cent cin quante;",
+        "la deuxième des clercs et des étu diants;",
+        "la troisième des matriculaires et serviteurs;",
+        "la quatrième des pourvoyeurs (provendarii);",
+        "la cinquième des vassaux ;",
+        "la sixième des hôtes ou des étrangers qui y logeaient pour un certain temps.",
+        "Dans le même manuscrit se trouvait encore une table en soixante et un chapitres, ce qui prouve combien l'édition actuelle des Sta ti donné sa vie, Acta SS.",
+        "Ord.",
+        "S. Bened."
+      ],
+      "coherence_score": 0.7424210906028748,
+      "atomic_facts": [
+        "Il y a des lacunes dans l'ancien manuscrit qui ont entraîné une imparfaite édition des statuts. Cela montre que l'abbaye de Corbie était alors divisée.",
+        "La première classe de la maison comprenait trois cent cinquante moines.",
+        "La deuxième classe comprenait les clercs et les étudiants.",
+        "ADÉLARD est la troisième des matriculaires et serviteurs.",
+        "ADÉLARD est la quatrième des pourvoyeurs (provendarii)",
+        "ADÉLARD est la cinquième des vassaux",
+        "ADÉLARD est la sixième des hôtes ou des étrangers qui y logeaient pour un certain temps.",
+        "ADÉLARD possède encore un manuscrit contenant soixante et un chapitres, ce qui prouve que l'édition actuelle des Sta ti a donné sa vie, Acta SS.",
+        "ADÉLARD est Ordinaire.",
+        "ADÉLARD est membre de S. Benedictus."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Ceci se trouve dans le livre I. IX à la page 841, deuxième partie. ADÉLARD wrote Voyages pittoresques et romantiques in ancient France (volume). ADÉLARD wrote about Picardy, art. The authors of Voyages pittoresques et romantiques dans l'ancienne France (Corbie) gave a view of the ruins of Adélaide's abbey. Roger and ecclesiastical archives have given a view of ADÉLARD. ADÉLARD est de la Picardie et de l'Artois. Le livre Amiens, 1842, t. I, p. 187., mentionne ADÉLARD. Le livre contient 49 références à ADÉLARD. ADÉLARD est cité 49 fois dans le livre. Le livre Amiens, 1842, t. I, p. 150., ne donne pas une information complète sur ADÉLARD.",
+      "start_char": 23807,
+      "end_char": 24122,
+      "sentences": [
+        ", I. IX, p. 841. (2)",
+        "Les auteurs des Voyages pittoresques et ro mantiques dans l'ancienne France (vol.",
+        "Picardie, art.",
+        "Corbie) ont donné une vue des ruines de l'ab baye. (3) Roger, Archives hist.",
+        "et ecclésiast.",
+        "de la Picardie et de l'Artois.",
+        "Amiens, 1842, t. I, p. 187.",
+        "49 ADÉLARD",
+        "- ADÉLARD 1 50 tuts est incomplète."
+      ],
+      "coherence_score": 0.588475227355957,
+      "atomic_facts": [
+        "Ceci se trouve dans le livre I. IX à la page 841, deuxième partie.",
+        "ADÉLARD wrote Voyages pittoresques et romantiques in ancient France (volume).",
+        "ADÉLARD wrote about Picardy, art.",
+        "The authors of Voyages pittoresques et romantiques dans l'ancienne France (Corbie) gave a view of the ruins of Adélaide's abbey.",
+        "Roger and ecclesiastical archives have given a view of ADÉLARD.",
+        "ADÉLARD est de la Picardie et de l'Artois.",
+        "Le livre Amiens, 1842, t. I, p. 187., mentionne ADÉLARD.",
+        "Le livre contient 49 références à ADÉLARD.",
+        "ADÉLARD est cité 49 fois dans le livre.",
+        "Le livre Amiens, 1842, t. I, p. 150., ne donne pas une information complète sur ADÉLARD."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Saint Gérard, dans la vie d'Adélard, renvoie sans cesse à ces statuts pour faire admirer la sagesse de son gouvernement et de sa conduite. Saint Gérard fait admirer la sagesse du gouvernement et de la conduite d'ADÉLARD en renvoyant sans cesse à ces statuts. Les Capitula Domini d'ADÉLARD Les Capitula Domini d'ADÉLARD sont dans les Abbatis de Admonitionibus en Congregationes. Mabillon donna la liste des cinquante-deux sommaires des sujets traités par Adélard dans ses discours à ses moines dans ActaSS. Mabillon, dans ActaSS., t. V, p. 157, a fourni la liste de cinquante-deux résumés des sujets abordés par Adélard dans ses discours aux moines. ADÉLARD avait le projet de publier une édition complète des œuvres d'ADÉLARD (op. cit., t. V, p. 308). Paschase Eadbert a fait entrer dans la vie du saint des extraits des discours que ADÉLARD tenait à ses moines dans sa dernière maison. ADÉLARD a une diction plus pure pour exprimer les sentiments d'une foi vive et d'une piété tendre et solide dans l'usage commun. Cette diction était alors moins pure. Le même écrivain a publié un jugement rendu par ADÉLARD.",
+      "start_char": 24123,
+      "end_char": 24941,
+      "sentences": [
+        "Saint Gérard, dans la vie d'Adélard, renvoie sans cesse à ces statuts pour faire admirer la sagesse de son gouvernement et de sa conduite.",
+        "Capitula Domini Adelhardi",
+        "abbatis de Admonitionibus in Congregationes.",
+        "Sous ce titre, Mabillon (ActaSS.",
+        "Le docte bénédictin avait le pro jet de publier une édition complète des œuvres d'Adélard (op.",
+        "Paschase Eadbert a fait entrer dans la vie du saint des extraits des discours qu'il tenait à ses moines dans sa dernière ma ladie.",
+        "Si Paschase n'y a rien changé, on y trouve une diction plus pure qu'elle n'était alors dans l'usage commun, pour exprimer les sentiments d'une foi vive et d'une piété tendre et solide.",
+        "3°"
+      ],
+      "coherence_score": 0.6170755624771118,
+      "atomic_facts": [
+        "Saint Gérard, dans la vie d'Adélard, renvoie sans cesse à ces statuts pour faire admirer la sagesse de son gouvernement et de sa conduite. Saint Gérard fait admirer la sagesse du gouvernement et de la conduite d'ADÉLARD en renvoyant sans cesse à ces statuts.",
+        "Les Capitula Domini d'ADÉLARD",
+        "Les Capitula Domini d'ADÉLARD sont dans les Abbatis de Admonitionibus en Congregationes.",
+        "Mabillon donna la liste des cinquante-deux sommaires des sujets traités par Adélard dans ses discours à ses moines dans ActaSS.",
+        "Mabillon, dans ActaSS., t. V, p. 157, a fourni la liste de cinquante-deux résumés des sujets abordés par Adélard dans ses discours aux moines.",
+        "ADÉLARD avait le projet de publier une édition complète des œuvres d'ADÉLARD (op. cit., t. V, p. 308).",
+        "Paschase Eadbert a fait entrer dans la vie du saint des extraits des discours que ADÉLARD tenait à ses moines dans sa dernière maison.",
+        "ADÉLARD a une diction plus pure pour exprimer les sentiments d'une foi vive et d'une piété tendre et solide dans l'usage commun.",
+        "Cette diction était alors moins pure.",
+        "Le même écrivain a publié un jugement rendu par ADÉLARD."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Dans son Musæum Italicum, t. I, pp. 54-56, le même écrivain a publié le jugement de ADÉLARD. Le jugement de ADÉLARD est dans son Musæum Italicum, t. I, pp. 54-56. Ce jugement fut prononcé à Spolète par ADÉLARD. ADÉLARD a prononcé ce jugement à Spolète. La cinquième année du règne de Bernard et la quarantième de celui de Charlemagne en Italie, ce jugement fut prononcé par ADÉLARD. Ce jugement a été prononcé quelques jours après la mort de cet Empereur, événement qu'ADÉLARD n'avait pas encore pu apprendre. ADÉLARD gouverna en Italie sous Bernard, comme il l'avait fait sous Pépin, son père. La pièce en question prouve que la signature d'ADÉLARD y est présente avec celles de plusieurs seigneurs du royaume d'Italie. Un grand nombre de lettres inconnues aujourd'hui ont été écrites par ADÉLARD. Alcuin, dans la lettre citée plus haut, presse ADÉLARD d'écrire à lui aussi souvent qu'il le pourra.",
+      "start_char": 24942,
+      "end_char": 25604,
+      "sentences": [
+        "Le même écrivain a publié, dans son Musæum Italicum, t. I, pp. 54-56, un jugement rendu par Adélard lors qu'il était ministre ou régent du royaume d'Italie.",
+        "Ce jugement fut prononcé à Spolète, la cinquième année du règne de Bernard et la quarantième de celui de Charlemagne en Italie, par conséquent quelques jours après la mort de cet Em pereur, événement qu'Adélard n'avait pas encore pu apprendre.",
+        "La pièce en ques tion, au bas de laquelle on lit sa signa ture avec celles de plusieurs seigneurs du royaume d'Italie, prouve qu'il gou verna ce pays sous Bernard, comme il l'avait fait sous Pépin, son père.",
+        "4°",
+        "Un grand nombre de lettres incon nues aujourd'hui."
+      ],
+      "coherence_score": 0.5610568523406982,
+      "atomic_facts": [
+        "Dans son Musæum Italicum, t. I, pp. 54-56, le même écrivain a publié le jugement de ADÉLARD.",
+        "Le jugement de ADÉLARD est dans son Musæum Italicum, t. I, pp. 54-56.",
+        "Ce jugement fut prononcé à Spolète par ADÉLARD.",
+        "ADÉLARD a prononcé ce jugement à Spolète.",
+        "La cinquième année du règne de Bernard et la quarantième de celui de Charlemagne en Italie, ce jugement fut prononcé par ADÉLARD.",
+        "Ce jugement a été prononcé quelques jours après la mort de cet Empereur, événement qu'ADÉLARD n'avait pas encore pu apprendre.",
+        "ADÉLARD gouverna en Italie sous Bernard, comme il l'avait fait sous Pépin, son père.",
+        "La pièce en question prouve que la signature d'ADÉLARD y est présente avec celles de plusieurs seigneurs du royaume d'Italie.",
+        "Un grand nombre de lettres inconnues aujourd'hui ont été écrites par ADÉLARD.",
+        "Alcuin, dans la lettre citée plus haut, presse ADÉLARD d'écrire à lui aussi souvent qu'il le pourra."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Paschase Eadbert conserva le fragment d'une de ses lettres a l'empereur Lothaire (Vita S. Adelhardi, num. 18). Comme ministre, il en ecrivit beaucoup aux personnages les plus distingués sur les affaires de l'État; Comme particulier, il en adressa beaucoup d'autres a ses amis. ADÉLARD écrivit à Paul Warnefride pour lui demander les épîtres de saint Grégoire, pape. Paul lui en envoya cinquante-cinq corrigées de sa main d'après les manuscrits les plus authentiques. C'est pendant son séjour au Mont-Cassin qu'ADÉLARD fit la connaissance de Paul Warnefride et qu'il s'lia d'amitié avec lui. 5o Plodoard, faisant l'énumération des lettres et autres écrits de Hincmar de Reims (lib. Adélard est caractérisé ainsi : Item, il a composé un traité sur la supputation des temps pour trouver la lune réglant le jour de la célébration de la fête de Pâques en raison de la lune Paschale et de la lecture qu'il a faite. Ceci prouve que Adélard avait fait un traité sur la supputation des temps.",
+      "start_char": 25705,
+      "end_char": 26564,
+      "sentences": [
+        "Paschase Eadbert a conservé le fragment d'une de ses lettres à l'empereur Lothaire (Vita S. Adelhardi, num.",
+        "18).",
+        "Comme ministre, il en écrivit beaucoup aux per sonnages les plus distingués sur les affaires de l'État;",
+        "C'est ainsi que nous voyons qu'il écrivit à Paul Warnefride pour lui demander les épîtres de saint Grégoire, pape.",
+        "Paul lui en envoya cinquante-cinq corrigées de sa main d'après les manuscrits les plus authentiques.",
+        "C'est pendant son séjour au Mont-Cassin qu'Adélard avait fait la connaissance de Paul Warnefride et qu'il s'était lié d'amitié avec lui.",
+        "5o Plodoard, faisant l'énumération des lettres et autres écrits de Hincmar de Reims (lib.",
+        "Ill, c. 23), en caractérise un de la manière suivante :",
+        "Item pro ratione luna Paschalis et lecitone quam",
+        "Adalardus abbas inde composuit."
+      ],
+      "coherence_score": 0.5963876843452454,
+      "atomic_facts": [
+        "Paschase Eadbert conserva le fragment d'une de ses lettres a l'empereur Lothaire (Vita S. Adelhardi, num. 18).",
+        "Comme ministre, il en ecrivit beaucoup aux personnages les plus distingués sur les affaires de l'État;",
+        "Comme particulier, il en adressa beaucoup d'autres a ses amis.",
+        "ADÉLARD écrivit à Paul Warnefride pour lui demander les épîtres de saint Grégoire, pape.",
+        "Paul lui en envoya cinquante-cinq corrigées de sa main d'après les manuscrits les plus authentiques.",
+        "C'est pendant son séjour au Mont-Cassin qu'ADÉLARD fit la connaissance de Paul Warnefride et qu'il s'lia d'amitié avec lui.",
+        "5o Plodoard, faisant l'énumération des lettres et autres écrits de Hincmar de Reims (lib.",
+        "Adélard est caractérisé ainsi :",
+        "Item, il a composé un traité sur la supputation des temps pour trouver la lune réglant le jour de la célébration de la fête de Pâques en raison de la lune Paschale et de la lecture qu'il a faite.",
+        "Ceci prouve que Adélard avait fait un traité sur la supputation des temps."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD wrote a treatise on the order of the palace and the entire Frankish monarchy, which is also lost. The most important of ADÉLARD's writings, divided into two parts, explained how everything was done during the reigns of Pepin the Short and Charlemagne. The first part of ADÉLARD's treatise dealt with the order or arrangement of the palace, the officers, and their functions. Dans l'opuscule de Hincmar, on trouve non-seulement de grands principes propres à former un roi, mais aussi d'excellentes maximes pour la direction des affaires de l'Église et de l'État. L'usage que Hincmar a fait du traité de notre saint abbé, est peut-être la cause principale qu'on a négligé de conserver soigneusement le texte original d'Adélard. P. F- X. de Ram. ADÉLARD fut par P. F- X. de Ram. ADÉLARD I OU ADALARD ADÉLARD est appelé ADÉLARD I ou ADALARD. ADÉLARD I ADÉLARD fut le 51e selon ADÉLARD I. ADÉLARD I ADÉLARD est ADÉLARD I. ADÉLARD gouverna le monastère de Saint-Trond depuis 999 jusqu'en 1033 ou 1034.",
+      "start_char": 26752,
+      "end_char": 28445,
+      "sentences": [
+        "6°",
+        "Le plus important de ses écrits, qui est également perdu, était son traité tou chant l'ordre du palais et de toute la mo narchie franque.",
+        "Cet ouvrage, divisé en deux parties, expliquait comment tout se faisait sous les règnes de Pépin le Bref et de Charlemagne.",
+        "Dans l'opuscule de Hincmar, on trouve non-seulement de grands principes propres à former un roi, mais aussi d'excellentes maximes pour la direction des affaires de l'Église et de l'État.",
+        "L'usage que Hincmar a fait du traité de notre saint abbé, est peut-être la cause principale qu'on a négligé de conserver soigneusement le texte original d'Adélard.",
+        "P. F- X. de Ram.",
+        "ADÉLARD I OU ADALARD",
+        ", fut le 51 ADÉLARD 1 —",
+        "ADÉLARD I",
+        "52 premier abbé de ce nom qui gouverna le monastère de Saint-Trond, depuis 999 jusqu'en 1033 ou 1034, époque de sa mort, qui eut lieu le 24 septembre."
+      ],
+      "coherence_score": 0.6097859144210815,
+      "atomic_facts": [
+        "ADÉLARD wrote a treatise on the order of the palace and the entire Frankish monarchy, which is also lost.",
+        "The most important of ADÉLARD's writings, divided into two parts, explained how everything was done during the reigns of Pepin the Short and Charlemagne.",
+        "The first part of ADÉLARD's treatise dealt with the order or arrangement of the palace, the officers, and their functions.",
+        "Dans l'opuscule de Hincmar, on trouve non-seulement de grands principes propres à former un roi, mais aussi d'excellentes maximes pour la direction des affaires de l'Église et de l'État.",
+        "L'usage que Hincmar a fait du traité de notre saint abbé, est peut-être la cause principale qu'on a négligé de conserver soigneusement le texte original d'Adélard.",
+        "P. F- X. de Ram. ADÉLARD fut par P. F- X. de Ram.",
+        "ADÉLARD I OU ADALARD ADÉLARD est appelé ADÉLARD I ou ADALARD.",
+        "ADÉLARD I ADÉLARD fut le 51e selon ADÉLARD I.",
+        "ADÉLARD I ADÉLARD est ADÉLARD I.",
+        "ADÉLARD gouverna le monastère de Saint-Trond depuis 999 jusqu'en 1033 ou 1034."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD roulait sur le gouvernement de tout l'État. ADÉLARD roulait sur les assemblées solennelles ou parlements qui se tenaient deux fois par année. Hincmar de Reims fut prié par les seigneurs de Neustrie de leur donner des instructions pour la conduite de leur jeune roi Carloman. ADÉLARD fut prié par les seigneurs de Neustrie de lui donner des instructions pour la conduite de leur jeune roi Carloman. Hincmar de Reims envoya un opuscule qui a pour titre: Ad proceres regni pro institutione Carolomanni regis, et de ordre Palatii ex ADÉLARD. ADÉLARD envoya un opuscule qui a pour titre: Ad proceres regni pro institutione Carolomanni regis, et de ordre Palatii ex ADÉLARD. Ce prélat ne crut pouvoir mieux faire que de repro duire en partie le travail d'ADÉLARD. ADÉLARD possédait une copie faite de sa main. Dans le titre même de son ouvrage, ADÉLARD cite celui d'Adélard. ADÉLARD cite dans le titre même de son ouvrage celui d'Adélard.",
+      "start_char": 27125,
+      "end_char": 27872,
+      "sentences": [
+        "La seconde roulait sur le gouvernement de tout l'État, et en premier lieu sur les assemblées solennelles ou parlements qui se tenaient deux fois par année.",
+        "Hincmar de Reims, ayant été prié par les seigneurs de Neustrie de leur donner des instruc tions pour la conduite de leur jeune roi Carloman, à qui Louis son frère avait laissé en mourant la France occiden tale, leur envoya un opuscule qui a pour titre: Ad proceres regni pro institutione Carolomanni regis, et de ordine Palatii ex Adalardo (Œuvres de Hincmar, édit.",
+        "de Sirmond, t. II, pp. 201-215).",
+        "il en possédait une copie faite de sa main.",
+        "Dans le titre même de son ouvrage, il cite celui d'Adélard."
+      ],
+      "coherence_score": 0.6364939212799072,
+      "atomic_facts": [
+        "ADÉLARD roulait sur le gouvernement de tout l'État.",
+        "ADÉLARD roulait sur les assemblées solennelles ou parlements qui se tenaient deux fois par année.",
+        "Hincmar de Reims fut prié par les seigneurs de Neustrie de leur donner des instructions pour la conduite de leur jeune roi Carloman.",
+        "ADÉLARD fut prié par les seigneurs de Neustrie de lui donner des instructions pour la conduite de leur jeune roi Carloman.",
+        "Hincmar de Reims envoya un opuscule qui a pour titre: Ad proceres regni pro institutione Carolomanni regis, et de ordre Palatii ex ADÉLARD.",
+        "ADÉLARD envoya un opuscule qui a pour titre: Ad proceres regni pro institutione Carolomanni regis, et de ordre Palatii ex ADÉLARD.",
+        "Ce prélat ne crut pouvoir mieux faire que de repro duire en partie le travail d'ADÉLARD.",
+        "ADÉLARD possédait une copie faite de sa main.",
+        "Dans le titre même de son ouvrage, ADÉLARD cite celui d'Adélard.",
+        "ADÉLARD cite dans le titre même de son ouvrage celui d'Adélard."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD mourut le 24 septembre. ADÉLARD est un personnage véérable du diocèse de Liége selon Fisen dans ses Flores Ecclesia Leodiensis, p.426. ADÉLARD était un homme de grand mérite. ADÉLARD était distingué par sa piété et par ses talents. Dans son monastère, ADÉLARD fit régner l'amour de la discipline religieuse et le goût des études. ADÉLARD eut un démêlé avec Thierri II, évêque de Metz. Ce démêlé causa de grands désagréments à ADÉLARD. ADÉLARD fut retenu en exil pendant quelque temps à Metz. L'évêque de Liège intervint pour réintégrer ADÉLARD d'une manière honorable dans l'administration de son abbaye. ADÉLARD eut un successeur nommé Gontram qui mourut en 1055 après vingt années de prelature.",
+      "start_char": 28295,
+      "end_char": 29170,
+      "sentences": [
+        "52 premier abbé de ce nom qui gouverna le monastère de Saint-Trond, depuis 999 jusqu'en 1033 ou 1034, époque de sa mort, qui eut lieu le 24 septembre.",
+        "Fisen, dans ses Flores Ecclesia Leodiensis, p.426, le compte au nombre des personnages vé nérables du diocèse de Liége.",
+        "En effet, c'était un homme d'uu grand mérite, aussi distingué par sa piété que par ses talents, soucieux des intérêts de son monastère, où il fit régner l'amour de la discipline religieuse et le goût des études.",
+        "Un dé mêlé qu'il eut avec Thierri II, évêque de Metz, lui'causa de grands désagréments.",
+        "Retenu en exil pendant quelque temps à Metz, il fut réintégré d'une manière honorable dans l'administration de son abbaye, par l'intervention de l'évêque de Liège.",
+        "Parmi les élèves qui se formèrent à l'école d'Adélard, on remarque son suc cesseur Gontram, décédé en 1055, après vingt années de prelature."
+      ],
+      "coherence_score": 0.7474702596664429,
+      "atomic_facts": [
+        "ADÉLARD mourut le 24 septembre.",
+        "ADÉLARD est un personnage véérable du diocèse de Liége selon Fisen dans ses Flores Ecclesia Leodiensis, p.426.",
+        "ADÉLARD était un homme de grand mérite.",
+        "ADÉLARD était distingué par sa piété et par ses talents.",
+        "Dans son monastère, ADÉLARD fit régner l'amour de la discipline religieuse et le goût des études.",
+        "ADÉLARD eut un démêlé avec Thierri II, évêque de Metz.",
+        "Ce démêlé causa de grands désagréments à ADÉLARD.",
+        "ADÉLARD fut retenu en exil pendant quelque temps à Metz.",
+        "L'évêque de Liège intervint pour réintégrer ADÉLARD d'une manière honorable dans l'administration de son abbaye.",
+        "ADÉLARD eut un successeur nommé Gontram qui mourut en 1055 après vingt années de prelature."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Gontram fut décédé en 1055, après vingt années de prelature. ADÉLARD II naquit à Louvenjoul, près de Louvain, au XIe siècle. ADÉLARD est issu d'une famille noble. ADÉLARD a été élevé, dès sa plus tendre jeunesse, à Saint-Trond. ADÉLARD a été élevé sous la direction d'Adélard I. ADÉLARD s'est fait un nom par ses dispositions pour la sculpture et la peinture. Le goût pour les embellissements des bâtiments du monastère et des églises qui en dépendaient, paraît avoir été plus grand chez ADÉLARD que son zèle pour le maintien de la discipline. C'est là au moins le reproche que des écrivains contemporains font à la mémoire d'un homme recommandable sous bien des rapports. La tradition fait d'Adélard II un artiste. La tradition s'appuie sur cette phrase assez vague de la chronique du moine Rodolphe (D'Achéry, Spieilegium, t. II, pp. 662 et suiv.)",
+      "start_char": 29030,
+      "end_char": 29978,
+      "sentences": [
+        "Parmi les élèves qui se formèrent à l'école d'Adélard, on remarque son suc cesseur Gontram, décédé en 1055, après vingt années de prelature.",
+        "ADÉLARD II, abbé de Saint-Trond, peintre, sculpteur, naquit à Louvenjoul, près de Louvain, au XIe siècle.",
+        "Issu d'une famille noble, il avait été élevé, dès sa plus tendre jeunesse, à Saint-Trond, sous la direction d'Adélard I, son prédéces seur, et il se fit un nom par ses dispo sitions pour la sculpture et la peinture.",
+        "Son goût pour les embellissements des bâtiments du monastère et des églises qui en dépendaient, paraît a\\oir été plus grand que son zèle pour le maintien de la discipline, c'est là au moins le reproche que des écrivains contemporains font à la mémoire d'un homme recommandable sous bien des rapports.",
+        "La tradition, qui fait d'Adélard II un artiste, s'appuie sur cette phrase assez vague de la chronique du moine Rodolphe (D'Achéry, Spieilegium, t. II, pp. 662 et suiv."
+      ],
+      "coherence_score": 0.7137774229049683,
+      "atomic_facts": [
+        "Gontram fut décédé en 1055, après vingt années de prelature.",
+        "ADÉLARD II naquit à Louvenjoul, près de Louvain, au XIe siècle.",
+        "ADÉLARD est issu d'une famille noble.",
+        "ADÉLARD a été élevé, dès sa plus tendre jeunesse, à Saint-Trond.",
+        "ADÉLARD a été élevé sous la direction d'Adélard I.",
+        "ADÉLARD s'est fait un nom par ses dispositions pour la sculpture et la peinture.",
+        "Le goût pour les embellissements des bâtiments du monastère et des églises qui en dépendaient, paraît avoir été plus grand chez ADÉLARD que son zèle pour le maintien de la discipline.",
+        "C'est là au moins le reproche que des écrivains contemporains font à la mémoire d'un homme recommandable sous bien des rapports.",
+        "La tradition fait d'Adélard II un artiste.",
+        "La tradition s'appuie sur cette phrase assez vague de la chronique du moine Rodolphe (D'Achéry, Spieilegium, t. II, pp. 662 et suiv.)"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD n'était pas ignorant de sculpter et de peindre. P. F. X. de Ram. a écrit sur ADÉLARD. ADÉLARD I est devenu le quatrième abbé commen dataire de Stavelot. ADÉLARD I est décédé en 867. ADÉLARD corporations religieuses s'élèvent avec une puissance et une force inouïes dans les temps de leur humble pauvreté et s'affaissent souvent au mi lieu des richesses. ADÉLARD monastères de Stavelot et de Malmedy parvenus déjà à un haut degré de splendeur sous les maires du palais. ADÉLARD abbés étaient jusque-là nommés par l'élection, selou les règles monastiques, et choisis dans le sein des couvents. Charles Martel ADÉLARD manquait de l'argent nécessaire pour tenir sous les armes ses soudoyers, et jeta les yeux sur les plus riches monastères. ADÉLARD s'adressa au pape pour obtenir la permission de dépouiller les églises. Le pape lui répondit : » Par le sépulcre » il n'en irr mis ainsi, venez avant.",
+      "start_char": 29982,
+      "end_char": 31293,
+      "sentences": [
+        "Neque ignarus de sculpendis pingendisque",
+        "P. F. X. de Ram.",
+        "ADELARD I, quatrième abbé commen dataire de Stavelot, décédé en 867.",
+        "Un fait historique remarquable dans l'existence des corporations religieuses, c'est qu'elles s'élèvent avec une puissance et une force inouïes dans les temps de leur humble pauvreté et s'affaissent souvent au mi lieu des richesses.",
+        "Les monastères de Stavelot et de Malmedy étaient parvenus déjà à un haut degré de splendeur sous les maires du palais.",
+        "Les abbés étaient jusque-là nommés par l'élection, selou les règles monastiques, et choisis dans le sein des couvents.",
+        "Charles Martel, de venu pauvre à force de guerroyer, man quait de l'argent nécessaire pour tenir sous les armes ses soudoyers, et jeta les yeux sur les plus riches monastères.",
+        "Le roman de Garin de Loherans, un des plus vieux de la langue romane (1157), nous dit qu'il s'adressa au pape pour obtenir la permission de dépouiller les églises, et le pape lui répondit : » Par le sépulcre » il n'en irr mis ainsi, venez avant, » Charle Martiaus, beau fils, je vous oc- « troye et le vair et le gris, l'or et Par li gent dont Clergie est saisi, lors pala li frois, les mules et les roncins et les » destries courants et arabis."
+      ],
+      "coherence_score": 0.6653381586074829,
+      "atomic_facts": [
+        "ADÉLARD n'était pas ignorant de sculpter et de peindre.",
+        "P. F. X. de Ram. a écrit sur ADÉLARD.",
+        "ADÉLARD I est devenu le quatrième abbé commen dataire de Stavelot.",
+        "ADÉLARD I est décédé en 867.",
+        "ADÉLARD corporations religieuses s'élèvent avec une puissance et une force inouïes dans les temps de leur humble pauvreté et s'affaissent souvent au mi lieu des richesses.",
+        "ADÉLARD monastères de Stavelot et de Malmedy parvenus déjà à un haut degré de splendeur sous les maires du palais.",
+        "ADÉLARD abbés étaient jusque-là nommés par l'élection, selou les règles monastiques, et choisis dans le sein des couvents.",
+        "Charles Martel ADÉLARD manquait de l'argent nécessaire pour tenir sous les armes ses soudoyers, et jeta les yeux sur les plus riches monastères.",
+        "ADÉLARD s'adressa au pape pour obtenir la permission de dépouiller les églises.",
+        "Le pape lui répondit : » Par le sépulcre » il n'en irr mis ainsi, venez avant."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD imagi nibns. Pertz décrit ADÉLARD. Citron cite ADÉLARD, dans Scriptorum III. ADÉLARD est à Krnnlz, Metropolis et Cltrytrœus Saxonia. ADÉLARD est à Lcntzii Arck. ADÉLARD est à Magd. L'année est 1758. ADÉLARD est à Vilriarii Instilut. ADÉLARD étudie le droit public, pages 1218 et 12-20. Vie d'ADÉLARD, saint Norbert, page 5(i2",
+      "start_char": 30023,
+      "end_char": 41864,
+      "sentences": [
+        "imagi nibns.",
+        "Thiclmar, M. Citron, apud Pcrtz, Scriptorum III.",
+        "— Krnnlz, Metropolis et Cltrytrœus Saxonia.",
+        "Lcntzii Arck.",
+        "Magd.",
+        "Vilriarii Instilut.",
+        "juris publici, pp. 1218 et 12-20.",
+        "Vie de saint Norbert, pp. 5(i2"
+      ],
+      "coherence_score": 0.667757511138916,
+      "atomic_facts": [
+        "ADÉLARD imagi nibns.",
+        "Pertz décrit ADÉLARD.",
+        "Citron cite ADÉLARD, dans Scriptorum III.",
+        "ADÉLARD est à Krnnlz, Metropolis et Cltrytrœus Saxonia.",
+        "ADÉLARD est à Lcntzii Arck.",
+        "ADÉLARD est à Magd.",
+        "L'année est 1758.",
+        "ADÉLARD est à Vilriarii Instilut.",
+        "ADÉLARD étudie le droit public, pages 1218 et 12-20.",
+        "Vie d'ADÉLARD, saint Norbert, page 5(i2"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD mourut le 6 décembre 1082. ADÉLARD a fonctionné abbatialement pendant vingt-sept années. QUAN ADÉLARD auré vaincu les Sarrasins rendez les deniers. NE les devez tenir. Martiaus a dit : Votre merci; ADÉLARD entend bien que c'est assez. ADÉLARD donne les riches abbayes en commende à ses officiers est ce que je comprends. ADÉLARD donna les riches abbayes en commende à ses officiers eu effet. ADÉLARD officiers reçurent les riches abbayes en commende. Les abbés commendataires furent créés et ils exis tèrent.",
+      "start_char": 30036,
+      "end_char": 31628,
+      "sentences": [
+        "Il mourut le 6 décembre 1082, après vingt-sept années de fonctions ab batiales.",
+        "Quant vous » aurés vaincu les Sarrasins rendez les » deniers, ne les devez tenir.",
+        "Martiaus a dit : Votre merci;",
+        "or est » assez, je l'entends bien ainsi.",
+        "» Eu effet, il donna les riches abbayes en commende à ses officiers.",
+        "Les abbés commendataires furent donc créés et ils exis tèrent jusqu'à la révolution du siècle dernier."
+      ],
+      "coherence_score": 0.7101782560348511,
+      "atomic_facts": [
+        "ADÉLARD mourut le 6 décembre 1082.",
+        "ADÉLARD a fonctionné abbatialement pendant vingt-sept années.",
+        "QUAN ADÉLARD auré vaincu les Sarrasins rendez les deniers.",
+        "NE les devez tenir.",
+        "Martiaus a dit : Votre merci;",
+        "ADÉLARD entend bien que c'est assez.",
+        "ADÉLARD donne les riches abbayes en commende à ses officiers est ce que je comprends.",
+        "ADÉLARD donna les riches abbayes en commende à ses officiers eu effet.",
+        "ADÉLARD officiers reçurent les riches abbayes en commende.",
+        "Les abbés commendataires furent créés et ils exis tèrent."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD créa les abbés commendataires qui existèrent jusqu'à la révolution du siècle dernier. Ces abbés étaient nommés, dans beaucoup d'ab bayes, par les empereurs et les rois. ADÉLARD fut nommé empereur ou roi pour nommer ces abbés dans plusieurs abbayes. Dans plusieurs abbayes, ces abbés furent nommés par les empereurs et les rois. Cela eut lieu à Stavelot pendant le IXe siècle. ADÉLARD fut le quatrième de ces abbés commendataires. ADÉLARD résida dans son monastère. Son origine est inconnue. SON nom figure sur les diptyques avec le titre d'abbé-comte. ADÉLARD a souvent été confondu par les historiens avec les deux comtes Adélard, abbés d'Echternach, et avec le comte Adélard d'Austrasie.",
+      "start_char": 31526,
+      "end_char": 32189,
+      "sentences": [
+        "Les abbés commendataires furent donc créés et ils exis tèrent jusqu'à la révolution du siècle dernier.",
+        "Au lieu d'être élus, ces abbés étaient nommés, dans beaucoup d'ab bayes, par les empereurs et les rois, et c'est ce qui eut lieu à Stavelot, pendant le IXe siècle.",
+        "Adélard fut le quatrième de ces abbés commendataires, et, con trairement aux habitudes adoptées par beaucoup de ces dignitaires, il résida dans son monastère.",
+        "Son origine est in connue, bien que son nom figure sur les diptyques avec le titre d'abbé-comte, ce qui l'a fait souvent confondre par les historiens avec les deux comtes Adélard, abbés d'Echternach, et avec le comte Adélard d'Austrasie."
+      ],
+      "coherence_score": 0.7273828387260437,
+      "atomic_facts": [
+        "ADÉLARD créa les abbés commendataires qui existèrent jusqu'à la révolution du siècle dernier.",
+        "Ces abbés étaient nommés, dans beaucoup d'ab bayes, par les empereurs et les rois.",
+        "ADÉLARD fut nommé empereur ou roi pour nommer ces abbés dans plusieurs abbayes.",
+        "Dans plusieurs abbayes, ces abbés furent nommés par les empereurs et les rois.",
+        "Cela eut lieu à Stavelot pendant le IXe siècle.",
+        "ADÉLARD fut le quatrième de ces abbés commendataires.",
+        "ADÉLARD résida dans son monastère.",
+        "Son origine est inconnue.",
+        "SON nom figure sur les diptyques avec le titre d'abbé-comte.",
+        "ADÉLARD a souvent été confondu par les historiens avec les deux comtes Adélard, abbés d'Echternach, et avec le comte Adélard d'Austrasie."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le premier de ces comtes mourut en 856. Le troisième en 881. ADÉLARD est mort selon Mabillon en 864, et selon tous les manuscrits le 9 avril 867. La nature des possessions des monastères y est aussi définie : ce sont des bénéfices. On y voit l'origine des abbés séculiers et coramendataires qui gouvernèrent le pays. La principauté conserva une grande partie de ces possessions jusqu'à sa fin. ADÉLARD fut né au pays de Stavelot. ADÉLARD fut moine et prieur de cette abbaye. ADÉLARD fut élu prince-abbé de Stavelot. ADÉLARD décédé en 1217 ou 1222.",
+      "start_char": 32190,
+      "end_char": 33884,
+      "sentences": [
+        "Cependant, le pre mier de ces comtes mourut en 856, le second en 889 et le troisième en 881.",
+        "univ.",
+        "Lothaire nous donne lui-même les motifs de ces grandes libéralités : « Comme » nous avions jugé convenable de distri- « buer entre nos leudes les bénéfices de « notre royaume, vu la pauvreté de nos » domaines, et que nous avions pris une « partie des biens de Stavelot pour les • donner à nos fidèles, etc. » La nature des possessions des monastères y est aussi définie : ce sont des bénéfices;",
+        "enfin on y voit l'origine des abbés séculiers et coramendataires qui gouvernèrent le pays.",
+        "La principauté conserva une grande partie de ces possessions jusqu'à sa fin.",
+        "ADÉLARD II, Quarante-sixième prince-abbé de Stavelot, décédé en 1217 (1) ou 1222 (2), né au pays de Stavelot, moine et prieur de cette abbaye, fut élu prince"
+      ],
+      "coherence_score": 0.5696333646774292,
+      "atomic_facts": [
+        "Le premier de ces comtes mourut en 856.",
+        "Le troisième en 881.",
+        "ADÉLARD est mort selon Mabillon en 864, et selon tous les manuscrits le 9 avril 867.",
+        "La nature des possessions des monastères y est aussi définie : ce sont des bénéfices.",
+        "On y voit l'origine des abbés séculiers et coramendataires qui gouvernèrent le pays.",
+        "La principauté conserva une grande partie de ces possessions jusqu'à sa fin.",
+        "ADÉLARD fut né au pays de Stavelot.",
+        "ADÉLARD fut moine et prieur de cette abbaye.",
+        "ADÉLARD fut élu prince-abbé de Stavelot.",
+        "ADÉLARD décédé en 1217 ou 1222."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le second en 889",
+      "start_char": 32190,
+      "end_char": 32282,
+      "sentences": [
+        "Cependant, le pre mier de ces comtes mourut en 856, le second en 889 et le troisième en 881."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "Le second en 889"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ADÉLARD est le Quarante-sixième prince-abbé de Stavelot. ADÉLARD donna les diptyques.malmédienne à Laurenlius, Fisen, Mtibillon sous la seule obligation d'admettre les moines de Malmedy parmi les premiers au réfectoire. ADÉLARD mourut à Paris. Les chanoines de Trêves reçurent l'église de Cloten, appartenant à Malmedy, avec ses dîmes, sous la libéralité d'ADÉLARD. Les chanoines de Trêves acceptèrent les moines de Malmedy parmi les premiers au réfectoire. Le pape Honorais réprimanda ADÉLARD en 1219. Le pape Honorais interdit aux largesses pernicieuses d'ADÉLARD. Malmedy et Stavelot entrèrent dans l'union de confraternité conclue, en 1212, entre ces monastères et ceux de Saint-Hubert, Saint-Remi, à Reims, Lobbes, Saint-Jacques et Saint- Laurent, à Liège, Saint-Pantaléon, à Cologne, Ariveiler, Prume, Florenne, Waulsor, Echternach, Orval et Saint- Remi, de Rochefort. ADÉLARD fit entrer Malmedy et Stavelot dans l'union de confraternité conclue, en 1212, entre ces monastères et ceux de Saint-Hubert, Saint-Remi, à Reims, Lobbes, Saint-Jacques et Saint- Laurent, à Liège, Saint-Pantaléon, à Cologne, Ariveiler, Prume, Florenne, Waulsor, Echternach, Orval et Saint- Remi, de Rochefort. ADÉLARD avait écrit un traité qui avait pour but de célébrer les funérailles des abbés décédés dans les maisons confédérées et d'admettre les moines tombés en faute à aller faire pénitence dans une autre abbaye, ainsi que de les faire passer d'une maison dans une autre à titre définitif.",
+      "start_char": 33885,
+      "end_char": 35530,
+      "sentences": [
+        "abbé",
+        ", p. (75. (2) Selon Fisen, Laurenlius, Mtibillon cl les ^diptyques.malmédienne.",
+        "C'est ainsi que fut donnée l'église de Cloten, appartenant à Malmedy, avec ses dîmes, aux chanoines de Trêves, par pure libéralité et sous la seule obligation d'admettre les moines de Malmedy parmi les premiers au réfectoire.",
+        "A la suite des plaintes des religieux, le pape Honorais réprimanda Adélard en 1219 et lui interdit ces pernicieuses largesses.",
+        "Nous trouvons, d'un autre côté, dans la chronique de Saint- Hubert , qu'il fit entrer Malmedy et Stavelot dans l'union de confraternité conclue, en 1212, entre ces monastères et ceux de Saint-Hubert, Saint-Remi, à Reims, Lobbes, Saint-Jacques et Saint- Laurent, à Liège, Saint-Pantaléon, à Cologne, Ariveiler, Prume, Florenne, Waulsor, Echternach, Orval et Saint- Remi, de Rochefort.",
+        "Ce traité, dit la même chronique, avait le double but de faire célébrer, dans les maisons confédérées, les funérailles des abbés décédés et d'admettre les moines tombés en faute à aller faire pénitence dans une autre abbaye et même de les faire passer d'une maison dans une autre à titre définitif."
+      ],
+      "coherence_score": 0.7017839550971985,
+      "atomic_facts": [
+        "ADÉLARD est le Quarante-sixième prince-abbé de Stavelot.",
+        "ADÉLARD donna les diptyques.malmédienne à Laurenlius, Fisen, Mtibillon sous la seule obligation d'admettre les moines de Malmedy parmi les premiers au réfectoire.",
+        "ADÉLARD mourut à Paris.",
+        "Les chanoines de Trêves reçurent l'église de Cloten, appartenant à Malmedy, avec ses dîmes, sous la libéralité d'ADÉLARD.",
+        "Les chanoines de Trêves acceptèrent les moines de Malmedy parmi les premiers au réfectoire.",
+        "Le pape Honorais réprimanda ADÉLARD en 1219.",
+        "Le pape Honorais interdit aux largesses pernicieuses d'ADÉLARD.",
+        "Malmedy et Stavelot entrèrent dans l'union de confraternité conclue, en 1212, entre ces monastères et ceux de Saint-Hubert, Saint-Remi, à Reims, Lobbes, Saint-Jacques et Saint- Laurent, à Liège, Saint-Pantaléon, à Cologne, Ariveiler, Prume, Florenne, Waulsor, Echternach, Orval et Saint- Remi, de Rochefort.",
+        "ADÉLARD fit entrer Malmedy et Stavelot dans l'union de confraternité conclue, en 1212, entre ces monastères et ceux de Saint-Hubert, Saint-Remi, à Reims, Lobbes, Saint-Jacques et Saint- Laurent, à Liège, Saint-Pantaléon, à Cologne, Ariveiler, Prume, Florenne, Waulsor, Echternach, Orval et Saint- Remi, de Rochefort.",
+        "ADÉLARD avait écrit un traité qui avait pour but de célébrer les funérailles des abbés décédés dans les maisons confédérées et d'admettre les moines tombés en faute à aller faire pénitence dans une autre abbaye, ainsi que de les faire passer d'une maison dans une autre à titre définitif."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les deux maisons choisirent unanimes le successeur d'ADÉLARD en dehors de leur sein et appelèrent Frédéric de la Pierre, abbé de Prume à cette dignité. A. de Noue. ADÉLARD OU ADALARD était un moine de l'abbaye de Saint-Pierre à Gand, hagiographe qui vivait au XIe siècle et composa un office en l'honneur de saint Elphége, archevêque de Cantorbéry, son prédécesseur. ADÉLARD fuyait la colère du roi Edwy (956) et cherchait un asile dans la célèbre abbaye de Saint-Pierre, à Gand. ADÉLARD s'y prolongea jusqu'en 957. ADÉLARD fut rappelé par Edgard en 957 qui venait d'enlever les trônes de Northumbrie et de Mercie. Ce fut sans doute à son passage à Gand, dans son voyage à Rome, en 1006, que saint Elphége donna à ce religieux l'idée de son œuvre. Son œuvre est dédiée à ADÉLARD. ADÉLARD mourut entre 1012 et 1018. Cette période de six années est celle où l'on doit placer la production d'ADÉLARD - AÜELBERT.",
+      "start_char": 35531,
+      "end_char": 36560,
+      "sentences": [
+        "Afin d'apaiser des haines mal éteintes, les deux maisons furent unanimes pour choisir le successeur d'Adélard hors de leur sein, et ils appelèrent à cette dignité Frédéric de la Pierre, abbé de Prume.",
+        "A. de Noue.",
+        "ADÉLARD OU ADALARD, moine de l'abbaye de Saint-Pierre, à Gand, hagiographe, qui vivait au XIe siècle, composa, à la demande de saint Elphége, archevêque de Cantorbéry, un office en l'honneur de saint Dunstan, son prédécesseur.",
+        "Ce saint, fuyant la colère du roi Edwy (956), avait cherché un asile dans la célèbre abbaye de Saint-Pierre, à Gand.",
+        "Son séjour s'y prolongea jusqu'en 957, époque à laquelle il fut rappelé par Edgard, qui venait d'enlever à son frère les trônes de Northumbrie et de Mercie.",
+        "Ce fut sans doute à son passage à Gand, dans son voyage à Rome, en 1006, que saint Elphége donna à ce religieux l'idée de son œuvre.",
+        "Elle lui est dédiée;",
+        "et comme l'évêque de Cantorbéry mourut en 1012, c'est dans cette période de six années que l'on doit placer l'époque de55 ADÉLARD - AÜELBERT 56 cette production."
+      ],
+      "coherence_score": 0.6867474317550659,
+      "atomic_facts": [
+        "Les deux maisons choisirent unanimes le successeur d'ADÉLARD en dehors de leur sein et appelèrent Frédéric de la Pierre, abbé de Prume à cette dignité.",
+        "A. de Noue.",
+        "ADÉLARD OU ADALARD était un moine de l'abbaye de Saint-Pierre à Gand, hagiographe qui vivait au XIe siècle et composa un office en l'honneur de saint Elphége, archevêque de Cantorbéry, son prédécesseur.",
+        "ADÉLARD fuyait la colère du roi Edwy (956) et cherchait un asile dans la célèbre abbaye de Saint-Pierre, à Gand.",
+        "ADÉLARD s'y prolongea jusqu'en 957.",
+        "ADÉLARD fut rappelé par Edgard en 957 qui venait d'enlever les trônes de Northumbrie et de Mercie.",
+        "Ce fut sans doute à son passage à Gand, dans son voyage à Rome, en 1006, que saint Elphége donna à ce religieux l'idée de son œuvre.",
+        "Son œuvre est dédiée à ADÉLARD.",
+        "ADÉLARD mourut entre 1012 et 1018.",
+        "Cette période de six années est celle où l'on doit placer la production d'ADÉLARD - AÜELBERT."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'office se compose de douze leçons. Il y a autant de répons à être récités aux matines. Dans cette épître, le moine se déclare humblement au-dessous de sa tâche. Il se compare à l'anesse de Balaam. ADÉLARD annonce qu'il n'a pas pré tendu donner une histoire du saint. Il annonce plutôt un abrégé de la vie du saint. Cependant, il affirme que cet abrégé est aussi complet que possible. ADÉLARD historique travail n'a pas importance. ADÉLARD ajouté peu chose dans prêtre anglais qui raconté vie évêque Dunstan, sous lettre B (Bridferth). Œu vre d'ADÉLARD existe manuscrit dans plusieurs bibliothèques célèbres de l'An gleterre, entre autres, dans fameuse collection Bodléienne, de l'université d'Oxford.",
+      "start_char": 36561,
+      "end_char": 37344,
+      "sentences": [
+        "L'office se compose de douze leçons et d'autant de répons, des tinés à être récités aux matines.",
+        "Il est précédé d'une épître dédicatoire où le moine se déclare humblement au-dessous de sa tâche, se comparant ή, l'anesse de Balaam.",
+        "Il annonce qu'il n'a pas pré tendu donner une histoire du saint, mais un abrégé de sa vie, aussi complet, toutefois, que possible.",
+        "Au point de vue historique, son œuvre n'a point d'im portance.",
+        "A peine le bénédictin a-t-il ajouté quelques traits à ce qu'il a pu trouver dans le prêtre anglais qui a, le premier, raconté la vie de l'évêque Dunstan, sous l'initiale Β (Bridferth).",
+        "L'œu vre d'Adélard existe en manuscrit dans plusieurs bibliothèques célèbres de l'An gleterre, entre autres, dans la fameuse collection Bodléienne, de l'université d'Oxford."
+      ],
+      "coherence_score": 0.6939996480941772,
+      "atomic_facts": [
+        "L'office se compose de douze leçons.",
+        "Il y a autant de répons à être récités aux matines.",
+        "Dans cette épître, le moine se déclare humblement au-dessous de sa tâche.",
+        "Il se compare à l'anesse de Balaam.",
+        "ADÉLARD annonce qu'il n'a pas pré tendu donner une histoire du saint.",
+        "Il annonce plutôt un abrégé de la vie du saint.",
+        "Cependant, il affirme que cet abrégé est aussi complet que possible.",
+        "ADÉLARD historique travail n'a pas importance.",
+        "ADÉLARD ajouté peu chose dans prêtre anglais qui raconté vie évêque Dunstan, sous lettre B (Bridferth).",
+        "Œu vre d'ADÉLARD existe manuscrit dans plusieurs bibliothèques célèbres de l'An gleterre, entre autres, dans fameuse collection Bodléienne, de l'université d'Oxford."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "L'épître dédicatoire est précédente. Adélard arrive devant Arnulphum Durant ce temps ADÉLARD était dans un certain monastère noble, appelé Blandinium Ce même monastère, où B. Bunstan avait été occasionnellement résident, qu'il a abandonné en dérogeant aux lois ADÉLARD a quitté les lois de ce monastère en imitant quelqu'un ADÉLARD est le 2ème de la page 554 du livre n° 1, le 19 Maii. Le livre contient ADÉLARD. Mabillon écrit sur ADÉLARD dans Anal. ADÉLARD est mentionné par Mabillon dans Anal.",
+      "start_char": 36658,
+      "end_char": 37866,
+      "sentences": [
+        "Il est précédé d'une épître dédicatoire où le moine se déclare humblement au-dessous de sa tâche, se comparant ή, l'anesse de Balaam.",
+        "Arnulphum.",
+        "Sic tempore",
+        "eodem nobile quoddam cœnobinm, nomine Blandinium... quo B. Bunstanus aliquamdiù moratus, exempta llicis imitando reliquit.",
+        ", 19 Maii, p. 554, n° 2.",
+        "— Mabillon, Anal."
+      ],
+      "coherence_score": 0.5583470463752747,
+      "atomic_facts": [
+        "L'épître dédicatoire est précédente.",
+        "Adélard arrive devant Arnulphum",
+        "Durant ce temps",
+        "ADÉLARD était dans un certain monastère noble, appelé Blandinium",
+        "Ce même monastère, où B. Bunstan avait été occasionnellement résident, qu'il a abandonné en dérogeant aux lois",
+        "ADÉLARD a quitté les lois de ce monastère en imitant quelqu'un",
+        "ADÉLARD est le 2ème de la page 554 du livre n° 1, le 19 Maii.",
+        "Le livre contient ADÉLARD.",
+        "Mabillon écrit sur ADÉLARD dans Anal.",
+        "ADÉLARD est mentionné par Mabillon dans Anal."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Recueil intitulé Anglia sacra en a reproduit épître dédicatoire ADÉLARD. Le roi transmet la grasse herbe (stirpus) à Adélard Adélard est un grand homme qui arrive Dans le livre I. SO, ADÉLARD est n° 1. ADÉLARD est Cas. ADÉLARD est Oudini, Comment, de Script, eccles. ADÉLARD est publié à Lipsiæ en 1722, pages 522 et 525. ADÉLARD était ADELBERT ou ALBERT, arche vêque de Magdebourg, décédé en 981, qui était comte de Mosellane de Remich (ancien duché de Luxembourg). ADÉLARD is the son of the count MOSELLAN of Remiche, monk of Saint-Maximin de Trèves. ADÉLARD became the first archbishop of Magdebourg, prince of the holy Roman empire and primate of Germany. OTTON THE GREAT, emperor of Allemagne, wanting to convert the peoples of the ancient Sarmatie to the Christian faith, asked the archbishop of Mayence, his natural son and an experienced missionary.",
+      "start_char": 37345,
+      "end_char": 38548,
+      "sentences": [
+        "Le recueil intitulé Anglia sacra en a reproduit l'épître dédicatoire ;",
+        "tramili regia stirpus virum",
+        "magnum videlicet adiens",
+        ", I. SO, n° 1.",
+        "Cas.",
+        "Oudini, Comment, de Script, eccles.",
+        "Lipsiæ, 1722, pp. 522 et 525.",
+        "ADELBERT ou ALBERT, arche vêque de Magdebourg, décédé en 981, était comte de Mosellane de Remich (ancien duché de Luxembourg).",
+        "Le ma nuscrit Viri illustres, cité dans la Bio graphie luxembourgeoise de Neyen, porte : » Adelbert, fils du comte Mo- « sellan de Remiche, de moine de Saint- » Maximin de Trèves , devint premier » archevêque de Magdebourg, prince du « saint-empire et primat de Germanie.",
+        "» Otton le Grand, empereur d'Allema gne , désirant convertir à la foi chré tienne les peuples de l'ancienne Sarmatie, demanda à l'archevêque de Mayence, son fils nature], un missionnaire éprouvé."
+      ],
+      "coherence_score": 0.598851203918457,
+      "atomic_facts": [
+        "Recueil intitulé Anglia sacra en a reproduit épître dédicatoire ADÉLARD.",
+        "Le roi transmet la grasse herbe (stirpus) à Adélard",
+        "Adélard est un grand homme qui arrive",
+        "Dans le livre I. SO, ADÉLARD est n° 1.",
+        "ADÉLARD est Cas.",
+        "ADÉLARD est Oudini, Comment, de Script, eccles.",
+        "ADÉLARD est publié à Lipsiæ en 1722, pages 522 et 525.",
+        "ADÉLARD était ADELBERT ou ALBERT, arche vêque de Magdebourg, décédé en 981, qui était comte de Mosellane de Remich (ancien duché de Luxembourg).",
+        "ADÉLARD is the son of the count MOSELLAN of Remiche, monk of Saint-Maximin de Trèves. ADÉLARD became the first archbishop of Magdebourg, prince of the holy Roman empire and primate of Germany.",
+        "OTTON THE GREAT, emperor of Allemagne, wanting to convert the peoples of the ancient Sarmatie to the Christian faith, asked the archbishop of Mayence, his natural son and an experienced missionary."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Adélard est exilé pour justice, et dans une note, le passage suivant de l'office suffit amplement pour en donner une idée: Dunstanus autem exilio pro justitiâ adscripitus, mare ADÉLARD zèle fléchit devant caractère ces peuples et il difficilement échappa leur fureur. ADÉLARD revient Mayence et Empereur nomme lui abbé Weissembourg. Grand Otton idée favorite érection archevêché Magdebourg mais il plusieurs années lutte après vainquer résistances évèque Halberstadt il enfin parvient but appelle Adelbert ce siége 968. L'année suivante Otton obtient du pape Jean XIII concile Ravenne érection archevêché et en 970 Adelbert confirmé premier archevêque Magdebourg. ADÉLARD reçut des légats du pape le pallium et l'investiture. ADÉLARD fut investi de la primauté dans l'ordre ecclésiastique sur toutes les églises de la Germanie. ADÉLARD fut nommé métropolitain de toute la nation des Esclavons entre l'Elbe et la Saale. Cette haute dignité fut confirmée plus tard par le pape Be noît YI. Nous n'entrerons pas ici dans la savante discussion soulevée entre les Bollandistes et les prémontrés, au sujet de la signification de la primauté des archevê ques de Magdebourg sur l'Allemagne;",
+      "start_char": 37416,
+      "end_char": 39928,
+      "sentences": [
+        "et, dans une note, le passage suivant de l'office, qui suffit amplement pour en donner une idée: Dunstanus autem exilio pro justitiâ adscripitus, mare",
+        "Mais son zèle dut flé chir devant l'indomptable caractère de ces peuples, et il n'échappa que dif ficilement à leur fureur.",
+        "Il revint à Mayence et fut nommé par l'Empereur abbé de Weissembourg.",
+        "L'idée favorite du grand Otton était l'érection d'un archevêché à Magdebourg, mais ce n'est qu'après plusieurs années de lutte, et après avoir vaincu les résistances de l'é vèque d'Halberstadt, qu'il parvint enfin à son but et appela Adelbert à ce siége en 968.",
+        "L'année suivante, Otton obtint du pape Jean XIII, au concile de Ravenne, l'érection de l'archevêché, et, en 970, Adelbert fut confirmé comme premier ar chevêque de Magdebourg.",
+        "Il reçut des légats du pape le pallium et l'investiture, et, en outre, dit le chroniqueur saxon, il fut investi de la primauté dans l'ordre ecclésiastique sur toutes les églises de la Germanie et nommé métropolitain de toute la nation des Esclavons entre l'Elbe et la Saale.",
+        "Cette haute dignité fut confirmée plus tard par le pape Be noît YI.",
+        "Nous n'entrerons pas ici dans la savante discussion soulevée entre les Bollandistes et les prémontrés, au sujet de la signification de la primauté des archevê ques de Magdebourg sur l'Allemagne;"
+      ],
+      "coherence_score": 0.7116613388061523,
+      "atomic_facts": [
+        "Adélard est exilé pour justice, et dans une note, le passage suivant de l'office suffit amplement pour en donner une idée: Dunstanus autem exilio pro justitiâ adscripitus, mare",
+        "ADÉLARD zèle fléchit devant caractère ces peuples et il difficilement échappa leur fureur.",
+        "ADÉLARD revient Mayence et Empereur nomme lui abbé Weissembourg.",
+        "Grand Otton idée favorite érection archevêché Magdebourg mais il plusieurs années lutte après vainquer résistances évèque Halberstadt il enfin parvient but appelle Adelbert ce siége 968.",
+        "L'année suivante Otton obtient du pape Jean XIII concile Ravenne érection archevêché et en 970 Adelbert confirmé premier archevêque Magdebourg.",
+        "ADÉLARD reçut des légats du pape le pallium et l'investiture.",
+        "ADÉLARD fut investi de la primauté dans l'ordre ecclésiastique sur toutes les églises de la Germanie.",
+        "ADÉLARD fut nommé métropolitain de toute la nation des Esclavons entre l'Elbe et la Saale.",
+        "Cette haute dignité fut confirmée plus tard par le pape Be noît YI.",
+        "Nous n'entrerons pas ici dans la savante discussion soulevée entre les Bollandistes et les prémontrés, au sujet de la signification de la primauté des archevê ques de Magdebourg sur l'Allemagne;"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "This prelate drew ADÉLARD from the monastery of Saint-Maximin de Trèves, whom chronicles name a person of great name and great merit; ADÉLARD was installed with extraordinary pomp, in the presence of the legates of the holy see, princes of Saxony, great men of the kingdom, and a multitude of bishops. ADÉLARD consecrated his suffragans, the bishops of Mersebourg, Zeits, and Meissen, whom Otton had also recently created dioceses. Otton received obedience from the bishops of Brandenburg and Havelberg according to Thietmar, and ADÉLARD also consecrated the new bishop of Posen. Otton lavished his generosity fully on his dear creation, ADÉLARD. In 973, with Empress Adélaïde and their son, Otton came to spend Easter festivities at Magdebourg with ADÉLARD, the archbishop. The same year, the Emperor died, and his son, faithful to his wishes, brought back his body to Magdebourg, where ADÉLARD buried him in the cathedral. Saint-Norbert fonda le grand hôpital de Magdebourg qui porte encore le nom de Saint-Adelbert. ADÉLARD est atteint, dans une tournée pastorale, près de Mersebourg. ADÉLARD est atteint d'une attaque près de Mersebourg. ADÉLARD est atteint d'apoplexie. ADÉLARD souhaite vainement continuer sa route.",
+      "start_char": 38549,
+      "end_char": 41123,
+      "sentences": [
+        "Ce prélat tira du monastère de Saint- Maximin de Trêves, Adelbert, que les chroniqueurs nomment un personnage de grand nom et de grand mérite;",
+        "L'installation d'Adelbert se fit avec une pompe extraordinaire, en présence des légats du saint siége, des princes de la Saxe, des grands du royaume et d'une multitude d'évêques.",
+        "11 consacra ses suffragante, les évêques de Mersebourg, de Zeits et de Meissen, dont Otton venait aussi de créer les diocèses, reçut à obéissance les évêques de Bran debourg et de Havelberget, selon Thietmar, sacra encore le nouvel évêque de Posen.",
+        "Otton versa à pleines mains ses libéralités sur sa belle création et vint, en 973, avec l'impératrice Adélaïde et son fils, passer les fêtes de Pâques à Magdebourg auprès de son cher arche vêque.",
+        "La même année, l'Empereur mou rut, et son fils, fidèle à ses volontés, 57 ADELBERT — ADELBOLD 58 ramena son corps àMagdebourg,oùAdelbert l'inhuma dans la cathédrale.",
+        "Nous trouvons enfin, dans une charte dell30, donnée par saint Norbert, que ce prélat fonda le grand hôpital de Magdebourg qui porte encore le nom de Saint-Adelbert.",
+        "Atteint, dans une tournée pastorale, près de Mersebourg, d.'une",
+        "attaque d'apoplexie, il voulut vainement continuer sa route, mais expira deux jours après, le 20 juin 981."
+      ],
+      "coherence_score": 0.6950777769088745,
+      "atomic_facts": [
+        "This prelate drew ADÉLARD from the monastery of Saint-Maximin de Trèves, whom chronicles name a person of great name and great merit;",
+        "ADÉLARD was installed with extraordinary pomp, in the presence of the legates of the holy see, princes of Saxony, great men of the kingdom, and a multitude of bishops.",
+        "ADÉLARD consecrated his suffragans, the bishops of Mersebourg, Zeits, and Meissen, whom Otton had also recently created dioceses. Otton received obedience from the bishops of Brandenburg and Havelberg according to Thietmar, and ADÉLARD also consecrated the new bishop of Posen.",
+        "Otton lavished his generosity fully on his dear creation, ADÉLARD. In 973, with Empress Adélaïde and their son, Otton came to spend Easter festivities at Magdebourg with ADÉLARD, the archbishop.",
+        "The same year, the Emperor died, and his son, faithful to his wishes, brought back his body to Magdebourg, where ADÉLARD buried him in the cathedral.",
+        "Saint-Norbert fonda le grand hôpital de Magdebourg qui porte encore le nom de Saint-Adelbert.",
+        "ADÉLARD est atteint, dans une tournée pastorale, près de Mersebourg.",
+        "ADÉLARD est atteint d'une attaque près de Mersebourg.",
+        "ADÉLARD est atteint d'apoplexie.",
+        "ADÉLARD souhaite vainement continuer sa route."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "He consecrated ADÉLARD as bishop and sent him to preach the Gospel to the Eusses. ADÉLARD recognized the Emperor extremely; he demonstrated this by writing an eulogy for this prince upon his death in 1024. Only a part of ADÉLARD's writing is known. The rest of ADÉLARD's writing did not reach us. ADÉLARD was praised by ADELBOLD. ADÉLARD possédait des connaissances et un style remarquables pour l'époque où il vivait. ADÉLARD était général de l'abbaye de Saint-Denis à Paris. Les ouvrages d'ADÉLARD donnent en effet la preuve du talent qu'il possédait. ADÉLARD avait un talent remarquable. ADÉLARD eut successivement occasion de s'occuper de l'écriture de la Vie de sainte Walburge.",
+      "start_char": 38692,
+      "end_char": 45301,
+      "sentences": [
+        "il le con sacra évêque et l'envoya prêcher l'Évan gile aux Eusses.",
+        "Sa reconnaissance envers l'Empereur était extrême : il en donna la preuve en écrivant l'éloge de ce prince, lors de son décès survenu en 1024.",
+        "On ne connaît qu'une partie de cet écrit;",
+        "le reste ne nous est point parvenu.",
+        "On loue, eu59 ADELBOLD",
+        "ADÈLE 60 général, ses connaissances et son style, remarquables pour l'époque où il vivait.",
+        "Ses ouvrages donnent, en effet, la preuve du talent qu'il possédait.",
+        "Voici l'indication de quelques-uns des autres écrits dont il eut successivement occasion de s'occuper : 1° La Vie de sainte Walburge;"
+      ],
+      "coherence_score": 0.6186437606811523,
+      "atomic_facts": [
+        "He consecrated ADÉLARD as bishop and sent him to preach the Gospel to the Eusses.",
+        "ADÉLARD recognized the Emperor extremely; he demonstrated this by writing an eulogy for this prince upon his death in 1024.",
+        "Only a part of ADÉLARD's writing is known.",
+        "The rest of ADÉLARD's writing did not reach us.",
+        "ADÉLARD was praised by ADELBOLD.",
+        "ADÉLARD possédait des connaissances et un style remarquables pour l'époque où il vivait.",
+        "ADÉLARD était général de l'abbaye de Saint-Denis à Paris.",
+        "Les ouvrages d'ADÉLARD donnent en effet la preuve du talent qu'il possédait.",
+        "ADÉLARD avait un talent remarquable.",
+        "ADÉLARD eut successivement occasion de s'occuper de l'écriture de la Vie de sainte Walburge."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "elle se résume toute dans ce que l'on en tendait alors par Germanie. ADÉLARD est trouvé enfin dans une charte dell30, donnée par saint Norbert. Deux jours après, ADÉLARD expire le 20 juin 981. ADÉLARD meurt deux jours après. Le corps d'ADÉLARD est transporté à Magdebourg. ADÉLARD est inhumé au milieu de la cathédrale. La cathédrale possède l'épitaphe suivante : Prœsul ADÉLARD est réputé pour toute sa vertu, ne reste que ses membres ADÉLARD est fermé dans les lieux sacrés Des plaisirs éclatants agissent sur ADÉLARD, Le clergé pleure, mais le peuple n'a pas de chagrin. Ceux-ci ne sont pas ceux qui lui ont causé la douleur. Tout le monde pleure à tous les âges.",
+      "start_char": 39929,
+      "end_char": 41409,
+      "sentences": [
+        "elle se résume toute dans ce que l'on en tendait alors par Germanie.",
+        "Nous trouvons enfin, dans une charte dell30, donnée par saint Norbert, que ce prélat fonda le grand hôpital de Magdebourg qui porte encore le nom de Saint-Adelbert.",
+        "attaque d'apoplexie, il voulut vainement continuer sa route, mais expira deux jours après, le 20 juin 981.",
+        "Son corps fut transporté à Magdebourg et inhumé au milieu de la cathédrale avec l'épitaphe suivante : Prœsul",
+        "Adclbertus, omni virtute referlus, Membra solo",
+        "clausus lœtos",
+        "agit œlhere plausus, Clerus eut» plangil, neenon populum dolor angil Ipsins hoc pielas mentit, fleat omnis ut œtas."
+      ],
+      "coherence_score": 0.5855658054351807,
+      "atomic_facts": [
+        "elle se résume toute dans ce que l'on en tendait alors par Germanie.",
+        "ADÉLARD est trouvé enfin dans une charte dell30, donnée par saint Norbert.",
+        "Deux jours après, ADÉLARD expire le 20 juin 981.",
+        "ADÉLARD meurt deux jours après.",
+        "Le corps d'ADÉLARD est transporté à Magdebourg.",
+        "ADÉLARD est inhumé au milieu de la cathédrale.",
+        "La cathédrale possède l'épitaphe suivante : Prœsul",
+        "ADÉLARD est réputé pour toute sa vertu, ne reste que ses membres",
+        "ADÉLARD est fermé dans les lieux sacrés",
+        "Des plaisirs éclatants agissent sur ADÉLARD, Le clergé pleure, mais le peuple n'a pas de chagrin. Ceux-ci ne sont pas ceux qui lui ont causé la douleur. Tout le monde pleure à tous les âges."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD a administré son archidiocèse pendant presque treize ans avec autant d'éclat que d'énergie, et il porte dans plusieurs histoires le nom de saint. ADÉLARD est décrit dans la Vie d'Adelbert. ADÉLARD est écrit par Million. Le Chronographe saxon, à l'œuvre de Leibnitz, pages 181-102, traite d'ADÉLARD. ADÉLARD est écrit par Thiclmar. ADÉLARD est cité par Citron, dans Scriptorum III. ADÉLARD est sur la page 574. ADÉLARD apparaît dans les Sanctorum des Acla, le 6 juin, pages 57 à 49. Les Sanctorum des Acla mentionnent ADÉLARD le 6 juin, sur les pages 57 à 49. ADÉLARD est mentionné dans le manuscrit de Ludcvin Itel Mss.omnis, volume XII, page 471, et volume V, pages bï, 1Ü9 et 191.",
+      "start_char": 41410,
+      "end_char": 41984,
+      "sentences": [
+        "II avait administré, pendant près de treize ans son archidiocèse, avec autant d'éclat que d'énergie, et il porte, dans plusieurs histoires, le nom de saint.",
+        "M;il)illon, Vita Adelberli.",
+        "Chronographus saxo apud l.eibnitz, pp. 181-102.",
+        "Vie de saint Norbert, pp. 5(i2",
+        "Acla Sanctorum, VI Junii, pp. 57 ù 49.",
+        "- Ludcvin Itel Mss.omnis œvi, t. XII, p. 471, et t. V, pp. bï, 1Ü9 et 191."
+      ],
+      "coherence_score": 0.5824114084243774,
+      "atomic_facts": [
+        "ADÉLARD a administré son archidiocèse pendant presque treize ans avec autant d'éclat que d'énergie, et il porte dans plusieurs histoires le nom de saint.",
+        "ADÉLARD est décrit dans la Vie d'Adelbert.",
+        "ADÉLARD est écrit par Million.",
+        "Le Chronographe saxon, à l'œuvre de Leibnitz, pages 181-102, traite d'ADÉLARD.",
+        "ADÉLARD est écrit par Thiclmar.",
+        "ADÉLARD est cité par Citron, dans Scriptorum III.",
+        "ADÉLARD est sur la page 574.",
+        "ADÉLARD apparaît dans les Sanctorum des Acla, le 6 juin, pages 57 à 49.",
+        "Les Sanctorum des Acla mentionnent ADÉLARD le 6 juin, sur les pages 57 à 49.",
+        "ADÉLARD est mentionné dans le manuscrit de Ludcvin Itel Mss.omnis, volume XII, page 471, et volume V, pages bï, 1Ü9 et 191."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Le manuscrit de Ludcvin Itel Mss.omnis contient ADÉLARD sur la page 471 du volume XII et les pages bï, 1Ü9 et 191 du volume V. ADÉLARD était évêque d'Utrecht, mathématicien et musicien. Il est né vers 960 et est mort en 1027. ADÉLARD a été évêque d'Utrecht, est un mathématicien et un musicien. Il est né vers 960 et est décédé en 1027. ADÉLARD appartenait à une famille noble originaire de la Frise. Il semble être né dans la province de Liège. La famille noble d'origine friseoise a vu naître ADÉLARD, qui semble être né dans la province de Liège. ADÉLARD était encore jeune quand il commença ses études à Lobbes, près de Thuin, dans le Hainaut, où existait une institution de bénédictins. ADÉLARD eut le bonheur de se voir diriger par les soins du savant Hériger, l'un des premiers restaurateurs des sciences et des lettres à une époque où les lumières avaient encore tant de peine à se répandre. ADÉLARD était favorablement accueilli par Notger, évêque de Liege, grâce aux recommandations de son maître. ADÉLGER fut également l'un de ses appuis et de ses précepteurs. Soutenu par ces hommes distingués, ADÉLARD devint plus tard l'un des élèves privilégiés du savant Gcrbert. Gcrbert était alors professeur à Reims et ne tarda pas à devenir pape sous le nom de Sylvestre II. La reconnaissance porta ADÉLBOLD à dédier à cet ecclésiastique, aussi distingué par ses vertus que par ses profondes connaissances, son ouvrage sur la sphère. Nous aurons bientôt occasion de parler de ce dernier. ADÉLARD est soigné par des savants qui commencent à développer les sciences positives en Europe.",
+      "start_char": 41910,
+      "end_char": 43211,
+      "sentences": [
+        "- Ludcvin Itel Mss.omnis œvi, t. XII, p. 471, et t. V, pp. bï, 1Ü9 et 191.",
+        "ADELBOLD ou ATHELBOLD, évêque d'Utrecht, mathématicien et musicien, né vers 960, mort en 1027.",
+        "Il appartenait à une famille noble originaire de la Frise, et il naquit, paraît-il, daDS la province de Liège.",
+        "Il était jeune encore quand il commença ses études à Lobbes, près de Thuin, dans le Hainaut, où existait une institution de bénédictins, et eut le bonheur de se voir diriger par les soins du savant Hériger, l'un des premiers restaurateurs des sciences et des lettres à une époque où les lumières avaient encore tant de peine à se répandre.",
+        "Bientôt, par les recommandations de son maître, Adelbold se vit favorablement accueilli par Notger, évêque de Liege, qui fut également l'un de ses appuis et de ses précepteurs.",
+        "Soutenu par ces hommes distingués, il devint plus tard l'un des élèves privilégiés du savant Gcrbert, alors professeur à Reims et qui ne tarda pas à devenir pape sous le nom de Sylvestre II.",
+        "La reconnaissance portaAdelbold à dédier à cet ecclésiastique, aussi distingué par ses vertus que par ses profondes connaissances, son ouvrage sur la sphère, dont nous aurons bientôt occasion de parler.",
+        "C'est surtout par les soins de ces savants que les sciences positives commencèrent à se développer en Europe."
+      ],
+      "coherence_score": 0.6863414645195007,
+      "atomic_facts": [
+        "Le manuscrit de Ludcvin Itel Mss.omnis contient ADÉLARD sur la page 471 du volume XII et les pages bï, 1Ü9 et 191 du volume V.",
+        "ADÉLARD était évêque d'Utrecht, mathématicien et musicien. Il est né vers 960 et est mort en 1027.",
+        "ADÉLARD a été évêque d'Utrecht, est un mathématicien et un musicien. Il est né vers 960 et est décédé en 1027.",
+        "ADÉLARD appartenait à une famille noble originaire de la Frise. Il semble être né dans la province de Liège.",
+        "La famille noble d'origine friseoise a vu naître ADÉLARD, qui semble être né dans la province de Liège.",
+        "ADÉLARD était encore jeune quand il commença ses études à Lobbes, près de Thuin, dans le Hainaut, où existait une institution de bénédictins. ADÉLARD eut le bonheur de se voir diriger par les soins du savant Hériger, l'un des premiers restaurateurs des sciences et des lettres à une époque où les lumières avaient encore tant de peine à se répandre.",
+        "ADÉLARD était favorablement accueilli par Notger, évêque de Liege, grâce aux recommandations de son maître. ADÉLGER fut également l'un de ses appuis et de ses précepteurs.",
+        "Soutenu par ces hommes distingués, ADÉLARD devint plus tard l'un des élèves privilégiés du savant Gcrbert. Gcrbert était alors professeur à Reims et ne tarda pas à devenir pape sous le nom de Sylvestre II.",
+        "La reconnaissance porta ADÉLBOLD à dédier à cet ecclésiastique, aussi distingué par ses vertus que par ses profondes connaissances, son ouvrage sur la sphère. Nous aurons bientôt occasion de parler de ce dernier.",
+        "ADÉLARD est soigné par des savants qui commencent à développer les sciences positives en Europe."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "Les sciences positives commencent à se développer en Europe grâce aux soins de ADÉLARD et d'autres. Gerbert, Adelbold, Hériger sont cités aujour-d'hui avec les plus grands éloges comme ceux des précurseurs de la renaissance des sciences et des lettres chez nos aïeux. ADÉLARD est cité aujour-d'hui avec les plus grands éloges comme un précurseur de la renaissance des sciences et des lettres chez nos aïeux. Au fin du xe siècle, ADÉLARD s'est déjà placé au nombre des hommes les plus distingués de son époque. ADÉLARD est déjà un homme très distingué à la fin du xe siècle. En 1003, le prélat distingué à qui ADÉLARD avait dédié son principal écrit a perdu sa position. Le prélat distingué a perdu sa position en 1003, à qui ADÉLARD avait dédié son principal écrit. ADÉLARD adressa alors lui-même a l'empereur d'Allemagne Henri II, dont il fut nomme chancelier en 1008. ADÉLARD succeda a Elfride et fut nomme dix-neuvième evêque d'Utrecht. Cette position élevée développa chez ADÉLARD des idées ambitieuses et le porta, malgré son caractere ecclésiastique, a revêtir la cuirasse du guerrier et a prendre les armes contre le comte Dideric ou Thierri afin d'obtenir un agrandissement de territoire.",
+      "start_char": 43102,
+      "end_char": 44099,
+      "sentences": [
+        "C'est surtout par les soins de ces savants que les sciences positives commencèrent à se développer en Europe.",
+        "Les noms de Gerbert, d'Adelbold, d'Hériger sont cités encore aujour- d'hui avec les plus grands éloges, comme ceux des précurseurs de la renaissance des sciences et des lettres chez nos aïeux.",
+        "A la fin du xe siècle, Adelbold, par son savoir, s'était déjà placé au nombre des hommes les plus distingués de son époque.",
+        "Au commencement du siècle suivant, en 1003, il perdit le prélat distingué à qui il avait dédié son principal écrit.",
+        "Il crut devoir s'adresser alors à l'empereur d'Allemagne Henri II, dont il fut nommé chancelier en 1008.",
+        "A peu de temps de là (en 1010), il succéda à Elfride et fut nommé dix-neuvième évêque d'Utrecht.",
+        "Cette position élevée développa chez lui des idées ambitieuses et le porta, malgré son caractère ecclésiastique, à revêtir la cuirasse du guerrier et à prendre les armes contre le comte Dideric ou Thierri afin d'obtenir un agrandissement de territoire."
+      ],
+      "coherence_score": 0.7139485478401184,
+      "atomic_facts": [
+        "Les sciences positives commencent à se développer en Europe grâce aux soins de ADÉLARD et d'autres.",
+        "Gerbert, Adelbold, Hériger sont cités aujour-d'hui avec les plus grands éloges comme ceux des précurseurs de la renaissance des sciences et des lettres chez nos aïeux.",
+        "ADÉLARD est cité aujour-d'hui avec les plus grands éloges comme un précurseur de la renaissance des sciences et des lettres chez nos aïeux.",
+        "Au fin du xe siècle, ADÉLARD s'est déjà placé au nombre des hommes les plus distingués de son époque.",
+        "ADÉLARD est déjà un homme très distingué à la fin du xe siècle.",
+        "En 1003, le prélat distingué à qui ADÉLARD avait dédié son principal écrit a perdu sa position.",
+        "Le prélat distingué a perdu sa position en 1003, à qui ADÉLARD avait dédié son principal écrit.",
+        "ADÉLARD adressa alors lui-même a l'empereur d'Allemagne Henri II, dont il fut nomme chancelier en 1008.",
+        "ADÉLARD succeda a Elfride et fut nomme dix-neuvième evêque d'Utrecht.",
+        "Cette position élevée développa chez ADÉLARD des idées ambitieuses et le porta, malgré son caractere ecclésiastique, a revêtir la cuirasse du guerrier et a prendre les armes contre le comte Dideric ou Thierri afin d'obtenir un agrandissement de territoire."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD engagea plusieurs princes souverains a s'associer a ses entreprises belliqueuses ADÉLARD fut forcé de faire la paix, malgré son énergie et sa valeur. ADÉLARD tourna son activité vers des occupations paisibles et plus conformes à son état. ADÉLARD fonda, dans son diocèse, plusieurs églises. ADÉLARD montra un grand zèle pour tout ce qui pouvait honorer la religion. ADÉLARD ne perdait pas de vue la science. ADÉLARD fit édifier une cathédrale magnifique. ADÉLARD en fit la dédicace avec solennité. ADÉLARD resta encore une partie de cette cathédrale. ADÉLARD fut présent lors de la dédicace avec l'empereur d'Allemagne, son protecteur.",
+      "start_char": 44100,
+      "end_char": 44761,
+      "sentences": [
+        "Il engagea plusieurs princes souverains à s'associer à ses entreprises belliqueuses;",
+        "mais, malgré son énergie et sa valeur, il fut forcé de faire la paix.",
+        "Il tourna alors son activité vers des occupations paisibles et plus conformes à son état.",
+        "11 fonda, dans son diocèse, plusieurs églises et montra un grand zèle pour tout ce qui pouvait honorer la religion, ainsi que la science qu'il n'avait jamais perdue de vue.",
+        "Il fit édifier, notamment, une cathédrale magnifique, dont il reste encore une partie, et il en fit la dédicace avec solennité, en présence de l'empereur d'Allemagne, son protecteur, et de douze évêques qu'il avait con- •ûés à cette solennité."
+      ],
+      "coherence_score": 0.7117918133735657,
+      "atomic_facts": [
+        "ADÉLARD engagea plusieurs princes souverains a s'associer a ses entreprises belliqueuses",
+        "ADÉLARD fut forcé de faire la paix, malgré son énergie et sa valeur.",
+        "ADÉLARD tourna son activité vers des occupations paisibles et plus conformes à son état.",
+        "ADÉLARD fonda, dans son diocèse, plusieurs églises.",
+        "ADÉLARD montra un grand zèle pour tout ce qui pouvait honorer la religion.",
+        "ADÉLARD ne perdait pas de vue la science.",
+        "ADÉLARD fit édifier une cathédrale magnifique.",
+        "ADÉLARD en fit la dédicace avec solennité.",
+        "ADÉLARD resta encore une partie de cette cathédrale.",
+        "ADÉLARD fut présent lors de la dédicace avec l'empereur d'Allemagne, son protecteur."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD fut présent lors de la dédicace avec douze évêques qu'il avait con- •ûés à cette solennité. ADÉLARD élogise la sainte Vierge. ADÉLARD cite trois fois. ADÉLARD cite une citation nocturne. ADÉLARD cite quatre fois. ADÉLARD écrivit des louanges de la Croix (poésie et prose). Il semble que ADÉLARD ait écrit un traité sur la musique : on n'en a conservé que le titre. Nous rappellerons spécialement l'ouvrage qu'ADÉLARD composa sur le volume de la sphère. ADÉLARD dédia à ADÉLARD's protector, the pape Sylvestre II le ratione inveniendi crassitudinem sphæræ ADÉLARD is found in the troisième volume de Martène et Durand, Thesaurus anecdotorum",
+      "start_char": 44518,
+      "end_char": 45868,
+      "sentences": [
+        "Il fit édifier, notamment, une cathédrale magnifique, dont il reste encore une partie, et il en fit la dédicace avec solennité, en présence de l'empereur d'Allemagne, son protecteur, et de douze évêques qu'il avait con- •ûés à cette solennité.",
+        "L'éloge de la, sainte Vierge;",
+        "3o",
+        "Un citant nocturne ;",
+        "4°",
+        "Les louanges de la Croix (poésie et prose) ;",
+        "Il paraît qu'Adelbold avait écrit éga lement un traité sur la musique : on n'en a conservé que le titre.",
+        "Nous rappellerons plus spécialement l'ouvrage qu'il composa sur le volume de la sphère,",
+        "De ratione inveniendi crassitudinem sphæræ, et qu'il dédia à son pro tecteur, le pape Sylvestre II",
+        ". On le trouve dans le troisième volume de Martène et Durand, Thesaurus anecdotorum, à la suite de l'ouvrage plus étendu de Gerbert sur la géométrie."
+      ],
+      "coherence_score": 0.5538591146469116,
+      "atomic_facts": [
+        "ADÉLARD fut présent lors de la dédicace avec douze évêques qu'il avait con- •ûés à cette solennité.",
+        "ADÉLARD élogise la sainte Vierge.",
+        "ADÉLARD cite trois fois.",
+        "ADÉLARD cite une citation nocturne.",
+        "ADÉLARD cite quatre fois.",
+        "ADÉLARD écrivit des louanges de la Croix (poésie et prose).",
+        "Il semble que ADÉLARD ait écrit un traité sur la musique : on n'en a conservé que le titre.",
+        "Nous rappellerons spécialement l'ouvrage qu'ADÉLARD composa sur le volume de la sphère.",
+        "ADÉLARD dédia à ADÉLARD's protector, the pape Sylvestre II le ratione inveniendi crassitudinem sphæræ",
+        "ADÉLARD is found in the troisième volume de Martène et Durand, Thesaurus anecdotorum"
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD écrit cinq sermons.",
+      "start_char": 45407,
+      "end_char": 45427,
+      "sentences": [
+        "5° Quelques sermons."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADÉLARD écrit cinq sermons."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "In his Histoire des mathématiques, Montucla expressed himself as follows about this writing : » In supposing the rapport ap-proche du diamètre à la circonférence, donné par Archimède, il fait celui de la sphère au cube du diamètre de 11 à 21 Adelbold a un autre ouvrage qui se trouve à Rome, dans la bibliothèque du Vatican. Cet autre ouvrage d'Adelbold a pour titre : Adelboldi ad Gerbertum Scholasticum de astronomia sen abaco, etc. On l'a recherché depuis, mais sans réussir à le trouver Adélard. Adelbold ne survécut pas longtemps à l'empereur Henri II. Adelbold semblait porter une grande reconnaissance pour l'empereur Henri II. Il en avait reçus des témoignages d'estime et de protection. ADÉLARD mourut à Utrecht le 27 novembre. ADÉLARD est mort à Utrecht le 27 novembre. D'autres ont écrit que ADÉLARD est mort le 1er décembre.",
+      "start_char": 45869,
+      "end_char": 47294,
+      "sentences": [
+        "Dans son Histoire des mathématiques, Montucla s'est exprimé de la manière suivante sur cet écrit : » En supposant le rapport ap- « proche du diamètre à la circonférence, « donné par Archimède, il fait celui de « la sphère au cube du diamètre de 11 « à 21;",
+        "Montfaucon parle d'un autre ouvrage d'Adelbold qui doit se trouver à Rome, dans la bibliothèque du Vatican ;",
+        "il a pour titre : Adelboldi ad Gerbertum Scholasticum de astronomia sen abaco, etc.",
+        "On l'a recherché depuis, mais sans réussir à le trouver.",
+        "Adelbold ne survécut pas longtemps à l'empereur Henri II, à qui il semblait porter une grande reconnaissance poul ies témoignages d'estime et de protection qu'il en avait reçus;",
+        "il mourut à Utrecht le 27 novembre 1027 ;",
+        "d'autres ont écrit le 1« ou même le 23 décembre de la même année."
+      ],
+      "coherence_score": 0.7120964527130127,
+      "atomic_facts": [
+        "In his Histoire des mathématiques, Montucla expressed himself as follows about this writing : » In supposing the rapport ap-proche du diamètre à la circonférence, donné par Archimède, il fait celui de la sphère au cube du diamètre de 11 à 21",
+        "Adelbold a un autre ouvrage qui se trouve à Rome, dans la bibliothèque du Vatican.",
+        "Cet autre ouvrage d'Adelbold a pour titre : Adelboldi ad Gerbertum Scholasticum de astronomia sen abaco, etc.",
+        "On l'a recherché depuis, mais sans réussir à le trouver Adélard.",
+        "Adelbold ne survécut pas longtemps à l'empereur Henri II.",
+        "Adelbold semblait porter une grande reconnaissance pour l'empereur Henri II.",
+        "Il en avait reçus des témoignages d'estime et de protection.",
+        "ADÉLARD mourut à Utrecht le 27 novembre.",
+        "ADÉLARD est mort à Utrecht le 27 novembre.",
+        "D'autres ont écrit que ADÉLARD est mort le 1er décembre."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "This is indeed what follows from the précis ratio of 2 to 3, between the sphère and the cylindre circonscrit, combined with the first",
+      "start_char": 46125,
+      "end_char": 46256,
+      "sentences": [
+        "c'est, en effet, ce qui suit du » rapport précis de 2 à 3, entre la sphère « et le cylindre circonscrit, combiné » avec le premier."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "This is indeed what follows from the précis ratio of 2 to 3, between the sphère and the cylindre circonscrit, combined with the first"
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "D'autres ont écrit que ADÉLARD est mort le 23 décembre. Le nom d'ADÉLARD est Ad. Quetet est le lieu de la mort d'ADÉLARD. ADÉLARD est mort à Quetet. ADÉLARD est un moine bénédictin. ADÉLARD a été l'élève de Gerbert d'Aurillac. ADÉLARD a quitté son couvent pour voyager en Italie. ADÉLARD a rencontré des savants italiens. ADÈLE est une fille de l'empereur Otton II. ADÈLE a été promise à ADÉLARD.",
+      "start_char": 47229,
+      "end_char": 47312,
+      "sentences": [
+        "d'autres ont écrit le 1« ou même le 23 décembre de la même année.",
+        "Ad.",
+        "Quetet.",
+        "ADÈLE"
+      ],
+      "coherence_score": 0.8408358097076416,
+      "atomic_facts": [
+        "D'autres ont écrit que ADÉLARD est mort le 23 décembre.",
+        "Le nom d'ADÉLARD est Ad.",
+        "Quetet est le lieu de la mort d'ADÉLARD.",
+        "ADÉLARD est mort à Quetet.",
+        "ADÉLARD est un moine bénédictin.",
+        "ADÉLARD a été l'élève de Gerbert d'Aurillac.",
+        "ADÉLARD a quitté son couvent pour voyager en Italie.",
+        "ADÉLARD a rencontré des savants italiens.",
+        "ADÈLE est une fille de l'empereur Otton II.",
+        "ADÈLE a été promise à ADÉLARD."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADÉLARD est appelé Ad.",
+      "start_char": 47295,
+      "end_char": 47298,
+      "sentences": [
+        "Ad."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADÉLARD est appelé Ad."
+      ],
+      "proposition_count": 1
+    },
+    {
+      "text": "ADÉLARD et ADÈLE ont eu un fils nommé Odon. ADÉLARD et ADÈLE ont eu un fils ou un autre enfant.",
+      "start_char": 47313,
+      "end_char": 47315,
+      "sentences": [
+        "ou"
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "ADÉLARD et ADÈLE ont eu un fils nommé Odon.",
+        "ADÉLARD et ADÈLE ont eu un fils ou un autre enfant."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

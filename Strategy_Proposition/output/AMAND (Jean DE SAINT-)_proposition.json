@@ -1,0 +1,47 @@
+{
+  "source_file": "AMAND (Jean DE SAINT-).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T11:20:34.614989",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "AMAND est cinquante-troisième abbé de Saint-Bavon à Gand. Voir AMAND DE SAINT-AMAND.",
+      "start_char": 0,
+      "end_char": 130,
+      "sentences": [
+        "AMAND (Jean DE SAINT-), cinquante-troisième abbé de Saint-Bavon à Gand, prédicateur, écrivain ascétique.",
+        "Voir JEAN DE SAINT-AMAND."
+      ],
+      "coherence_score": 0.7327857613563538,
+      "atomic_facts": [
+        "AMAND est cinquante-troisième abbé de Saint-Bavon à Gand.",
+        "Voir AMAND DE SAINT-AMAND."
+      ],
+      "proposition_count": 2
+    },
+    {
+      "text": "AMAND est prédicateur. AMAND est écrivain ascétique.",
+      "start_char": 0,
+      "end_char": 104,
+      "sentences": [
+        "AMAND (Jean DE SAINT-), cinquante-troisième abbé de Saint-Bavon à Gand, prédicateur, écrivain ascétique."
+      ],
+      "coherence_score": 1.0,
+      "atomic_facts": [
+        "AMAND est prédicateur.",
+        "AMAND est écrivain ascétique."
+      ],
+      "proposition_count": 2
+    }
+  ]
+}

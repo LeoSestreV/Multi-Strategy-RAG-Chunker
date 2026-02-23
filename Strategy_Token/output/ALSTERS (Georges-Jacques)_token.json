@@ -1,0 +1,183 @@
+{
+  "source_file": "ALSTERS (Georges-Jacques).txt",
+  "strategy": "token_based_chunking",
+  "timestamp": "2026-02-23T10:27:57.933450",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "max_tokens_per_chunk": 256,
+    "overlap_tokens": 50,
+    "encoding_name": "cl100k_base",
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 10,
+  "chunks": [
+    {
+      "text": "ALSTERS (Georges-Jacques), organiste et carillonneur, né à Gand en 1770, y décédé le 11 avril 1849, à l'âge de soixante et dix-neuf ans , est issu d'une famille de musiciens. Il n'était âgé que de dix-huit ans lorsqu'il obtint la place cl« carillonneur de la ville; il en remplit lei fonctions jusqu'à la démolition du cam panile du beffroi, eu 3 839. Pendant ui demi-siècle, Alsters fut maître de clia pelle de l'église Saint-Martin, et coin posa, pour le service de cette chapelle239 ALSTERS — AMADEI 240 des messes, motets, litanies et autres morceaux de musique religieuse qu'on exécute encore dans les église de Grand et de plusieurs autres villes de la Flandre. On cite particulièrement un Miserere de cet artiste, considéré, dans sa ville natale, comme une composition distinguée. F.-J. Fétis.",
+      "start_char": 0,
+      "end_char": 799,
+      "sentences": [
+        "ALSTERS (Georges-Jacques), organiste et carillonneur, né à Gand en 1770, y décédé le 11 avril 1849, à l'âge de soixante et dix-neuf ans",
+        ", est issu d'une famille de musiciens.",
+        "Il n'était âgé que de dix-huit ans lorsqu'il obtint la place cl« carillonneur de la ville;",
+        "il en remplit lei fonctions jusqu'à la démolition du cam panile du beffroi, eu 3 839.",
+        "Pendant ui demi-siècle, Alsters fut maître de clia pelle de l'église Saint-Martin, et coin posa, pour le service de cette chapelle239 ALSTERS —",
+        "AMADEI 240 des messes, motets, litanies et autres morceaux de musique religieuse qu'on exécute encore dans les église de Grand et de plusieurs autres villes de la Flandre.",
+        "On cite particulièrement un Miserere de cet artiste, considéré, dans sa ville natale, comme une composition distinguée.",
+        "F.-J. Fétis."
+      ],
+      "coherence_score": 0.6517673134803772,
+      "token_count": 253
+    },
+    {
+      "text": "On cite particulièrement un Miserere de cet artiste, considéré, dans sa ville natale, comme une composition distinguée. F.-J. Fétis. ALUF, ALULFUS, alias ALALFUS. Né à Tournai au XIe siècle, il avait pour père le grand chantre de la cathédrale, Siger. Lui-même paraît avoir été d'abord chanoine et chantre de Notre-Dame. En 1095, il revêtit l'habit de bénédictin à Saint-Martin. C'était l'époque de la splendeur de l'école d'Odon. Aluf remplit durant quarante-sept ans les fonctions de bliojthécaire et de préchantre de l'abbaye. Odon, son abbé, l'exhorta à composer un recueil des sentences de l'Écriture sainte contenues dans les œuvres de saint Grégoire le Grand. Ce travail semble avoir eu pour le moyen âge un attrait particulier;",
+      "start_char": 667,
+      "end_char": 1402,
+      "sentences": [
+        "On cite particulièrement un Miserere de cet artiste, considéré, dans sa ville natale, comme une composition distinguée.",
+        "F.-J. Fétis.",
+        "ALUF, ALULFUS, alias ALALFUS.",
+        "Né à Tournai au XIe siècle, il avait pour père le grand chantre de la cathédrale, Siger.",
+        "Lui-même paraît avoir été d'abord chanoine et chantre de Notre-Dame.",
+        "En 1095, il revêtit l'habit de bénédictin à Saint-Martin.",
+        "C'était l'époque de la splendeur de l'école d'Odon.",
+        "Aluf remplit durant quarante-sept ans les fonctions de bliojthécaire et de préchantre de l'abbaye.",
+        "Odon, son abbé, l'exhorta à composer un recueil des sentences de l'Écriture sainte contenues dans les œuvres de saint Grégoire le Grand.",
+        "Ce travail semble avoir eu pour le moyen âge un attrait particulier;"
+      ],
+      "coherence_score": 0.6641992330551147,
+      "token_count": 233
+    },
+    {
+      "text": "Ce travail semble avoir eu pour le moyen âge un attrait particulier; car trois écrivains s'en étaient occupés avant Aluf et seize le recommencèrent après lui. Aluf se distingue de ces nombreux compilateurs en ce qu'il n'emprunte que les [ eusées ; la forme lui appartient. Son ouvrage présente une sorte de commentaire de l'Écriture sainte. Il est divisé en trois livres : le premier comprend le Pentateuque et les livres historiques de l'Ancien-Testament; le deuxième, les l'saumes et les Prophètes; le troisième, le Nouveau-Testament. Il était connu sous le titre à'Opus exceptionum Gregorianum. On en conservait le manuscrit, en quatre volumes, à la bibliothèque de Saint-Martin à Tournai. Le troisième livre a été imprimé à Paris, in-4o, et à Strasbourg, en quatre volumes in-fol. , 1516. Sixte de Sienne loue Aluf pour sa science et son orthodoxie.",
+      "start_char": 1334,
+      "end_char": 2185,
+      "sentences": [
+        "Ce travail semble avoir eu pour le moyen âge un attrait particulier;",
+        "car trois écrivains s'en étaient occupés avant Aluf et seize le recommencèrent après lui.",
+        "Aluf se distingue de ces nombreux compilateurs en ce qu'il n'emprunte que les [ eusées ;",
+        "la forme lui appartient.",
+        "Son ouvrage présente une sorte de commentaire de l'Écriture sainte.",
+        "Il est divisé en trois livres : le premier comprend le Pentateuque et les livres historiques de l'Ancien-Testament;",
+        "le deuxième, les l'saumes et les Prophètes;",
+        "le troisième, le Nouveau-Testament.",
+        "Il était connu sous le titre à'Opus exceptionum Gregorianum.",
+        "On en conservait le manuscrit, en quatre volumes, à la bibliothèque de Saint-Martin à Tournai.",
+        "Le troisième livre a été imprimé à Paris, in-4o, et à Strasbourg, en quatre volumes in-fol.",
+        ", 1516. Sixte de Sienne loue Aluf pour sa science et son orthodoxie."
+      ],
+      "coherence_score": 0.6677526831626892,
+      "token_count": 248
+    },
+    {
+      "text": ", 1516. Sixte de Sienne loue Aluf pour sa science et son orthodoxie. L'abbé Hériman, son contemporain, fixe sa mort à la quarantehuitième année de sa profession, 1144. F. Henneberl. ALVISE ou ALVISUS, évêque d'Arras, naquit au XIe siècle en Flandre, et peut-être à Saint-Omer, car il est de bonnes raisons pour croire qu'il était frère germain du célèbre Suger, régent du royaume de France. Il embrassa la vie religieuse à l'abbaye de Saint-Bertin et yfit en peu d'années de grands progrès dans la vertu et la science sacrée, ce qu'il dut surtout à la régularité de sa vie. D'après Bulœus, (Hist. wdverdtatis parisiends , t. XI, p. 725) , il aurait été docteur de l'université de Paris.",
+      "start_char": 2117,
+      "end_char": 2801,
+      "sentences": [
+        ", 1516. Sixte de Sienne loue Aluf pour sa science et son orthodoxie.",
+        "L'abbé Hériman, son contemporain, fixe sa mort à la quarantehuitième année de sa profession, 1144.",
+        "F. Henneberl.",
+        "ALVISE ou ALVISUS, évêque d'Arras, naquit au XIe siècle en Flandre, et peut-être à Saint-Omer, car il est de bonnes raisons pour croire qu'il était frère germain du célèbre Suger, régent du royaume de France.",
+        "Il embrassa la vie religieuse à l'abbaye de Saint-Bertin et yfit en peu d'années de grands progrès dans la vertu et la science sacrée, ce qu'il dut surtout à la régularité de sa vie.",
+        "D'après Bulœus, (Hist.",
+        "wdverdtatis parisiends",
+        ", t. XI, p. 725)",
+        ", il aurait été docteur de l'université de Paris."
+      ],
+      "coherence_score": 0.5587551593780518,
+      "token_count": 232
+    },
+    {
+      "text": "D'après Bulœus, (Hist. wdverdtatis parisiends , t. XI, p. 725) , il aurait été docteur de l'université de Paris. L'an 1111, il fut tiré de son monastère, où il était prieur, pour être promu à l'abbaye d'Anchin. Non-seulement il sut y maintenir la discipline la plus exacte, mais il fut encore un des principaux réformateurs des autres monastères de Flandre, ce qui lui suscita des traverses de la part de quelques esprits indociles. Il fut élevé au siège épiscopal d'Arras en 1131, et administra le diocèse avec tant de piété et de sagesse, qu'un auteur de l'époque le proclama » grand aux yeux des hom- » mes, mais plus grand encore devant » Dieu. »",
+      "start_char": 2691,
+      "end_char": 3339,
+      "sentences": [
+        "D'après Bulœus, (Hist.",
+        "wdverdtatis parisiends",
+        ", t. XI, p. 725)",
+        ", il aurait été docteur de l'université de Paris.",
+        "L'an 1111, il fut tiré de son monastère, où il était prieur, pour être promu à l'abbaye d'Anchin.",
+        "Non-seulement il sut y maintenir la discipline la plus exacte, mais il fut encore un des principaux réformateurs des autres monastères de Flandre, ce qui lui suscita des traverses de la part de quelques esprits indociles.",
+        "Il fut élevé au siège épiscopal d'Arras en 1131, et administra le diocèse avec tant de piété et de sagesse, qu'un auteur de l'époque le proclama » grand aux yeux des hom- » mes, mais plus grand encore devant » Dieu. »"
+      ],
+      "coherence_score": 0.5811067819595337,
+      "token_count": 212
+    },
+    {
+      "text": "Ce vénérable prélat étant parti pour la Palestine avec le roi Louis le Jeune, mourut le 6 septembre 1147, à Philippopoli, avant d'arriver à Constantinople, où le roi l'avait envoyé en ambassade. L'historien Daunou avance à tort qu'il mourut en Palestine. Baluze a publié, dans ses Miscellanea (t. V, pp. 401-426), trentecinq lettres, la plupart de haute importance : une seule est d'Alvise, les autres lui sont adressées par Louis le Jeune et par les papes Innoncent II, Célestin II, Lucius II et Eugène III. Elles prouvent quelle bonne opinion on avait, en France et à Rome, de la science et de la rectitude du jugement du prélat. On n'a malheusement pas conservé ses réponses: c'est une perte réelle et importante pour les lettres et surtout pour l'histoire. J.-J. De Smet",
+      "start_char": 3340,
+      "end_char": 4114,
+      "sentences": [
+        "Ce vénérable prélat étant parti pour la Palestine avec le roi Louis le Jeune, mourut le 6 septembre 1147, à Philippopoli, avant d'arriver à Constantinople, où le roi l'avait envoyé en ambassade.",
+        "L'historien Daunou avance à tort qu'il mourut en Palestine.",
+        "Baluze a publié, dans ses Miscellanea (t. V, pp. 401-426), trentecinq lettres, la plupart de haute importance : une seule est d'Alvise, les autres lui sont adressées par Louis le Jeune et par les papes Innoncent II, Célestin II, Lucius II et Eugène III.",
+        "Elles prouvent quelle bonne opinion on avait, en France et à Rome, de la science et de la rectitude du jugement du prélat.",
+        "On n'a malheusement pas conservé ses réponses: c'est une perte réelle et importante pour les lettres et surtout pour l'histoire.",
+        "J.-J.",
+        "De Smet"
+      ],
+      "coherence_score": 0.6826316714286804,
+      "token_count": 231
+    },
+    {
+      "text": "On n'a malheusement pas conservé ses réponses: c'est une perte réelle et importante pour les lettres et surtout pour l'histoire. J.-J. De Smet AMADEI (Charles baron D') feld-maréchal-lieutenant, chevalier de l'ordre de Marie-Thérèse, né à Bruxelles en 1723, mort à Milan, le 27 janvier 1796, entra, dès l'âge de douze ans, dans le régiment d'infanterie autrichien Margrave de Bade, n° 23, où son père était capitaine. Il fit la guerre contre la Turquie (1737-1739); se signala comme enseigne dans la guerre de la succession d'Autriche, à la bataille de Mollwitz et plus tard comme capitaine à l'assaut de Vilshoven. En 1752, il fut nommé major et l'année suivante lieute-241 AMADEI - AMAND 242 nant-colonel.",
+      "start_char": 3972,
+      "end_char": 4680,
+      "sentences": [
+        "On n'a malheusement pas conservé ses réponses: c'est une perte réelle et importante pour les lettres et surtout pour l'histoire.",
+        "J.-J.",
+        "De Smet",
+        "AMADEI (Charles baron D') feld-maréchal-lieutenant, chevalier de l'ordre de Marie-Thérèse, né à Bruxelles en 1723, mort à Milan, le 27 janvier 1796, entra, dès l'âge de douze ans, dans le régiment d'infanterie autrichien Margrave de Bade, n° 23, où son père était capitaine.",
+        "Il fit la guerre contre la Turquie (1737-1739); se signala comme enseigne dans la guerre de la succession d'Autriche, à la bataille de Mollwitz et plus tard comme capitaine à l'assaut de Vilshoven.",
+        "En 1752, il fut nommé major et l'année suivante lieute-241 AMADEI - AMAND 242 nant-colonel."
+      ],
+      "coherence_score": 0.688470184803009,
+      "token_count": 236
+    },
+    {
+      "text": "En 1752, il fut nommé major et l'année suivante lieute-241 AMADEI - AMAND 242 nant-colonel. Après la bataille de Kolin, lors de l'attaque de la forte position que les Prussiens occupaient sur la Montagne blanche, près de Prague, le 20 juin 1757, le lieutenant-colonel Amadei demanda au feld-maréchal-lieutenantMacquire la per mission d'aborder la ligne ennemie. Ce fait d'armes fut accompli sous un feu d'ar tillerie formidable et avec un tel succès que les Prussiens jetèrent leurs armes et abandonnèrent leurs pièces. Les Autri chiens se rendirent maîtres de la position. Cette action d'éclat valut à Amadei le gra de de colonel(5 juillet).",
+      "start_char": 4589,
+      "end_char": 5231,
+      "sentences": [
+        "En 1752, il fut nommé major et l'année suivante lieute-241 AMADEI - AMAND 242 nant-colonel.",
+        "Après la bataille de Kolin, lors de l'attaque de la forte position que les Prussiens occupaient sur la Montagne blanche, près de Prague, le 20 juin 1757, le lieutenant-colonel Amadei demanda au feld-maréchal-lieutenantMacquire la per mission d'aborder la ligne ennemie.",
+        "Ce fait d'armes fut accompli sous un feu d'ar tillerie formidable et avec un tel succès que les Prussiens jetèrent leurs armes et abandonnèrent leurs pièces.",
+        "Les Autri chiens se rendirent maîtres de la position.",
+        "Cette action d'éclat valut à Amadei le gra de de colonel(5 juillet)."
+      ],
+      "coherence_score": 0.7243574261665344,
+      "token_count": 197
+    },
+    {
+      "text": "Les Autri chiens se rendirent maîtres de la position. Cette action d'éclat valut à Amadei le gra de de colonel(5 juillet). Al'attaquedes ou vrages extérieurs de la place de Schweidnitz, le 11 novembre de la même année, il prit le commandement supérieur de la colonne d'attaque et la chute de la forte resse fut décidée dès le second assaut. En 1758, il obtint l'ordre de Marie-Thérèse. A la bataille de Hochkirck, le colonel Amadei s'empara de la grande redoute qui était armée de trente-neuf canons et con tribua par là puissamment à la brillante victoire des Autrichiens. En 1760, il fut nommé général-major. Le 1er octobre 1761, le général Laudon confia à sa va leur éprouvée la direction des quatre co lonnes d'attaque qui devaient emporter de nouveau la forteresse de Schweidnitz;",
+      "start_char": 5109,
+      "end_char": 5894,
+      "sentences": [
+        "Les Autri chiens se rendirent maîtres de la position.",
+        "Cette action d'éclat valut à Amadei le gra de de colonel(5 juillet).",
+        "Al'attaquedes ou vrages extérieurs de la place de Schweidnitz, le 11 novembre de la même année, il prit le commandement supérieur de la colonne d'attaque et la chute de la forte resse fut décidée dès le second assaut.",
+        "En 1758, il obtint l'ordre de Marie-Thérèse.",
+        "A la bataille de Hochkirck, le colonel Amadei s'empara de la grande redoute qui était armée de trente-neuf canons et con tribua par là puissamment à la brillante victoire des Autrichiens.",
+        "En 1760, il fut nommé général-major.",
+        "Le 1er octobre 1761, le général Laudon confia à sa va leur éprouvée la direction des quatre co lonnes d'attaque qui devaient emporter de nouveau la forteresse de Schweidnitz;"
+      ],
+      "coherence_score": 0.695821225643158,
+      "token_count": 242
+    },
+    {
+      "text": "le général Amadei s'acquitta de cette mis sion en héros; il combattit personnelle ment partout où la mêlée était la plus acharnée et eut une grande part à l'hon neur de la journée. En 1795, le général Amadei fut promu au grade de feld-maréchal-lieutènant et mourut comme com mandant du château de Milan, après soixante-deux années de service qu'il avait consacrées avec gloire à quatre sou verains successifs. Le général Guillaume.",
+      "start_char": 5895,
+      "end_char": 6326,
+      "sentences": [
+        "le général Amadei s'acquitta de cette mis sion en héros;",
+        "il combattit personnelle ment partout où la mêlée était la plus acharnée et eut une grande part à l'hon neur de la journée.",
+        "En 1795, le général Amadei fut promu au grade de feld-maréchal-lieutènant et mourut comme com mandant du château de Milan, après soixante-deux années de service qu'il avait consacrées avec gloire à quatre sou verains successifs.",
+        "Le général Guillaume."
+      ],
+      "coherence_score": 0.6635457873344421,
+      "token_count": 127
+    }
+  ]
+}

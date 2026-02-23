@@ -1,0 +1,69 @@
+{
+  "source_file": "BAILLEHAUS (Jehan).txt",
+  "strategy": "fixed_size_chunking",
+  "timestamp": "2026-02-23T11:05:07.361054",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "chunk_size": 800,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 4
+  },
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "text": "BAILLEHAUS (Jehan), trouvère, né à Valenciennes (ancien Hainaut), au XIIIe siècle. On a lieu de penser qu'il appartenait à une des premières familles de la bourgeoisie valenciennoise. Les Puys d'amour de sa ville natale ont couronné plusieurs de ses poésies appartenant au genre des sirventes et des sottes chansons. Le sirvente, réservé d'abord à des sujets de guerre, dégénéra ensuite en une sorte d'élégie, consacrée à des plaintes amoureuses, à des professions de dévouement galant ou pieux. Voici la première strophe d'un sirvente amoureux de Jehan Baillehaus : Plourez, amant; car vraie amours cstmorlc. En clicsl païs jamais ne le verrez. Anuil par miil, vint bu&kunl :i uo porlc L'asmc de H rju'cmporloit un maufTez. Mais lant me fist ly diables de bontés.",
+      "start_char": 0,
+      "end_char": 764,
+      "sentences": [
+        "BAILLEHAUS (Jehan), trouvère, né à Valenciennes (ancien Hainaut), au XIIIe siècle.",
+        "On a lieu de penser qu'il appartenait à une des premières familles de la bourgeoisie valenciennoise.",
+        "Les Puys d'amour de sa ville natale ont couronné plusieurs de ses poésies appartenant au genre des sirventes et des sottes chansons.",
+        "Le sirvente, réservé d'abord à des sujets de guerre, dégénéra ensuite en une sorte d'élégie, consacrée à des plaintes amoureuses, à des professions de dévouement galant ou pieux.",
+        "Voici la première strophe d'un sirvente amoureux de Jehan Baillehaus : Plourez, amant;",
+        "car vraie amours cstmorlc.",
+        "En clicsl païs jamais ne le verrez.",
+        "Anuil par miil, vint bu&kunl :i uo porlc",
+        "L'asmc de H rju'cmporloit",
+        "un maufTez.",
+        "Mais lant me fist ly diables de bontés."
+      ],
+      "coherence_score": 0.6571463942527771,
+      "char_count": 764
+    },
+    {
+      "text": "porlc L'asmc de H rju'cmporloit un maufTez. Mais lant me fist ly diables de bontés. L'arme mis jus tant m'clle ot trois oës pris, Et par ces oês iert li mous retenus. Che truis liront en un kanebustin Où je le mis en escrit hier matin. La pièce dont nous détachons cet échantillon n'est pas dépourvue de grâce, et elle a le mérite particulier de contenir, dans son dernier couplet , l'unique indication que nous possédions sur la vie du poëte : c'est qu'il avait aimé une noble dame de Saint-Quentin : Par lonc tnns ai esté tristes et mus, Mais hoirie amours de cui sui revestus Me fait couler pour dame de haut lies Que j'en amai awan à Saint-Quentin.",
+      "start_char": 681,
+      "end_char": 1333,
+      "sentences": [
+        "L'asmc de H rju'cmporloit",
+        "un maufTez.",
+        "Mais lant me fist ly diables de bontés.",
+        "L'arme mis jus tant m'clle ot trois oës pris, Et par ces oês iert li mous retenus.",
+        "Che truis liront en un kanebustin Où je le mis en escrit hier matin.",
+        "La pièce dont nous détachons cet échantillon n'est pas dépourvue de grâce, et elle a le mérite particulier de contenir, dans son dernier couplet",
+        ", l'unique indication que nous possédions sur la vie du poëte :",
+        "c'est qu'il avait aimé une noble dame de Saint-Quentin : Par lonc tnns ai esté tristes et mus, Mais hoirie amours de cui sui revestus Me fait couler pour dame de haut lies Que j'en amai awan à Saint-Quentin."
+      ],
+      "coherence_score": 0.6588779091835022,
+      "char_count": 652
+    },
+    {
+      "text": "revestus Me fait couler pour dame de haut lies Que j'en amai awan à Saint-Quentin. De ce ton assez relevé et presque élégiaque, le trouvère savait descendre à une familiarité un peu grossière, comme le prouve la sotte chanson rapportée par Roquefort et dont nous n'oserions rien citer. On n'a guère publié de pièces de Baillehaus;pourtant il fut fécond; mais sans jamais s'élever au-dessus du médiocre. F. Hcnnebcrt. Roquefort, Etal de la poésie uux\\n' et xui<* siècles. — Van llassclt, Essai sur la poésie, etc., p. 69. Dinaux, Trouvères brabançons, hennuyers, etc.",
+      "start_char": 1251,
+      "end_char": 1817,
+      "sentences": [
+        "De ce ton assez relevé et presque élégiaque, le trouvère savait descendre à une familiarité un peu grossière, comme le prouve la sotte chanson rapportée par Roquefort et dont nous n'oserions rien citer.",
+        "On n'a guère publié de pièces de Baillehaus;pourtant",
+        "il fut fécond;",
+        "mais sans jamais s'élever au-dessus du médiocre.",
+        "F. Hcnnebcrt.",
+        "Roquefort, Etal de la poésie uux\\n' et xui<* siècles.",
+        "— Van llassclt, Essai sur la poésie, etc., p. 69.",
+        "Dinaux, Trouvères brabançons, hennuyers, etc."
+      ],
+      "coherence_score": 0.646879255771637,
+      "char_count": 566
+    }
+  ]
+}

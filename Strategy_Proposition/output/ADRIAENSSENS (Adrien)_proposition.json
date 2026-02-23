@@ -1,0 +1,61 @@
+{
+  "source_file": "ADRIAENSSENS (Adrien).txt",
+  "strategy": "proposition_based_chunking",
+  "timestamp": "2026-02-23T10:48:35.558602",
+  "config": {
+    "embedding_model": "nomic-embed-text",
+    "llm_model": "mistral",
+    "max_propositions_per_chunk": 10,
+    "similarity_threshold": 0.6,
+    "max_chunk_size": 1500,
+    "min_chunk_size": 100,
+    "default_coherence_score": 1.0,
+    "max_workers": 8
+  },
+  "total_chunks": 2,
+  "chunks": [
+    {
+      "text": "ADRIAENSSENS (Adrien) naquit à Anvers vers 1530. ADRIAENSSENS (Adrien) entra, en 1547, dans la Compagnie de Jésus, à Louvain. ADRIAENSSENS (Adrien) mourut le 18 octobre 1581 à Paris. Les ouvrages flamands qu'ADRIAENSSENS (Adrien) composa sont au nombre de onze. Ces publications ont été exactement indiquées dans la Bibliotlièque des écrivains de la Compagnie de Jésus, par les frères De Bäcker. Quoique ne traitant que de sujets ascétiques, ces publications d'ADRIAENSSENS (Adrien) ont dû avoir quelque célébrité. Plusieurs éditions de quelques-unes de ses publications ont été publiées. ADRIAENSSENS d'autres ont été traduites en latin et en français. ADRIAENSSENS autres ont été traduits en latin et en français par ADRIAENSSENS. ADRIAENSSENS P.-D.",
+      "start_char": 0,
+      "end_char": 571,
+      "sentences": [
+        "ADRIAENSSENS (Adrien), nomme aussi ADRIANI ou AB ADRIANO, écrivain ecclésiastique, né à Anvers vers 1530, entra, en 1547, dans la Compagnie de Jésus, à Louvain, et y mourut le 18 octobre 1581.",
+        "Les ouvrages flamands qu'il composa sont au nombre de onze;",
+        "ils sont exactement indiqués dans la Bibliotlièque des écrivains de la Compagnie de Jésus, par les frères De Bäcker.",
+        "Quoique ne traitant que de sujets ascétiques, ces publications ont dû avoir quelque célébrité: car quelques-unes ont eu jusqu'à trois éditions;",
+        "d'autres ont été traduites en latin et en français.",
+        "P.-D."
+      ],
+      "coherence_score": 0.7123374342918396,
+      "atomic_facts": [
+        "ADRIAENSSENS (Adrien) naquit à Anvers vers 1530.",
+        "ADRIAENSSENS (Adrien) entra, en 1547, dans la Compagnie de Jésus, à Louvain.",
+        "ADRIAENSSENS (Adrien) mourut le 18 octobre 1581 à Paris.",
+        "Les ouvrages flamands qu'ADRIAENSSENS (Adrien) composa sont au nombre de onze.",
+        "Ces publications ont été exactement indiquées dans la Bibliotlièque des écrivains de la Compagnie de Jésus, par les frères De Bäcker.",
+        "Quoique ne traitant que de sujets ascétiques, ces publications d'ADRIAENSSENS (Adrien) ont dû avoir quelque célébrité.",
+        "Plusieurs éditions de quelques-unes de ses publications ont été publiées.",
+        "ADRIAENSSENS d'autres ont été traduites en latin et en français.",
+        "ADRIAENSSENS autres ont été traduits en latin et en français par ADRIAENSSENS.",
+        "ADRIAENSSENS P.-D."
+      ],
+      "proposition_count": 10
+    },
+    {
+      "text": "ADRIAENSSENS est P.-D. ADRIAENSSENS Kujl. ADRIAENSSENS est Kujl.",
+      "start_char": 566,
+      "end_char": 577,
+      "sentences": [
+        "P.-D.",
+        "Kujl."
+      ],
+      "coherence_score": 0.8973962068557739,
+      "atomic_facts": [
+        "ADRIAENSSENS est P.-D.",
+        "ADRIAENSSENS Kujl.",
+        "ADRIAENSSENS est Kujl."
+      ],
+      "proposition_count": 3
+    }
+  ]
+}
